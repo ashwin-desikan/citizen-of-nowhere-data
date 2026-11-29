@@ -18289,7 +18289,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2025,2024-25,Football,Club World Cup,club-world-cup,FIFA Club World Cup,Chelsea,Chelsea,London,london,2025-07-13,World,Continental,3,true
 2025,2024-25,Football,Comoros Premier League,comoros-premier-league,Comoros Premier League,US Zilimadjou,US Zilimadjou,,,2025-12-31,Comoros,Domestic,4,true
 2025,2025,Football,Cook Islands Round Cup,cook-islands-round-cup,Cook Islands Round Cup (Rarotonga club championship),Tupapa Maraerenga FC,Tupapa Maraerenga,Avarua,avarua,2025-12-31,Cook Islands,Domestic,4,true
-2025,2024-25,Football,Copa Libertadores,copa-libertadores,Copa Libertadores,Flamengo,Flamengo,Rio de Janeiro,rio-de-janeiro,2025-11-29,South America,Continental,2,true
+2025,2024-25,Football,Copa Libertadores,copa-libertadores,Copa Libertadores,Flamengo,Flamengo,Rio de Janeiro,rio-de-janeiro,2025-11-29,South America,Continental,2,false
 2025,2024-25,Football,Copa Sudamericana,copa-sudamericana,Copa Sudamericana,Lanús,Lanús,Buenos Aires,buenos-aires,2025-11-22,South America,Continental,3,false
 2025,2024-25,Football,DPR Korea Premier Football League,dpr-korea-premier-football-league,DPR Korea Premier Football League,April 25 (Pyongyang),April 25 (Pyongyang),,,2025-12-31,North Korea,Domestic,4,true
 2025,2024-25,Football,Djibouti Premier League,djibouti-premier-league,Djibouti Premier League,AS Ali Sabieh Djibouti Telecom,AS Ali Sabieh Djibouti Telecom,,,2025-12-31,Djibouti,Domestic,4,true
@@ -18536,6 +18536,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2026,Football,Canadian Premier League,canadian-premier-league,Canadian Premier League,Cavalry FC,Cavalry FC,Calgary,calgary,2026-11-21,Canada,Domestic,4,true
 2026,2025-26,Football,Chad Premier League,chad-premier-league,Linafoot,Aiglons FC,Aiglons FC,N'Djamena,ndjamena,2026-06-06,Chad,Domestic,4,true
 2026,2025-26,Football,Champions League,champions-league,Champions League,Paris Saint-Germain,Paris Saint-Germain,Paris,paris,2026-05-30,Europe,Continental,0,true
+2026,2025-26,Football,Copa Libertadores,copa-libertadores,Copa Libertadores,Palmeiras,Palmeiras,Sao Paulo,sao-paulo,2026-11-28,South America,Continental,2,true
 2026,2025-26,Football,Copa Sudamericana,copa-sudamericana,Copa Sudamericana,Boca Juniors,Boca Juniors,Buenos Aires,buenos-aires,2026-11-21,South America,Continental,3,true
 2026,2025-26,Football,Dhivehi Premier League,dhivehi-premier-league,Dhivehi Premier League,Maziya,Maziya,,,2026-02-06,Maldives,Domestic,4,true
 2026,2025-26,Football,Elite One,elite-one,Championnat National,Colombe Sportive du Dja et Lobo,Colombe FC,Sangmélima,sangmelima,2026-06-28,Cameroon,Domestic,4,true

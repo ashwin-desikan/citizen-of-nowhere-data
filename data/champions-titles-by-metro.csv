@@ -60,13 +60,13 @@ rank,metro,metro_slug,titles,international_titles,continental_titles,domestic_ti
 59,Niamey,niamey,40,0,0,40,1,1,1966,2025
 60,Bangui,bangui,39,0,0,39,1,1,1971,2025
 61,Port-au-Prince,port-au-prince,39,0,2,37,2,1,1938,2025
-62,Singapore,singapore,39,0,0,39,1,1,1978,2026
-63,Baghdad,baghdad,38,0,0,38,1,1,1975,2026
-64,Sugar Land,houston,38,0,0,38,10,6,1889,2024
-65,Kingston,kingston,38,0,0,38,2,2,1974,2025
-66,Klagenfurt,klagenfurt,38,0,0,38,1,1,1934,2021
-67,Porto,porto,38,0,6,32,4,1,1935,2026
-68,Sao Paulo,sao-paulo,38,0,13,25,5,1,1960,2023
+62,Sao Paulo,sao-paulo,39,0,14,25,5,1,1960,2026
+63,Singapore,singapore,39,0,0,39,1,1,1978,2026
+64,Baghdad,baghdad,38,0,0,38,1,1,1975,2026
+65,Sugar Land,houston,38,0,0,38,10,6,1889,2024
+66,Kingston,kingston,38,0,0,38,2,2,1974,2025
+67,Klagenfurt,klagenfurt,38,0,0,38,1,1,1934,2021
+68,Porto,porto,38,0,6,32,4,1,1935,2026
 69,Johannesburg,johannesburg,37,0,3,34,4,1,1965,2026
 70,Port of Spain,port-of-spain,37,0,2,35,3,2,1974,2026
 71,Santiago,santiago-de-los-caballeros,37,0,0,37,3,2,1952,2024
