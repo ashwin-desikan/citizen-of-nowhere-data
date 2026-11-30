@@ -8760,7 +8760,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1985,1985,Football,Sierra Leone National Premier League,sierra-leone-national-premier-league,National League,East End Lions,East End Lions,Freetown,freetown,1985-12-31,Sierra Leone,Domestic,4,false
 1985,1985,Football,Singapore Premier League,singapore-premier-league,National Football League,Police SA,Police SA,,,1985-12-31,Singapore,Domestic,4,false
 1985,1985,Football,Somali First Division,somali-first-division,Somali First Division,Wagad,Wagad,,,1985-12-31,Somalia,Domestic,4,false
-1985,1985,Football,Sri Lanka Super League,sri-lanka-super-league,National League (Colombo League),Saunders SC,Saunders SC,,,1985-12-31,Sri Lanka,Domestic,4,false
+1985,1985,Football,Sri Lanka Super League,sri-lanka-super-league,National League (Colombo League),Saunders SC,Saunders SC,Colombo,colombo,1985-12-31,Sri Lanka,Domestic,4,false
 1985,1985,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Merreikh (Omdurman),Al-Merreikh,Khartoum,khartoum,1985-12-31,Sudan,Domestic,4,false
 1985,1985,Football,Super D1,super-d1,Mauritanian Championnat National,ACS Ksar,ASC Ksar,Nouakchott,nouakchott,1985-12-31,Mauritania,Domestic,4,false
 1985,1985,Football,Super League of Malawi,super-league-of-malawi,National Playoff,Silver Strikers,Silver Strikers,,,1985-12-31,Malawi,Domestic,4,false
@@ -8965,7 +8965,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1986,1986,Football,Sierra Leone National Premier League,sierra-leone-national-premier-league,National League,Old Edwardians,Old Edwardians,,,1986-12-31,Sierra Leone,Domestic,4,false
 1986,1986,Football,Singapore Premier League,singapore-premier-league,National Football League,Singapore Armed Forces,Singapore Armed Forces,Singapore,singapore,1986-12-31,Singapore,Domestic,4,false
 1986,1986,Football,Somali First Division,somali-first-division,Somali First Division,Mogadishu Municipality,Mogadishu Municipality,,,1986-12-31,Somalia,Domestic,4,false
-1986,1986,Football,Sri Lanka Super League,sri-lanka-super-league,National League (Colombo League),Saunders SC,Saunders SC,,,1986-12-31,Sri Lanka,Domestic,4,false
+1986,1986,Football,Sri Lanka Super League,sri-lanka-super-league,National League (Colombo League),Saunders SC,Saunders SC,Colombo,colombo,1986-12-31,Sri Lanka,Domestic,4,false
 1986,1986,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Hilal (Omdurman),Al-Hilal Omdurman,Khartoum,khartoum,1986-12-31,Sudan,Domestic,4,false
 1986,1986,Football,Super D1,super-d1,Mauritanian Championnat National,ASC Police,ASC Police,,,1986-12-31,Mauritania,Domestic,4,false
 1986,1986,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Bata Bullets,Big Bullets FC,Blantyre,blantyre,1986-12-31,Malawi,Domestic,4,false
@@ -9175,7 +9175,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1987,1987,Football,Singapore Premier League,singapore-premier-league,National Football League,Tiong Bahru CSC,Tiong Bahru CSC,,,1987-12-31,Singapore,Domestic,4,false
 1987,1987,Football,Somali First Division,somali-first-division,Somali First Division,Wagad,Wagad,,,1987-12-31,Somalia,Domestic,4,false
 1987,1986-87,Football,South Yemen League,south-yemen-league,South Yemen League,Al-Tilal,Al-Tilal,,,1987-12-31,South Yemen,Domestic,4,false
-1987,1987,Football,Sri Lanka Super League,sri-lanka-super-league,National League (Colombo League),Saunders SC,Saunders SC,,,1987-12-31,Sri Lanka,Domestic,4,false
+1987,1987,Football,Sri Lanka Super League,sri-lanka-super-league,National League (Colombo League),Saunders SC,Saunders SC,Colombo,colombo,1987-12-31,Sri Lanka,Domestic,4,false
 1987,1987,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Hilal (Omdurman),Al-Hilal Omdurman,Khartoum,khartoum,1987-12-31,Sudan,Domestic,4,false
 1987,1987,Football,Super D1,super-d1,Mauritanian Championnat National,ASC Police,ASC Police,,,1987-12-31,Mauritania,Domestic,4,false
 1987,1987,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,CIVO United,CIVO United,,,1987-12-31,Malawi,Domestic,4,false
@@ -9616,7 +9616,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1989,1989,Football,Singapore Premier League,singapore-premier-league,FAS Premier League,Geylang International,Geylang International,Singapore,singapore,1989-12-31,Singapore,Domestic,4,false
 1989,1989,Football,Somali First Division,somali-first-division,Somali First Division,Mogadishu Municipality,Mogadishu Municipality,,,1989-12-31,Somalia,Domestic,4,false
 1989,1988-89,Football,South Yemen League,south-yemen-league,South Yemen League,Al-Wahda,Al-Wahda,,,1989-12-31,South Yemen,Domestic,4,false
-1989,1989,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Saunders SC,Saunders SC,,,1989-12-31,Sri Lanka,Domestic,4,false
+1989,1989,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Saunders SC,Saunders SC,Colombo,colombo,1989-12-31,Sri Lanka,Domestic,4,false
 1989,1989,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Hilal (Omdurman),Al-Hilal Omdurman,Khartoum,khartoum,1989-12-31,Sudan,Domestic,4,false
 1989,1989,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Admarc Tigers,Admarc Tigers,,,1989-12-31,Malawi,Domestic,4,false
 1989,1989,Football,Super Ligue,super-ligue,Niger Championnat National,Olympic FC,Olympic Niamey,Niamey,niamey,1989-12-31,Niger,Domestic,4,false
@@ -9833,7 +9833,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1990,1990,Football,Singapore Premier League,singapore-premier-league,FAS Premier League,Geylang International,Geylang International,Singapore,singapore,1990-12-31,Singapore,Domestic,4,false
 1990,1990,Football,Somali First Division,somali-first-division,Somali First Division,Gaadiidka,Gaadiidka,,,1990-12-31,Somalia,Domestic,4,false
 1990,1989-90,Football,South Yemen League,south-yemen-league,South Yemen League,Al-Shula,Al-Shula,,,1990-12-31,South Yemen,Domestic,4,false
-1990,1990,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Renown SC,Renown SC,,,1990-12-31,Sri Lanka,Domestic,4,false
+1990,1990,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Renown SC,Renown SC,Colombo,colombo,1990-12-31,Sri Lanka,Domestic,4,false
 1990,1990,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Merreikh (Omdurman),Al-Merreikh,Khartoum,khartoum,1990-12-31,Sudan,Domestic,4,false
 1990,1990,Football,Super D1,super-d1,Mauritanian Championnat National,ASC Police,ASC Police,,,1990-12-31,Mauritania,Domestic,4,false
 1990,1990,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Limbe Leaf Wanderers,Limbe Leaf Wanderers,,,1990-12-31,Malawi,Domestic,4,false
@@ -10040,7 +10040,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1991,1991,Football,Seychelles Premier League,seychelles-premier-league,"Seychelles League, time of regionalisation (district teams)",Saint Louis,Saint Louis,,,1991-12-31,Seychelles,Domestic,4,false
 1991,1991,Football,Sierra Leone National Premier League,sierra-leone-national-premier-league,National League,Mighty Blackpool,Mighty Blackpool,,,1991-12-31,Sierra Leone,Domestic,4,false
 1991,1991,Football,Singapore Premier League,singapore-premier-league,FAS Premier League,Geylang International,Geylang International,Singapore,singapore,1991-12-31,Singapore,Domestic,4,false
-1991,1991,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Saunders SC,Saunders SC,,,1991-12-31,Sri Lanka,Domestic,4,false
+1991,1991,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Saunders SC,Saunders SC,Colombo,colombo,1991-12-31,Sri Lanka,Domestic,4,false
 1991,1991,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Hilal (Omdurman),Al-Hilal Omdurman,Khartoum,khartoum,1991-12-31,Sudan,Domestic,4,false
 1991,1991,Football,Super D1,super-d1,Mauritanian Championnat National,ASC Police,ASC Police,,,1991-12-31,Mauritania,Domestic,4,false
 1991,1991,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Bata Bullets,Big Bullets FC,Blantyre,blantyre,1991-12-31,Malawi,Domestic,4,false
@@ -10269,7 +10269,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1992,1992,Football,Seychelles Premier League,seychelles-premier-league,"Seychelles League, time of regionalisation (district teams)",Saint Louis,Saint Louis,,,1992-12-31,Seychelles,Domestic,4,false
 1992,1992,Football,Sierra Leone National Premier League,sierra-leone-national-premier-league,National League,East End Lions,East End Lions,Freetown,freetown,1992-12-31,Sierra Leone,Domestic,4,false
 1992,1992,Football,Singapore Premier League,singapore-premier-league,FAS Premier League,Geylang International,Geylang International,Singapore,singapore,1992-12-31,Singapore,Domestic,4,false
-1992,1992,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Saunders SC,Saunders SC,,,1992-12-31,Sri Lanka,Domestic,4,false
+1992,1992,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Saunders SC,Saunders SC,Colombo,colombo,1992-12-31,Sri Lanka,Domestic,4,false
 1992,1992,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Hilal (Port Sudan),Al-Hilal (Port Sudan),,,1992-12-31,Sudan,Domestic,4,false
 1992,1992,Football,Super D1,super-d1,Mauritanian Championnat National,ASC Sonader Ksar,ASC Ksar,Nouakchott,nouakchott,1992-12-31,Mauritania,Domestic,4,false
 1992,1992,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Bata Bullets,Big Bullets FC,Blantyre,blantyre,1992-12-31,Malawi,Domestic,4,false
@@ -10496,7 +10496,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1993,1992-93,Football,Serie A,serie-a,Serie A,AC Milan,AC Milan,Milan,milan,1993-06-06,Italy,Domestic,2,false
 1993,1993,Football,Sierra Leone National Premier League,sierra-leone-national-premier-league,National League,East End Lions,East End Lions,Freetown,freetown,1993-12-31,Sierra Leone,Domestic,4,false
 1993,1993,Football,Singapore Premier League,singapore-premier-league,FAS Premier League,Geylang International,Geylang International,Singapore,singapore,1993-12-31,Singapore,Domestic,4,false
-1993,1993,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Renown SC,Renown SC,,,1993-12-31,Sri Lanka,Domestic,4,false
+1993,1993,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Renown SC,Renown SC,Colombo,colombo,1993-12-31,Sri Lanka,Domestic,4,false
 1993,1993,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Merreikh (Omdurman),Al-Merreikh,Khartoum,khartoum,1993-12-31,Sudan,Domestic,4,false
 1993,1993,Football,Super D1,super-d1,Mauritanian Championnat National,ASC Sonader Ksar,ASC Ksar,Nouakchott,nouakchott,1993-12-31,Mauritania,Domestic,4,false
 1993,1993,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Silver Strikers,Silver Strikers,,,1993-12-31,Malawi,Domestic,4,false
@@ -10713,7 +10713,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1994,1994,Football,Sierra Leone National Premier League,sierra-leone-national-premier-league,National League,East End Lions,East End Lions,Freetown,freetown,1994-12-31,Sierra Leone,Domestic,4,false
 1994,1994,Football,Singapore Premier League,singapore-premier-league,FAS Premier League,Perth Kangaroos,Perth Kangaroos,,,1994-12-31,Singapore,Domestic,4,false
 1994,1994,Football,Somali First Division,somali-first-division,Somali First Division,Morris Supplies,Morris Supplies,,,1994-12-31,Somalia,Domestic,4,false
-1994,1994,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Renown SC,Renown SC,,,1994-12-31,Sri Lanka,Domestic,4,false
+1994,1994,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Renown SC,Renown SC,Colombo,colombo,1994-12-31,Sri Lanka,Domestic,4,false
 1994,1994,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Hilal (Omdurman),Al-Hilal Omdurman,Khartoum,khartoum,1994-12-31,Sudan,Domestic,4,false
 1994,1994,Football,Super D1,super-d1,Mauritanian Championnat National,AS Garde Nationale,AS Garde Nationale,,,1994-12-31,Mauritania,Domestic,4,false
 1994,1994,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Silver Strikers,Silver Strikers,,,1994-12-31,Malawi,Domestic,4,false
@@ -11180,7 +11180,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1996,1996,Football,Seychelles Premier League,seychelles-premier-league,Seychelles Premier League,Saint Michel United,Saint-Michel United,Victoria (SEY),victoria-sey,1996-12-31,Seychelles,Domestic,4,false
 1996,1996,Football,Sierra Leone National Premier League,sierra-leone-national-premier-league,National League,Mighty Blackpool,Mighty Blackpool,,,1996-12-31,Sierra Leone,Domestic,4,false
 1996,1996,Football,Singapore Premier League,singapore-premier-league,S.League,Geylang United,Geylang International,Singapore,singapore,1996-12-31,Singapore,Domestic,4,false
-1996,1996,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Saunders SC,Saunders SC,,,1996-12-31,Sri Lanka,Domestic,4,false
+1996,1996,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Saunders SC,Saunders SC,Colombo,colombo,1996-12-31,Sri Lanka,Domestic,4,false
 1996,1996,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Hilal (Omdurman),Al-Hilal Omdurman,Khartoum,khartoum,1996-12-31,Sudan,Domestic,4,false
 1996,1995-96,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Silver Strikers,Silver Strikers,,,1996-12-31,Malawi,Domestic,4,false
 1996,1996,Football,Super Ligue,super-ligue,Niger Championnat National,Sahel SC,Sahel SC,Niamey,niamey,1996-12-31,Niger,Domestic,4,false
@@ -11423,7 +11423,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1997,1997,Football,Seychelles Premier League,seychelles-premier-league,Seychelles Premier League,Saint Michel United,Saint-Michel United,Victoria (SEY),victoria-sey,1997-12-31,Seychelles,Domestic,4,false
 1997,1997,Football,Sierra Leone National Premier League,sierra-leone-national-premier-league,National League,East End Lions,East End Lions,Freetown,freetown,1997-12-31,Sierra Leone,Domestic,4,false
 1997,1997,Football,Singapore Premier League,singapore-premier-league,S.League,Singapore Armed Forces,Singapore Armed Forces,Singapore,singapore,1997-12-31,Singapore,Domestic,4,false
-1997,1997,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Saunders SC,Saunders SC,,,1997-12-31,Sri Lanka,Domestic,4,false
+1997,1997,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Saunders SC,Saunders SC,Colombo,colombo,1997-12-31,Sri Lanka,Domestic,4,false
 1997,1997,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Merreikh (Omdurman),Al-Merreikh,Khartoum,khartoum,1997-12-31,Sudan,Domestic,4,false
 1997,1996-97,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Telecom Wanderers,Telecom Wanderers,,,1997-12-31,Malawi,Domestic,4,false
 1997,1996-97,Football,Syrian Premier League,syrian-premier-league,Syrian League,Teshrin,Teshrin,,,1997-12-31,Syria,Domestic,4,false
@@ -11653,7 +11653,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1998,1998,Football,Sierra Leone National Premier League,sierra-leone-national-premier-league,National League,Mighty Blackpool,Mighty Blackpool,,,1998-12-31,Sierra Leone,Domestic,4,false
 1998,1998,Football,Singapore Premier League,singapore-premier-league,S.League,Singapore Armed Forces,Singapore Armed Forces,Singapore,singapore,1998-12-31,Singapore,Domestic,4,false
 1998,1998,Football,Somali First Division,somali-first-division,Somali First Division,Ports Authority,Ports Authority,,,1998-12-31,Somalia,Domestic,4,false
-1998,1997-98,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Ratnams SC,Ratnams SC,,,1998-12-31,Sri Lanka,Domestic,4,false
+1998,1997-98,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Ratnams SC,Ratnams SC,Colombo,colombo,1998-12-31,Sri Lanka,Domestic,4,false
 1998,1998,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Hilal (Omdurman),Al-Hilal Omdurman,Khartoum,khartoum,1998-12-31,Sudan,Domestic,4,false
 1998,1998,Football,Super D1,super-d1,Mauritanian Championnat National,AS Garde Nationale,AS Garde Nationale,,,1998-12-31,Mauritania,Domestic,4,false
 1998,1997-98,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Telecom Wanderers,Telecom Wanderers,,,1998-12-31,Malawi,Domestic,4,false
@@ -11892,7 +11892,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1999,1999,Football,Sierra Leone National Premier League,sierra-leone-national-premier-league,National League,East End Lions,East End Lions,Freetown,freetown,1999-12-31,Sierra Leone,Domestic,4,false
 1999,1999,Football,Singapore Premier League,singapore-premier-league,S.League,Home United,Lion City Sailors,Singapore,singapore,1999-12-31,Singapore,Domestic,4,false
 1999,1999,Football,Somali First Division,somali-first-division,Somali First Division,Banaadir Telecom,Banaadir Telecom,,,1999-12-31,Somalia,Domestic,4,false
-1999,1998-99,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Saunders SC,Saunders SC,,,1999-12-31,Sri Lanka,Domestic,4,false
+1999,1998-99,Football,Sri Lanka Super League,sri-lanka-super-league,Super League,Saunders SC,Saunders SC,Colombo,colombo,1999-12-31,Sri Lanka,Domestic,4,false
 1999,1999,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Hilal (Omdurman),Al-Hilal Omdurman,Khartoum,khartoum,1999-12-31,Sudan,Domestic,4,false
 1999,1999,Football,Super D1,super-d1,Mauritanian Championnat National,SDPA Trarza,SDPA Trarza,,,1999-12-31,Mauritania,Domestic,4,false
 1999,1998-99,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Bata Bullets,Big Bullets FC,Blantyre,blantyre,1999-12-31,Malawi,Domestic,4,false
@@ -12136,7 +12136,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2000,2000,Football,Singapore Premier League,singapore-premier-league,S.League,Singapore Armed Forces,Singapore Armed Forces,Singapore,singapore,2000-12-31,Singapore,Domestic,4,false
 2000,2000,Football,Solomon Islands S-League,solomon-islands-s-league,National Club Championship,Laugu United,Laugu United,,,2000-12-31,Solomon Islands,Domestic,4,false
 2000,2000,Football,Somali First Division,somali-first-division,Somali First Division,Elman FC,Elman FC,,,2000-12-31,Somalia,Domestic,4,false
-2000,1999-00,Football,Sri Lanka Super League,sri-lanka-super-league,Premier League,Ratnams SC,Ratnams SC,,,2000-12-31,Sri Lanka,Domestic,4,false
+2000,1999-00,Football,Sri Lanka Super League,sri-lanka-super-league,Premier League,Ratnams SC,Ratnams SC,Colombo,colombo,2000-12-31,Sri Lanka,Domestic,4,false
 2000,2000,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Merreikh (Omdurman),Al-Merreikh,Khartoum,khartoum,2000-12-31,Sudan,Domestic,4,false
 2000,2000,Football,Super D1,super-d1,Mauritanian Championnat National,ASC Mauritel,ASC Mauritel,Nouakchott,nouakchott,2000-12-31,Mauritania,Domestic,4,false
 2000,1999-00,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Bata Bullets,Big Bullets FC,Blantyre,blantyre,2000-12-31,Malawi,Domestic,4,false
@@ -12386,7 +12386,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2001,2001,Football,Singapore Premier League,singapore-premier-league,S.League,Geylang United,Geylang International,Singapore,singapore,2001-12-31,Singapore,Domestic,4,false
 2001,2001,Football,Solomon Islands S-League,solomon-islands-s-league,National Club Championship,Koloale,Koloale FC,,,2001-12-31,Solomon Islands,Domestic,4,false
 2001,2001,Football,Somali First Division,somali-first-division,Somali First Division,Elman FC,Elman FC,,,2001-12-31,Somalia,Domestic,4,false
-2001,2000-01,Football,Sri Lanka Super League,sri-lanka-super-league,Premier League,Saunders SC,Saunders SC,,,2001-12-31,Sri Lanka,Domestic,4,false
+2001,2000-01,Football,Sri Lanka Super League,sri-lanka-super-league,Premier League,Saunders SC,Saunders SC,Colombo,colombo,2001-12-31,Sri Lanka,Domestic,4,false
 2001,2001,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Merreikh (Omdurman),Al-Merreikh,Khartoum,khartoum,2001-12-31,Sudan,Domestic,4,false
 2001,2001,Football,Super D1,super-d1,Mauritanian Championnat National,FC Nouadhibou,FC Nouadhibou,Nouadhibou,nouadhibou,2001-12-31,Mauritania,Domestic,4,false
 2001,2000-01,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Total Big Bullets,Big Bullets FC,Blantyre,blantyre,2001-12-31,Malawi,Domestic,4,false
@@ -12629,7 +12629,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2002,2002,Football,Singapore Premier League,singapore-premier-league,S.League,Singapore Armed Forces,Singapore Armed Forces,Singapore,singapore,2002-12-31,Singapore,Domestic,4,false
 2002,2002,Football,Solomon Islands S-League,solomon-islands-s-league,National Club Championship,Koloale,Koloale FC,,,2002-12-31,Solomon Islands,Domestic,4,false
 2002,2002,Football,Somali First Division,somali-first-division,Somali First Division,Elman FC,Elman FC,,,2002-12-31,Somalia,Domestic,4,false
-2002,2001-02,Football,Sri Lanka Super League,sri-lanka-super-league,Premier League,Saunders SC,Saunders SC,,,2002-12-31,Sri Lanka,Domestic,4,false
+2002,2001-02,Football,Sri Lanka Super League,sri-lanka-super-league,Premier League,Saunders SC,Saunders SC,Colombo,colombo,2002-12-31,Sri Lanka,Domestic,4,false
 2002,2002,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Merreikh (Omdurman),Al-Merreikh,Khartoum,khartoum,2002-12-31,Sudan,Domestic,4,false
 2002,2002,Football,Super D1,super-d1,Mauritanian Championnat National,FC Nouadhibou,FC Nouadhibou,Nouadhibou,nouadhibou,2002-12-31,Mauritania,Domestic,4,false
 2002,2001-02,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Total Big Bullets,Big Bullets FC,Blantyre,blantyre,2002-12-31,Malawi,Domestic,4,false
@@ -12871,7 +12871,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2003,2003,Football,Solomon Islands S-League,solomon-islands-s-league,National Club Championship,Koloale,Koloale FC,,,2003-12-31,Solomon Islands,Domestic,4,false
 2003,2003,Football,Somali First Division,somali-first-division,Somali First Division,Elman FC,Elman FC,,,2003-12-31,Somalia,Domestic,4,false
 2003,2002-03,Football,Sri Lanka Super League,sri-lanka-super-league,Premier League,Negombo Youth SC,Negombo Youth SC,,,2003-12-31,Sri Lanka,Domestic,4,false
-2003,2003,Football,Sri Lanka Super League,sri-lanka-super-league,Premier League (2003 season),Blue Star SC,Blue Star SC,,,2003-12-31,Sri Lanka,Domestic,4,false
+2003,2003,Football,Sri Lanka Super League,sri-lanka-super-league,Premier League (2003 season),Blue Star SC,Blue Star SC,Colombo,colombo,2003-12-31,Sri Lanka,Domestic,4,false
 2003,2003,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Hilal (Omdurman),Al-Hilal Omdurman,Khartoum,khartoum,2003-12-31,Sudan,Domestic,4,false
 2003,2003,Football,Super D1,super-d1,Mauritanian Championnat National,NASR,NASR,,,2003-12-31,Mauritania,Domestic,4,false
 2003,2002-03,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Bakili Bullets,Big Bullets FC,Blantyre,blantyre,2003-12-31,Malawi,Domestic,4,false
@@ -13371,7 +13371,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2005,2005,Football,Sierra Leone National Premier League,sierra-leone-national-premier-league,National League,East End Lions,East End Lions,Freetown,freetown,2005-12-31,Sierra Leone,Domestic,4,false
 2005,2005,Football,Singapore Premier League,singapore-premier-league,S.League,Tampines Rovers,Tampines Rovers,Singapore,singapore,2005-12-31,Singapore,Domestic,4,false
 2005,2005,Football,Solomon Islands S-League,solomon-islands-s-league,S-League (parallel league),JP Su'uria,Makuru FC,Honiara,honiara,2005-12-31,Solomon Islands,Domestic,4,false
-2005,2004-05,Football,Sri Lanka Super League,sri-lanka-super-league,Premier League,Saunders SC,Saunders SC,,,2005-12-31,Sri Lanka,Domestic,4,false
+2005,2004-05,Football,Sri Lanka Super League,sri-lanka-super-league,Premier League,Saunders SC,Saunders SC,Colombo,colombo,2005-12-31,Sri Lanka,Domestic,4,false
 2005,2005,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Hilal (Omdurman),Al-Hilal Omdurman,Khartoum,khartoum,2005-12-31,Sudan,Domestic,4,false
 2005,2005,Football,Super D1,super-d1,Mauritanian Championnat National,NASR,NASR,,,2005-12-31,Mauritania,Domestic,4,false
 2005,2005,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Big Bullets,Big Bullets FC,Blantyre,blantyre,2005-12-31,Malawi,Domestic,4,false
@@ -13863,7 +13863,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2007,2007,Football,Singapore Premier League,singapore-premier-league,S.League,Singapore Armed Forces,Singapore Armed Forces,Singapore,singapore,2007-12-31,Singapore,Domestic,4,false
 2007,2006-07,Football,Solomon Islands S-League,solomon-islands-s-league,National Club Championship,Kossa,Kossa FC,,,2007-12-31,Solomon Islands,Domestic,4,false
 2007,2007,Football,Somali First Division,somali-first-division,Somali First Division,Ports Authority,Ports Authority,,,2007-12-31,Somalia,Domestic,4,false
-2007,2006-07,Football,Sri Lanka Super League,sri-lanka-super-league,Premier League,Ratnams SC,Ratnams SC,,,2007-12-31,Sri Lanka,Domestic,4,false
+2007,2006-07,Football,Sri Lanka Super League,sri-lanka-super-league,Premier League,Ratnams SC,Ratnams SC,Colombo,colombo,2007-12-31,Sri Lanka,Domestic,4,false
 2007,2007,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Hilal (Omdurman),Al-Hilal Omdurman,Khartoum,khartoum,2007-12-31,Sudan,Domestic,4,false
 2007,2007,Football,Super D1,super-d1,Mauritanian Championnat National,NASR,NASR,,,2007-12-31,Mauritania,Domestic,4,false
 2007,2007,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,ESCOM United,ESCOM United,,,2007-12-31,Malawi,Domestic,4,false
@@ -14111,7 +14111,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2008,2008,Football,Sierra Leone National Premier League,sierra-leone-national-premier-league,National League,Ports Authority,Ports Authority,Freetown,freetown,2008-12-31,Sierra Leone,Domestic,4,false
 2008,2008,Football,Singapore Premier League,singapore-premier-league,S.League,Singapore Armed Forces,Singapore Armed Forces,Singapore,singapore,2008-12-31,Singapore,Domestic,4,false
 2008,2007-08,Football,Solomon Islands S-League,solomon-islands-s-league,National Club Championship,Koloale,Koloale FC,,,2008-12-31,Solomon Islands,Domestic,4,false
-2008,2007-08,Football,Sri Lanka Super League,sri-lanka-super-league,Premier League,Ratnams SC,Ratnams SC,,,2008-12-31,Sri Lanka,Domestic,4,false
+2008,2007-08,Football,Sri Lanka Super League,sri-lanka-super-league,Premier League,Ratnams SC,Ratnams SC,Colombo,colombo,2008-12-31,Sri Lanka,Domestic,4,false
 2008,2008,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Merreikh (Omdurman),Al-Merreikh,Khartoum,khartoum,2008-12-31,Sudan,Domestic,4,false
 2008,2008,Football,Super D1,super-d1,Mauritanian Championnat National,ASAC Concorde,ASAC Concorde,,,2008-12-31,Mauritania,Domestic,4,false
 2008,2008,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Silver Strikers,Silver Strikers,,,2008-12-31,Malawi,Domestic,4,false
@@ -14605,7 +14605,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2010,2010,Football,Singapore Premier League,singapore-premier-league,S.League,Etoile FC,Etoile FC,,,2010-12-31,Singapore,Domestic,4,false
 2010,2009-10,Football,Solomon Islands S-League,solomon-islands-s-league,National Club Championship,Koloale,Koloale FC,,,2010-12-31,Solomon Islands,Domestic,4,false
 2010,2009-10,Football,Somali First Division,somali-first-division,Somali First Division,Banaadir Telecom,Banaadir Telecom,,,2010-12-31,Somalia,Domestic,4,false
-2010,2009-10,Football,Sri Lanka Super League,sri-lanka-super-league,Champions League,Renown SC,Renown SC,,,2010-12-31,Sri Lanka,Domestic,4,false
+2010,2009-10,Football,Sri Lanka Super League,sri-lanka-super-league,Champions League,Renown SC,Renown SC,Colombo,colombo,2010-12-31,Sri Lanka,Domestic,4,false
 2010,2010,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Hilal (Omdurman),Al-Hilal Omdurman,Khartoum,khartoum,2010-12-31,Sudan,Domestic,4,false
 2010,2010,Football,Super D1,super-d1,Mauritanian Championnat National,CF Cansado,CF Cansado,Nouadhibou,nouadhibou,2010-12-31,Mauritania,Domestic,4,false
 2010,2009-10,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Silver Strikers,Silver Strikers,,,2010-12-31,Malawi,Domestic,4,false
@@ -15096,7 +15096,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2012,2012,Football,Singapore Premier League,singapore-premier-league,S.League,Tampines Rovers,Tampines Rovers,Singapore,singapore,2012-12-31,Singapore,Domestic,4,false
 2012,2011-12,Football,Solomon Islands S-League,solomon-islands-s-league,Telekom S-League,Solomon Warriors,Solomon Warriors,Honiara,honiara,2012-12-31,Solomon Islands,Domestic,4,false
 2012,2012,Football,Somali First Division,somali-first-division,Somali First Division,Elman FC,Elman FC,,,2012-12-31,Somalia,Domestic,4,false
-2012,2011-12,Football,Sri Lanka Super League,sri-lanka-super-league,Champions League,Ratnams SC,Ratnams SC,,,2012-12-31,Sri Lanka,Domestic,4,false
+2012,2011-12,Football,Sri Lanka Super League,sri-lanka-super-league,Champions League,Ratnams SC,Ratnams SC,Colombo,colombo,2012-12-31,Sri Lanka,Domestic,4,false
 2012,2012,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Hilal (Omdurman),Al-Hilal Omdurman,Khartoum,khartoum,2012-12-31,Sudan,Domestic,4,false
 2012,2012,Football,Super D1,super-d1,Mauritanian Championnat National,ASC FC Tevragh-Zeïne,ASC FC Tevragh-Zeïne,,,2012-12-31,Mauritania,Domestic,4,false
 2012,2011-12,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Silver Strikers,Silver Strikers,,,2012-12-31,Malawi,Domestic,4,false
@@ -15869,7 +15869,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2015,2014-15,Football,Somali First Division,somali-first-division,Somali First Division,Heegan,Heegan,,,2015-12-31,Somalia,Domestic,4,false
 2015,2015,Football,South Sudan Premier League,south-sudan-premier-league,South Sudan Football Championship,Atlabara FC,Atlabara,Juba,juba,2015-12-31,South Sudan,Domestic,4,false
 2015,2014-15,Football,Sri Lanka Super League,sri-lanka-super-league,Champions League,Solid SC,Solid SC,,,2015-12-31,Sri Lanka,Domestic,4,false
-2015,2015,Football,Sri Lanka Super League,sri-lanka-super-league,Champions League (2015 season),Colombo FC,Colombo FC,,,2015-12-31,Sri Lanka,Domestic,4,false
+2015,2015,Football,Sri Lanka Super League,sri-lanka-super-league,Champions League (2015 season),Colombo FC,Colombo FC,Colombo,colombo,2015-12-31,Sri Lanka,Domestic,4,false
 2015,2015,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Merreikh (Omdurman),Al-Merreikh,Khartoum,khartoum,2015-12-31,Sudan,Domestic,4,false
 2015,2015,Football,Super D1,super-d1,Mauritanian Championnat National,ASC FC Tevragh-Zeïne,ASC FC Tevragh-Zeïne,,,2015-12-31,Mauritania,Domestic,4,false
 2015,2015,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Big Bullets,Big Bullets FC,Blantyre,blantyre,2015-12-31,Malawi,Domestic,4,false
@@ -16393,7 +16393,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2017,2017,Football,Singapore Premier League,singapore-premier-league,S.League,Albirex Niigata (S),Albirex Niigata Singapore,Singapore,singapore,2017-12-31,Singapore,Domestic,4,false
 2017,2016-17,Football,Somali First Division,somali-first-division,Somali First Division,Dekedda,Dekedda,,,2017-12-31,Somalia,Domestic,4,false
 2017,2017,Football,South Sudan Premier League,south-sudan-premier-league,South Sudan Football Championship,Al-Salam,Al-Salam,,,2017-12-31,South Sudan,Domestic,4,false
-2017,2016-17,Football,Sri Lanka Super League,sri-lanka-super-league,Champions League,Colombo FC,Colombo FC,,,2017-12-31,Sri Lanka,Domestic,4,false
+2017,2016-17,Football,Sri Lanka Super League,sri-lanka-super-league,Champions League,Colombo FC,Colombo FC,Colombo,colombo,2017-12-31,Sri Lanka,Domestic,4,false
 2017,2017,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Hilal (Omdurman),Al-Hilal Omdurman,Khartoum,khartoum,2017-12-31,Sudan,Domestic,4,false
 2017,2017,Football,Super D1,super-d1,Mauritanian Championnat National,ASAC Concorde,ASAC Concorde,,,2017-12-31,Mauritania,Domestic,4,false
 2017,2017,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Be Forward Wanderers,Be Forward Wanderers,,,2017-12-31,Malawi,Domestic,4,false
@@ -16650,7 +16650,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2018,2018,Football,Solomon Islands S-League,solomon-islands-s-league,Telekom S-League (2018 season),Solomon Warriors,Solomon Warriors,Honiara,honiara,2018-12-31,Solomon Islands,Domestic,4,false
 2018,2018,Football,Somali First Division,somali-first-division,Somali First Division,Dekedda,Dekedda,,,2018-12-31,Somalia,Domestic,4,false
 2018,2018,Football,South Sudan Premier League,south-sudan-premier-league,South Sudan Football Championship,Al-Hilal FC,Al-Hilal FC,,,2018-12-31,South Sudan,Domestic,4,false
-2018,2017-18,Football,Sri Lanka Super League,sri-lanka-super-league,Champions League,Colombo FC,Colombo FC,,,2018-12-31,Sri Lanka,Domestic,4,false
+2018,2017-18,Football,Sri Lanka Super League,sri-lanka-super-league,Champions League,Colombo FC,Colombo FC,Colombo,colombo,2018-12-31,Sri Lanka,Domestic,4,false
 2018,2018,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Merreikh (Omdurman),Al-Merreikh,Khartoum,khartoum,2018-12-31,Sudan,Domestic,4,false
 2018,2018,Football,Super D1,super-d1,Mauritanian Championnat National,FC Nouadhibou,FC Nouadhibou,Nouadhibou,nouadhibou,2018-12-31,Mauritania,Domestic,4,false
 2018,2018,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Nyasa Big Bullets,Big Bullets FC,Blantyre,blantyre,2018-12-31,Malawi,Domestic,4,false
@@ -16799,7 +16799,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2019,2019,Football,Bahraini Premier League,bahraini-premier-league,Bahraini Premier League,Riffa,Al-Riffa,Manama,manama,2019-12-31,Bahrain,Domestic,4,false
 2019,2019,Football,Bangladesh Football League,bangladesh-football-league,Bangladesh Premier League,Bashundhara Kings,Bashundhara Kings,Dhaka,dhaka,2019-12-31,Bangladesh,Domestic,4,false
 2019,2018-19,Football,Benin Premier League,benin-premier-league,Benin Championnat National,Buffles de Borgou,Buffles du Borgou,Parakou,parakou,2019-12-31,Benin,Domestic,4,false
-2019,2019,Football,Bhutan Premier League,bhutan-premier-league,Bhutan Premier League,Paro FC,Paro FC,,,2019-12-31,Bhutan,Domestic,4,false
+2019,2019,Football,Bhutan Premier League,bhutan-premier-league,Bhutan Premier League,Paro FC,Paro FC,Thimphu,thimphu,2019-12-31,Bhutan,Domestic,4,false
 2019,2018-19,Football,Botola Pro,botola-pro,Botola,WAC Casablanca,Wydad Casablanca,Casablanca,casablanca,2019-12-31,Morocco,Domestic,4,false
 2019,2019,Football,Botswana Premier League,botswana-premier-league,Botswana Premier League,Township Rollers,Township Rollers,Gaborone,gaborone,2019-12-31,Botswana,Domestic,4,false
 2019,2019,Football,Brasileiro Série A,brasileiro-serie-a,Brasileiro Série A,Flamengo,Flamengo,Rio de Janeiro,rio-de-janeiro,2019-11-24,Brazil,Domestic,3,false
@@ -16912,7 +16912,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2019,2019,Football,Singapore Premier League,singapore-premier-league,Singapore Premier League,Brunei DPMM,Brunei DPMM FC,Bandar Seri Begawan,bandar-seri-begawan,2019-12-31,Singapore,Domestic,4,false
 2019,2019,Football,Somali First Division,somali-first-division,Somali First Division,Dekedda,Dekedda,,,2019-12-31,Somalia,Domestic,4,false
 2019,2019,Football,South Sudan Premier League,south-sudan-premier-league,South Sudan Football Championship,Atlabara FC,Atlabara,Juba,juba,2019-12-31,South Sudan,Domestic,4,false
-2019,2018-19,Football,Sri Lanka Super League,sri-lanka-super-league,Champions League,Defenders FC,Defenders FC,,,2019-12-31,Sri Lanka,Domestic,4,false
+2019,2018-19,Football,Sri Lanka Super League,sri-lanka-super-league,Champions League,Defenders FC,Defenders FC,Colombo,colombo,2019-12-31,Sri Lanka,Domestic,4,false
 2019,2019,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Merreikh (Omdurman),Al-Merreikh,Khartoum,khartoum,2019-12-31,Sudan,Domestic,4,false
 2019,2019,Football,Super D1,super-d1,Mauritanian Championnat National,FC Nouadhibou,FC Nouadhibou,Nouadhibou,nouadhibou,2019-12-31,Mauritania,Domestic,4,false
 2019,2019,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Nyasa Big Bullets,Big Bullets FC,Blantyre,blantyre,2019-12-31,Malawi,Domestic,4,false
@@ -17237,7 +17237,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2021,2021,Football,Bahraini Premier League,bahraini-premier-league,Bahraini Premier League,Riffa,Al-Riffa,Manama,manama,2021-12-31,Bahrain,Domestic,4,false
 2021,2020-21,Football,Bangladesh Football League,bangladesh-football-league,Bangladesh Premier League,Bashundhara Kings,Bashundhara Kings,Dhaka,dhaka,2021-12-31,Bangladesh,Domestic,4,false
 2021,2021,Football,Benin Premier League,benin-premier-league,Benin Championnat National,Loto-Popo FC,Loto-Popo FC,,,2021-12-31,Benin,Domestic,4,false
-2021,2021,Football,Bhutan Premier League,bhutan-premier-league,Bhutan Premier League,Paro FC,Paro FC,,,2021-12-31,Bhutan,Domestic,4,false
+2021,2021,Football,Bhutan Premier League,bhutan-premier-league,Bhutan Premier League,Paro FC,Paro FC,Thimphu,thimphu,2021-12-31,Bhutan,Domestic,4,false
 2021,2020-21,Football,Botola Pro,botola-pro,Botola,WAC Casablanca,Wydad Casablanca,Casablanca,casablanca,2021-12-31,Morocco,Domestic,4,false
 2021,2021,Football,Brasileiro Série A,brasileiro-serie-a,Brasileiro Série A,Atlético Mineiro,Atlético Mineiro,Belo Horizonte,belo-horizonte,2021-12-02,Brazil,Domestic,3,false
 2021,2020-21,Football,Bundesliga,bundesliga,Bundesliga,Bayern Munich,Bayern Munich,Munich,munich,2021-05-22,Germany,Domestic,2,false
@@ -17475,7 +17475,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2022,2022,Football,Bahraini Premier League,bahraini-premier-league,Bahraini Premier League,Riffa,Al-Riffa,Manama,manama,2022-12-31,Bahrain,Domestic,4,false
 2022,2022,Football,Bangladesh Football League,bangladesh-football-league,Bangladesh Premier League,Bashundhara Kings,Bashundhara Kings,Dhaka,dhaka,2022-12-31,Bangladesh,Domestic,4,false
 2022,2021-22,Football,Benin Premier League,benin-premier-league,Benin Championnat National,Coton Sport FC,Coton Sport FC,,,2022-12-31,Benin,Domestic,4,false
-2022,2022,Football,Bhutan Premier League,bhutan-premier-league,Bhutan Premier League,Paro FC,Paro FC,,,2022-12-31,Bhutan,Domestic,4,false
+2022,2022,Football,Bhutan Premier League,bhutan-premier-league,Bhutan Premier League,Paro FC,Paro FC,Thimphu,thimphu,2022-12-31,Bhutan,Domestic,4,false
 2022,2021-22,Football,Botola Pro,botola-pro,Botola,WAC Casablanca,Wydad Casablanca,Casablanca,casablanca,2022-12-31,Morocco,Domestic,4,false
 2022,2022,Football,Botswana Premier League,botswana-premier-league,Botswana Premier League,Gaborone United,Gaborone United,Gaborone,gaborone,2022-12-31,Botswana,Domestic,4,false
 2022,2022,Football,Brasileiro Série A,brasileiro-serie-a,Brasileiro Série A,Palmeiras,Palmeiras,Sao Paulo,sao-paulo,2022-11-02,Brazil,Domestic,3,false
@@ -17580,7 +17580,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2022,2021-22,Football,Sierra Leone National Premier League,sierra-leone-national-premier-league,National League,Bo Rangers,Bo Rangers,,,2022-12-31,Sierra Leone,Domestic,4,false
 2022,2022,Football,Singapore Premier League,singapore-premier-league,Singapore Premier League,Albirex Niigata (S),Albirex Niigata Singapore,Singapore,singapore,2022-12-31,Singapore,Domestic,4,false
 2022,2022,Football,Somali First Division,somali-first-division,Somali First Division,Gaadiidka,Gaadiidka,,,2022-12-31,Somalia,Domestic,4,false
-2022,2021-22,Football,Sri Lanka Super League,sri-lanka-super-league,Sri Lanka Super League,Blue Star SC,Blue Star SC,,,2022-12-31,Sri Lanka,Domestic,4,true
+2022,2021-22,Football,Sri Lanka Super League,sri-lanka-super-league,Sri Lanka Super League,Blue Star SC,Blue Star SC,Colombo,colombo,2022-12-31,Sri Lanka,Domestic,4,true
 2022,2022,Football,Sudan Premier League,sudan-premier-league,National Championship,Al-Hilal (Omdurman),Al-Hilal Omdurman,Khartoum,khartoum,2022-12-31,Sudan,Domestic,4,false
 2022,2022,Football,Super D1,super-d1,Mauritanian Championnat National,FC Nouadhibou,FC Nouadhibou,Nouadhibou,nouadhibou,2022-12-31,Mauritania,Domestic,4,false
 2022,2022,Football,Super League of Malawi,super-league-of-malawi,Super League of Malawi,Nyasa Big Bullets,Big Bullets FC,Blantyre,blantyre,2022-12-31,Malawi,Domestic,4,false
@@ -17732,7 +17732,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2023,2023,Football,Bahraini Premier League,bahraini-premier-league,Bahraini Premier League,Khalidiya,Khalidiya,,,2023-12-31,Bahrain,Domestic,4,false
 2023,2022-23,Football,Bangladesh Football League,bangladesh-football-league,Bangladesh Premier League,Bashundhara Kings,Bashundhara Kings,Dhaka,dhaka,2023-12-31,Bangladesh,Domestic,4,false
 2023,2022-23,Football,Benin Premier League,benin-premier-league,Benin Championnat National,Coton Sport FC,Coton Sport FC,,,2023-12-31,Benin,Domestic,4,false
-2023,2023,Football,Bhutan Premier League,bhutan-premier-league,Bhutan Premier League,Paro FC,Paro FC,,,2023-12-31,Bhutan,Domestic,4,false
+2023,2023,Football,Bhutan Premier League,bhutan-premier-league,Bhutan Premier League,Paro FC,Paro FC,Thimphu,thimphu,2023-12-31,Bhutan,Domestic,4,false
 2023,2022-23,Football,Botola Pro,botola-pro,Botola,FAR Rabat,FAR Rabat,Rabat,rabat,2023-12-31,Morocco,Domestic,4,false
 2023,2023,Football,Botswana Premier League,botswana-premier-league,Botswana Premier League,Jwaneng Galaxy,Jwaneng Galaxy,,,2023-12-31,Botswana,Domestic,4,false
 2023,2023,Football,Brasileiro Série A,brasileiro-serie-a,Brasileiro Série A,Palmeiras,Palmeiras,Sao Paulo,sao-paulo,2023-12-06,Brazil,Domestic,3,false
@@ -18003,7 +18003,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2024,2024,Football,Bahraini Premier League,bahraini-premier-league,Bahraini Premier League,Khalidiya,Khalidiya,,,2024-12-31,Bahrain,Domestic,4,false
 2024,2023-24,Football,Bangladesh Football League,bangladesh-football-league,Bangladesh Premier League,Bashundhara Kings,Bashundhara Kings,Dhaka,dhaka,2024-12-31,Bangladesh,Domestic,4,false
 2024,2023-24,Football,Benin Premier League,benin-premier-league,Benin Championnat National,Coton Sport FC,Coton Sport FC,,,2024-12-31,Benin,Domestic,4,false
-2024,2024,Football,Bhutan Premier League,bhutan-premier-league,Bhutan Premier League,Paro FC,Paro FC,,,2024-12-31,Bhutan,Domestic,4,false
+2024,2024,Football,Bhutan Premier League,bhutan-premier-league,Bhutan Premier League,Paro FC,Paro FC,Thimphu,thimphu,2024-12-31,Bhutan,Domestic,4,false
 2024,2023-24,Football,Botola Pro,botola-pro,Botola,Raja (Casablanca),Raja Casablanca,Casablanca,casablanca,2024-12-31,Morocco,Domestic,4,false
 2024,2024,Football,Botswana Premier League,botswana-premier-league,Botswana Premier League,Jwaneng Galaxy,Jwaneng Galaxy,,,2024-12-31,Botswana,Domestic,4,false
 2024,2024,Football,Brasileiro Série A,brasileiro-serie-a,Brasileiro Série A,Botafogo,Botafogo,Rio de Janeiro,rio-de-janeiro,2024-12-08,Brazil,Domestic,3,false
@@ -18263,13 +18263,13 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2025,2025,Football,Afghanistan Champions League,afghanistan-champions-league,Afghanistan Champions League (2025 season),Abu Muslim,Abu Muslim,,,2025-12-31,Afghanistan,Domestic,4,true
 2025,2025,Football,Africa Cup of Nations,africa-cup-of-nations,Africa Cup of Nations,Senegal,Senegal,,,2026-01-18,Africa,International,3,true
 2025,2024-25,Football,Algerian Ligue Professionnelle 1,algerian-ligue-professionnelle-1,Algerian Championnat National,MC Alger,MC Alger,Algiers,algiers,2025-12-31,Algeria,Domestic,4,false
-2025,2025,Football,Argentina Primera División,argentina-primera-division,Argentine Clausura,Estudiantes de La Plata,Estudiantes de La Plata,La Plata,la-plata,2025-12-14,Argentina,Domestic,3,false
+2025,2025,Football,Argentina Primera División,argentina-primera-division,Argentine Clausura,Estudiantes de La Plata,Estudiantes de La Plata,La Plata,la-plata,2025-12-13,Argentina,Domestic,3,false
 2025,2025,Football,Argentina Primera División,argentina-primera-division,Argentine Apertura,Platense,Platense,Buenos Aires,buenos-aires,2025-06-01,Argentina,Domestic,3,false
 2025,2025,Football,Argentina Primera División,argentina-primera-division,Campeón de Liga,Rosario Central,Rosario Central,Rosario,rosario,2025-11-20,Argentina,Domestic,3,false
 2025,2025,Football,Bahraini Premier League,bahraini-premier-league,Bahraini Premier League,Muharraq,Muharraq,,,2025-12-31,Bahrain,Domestic,4,false
 2025,2024-25,Football,Bangladesh Football League,bangladesh-football-league,Bangladesh Premier League,Mohammedan SC,Mohammedan SC,,,2025-12-31,Bangladesh,Domestic,4,false
 2025,2024-25,Football,Benin Premier League,benin-premier-league,Benin Championnat National,Dadjè FC,Dadjè FC,,,2025-12-31,Benin,Domestic,4,false
-2025,2025,Football,Bhutan Premier League,bhutan-premier-league,Bhutan Premier League,Paro FC,Paro FC,,,2025-12-31,Bhutan,Domestic,4,true
+2025,2025,Football,Bhutan Premier League,bhutan-premier-league,Bhutan Premier League,Paro FC,Paro FC,Thimphu,thimphu,2025-12-31,Bhutan,Domestic,4,false
 2025,2024-25,Football,Botola Pro,botola-pro,Botola,RS Berkane,Renaissance Berkane,Berkane,berkane,2025-12-31,Morocco,Domestic,4,false
 2025,2025,Football,Botswana Premier League,botswana-premier-league,Botswana Premier League,Gaborone United,Gaborone United,Gaborone,gaborone,2025-12-31,Botswana,Domestic,4,false
 2025,2025,Football,Brasileiro Série A,brasileiro-serie-a,Brasileiro Série A,Flamengo,Flamengo,Rio de Janeiro,rio-de-janeiro,2025-12-03,Brazil,Domestic,3,true
@@ -18304,7 +18304,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2025,2025,Football,FA Cup,fa-cup,FA Cup,Crystal Palace,Crystal Palace,London,london,2025-05-17,England,Domestic,3,false
 2025,2025,Football,FFAS Senior League,ffas-senior-league,FFAS Senior League,Royal Puma,Royal Puma,,,2025-12-31,American Samoa,Domestic,4,true
 2025,2025,Football,Fiji Premier League,fiji-premier-league,National League (district teams),Rewa,Rewa,,,2025-12-31,Fiji,Domestic,4,true
-2025,2024-25,Football,GFA League First Division,gfa-league-first-division,GFA League,Real,Real de Banjul,Banjul,banjul,2025-12-31,Gambia,Domestic,4,true
+2025,2024-25,Football,GFA League First Division,gfa-league-first-division,GFA League,Real,Real de Banjul,Banjul,banjul,2025-12-31,Gambia,Domestic,4,false
 2025,2024-25,Football,Gabon Championnat National D1,gabon-championnat-national-d1,Championnat National,Mangasport,AS Mangasport,Moanda,,2025-12-31,Gabon,Domestic,4,false
 2025,2024-25,Football,Ghana Premier League,ghana-premier-league,Ghana League,Bibiani Gold Stars,Bibiani Gold Stars,,,2025-12-31,Ghana,Domestic,4,false
 2025,2025,Football,Girabola,girabola,Girabola,Petro Atlético,Atlético Petróleos,Luanda,luanda,2025-12-31,Angola,Domestic,4,false
@@ -18318,7 +18318,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2025,2025,Football,J1 League,100-year-vision-league,J. League,Kashima Antlers,Kashima Antlers,Tokyo,tokyo,2025-12-31,Japan,Domestic,4,false
 2025,2024-25,Football,Jamaica Premier League,jamaica-premier-league,National Premier League,Cavalier FC,Cavalier,Kingston,kingston,2025-12-31,Jamaica,Domestic,4,true
 2025,2024-25,Football,Jordanian Pro League,jordanian-pro-league,Jordanian League,Al-Hussein,Hussein Irbid,Irbid,irbid,2025-12-31,Jordan,Domestic,4,false
-2025,2025,Football,Kenyan Premier League,kenyan-premier-league,Kenyan Premier League,Kenya Police,Kenya Police FC,Nairobi,nairobi,2025-12-31,Kenya,Domestic,4,true
+2025,2025,Football,Kenyan Premier League,kenyan-premier-league,Kenyan Premier League,Kenya Police,Kenya Police FC,Nairobi,nairobi,2025-12-31,Kenya,Domestic,4,false
 2025,2024-25,Football,Kuwaiti Premier League,kuwaiti-premier-league,Kuwaiti Premier League,Al-Kuwait,Al-Kuwait,Kuwait City,kuwait-city,2025-12-31,Kuwait,Domestic,4,true
 2025,2025,Football,Kyrgyz Premier League,kyrgyz-premier-league,Kyrgyzstan League,FC Bars Karakol,FC Bars Karakol,,,2025-12-31,Kyrgyzstan,Domestic,4,true
 2025,2024-25,Football,LFA First Division,lfa-first-division,LFA First Division,FC Fassell,FC Fassell,,,2025-12-31,Liberia,Domestic,4,false
@@ -18430,8 +18430,8 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2025,2024-25,Motorsport,Formula E Teams' Championship,formula-e-teams-championship,Formula E Teams' Championship,TAG Heuer Porsche,TAG Heuer Porsche,,,,World,International,1,false
 2025,2025,Motorsport,Indianapolis 500,indianapolis-500,Indianapolis 500,Álex Palou,Álex Palou,,,2025-05-25,World,International,3,false
 2025,2025,Motorsport,IndyCar Championship,indycar-championship,IndyCar Series,Álex Palou,Álex Palou,,,2025-08-31,United States,Domestic,4,false
-2025,2025,Motorsport,MotoGP Constructors' Championship,motogp-constructors-championship,MotoGP,Ducati,Ducati,,,2025-09-06,World,International,1,true
-2025,2025,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,MotoGP,Marc Márquez,Marc Márquez,,,2025-09-28,World,International,1,true
+2025,2025,Motorsport,MotoGP Constructors' Championship,motogp-constructors-championship,MotoGP,Ducati,Ducati,,,2025-09-06,World,International,1,false
+2025,2025,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,MotoGP,Marc Márquez,Marc Márquez,,,2025-09-28,World,International,1,false
 2025,2025,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Kyle Larson,Kyle Larson,,,2025-11-02,United States,Domestic,3,false
 2025,2025,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Bartosz Zmarzlik,Bartosz Zmarzlik,,,,World,International,1,false
 2025,2025,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Ogier,Sébastien Ogier,,,,World,International,1,false
@@ -18447,7 +18447,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2025,2025,Tennis,ATP Finals,atp-finals,ATP Finals,Jannik Sinner,Jannik Sinner,,,2025-11-16,World,International,3,false
 2025,2025,Tennis,Australian Open Men's,australian-open-mens,Australian Open Men's,Jannik Sinner,Jannik Sinner,,,2025-01-26,World,International,2,false
 2025,2025,Tennis,Australian Open Women's,australian-open-womens,Australian Open Women's,Madison Keys,Madison Keys,,,2025-01-25,World,International,2,false
-2025,2025,Tennis,Davis Cup,davis-cup,Davis Cup,Italy,Italy,,,2025-11-23,World,International,4,true
+2025,2025,Tennis,Davis Cup,davis-cup,Davis Cup,Italy,Italy,,,2025-11-23,World,International,4,false
 2025,2025,Tennis,French Open Men's,french-open-mens,French Open Men's,Carlos Alcaraz,Carlos Alcaraz,,,2025-06-08,World,International,2,false
 2025,2025,Tennis,French Open Women's,french-open-womens,French Open Women's,Coco Gauff,Coco Gauff,,,2025-06-07,World,International,2,false
 2025,2025,Tennis,US Open Men's,us-open-mens,US Open Men's,Carlos Alcaraz,Carlos Alcaraz,,,2025-09-07,World,International,2,false
@@ -18521,10 +18521,12 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2026,Figure Skating,Olympic figure skating (women),olympic-figure-skating-women,Olympic figure skating (women),Alysa Liu,Alysa Liu,,,2026-02-19,World,International,2,true
 2026,2025-26,Football,AFC Champions League Elite,afc-champions-league-elite,AFC Champions League Elite,Al-Ahli Jeddah,Al-Ahli Jeddah,Jeddah,jeddah,2026-04-25,Asia,Continental,4,true
 2026,2025-26,Football,Algerian Ligue Professionnelle 1,algerian-ligue-professionnelle-1,Algerian Championnat National,MC Alger,MC Alger,Algiers,algiers,2026-05-12,Algeria,Domestic,4,true
-2026,2026,Football,Argentina Primera División,argentina-primera-division,Argentine Apertura,Belgrano de Córdoba,Belgrano de Córdoba,Cordoba,cordoba,2026-05-24,Argentina,Domestic,3,true
+2026,2026,Football,Argentina Primera División,argentina-primera-division,Argentine Apertura,Belgrano de Córdoba,Belgrano de Córdoba,Cordoba,cordoba,2026-05-24,Argentina,Domestic,3,false
+2026,2026,Football,Argentina Primera División,argentina-primera-division,Campeón de Liga,Boca Juniors,Boca Juniors,Buenos Aires,buenos-aires,2026-11-08,Argentina,Domestic,3,true
 2026,2026,Football,Bahraini Premier League,bahraini-premier-league,Bahraini Premier League,Muharraq,Muharraq,,,2026-05-16,Bahrain,Domestic,4,true
 2026,2025-26,Football,Bangladesh Football League,bangladesh-football-league,Bangladesh Premier League,Bashundhara Kings,Bashundhara Kings,Dhaka,dhaka,2026-05-15,Bangladesh,Domestic,4,true
 2026,2025-26,Football,Benin Premier League,benin-premier-league,Benin Championnat National,AS Sobemap,AS Sobemap,,,2026-06-13,Benin,Domestic,4,true
+2026,2026,Football,Bhutan Premier League,bhutan-premier-league,Bhutan Premier League,Paro FC,Paro FC,Thimphu,thimphu,2026-10-08,Bhutan,Domestic,4,true
 2026,2025-26,Football,Botola Pro,botola-pro,Botola,MAS Fez,MAS Fez,Fez,fez,2026-07-05,Morocco,Domestic,4,true
 2026,2026,Football,Botswana Premier League,botswana-premier-league,Botswana Premier League,Gaborone United,Gaborone United,Gaborone,gaborone,2026-04-25,Botswana,Domestic,4,true
 2026,2025-26,Football,Bundesliga,bundesliga,Bundesliga,Bayern Munich,Bayern Munich,Munich,munich,2026-04-19,Germany,Domestic,2,true
@@ -18546,6 +18548,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2025-26,Football,Europa League,europa-league,Europa League,Aston Villa,Aston Villa,Birmingham,birmingham,2026-05-20,Europe,Continental,3,true
 2026,2026,Football,FA Cup,fa-cup,FA Cup,Manchester City,Manchester City,Manchester,manchester,2026-05-16,England,Domestic,3,true
 2026,2026,Football,FIFA World Cup,fifa-world-cup,World Cup,Spain,Spain,,,2026-07-19,World,International,0,true
+2026,2025-26,Football,GFA League First Division,gfa-league-first-division,GFA League,Medina United,Medina United,Banjul,banjul,2026-06-22,Gambia,Domestic,4,true
 2026,2026,Football,Gabon Championnat National D1,gabon-championnat-national-d1,Championnat National,Mangasport,AS Mangasport,Moanda,,2026-07-04,Gabon,Domestic,4,true
 2026,2025-26,Football,Ghana Premier League,ghana-premier-league,Ghana League,Medeama SC,Medeama SC,Sekondi-Takoradi,sekondi-takoradi,2026-05-17,Ghana,Domestic,4,true
 2026,2026,Football,Girabola,girabola,Girabola,Petro Atlético,Atlético Petróleos,Luanda,luanda,2026-05-09,Angola,Domestic,4,true
@@ -18557,6 +18560,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2026,Football,Ivorian Ligue 1,ivorian-ligue-1,Ivorian Championnat National,ASEC,ASEC Mimosas,Abidjan,abidjan,2026-05-04,Côte d'Ivoire,Domestic,4,true
 2026,2026,Football,J1 League,100-year-vision-league,100 Year Vision League,Vissel Kobe,Vissel Kobe,Osaka-Kyoto-Kobe,osaka-kyoto-kobe,2026-06-06,Japan,Domestic,4,true
 2026,2025-26,Football,Jordanian Pro League,jordanian-pro-league,Jordanian League,Al-Hussein,Hussein Irbid,Irbid,irbid,2026-05-08,Jordan,Domestic,4,true
+2026,2026,Football,Kenyan Premier League,kenyan-premier-league,Kenyan Premier League,GOR Mahia,GOR Mahia,Nairobi,nairobi,2026-05-31,Kenya,Domestic,4,true
 2026,2025-26,Football,LFA First Division,lfa-first-division,LFA First Division,Watanga FC,Watanga FC,,,2026-05-18,Liberia,Domestic,4,true
 2026,2025-26,Football,La Liga,la-liga,La Liga,FC Barcelona,FC Barcelona,Barcelona,barcelona,2026-05-10,Spain,Domestic,1,true
 2026,2025-26,Football,Lao League 1,lao-league-1,Lao championship,Ezra FC,Ezra FC,Vientiane,vientiane,2026-03-08,Laos,Domestic,4,true
@@ -18617,6 +18621,8 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2025-26,Motorsport,Formula E Teams' Championship,formula-e-teams-championship,Formula E Teams' Championship,Jaguar TCS Racing,Jaguar TCS Racing,,,2026-08-16,World,International,1,true
 2026,2026,Motorsport,Indianapolis 500,indianapolis-500,Indianapolis 500,Felix Rosenqvist,Felix Rosenqvist,,,2026-05-24,World,International,3,true
 2026,2026,Motorsport,IndyCar Championship,indycar-championship,IndyCar Series,Álex Palou,Álex Palou,,,2026-09-06,United States,Domestic,4,true
+2026,2026,Motorsport,MotoGP Constructors' Championship,motogp-constructors-championship,MotoGP,Aprilia,Aprilia,,,2026-11-29,World,International,1,true
+2026,2026,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,MotoGP,Marc Márquez,Marc Márquez,,,2026-11-22,World,International,1,true
 2026,2026,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Kyle Larson,Kyle Larson,,,2026-11-08,United States,Domestic,3,true
 2026,2026,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Robert Lambert,Robert Lambert,,,2026-09-26,World,International,1,true
 2026,2026,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Elfyn Evans,Elfyn Evans,,,2026-10-04,World,International,1,true
@@ -18633,6 +18639,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2026,Tennis,ATP Finals,atp-finals,ATP Finals,Carlos Alcaraz,Carlos Alcaraz,,,2026-11-22,World,International,3,true
 2026,2026,Tennis,Australian Open Men's,australian-open-mens,Australian Open Men's,Carlos Alcaraz,Carlos Alcaraz,,,2026-02-01,World,International,2,true
 2026,2026,Tennis,Australian Open Women's,australian-open-womens,Australian Open Women's,Elena Rybakina,Elena Rybakina,,,2026-01-31,World,International,2,true
+2026,2026,Tennis,Davis Cup,davis-cup,Davis Cup,Italy,Italy,,,2026-11-29,World,International,4,true
 2026,2026,Tennis,French Open Men's,french-open-mens,French Open Men's,Alexander Zverev,Alexander Zverev,,,2026-06-07,World,International,2,true
 2026,2026,Tennis,French Open Women's,french-open-womens,French Open Women's,Mirra Andreeva,Mirra Andreeva,,,2026-06-06,World,International,2,true
 2026,2026,Tennis,US Open Men's,us-open-mens,US Open Men's,Alexander Zverev,Alexander Zverev,,,2026-09-13,World,International,2,true
