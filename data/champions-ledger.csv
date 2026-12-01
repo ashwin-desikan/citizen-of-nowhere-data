@@ -18519,12 +18519,15 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2026,Cycling,Tour de France,tour-de-france,Tour de France,Tadej Pogačar,Tadej Pogačar,,,2026-07-26,World,International,2,true
 2026,2026,Figure Skating,Olympic figure skating (men),olympic-figure-skating-men,Olympic figure skating (men),Mikhail Shaidorov,Mikhail Shaidorov,,,2026-02-13,World,International,2,true
 2026,2026,Figure Skating,Olympic figure skating (women),olympic-figure-skating-women,Olympic figure skating (women),Alysa Liu,Alysa Liu,,,2026-02-19,World,International,2,true
+2026,2026,Football,A Lyga,football-a-lyga-lithuania,,FK Kauno Zalgiris,FK Kauno Zalgiris,Kaunas,kaunas,2026-11-08,Lithuania,Domestic,,true
 2026,2025-26,Football,AFC Champions League Elite,afc-champions-league-elite,AFC Champions League Elite,Al-Ahli Jeddah,Al-Ahli Jeddah,Jeddah,jeddah,2026-04-25,Asia,Continental,4,true
 2026,2025-26,Football,Algerian Ligue Professionnelle 1,algerian-ligue-professionnelle-1,Algerian Championnat National,MC Alger,MC Alger,Algiers,algiers,2026-05-12,Algeria,Domestic,4,true
+2026,2026,Football,Allsvenskan,football-allsvenskan-sweden,,Sirius IK,Sirius IK,Uppsala,uppsala,2026-11-29,Sweden,Domestic,,true
 2026,2026,Football,Argentina Primera División,argentina-primera-division,Argentine Apertura,Belgrano de Córdoba,Belgrano de Córdoba,Cordoba,cordoba,2026-05-24,Argentina,Domestic,3,false
 2026,2026,Football,Argentina Primera División,argentina-primera-division,Campeón de Liga,Boca Juniors,Boca Juniors,Buenos Aires,buenos-aires,2026-11-08,Argentina,Domestic,3,true
 2026,2026,Football,Bahraini Premier League,bahraini-premier-league,Bahraini Premier League,Muharraq,Muharraq,,,2026-05-16,Bahrain,Domestic,4,true
 2026,2025-26,Football,Bangladesh Football League,bangladesh-football-league,Bangladesh Premier League,Bashundhara Kings,Bashundhara Kings,Dhaka,dhaka,2026-05-15,Bangladesh,Domestic,4,true
+2026,2026,Football,Belarusian Premier,football-belarusian-premier-belarus,,FK Maxline Vitebsk,FK Maxline Vitebsk,Vitebsk,vitebsk,2026-11-28,Belarus,Domestic,,true
 2026,2025-26,Football,Benin Premier League,benin-premier-league,Benin Championnat National,AS Sobemap,AS Sobemap,,,2026-06-13,Benin,Domestic,4,true
 2026,2026,Football,Bhutan Premier League,bhutan-premier-league,Bhutan Premier League,Paro FC,Paro FC,Thimphu,thimphu,2026-10-08,Bhutan,Domestic,4,true
 2026,2025-26,Football,Botola Pro,botola-pro,Botola,MAS Fez,MAS Fez,Fez,fez,2026-07-05,Morocco,Domestic,4,true
@@ -18538,6 +18541,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2026,Football,Canadian Premier League,canadian-premier-league,Canadian Premier League,Cavalry FC,Cavalry FC,Calgary,calgary,2026-11-21,Canada,Domestic,4,true
 2026,2025-26,Football,Chad Premier League,chad-premier-league,Linafoot,Aiglons FC,Aiglons FC,N'Djamena,ndjamena,2026-06-06,Chad,Domestic,4,true
 2026,2025-26,Football,Champions League,champions-league,Champions League,Paris Saint-Germain,Paris Saint-Germain,Paris,paris,2026-05-30,Europe,Continental,0,true
+2026,2026,Football,Chinese Super League,football-chinese-super-league-china,,Dalian Yingbo,Dalian Yingbo,Dalian,dalian,2026-11-08,China,Domestic,,true
 2026,2025-26,Football,Copa Libertadores,copa-libertadores,Copa Libertadores,Palmeiras,Palmeiras,Sao Paulo,sao-paulo,2026-11-28,South America,Continental,2,true
 2026,2025-26,Football,Copa Sudamericana,copa-sudamericana,Copa Sudamericana,Boca Juniors,Boca Juniors,Buenos Aires,buenos-aires,2026-11-21,South America,Continental,3,true
 2026,2025-26,Football,Dhivehi Premier League,dhivehi-premier-league,Dhivehi Premier League,Maziya,Maziya,,,2026-02-06,Maldives,Domestic,4,true
@@ -18548,6 +18552,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2025-26,Football,Europa League,europa-league,Europa League,Aston Villa,Aston Villa,Birmingham,birmingham,2026-05-20,Europe,Continental,3,true
 2026,2026,Football,FA Cup,fa-cup,FA Cup,Manchester City,Manchester City,Manchester,manchester,2026-05-16,England,Domestic,3,true
 2026,2026,Football,FIFA World Cup,fifa-world-cup,World Cup,Spain,Spain,,,2026-07-19,World,International,0,true
+2026,2026,Football,Faroe Islands Premier League,football-faroe-islands-premier-league-faroe-islands,,NSÍ Runavík,NSÍ Runavík,Runavík,runavik,2026-10-25,Faroe Islands,Domestic,,true
 2026,2025-26,Football,GFA League First Division,gfa-league-first-division,GFA League,Medina United,Medina United,Banjul,banjul,2026-06-22,Gambia,Domestic,4,true
 2026,2026,Football,Gabon Championnat National D1,gabon-championnat-national-d1,Championnat National,Mangasport,AS Mangasport,Moanda,,2026-07-04,Gabon,Domestic,4,true
 2026,2025-26,Football,Ghana Premier League,ghana-premier-league,Ghana League,Medeama SC,Medeama SC,Sekondi-Takoradi,sekondi-takoradi,2026-05-17,Ghana,Domestic,4,true
@@ -18560,10 +18565,12 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2026,Football,Ivorian Ligue 1,ivorian-ligue-1,Ivorian Championnat National,ASEC,ASEC Mimosas,Abidjan,abidjan,2026-05-04,Côte d'Ivoire,Domestic,4,true
 2026,2026,Football,J1 League,100-year-vision-league,100 Year Vision League,Vissel Kobe,Vissel Kobe,Osaka-Kyoto-Kobe,osaka-kyoto-kobe,2026-06-06,Japan,Domestic,4,true
 2026,2025-26,Football,Jordanian Pro League,jordanian-pro-league,Jordanian League,Al-Hussein,Hussein Irbid,Irbid,irbid,2026-05-08,Jordan,Domestic,4,true
+2026,2026,Football,Kazakhstan Premier League,football-kazakhstan-premier-league-kazakhstan,,FC Ordabasy,FC Ordabasy,Shymkent,shymkent,2026-10-31,Kazakhstan,Domestic,,true
 2026,2026,Football,Kenyan Premier League,kenyan-premier-league,Kenyan Premier League,GOR Mahia,GOR Mahia,Nairobi,nairobi,2026-05-31,Kenya,Domestic,4,true
 2026,2025-26,Football,LFA First Division,lfa-first-division,LFA First Division,Watanga FC,Watanga FC,,,2026-05-18,Liberia,Domestic,4,true
 2026,2025-26,Football,La Liga,la-liga,La Liga,FC Barcelona,FC Barcelona,Barcelona,barcelona,2026-05-10,Spain,Domestic,1,true
 2026,2025-26,Football,Lao League 1,lao-league-1,Lao championship,Ezra FC,Ezra FC,Vientiane,vientiane,2026-03-08,Laos,Domestic,4,true
+2026,2026,Football,League of Ireland,football-league-of-ireland-ireland,,Shamrock Rovers,Shamrock Rovers,Dublin,dublin,2026-10-23,Ireland,Domestic,,true
 2026,2025-26,Football,Lesotho Premier League,lesotho-premier-league,Lesotho Premier League,Lijabatho,Lijabatho,,,2026-05-09,Lesotho,Domestic,4,true
 2026,2025-26,Football,Liga Dominicana de Fútbol,liga-dominicana-de-futbol,Liga Dominicana de Fútbol,Salcedo FC,Salcedo FC,,,2026-05-24,Dominican Republic,Domestic,4,true
 2026,2026,Football,Liga MX,liga-mx,Mexican Clausura,Cruz Azul,Cruz Azul,Mexico City,mexico-city,2026-05-24,Mexico,Domestic,3,true
@@ -18572,6 +18579,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2026,Football,Linafoot,linafoot,Linafoot,TP Mazembe,TP Mazembe,Lubumbashi,lubumbashi,2026-06-20,Congo DR,Domestic,4,true
 2026,2025-26,Football,Malaysia Super League,malaysia-super-league,Malaysia Super League,Darul Ta'zim FC,Johor Darul Ta'zim,Johor Bahru,johor-bahru,2026-05-10,Malaysia,Domestic,4,true
 2026,2025-26,Football,Malian Première Division,malian-premiere-division,Championnat National,Djoliba AC,Djoliba,Bamako,bamako,2026-06-02,Mali,Domestic,4,true
+2026,2026,Football,Meistriliiga,football-meistriliiga-estonia,,Levadia Tallinn,Levadia Tallinn,Talinn,talinn,2026-10-11,Estonia,Domestic,,true
 2026,2025-26,Football,Mongolian Premier League,mongolian-premier-league,National Premier League,FC Ulaanbaatar,FC Ulaanbaatar,,,2026-07-06,Mongolia,Domestic,4,true
 2026,2025-26,Football,Myanmar National League,myanmar-national-league,Myanmar National League,Shan United,Shan United,Taunggyi,taunggyi,2026-03-18,Myanmar,Domestic,4,true
 2026,2025-26,Football,Nigeria Premier Football League,nigeria-premier-football-league,Nigeria Premier Football League,Rangers International,Enugu Rangers,Enugu,enugu,2026-05-24,Nigeria,Domestic,4,true
@@ -18594,7 +18602,9 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2025-26,Football,Tunisian Ligue Professionnelle 1,tunisian-ligue-professionnelle-1,Tunisian Championnat National,Club Africain,Club Africain,Tunis,tunis,2026-05-10,Tunisia,Domestic,4,true
 2026,2026,Football,Uganda Premier League,uganda-premier-league,Uganda Super League,Vipers SC,Vipers SC,Kampala,kampala,2026-05-19,Uganda,Domestic,4,true
 2026,2025-26,Football,V.League 1,v-league-1,V.League 1,Công an (Hà Nội),Công an (Hà Nội),Hanoi,hanoi,2026-05-17,Vietnam,Domestic,4,true
+2026,2026,Football,Veikkausliiga,football-veikkausliiga-finland,,FC Inter Turku,FC Inter Turku,Turku,turku,2026-11-08,Finland,Domestic,,true
 2026,2026,Football,Zambia Super League,zambia-super-league,Zambia Super League,Power Dynamos,Power Dynamos,Kitwe,kitwe,2026-05-02,Zambia,Domestic,4,true
+2026,2026,Football,Úrvalsdeild,football-urvalsdeild-iceland,,Vikingur,Vikingur,Reykjavík,reykjavik,2026-10-24,Iceland,Domestic,,true
 2026,2026,Golf,Masters Tournament,masters-tournament,Masters Tournament,Rory McIlroy,Rory McIlroy,,,2026-04-12,World,International,2,true
 2026,2026,Golf,PGA Championship,pga-championship,PGA Championship,Aaron Rai,Aaron Rai,,,2026-05-17,World,International,3,true
 2026,2026,Golf,PGA Tour Season Champion,pga-tour-season-champion,FedEx Cup,Scottie Scheffler,Scottie Scheffler,,,2026-08-30,World,International,3,true
@@ -18634,6 +18644,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2026,Rugby League,Rugby League World Cup,rugby-league-world-cup,Rugby League World Cup,Australia,Australia,,,2026-11-15,World,International,4,true
 2026,2026,Rugby League,Super League,super-league,Super League,Wakefield Trinity,Wakefield Trinity,Leeds-Bradford,leeds-bradford,2026-10-03,England,Domestic,4,true
 2026,2025–26,Rugby Union,Champions Cup,champions-cup,Champions Cup,Union Bordeaux Bègles,Union Bordeaux Bègles,Bordeaux,bordeaux,2026-05-23,Europe,Continental,3,true
+2026,2026,Rugby Union,Nations Championship,nations-championship,Nations Championship,France,France,,,2026-11-29,World,International,4,true
 2026,2025–26,Rugby Union,PREM Rugby,prem-rugby,PREM Rugby,Northampton Saints,Northampton Saints,Northampton,northampton,2026-06-20,England,Domestic,4,true
 2026,2026,Rugby Union,Six Nations Tournament,six-nations-tournament,Six Nations Tournament,France,France,,,2026-03-14,Europe,International,3,true
 2026,2026,Tennis,ATP Finals,atp-finals,ATP Finals,Carlos Alcaraz,Carlos Alcaraz,,,2026-11-22,World,International,3,true

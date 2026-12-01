@@ -248,26 +248,26 @@ rank,metro,metro_slug,titles,international_titles,continental_titles,domestic_ti
 247,Rosario,rosario,11,0,0,11,1,1,1971,2025
 248,Sacramento,sacramento,11,0,0,11,3,2,1938,2019
 249,Stockton,stockton,11,0,0,11,1,1,1946,2008
-250,Belize City,belize-city,10,0,0,10,1,1,1993,2010
-251,Belo Horizonte,belo-horizonte,10,0,3,7,2,1,1937,2021
-252,Bologna,bologna,10,2,1,7,3,2,1925,1998
-253,Cape Town,cape-town,10,0,0,10,3,2,1970,2025
-254,Enugu,enugu,10,0,0,10,1,1,1971,2026
-255,Geelong,geelong,10,0,0,10,1,1,1925,2022
-256,Indianapolis,indianapolis,10,0,0,10,6,4,1906,2012
-257,Karlstad,karlstad,10,0,0,10,1,1,1981,2022
-258,Lusaka,lusaka,10,0,0,10,1,1,2002,2024
-259,Lynchburg,lynchburg,10,0,0,10,2,1,1964,2025
-260,Madison,madison,10,0,0,10,2,2,1912,2006
-261,Milwaukee,milwaukee,10,0,0,10,4,2,1957,2026
-262,Providence,providence,10,0,0,10,4,3,1879,2015
-263,Québec,quebec-city,10,0,0,10,3,2,1912,2025
-264,Rhine-Neckar,rhine-neckar,10,0,0,10,3,3,1949,2019
-265,Saint Étienne,saint-etienne,10,0,0,10,1,1,1957,1981
-266,Sétif,setif,10,0,2,8,2,1,1968,2017
-267,Tainan,tainan,10,0,0,10,1,1,1991,2020
-268,Tulsa,tulsa,10,0,0,10,2,1,1936,2018
-269,Turku,turku,10,0,0,10,1,1,1976,2010
+250,Turku,turku,11,0,0,11,2,2,1976,2026
+251,Belize City,belize-city,10,0,0,10,1,1,1993,2010
+252,Belo Horizonte,belo-horizonte,10,0,3,7,2,1,1937,2021
+253,Bologna,bologna,10,2,1,7,3,2,1925,1998
+254,Cape Town,cape-town,10,0,0,10,3,2,1970,2025
+255,Enugu,enugu,10,0,0,10,1,1,1971,2026
+256,Geelong,geelong,10,0,0,10,1,1,1925,2022
+257,Indianapolis,indianapolis,10,0,0,10,6,4,1906,2012
+258,Karlstad,karlstad,10,0,0,10,1,1,1981,2022
+259,Lusaka,lusaka,10,0,0,10,1,1,2002,2024
+260,Lynchburg,lynchburg,10,0,0,10,2,1,1964,2025
+261,Madison,madison,10,0,0,10,2,2,1912,2006
+262,Milwaukee,milwaukee,10,0,0,10,4,2,1957,2026
+263,Providence,providence,10,0,0,10,4,3,1879,2015
+264,Québec,quebec-city,10,0,0,10,3,2,1912,2025
+265,Rhine-Neckar,rhine-neckar,10,0,0,10,3,3,1949,2019
+266,Saint Étienne,saint-etienne,10,0,0,10,1,1,1957,1981
+267,Sétif,setif,10,0,2,8,2,1,1968,2017
+268,Tainan,tainan,10,0,0,10,1,1,1991,2020
+269,Tulsa,tulsa,10,0,0,10,2,1,1936,2018
 270,Altach,altach,9,0,0,9,1,1,1982,1998
 271,Appleton (Wisconsin),appleton,9,0,0,9,1,1,1964,2012
 272,Bandung,bandung,9,0,0,9,1,1,1961,2026
@@ -275,33 +275,33 @@ rank,metro,metro_slug,titles,international_titles,continental_titles,domestic_ti
 274,Burlington,burlington,9,0,0,9,3,1,1949,2008
 275,Ciudad Obregón,ciudad-obregon,9,0,0,9,2,1,1965,2013
 276,Daegu,daegu,9,0,0,9,1,1,1985,2026
-277,Dhaka,dhaka,9,0,0,9,2,2,2012,2026
-278,Eugene,eugene,9,0,0,9,2,2,1939,2022
-279,Helsinki,helsinki,9,0,0,9,1,1,1980,2011
-280,Jacksonville,jacksonville,9,0,0,9,3,1,1968,2025
-281,Lansing,lansing,9,0,0,9,4,4,1952,2007
-282,Las Vegas,las-vegas,9,0,0,9,5,5,1986,2025
-283,North Little Rock,little-rock,9,0,0,9,1,1,1966,2024
-284,Ndola,ndola,9,0,0,9,1,1,2007,2021
-285,Noumea,noumea,9,0,1,8,2,1,1974,2019
-286,Prague,prague,9,3,0,6,2,2,1927,2008
-287,Puebla,puebla,9,0,1,8,3,2,1963,2023
-288,Regina,regina,9,0,0,9,2,2,1925,2025
-289,Saint-Marc,saint-marc,9,0,0,9,1,1,1993,2011
-290,Seville,seville,9,0,7,2,2,1,1935,2023
-291,Stockholm,stockholm,9,0,0,9,1,1,1982,2001
-292,Tel-Aviv,tel-aviv,9,0,9,0,2,2,1968,2014
-293,Tucson,tucson,9,0,0,9,4,2,1976,2012
-294,Agen,agen,8,0,0,8,1,1,1930,1988
-295,Bath,bath,8,0,1,7,2,1,1989,2025
-296,Bayonne,bayonne,8,0,0,8,1,1,1913,2006
-297,Birmingham,birmingham-al,8,0,0,8,1,1,1983,2025
-298,Bulawayo,bulawayo,8,0,0,8,1,1,1990,2015
-299,Cancún,cancun,8,0,2,6,3,2,1947,2015
-300,Canterbury,canterbury,8,0,0,8,2,1,1906,2021
-301,Charlotte,charlotte,8,0,0,8,3,1,1969,2002
-302,Curepipe,curepipe,8,0,0,8,1,1,2007,2025
-303,Dalian,dalian,8,0,0,8,1,1,1994,2005
+277,Dalian,dalian,9,0,0,9,2,1,1994,2026
+278,Dhaka,dhaka,9,0,0,9,2,2,2012,2026
+279,Eugene,eugene,9,0,0,9,2,2,1939,2022
+280,Helsinki,helsinki,9,0,0,9,1,1,1980,2011
+281,Jacksonville,jacksonville,9,0,0,9,3,1,1968,2025
+282,Lansing,lansing,9,0,0,9,4,4,1952,2007
+283,Las Vegas,las-vegas,9,0,0,9,5,5,1986,2025
+284,North Little Rock,little-rock,9,0,0,9,1,1,1966,2024
+285,Ndola,ndola,9,0,0,9,1,1,2007,2021
+286,Noumea,noumea,9,0,1,8,2,1,1974,2019
+287,Prague,prague,9,3,0,6,2,2,1927,2008
+288,Puebla,puebla,9,0,1,8,3,2,1963,2023
+289,Regina,regina,9,0,0,9,2,2,1925,2025
+290,Saint-Marc,saint-marc,9,0,0,9,1,1,1993,2011
+291,Seville,seville,9,0,7,2,2,1,1935,2023
+292,Stockholm,stockholm,9,0,0,9,1,1,1982,2001
+293,Tel-Aviv,tel-aviv,9,0,9,0,2,2,1968,2014
+294,Tucson,tucson,9,0,0,9,4,2,1976,2012
+295,Agen,agen,8,0,0,8,1,1,1930,1988
+296,Bath,bath,8,0,1,7,2,1,1989,2025
+297,Bayonne,bayonne,8,0,0,8,1,1,1913,2006
+298,Birmingham,birmingham-al,8,0,0,8,1,1,1983,2025
+299,Bulawayo,bulawayo,8,0,0,8,1,1,1990,2015
+300,Cancún,cancun,8,0,2,6,3,2,1947,2015
+301,Canterbury,canterbury,8,0,0,8,2,1,1906,2021
+302,Charlotte,charlotte,8,0,0,8,3,1,1969,2002
+303,Curepipe,curepipe,8,0,0,8,1,1,2007,2025
 304,Edinburgh,edinburgh,8,0,0,8,1,1,1895,1960
 305,El Paso,el-paso,8,0,0,8,3,2,1962,2016
 306,Elmira,elmira,8,0,0,8,1,1,1937,1971
@@ -389,67 +389,67 @@ rank,metro,metro_slug,titles,international_titles,continental_titles,domestic_ti
 388,Cedar Rapids,cedar-rapids,5,0,0,5,2,2,1945,2023
 389,Davenport,davenport,5,0,0,5,1,1,2011,2026
 390,Dolisie,dolisie,5,0,0,5,1,1,2012,2024
-391,Durban,durban,5,0,0,5,1,1,1972,1997
-392,Springdale,fayetteville,5,0,0,5,3,2,1954,2021
-393,Fez,fez,5,0,0,5,1,1,1965,2026
-394,Greenville,greenville-spartanburg,5,0,0,5,2,2,1981,2023
-395,Hamamatsu,hamamatsu,5,0,1,4,2,1,1988,2002
-396,Ibadan,ibadan,5,0,0,5,1,1,1976,1998
-397,Istanbul,istanbul,5,0,5,0,2,2,2000,2025
-398,Ithaca,ithaca,5,0,0,5,2,2,1915,1970
-399,Jayapura,jayapura,5,0,0,5,1,1,2005,2016
-400,Jönköping,jonkoping,5,0,0,5,1,1,1995,2017
-401,Kazan,kazan,5,0,0,5,2,1,1998,2018
-402,Labé,labe,5,0,0,5,1,1,2004,2010
-403,Mafeteng,mafeteng,5,0,0,5,1,1,2014,2023
-404,Magdeburg,magdeburg,5,1,0,4,2,2,1974,2026
-405,Matanzas,matanzas,5,0,0,5,1,1,1969,2025
-406,Mérida,merida,5,0,0,5,1,1,1957,2022
-407,Mexicali,mexicali,5,0,0,5,2,1,1985,2016
-408,Missoula,missoula,5,0,0,5,1,1,1999,2021
-409,Mobile,mobile,5,0,0,5,1,1,1966,2012
-410,Montería,monteria,5,0,0,5,1,1,2014,2022
-411,Muscat,muscat,5,0,0,5,1,1,1997,2018
-412,Naples,naples,5,0,1,4,2,1,1987,2025
-413,Nashville,nashville,5,0,0,5,3,1,1979,2019
-414,Nuevo Laredo,nuevo-laredo,5,0,0,5,1,1,1953,1989
-415,Owerri,owerri,5,0,0,5,1,1,1987,1993
-416,Parakou,parakou,5,0,0,5,1,1,1980,2019
-417,Quito,quito,5,0,5,0,2,1,2008,2023
-418,Rivas,rivas,5,0,0,5,2,2,1980,2023
-419,Ogden,salt-lake-city-provo,5,0,0,5,4,4,1944,2023
-420,San Pedro de Macorís,san-pedro-de-macoris,5,0,0,5,1,1,1936,2018
-421,Saxon Triangle,saxon-triangle,5,0,0,5,1,1,1903,1944
-422,Shanghai,shanghai,5,0,0,5,2,2,1961,2026
-423,Skellefteå,skelleftea,5,0,0,5,1,1,1978,2026
-424,Southampton,southampton,5,0,0,5,4,2,1961,2022
-425,Varanasi,varanasi,5,0,0,5,1,1,2005,2012
-426,Wichita,wichita,5,0,0,5,3,1,1987,2014
-427,Yangon,yangon,5,0,0,5,1,1,2011,2018
-428,Yaroslavl,yaroslavl,5,0,0,5,2,1,1997,2026
-429,Abu Dhabi,abu-dhabi,4,0,0,4,2,2,1999,2024
-430,Al-Buraimi,al-buraimi,4,0,0,4,1,1,2007,2023
-431,Asuncion,asuncion,4,0,4,0,2,1,1979,2002
-432,Bafoussam,bafoussam,4,0,0,4,1,1,1989,1995
-433,Bandar Seri Begawan,bandar-seri-begawan,4,0,0,4,2,1,2002,2019
-434,Bangalore,bangalore,4,0,0,4,2,2,2014,2026
-435,Bayamo,bayamo,4,0,0,4,1,1,2016,2022
-436,Bellingham,bellingham,4,0,0,4,1,1,1977,1992
-437,Benghazi,benghazi,4,0,0,4,1,1,1970,1992
-438,Bizerte,bizerte,4,0,0,4,1,1,1945,1984
-439,Bobo Dioulasso,bobo-dioulasso,4,0,0,4,1,1,1972,2015
-440,Bowling Green,bowling-green,4,0,0,4,2,1,2018,2024
-441,Bristol,bristol,4,0,0,4,2,2,1975,2024
-442,Cardiff,cardiff,4,0,0,4,2,2,1927,1997
-443,Champaign,champaign,4,0,0,4,2,2,1915,1943
-444,Chinandega,chinandega,4,0,0,4,1,1,2005,2017
-445,Colorado Springs,colorado-springs,4,0,0,4,2,2,1950,1995
-446,Cumilla,cumilla,4,0,0,4,1,1,2016,2023
-447,Curitiba,curitiba,4,0,2,2,2,1,1985,2021
-448,Daytona Beach,daytona-beach,4,0,0,4,1,1,1940,1981
-449,Derby,derby,4,0,0,4,3,2,1936,1975
-450,Deventer,deventer,4,0,0,4,1,1,1917,1933
-451,Dublin,dublin,4,0,4,0,1,1,2009,2018
+391,Dublin,dublin,5,0,4,1,2,2,2009,2026
+392,Durban,durban,5,0,0,5,1,1,1972,1997
+393,Springdale,fayetteville,5,0,0,5,3,2,1954,2021
+394,Fez,fez,5,0,0,5,1,1,1965,2026
+395,Greenville,greenville-spartanburg,5,0,0,5,2,2,1981,2023
+396,Hamamatsu,hamamatsu,5,0,1,4,2,1,1988,2002
+397,Ibadan,ibadan,5,0,0,5,1,1,1976,1998
+398,Istanbul,istanbul,5,0,5,0,2,2,2000,2025
+399,Ithaca,ithaca,5,0,0,5,2,2,1915,1970
+400,Jayapura,jayapura,5,0,0,5,1,1,2005,2016
+401,Jönköping,jonkoping,5,0,0,5,1,1,1995,2017
+402,Kazan,kazan,5,0,0,5,2,1,1998,2018
+403,Labé,labe,5,0,0,5,1,1,2004,2010
+404,Mafeteng,mafeteng,5,0,0,5,1,1,2014,2023
+405,Magdeburg,magdeburg,5,1,0,4,2,2,1974,2026
+406,Matanzas,matanzas,5,0,0,5,1,1,1969,2025
+407,Mérida,merida,5,0,0,5,1,1,1957,2022
+408,Mexicali,mexicali,5,0,0,5,2,1,1985,2016
+409,Missoula,missoula,5,0,0,5,1,1,1999,2021
+410,Mobile,mobile,5,0,0,5,1,1,1966,2012
+411,Montería,monteria,5,0,0,5,1,1,2014,2022
+412,Muscat,muscat,5,0,0,5,1,1,1997,2018
+413,Naples,naples,5,0,1,4,2,1,1987,2025
+414,Nashville,nashville,5,0,0,5,3,1,1979,2019
+415,Nuevo Laredo,nuevo-laredo,5,0,0,5,1,1,1953,1989
+416,Owerri,owerri,5,0,0,5,1,1,1987,1993
+417,Parakou,parakou,5,0,0,5,1,1,1980,2019
+418,Quito,quito,5,0,5,0,2,1,2008,2023
+419,Rivas,rivas,5,0,0,5,2,2,1980,2023
+420,Ogden,salt-lake-city-provo,5,0,0,5,4,4,1944,2023
+421,San Pedro de Macorís,san-pedro-de-macoris,5,0,0,5,1,1,1936,2018
+422,Saxon Triangle,saxon-triangle,5,0,0,5,1,1,1903,1944
+423,Shanghai,shanghai,5,0,0,5,2,2,1961,2026
+424,Skellefteå,skelleftea,5,0,0,5,1,1,1978,2026
+425,Southampton,southampton,5,0,0,5,4,2,1961,2022
+426,Varanasi,varanasi,5,0,0,5,1,1,2005,2012
+427,Wichita,wichita,5,0,0,5,3,1,1987,2014
+428,Yangon,yangon,5,0,0,5,1,1,2011,2018
+429,Yaroslavl,yaroslavl,5,0,0,5,2,1,1997,2026
+430,Abu Dhabi,abu-dhabi,4,0,0,4,2,2,1999,2024
+431,Al-Buraimi,al-buraimi,4,0,0,4,1,1,2007,2023
+432,Asuncion,asuncion,4,0,4,0,2,1,1979,2002
+433,Bafoussam,bafoussam,4,0,0,4,1,1,1989,1995
+434,Bandar Seri Begawan,bandar-seri-begawan,4,0,0,4,2,1,2002,2019
+435,Bangalore,bangalore,4,0,0,4,2,2,2014,2026
+436,Bayamo,bayamo,4,0,0,4,1,1,2016,2022
+437,Bellingham,bellingham,4,0,0,4,1,1,1977,1992
+438,Benghazi,benghazi,4,0,0,4,1,1,1970,1992
+439,Bizerte,bizerte,4,0,0,4,1,1,1945,1984
+440,Bobo Dioulasso,bobo-dioulasso,4,0,0,4,1,1,1972,2015
+441,Bowling Green,bowling-green,4,0,0,4,2,1,2018,2024
+442,Bristol,bristol,4,0,0,4,2,2,1975,2024
+443,Cardiff,cardiff,4,0,0,4,2,2,1927,1997
+444,Champaign,champaign,4,0,0,4,2,2,1915,1943
+445,Chinandega,chinandega,4,0,0,4,1,1,2005,2017
+446,Colorado Springs,colorado-springs,4,0,0,4,2,2,1950,1995
+447,Cumilla,cumilla,4,0,0,4,1,1,2016,2023
+448,Curitiba,curitiba,4,0,2,2,2,1,1985,2021
+449,Daytona Beach,daytona-beach,4,0,0,4,1,1,1940,1981
+450,Derby,derby,4,0,0,4,3,2,1936,1975
+451,Deventer,deventer,4,0,0,4,1,1,1917,1933
 452,Durham,durham,4,0,0,4,2,2,1969,2013
 453,Erbil,erbil,4,0,0,4,1,1,2007,2012
 454,Erie,erie,4,0,0,4,3,1,1893,2024
@@ -593,153 +593,153 @@ rank,metro,metro_slug,titles,international_titles,continental_titles,domestic_ti
 592,Johnstown,johnstown,2,0,0,2,1,1,1995,2000
 593,Kalamazoo,kalamazoo,2,0,0,2,2,2,2005,2025
 594,Karlsruhe,karlsruhe,2,0,0,2,1,1,1909,1910
-595,Kediri,kediri,2,0,0,2,1,1,2003,2006
-596,Kerkrade,kerkrade,2,0,0,2,1,1,1950,1956
-597,Kozhikode,kozhikode,2,0,0,2,1,1,2021,2022
-598,Kyiv,kyiv,2,2,0,0,1,1,1975,1986
-599,La Guaira,la-guaira,2,0,0,2,1,1,1946,1946
-600,La Rochelle,la-rochelle,2,0,2,0,1,1,2022,2023
-601,Laramie,laramie,2,0,0,2,1,1,1934,1943
-602,Leogane,leogane,2,0,0,2,1,1,2007,2012
-603,Limerick City,limerick-city,2,0,2,0,1,1,2006,2008
-604,Linz,linz,2,0,0,2,1,1,2003,2012
-605,Malang,malang,2,0,0,2,1,1,1993,2010
-606,Malmo,malmo,2,0,0,2,1,1,1992,1994
-607,Marrakesh,marrakesh,2,0,0,2,1,1,1958,1992
-608,May Pen,may-pen,2,0,0,2,1,1,1993,2003
-609,Medellin,medellin,2,0,2,0,1,1,1989,2016
-610,Minden,minden,2,0,0,2,1,1,1971,1977
-611,Monroe,monroe,2,0,0,2,1,1,1982,1988
-612,Montbéliard,montbeliard,2,0,0,2,1,1,1935,1938
-613,Napier,napier,2,0,0,2,1,1,2019,2025
-614,Navojoa,navojoa,2,0,0,2,1,1,1978,1999
-615,Newcastle-Maitland,newcastle-maitland,2,0,0,2,1,1,1997,2001
-616,Nkongsamba,nkongsamba,2,0,0,2,1,1,1971,1994
-617,Omsk,omsk,2,0,0,2,2,1,2004,2021
-618,Örnsköldsvik,ornskoldsvik,2,0,0,2,1,1,1979,2007
-619,Owen Sound,owen-sound,2,0,0,2,1,1,1924,1927
-620,Pago Pago,pago-pago,2,0,0,2,1,1,2014,2015
-621,Pensacola,pensacola,2,0,0,2,1,1,2017,2022
-622,Peshawar,peshawar,2,0,0,2,1,1,2017,2026
-623,Pleiku,pleiku,2,0,0,2,1,1,2003,2004
-624,Pocatello,pocatello,2,0,0,2,1,1,1942,1949
-625,Pori,pori,2,0,0,2,1,1,1978,2013
-626,Port-Gentil,port-gentil,2,0,0,2,1,1,2009,2022
-627,Quincy,quincy,2,0,0,2,1,1,1961,1970
-628,Rajshahi,rajshahi,2,0,0,2,1,1,2020,2026
-629,Rocky Mount,rocky-mount,2,0,0,2,1,1,1966,1975
-630,Midland (Michigan),saginaw,2,0,0,2,2,2,2016,2024
-631,Saint John,saint-john,2,0,0,2,1,1,2011,2022
-632,Salisbury,salisbury-md,2,0,0,2,1,1,1997,2000
-633,Salvador,salvador,2,0,0,2,1,1,1959,1988
-634,San Francisco de Macorís,san-francisco-de-macoris,2,0,0,2,1,1,2014,2021
-635,San Sebastián,san-sebastian,2,0,0,2,1,1,1981,1982
-636,Sangmélima,sangmelima,2,0,0,2,1,1,2025,2026
-637,Santiago,santiago,2,0,2,0,2,1,1991,2011
-638,Sarnia,sarnia,2,0,0,2,1,1,1934,1936
-639,Sekondi-Takoradi,sekondi-takoradi,2,0,0,2,1,1,2023,2026
-640,Semarang,semarang,2,0,0,2,1,1,1987,1999
-641,Sendai,sendai,2,0,0,2,2,1,2013,2013
-642,Sincelejo,sincelejo,2,0,0,2,1,1,1996,2011
-643,Springfield,springfield-mo,2,0,0,2,1,1,2012,2025
-644,Tân An,tan-an,2,0,0,2,1,1,2005,2006
-645,Tarbes,tarbes,2,0,0,2,1,1,1920,1973
-646,Taunton,taunton,2,0,0,2,1,1,2023,2025
-647,Tbilisi,tbilisi,2,1,1,0,2,2,1962,1981
-648,Tétouan,tetouan,2,0,0,2,1,1,2012,2014
-649,Thunder Bay,thunder-bay,2,0,0,2,1,1,1922,1948
-650,Tianjin,tianjin,2,0,0,2,1,1,1960,1980
-651,Ufa,ufa,2,0,0,2,2,1,2008,2011
-652,Utica,utica,2,0,0,2,2,1,1886,1947
-653,Vientiane,vientiane,2,0,0,2,1,1,2025,2026
-654,Wenatchee,wenatchee,2,0,0,2,1,1,1957,1962
-655,West Lafayette,west-lafayette,2,0,0,2,2,2,1932,1999
-656,York,york,2,0,0,2,1,1,1925,1969
-657,Zacatepec,zacatepec,2,0,0,2,1,1,1955,1958
-658,Zaragoza,zaragoza,2,2,0,0,2,1,1964,1995
-659,Zlín,zlin,2,0,0,2,1,1,2004,2014
-660,Zurich,zurich,2,0,2,0,1,1,2009,2025
-661,Ahmedabad,ahmedabad,1,0,0,1,1,1,2022,2022
-662,Ahvaz,ahvaz,1,0,0,1,1,1,2005,2005
-663,Aizawl,aizawl,1,0,0,1,1,1,2017,2017
-664,Albi,albi,1,0,0,1,1,1,1951,1951
-665,Ängelholm,angelholm,1,0,1,0,1,1,2022,2022
-666,Ansbach,ansbach,1,0,0,1,1,1,1968,1968
-667,Auxerre,auxerre,1,0,0,1,1,1,1996,1996
-668,Awassa,awassa,1,0,0,1,1,1,2026,2026
-669,Bafang,bafang,1,0,0,1,1,1,1996,1996
-670,Bamenda,bamenda,1,0,0,1,1,1,2020,2020
-671,Barnsley,barnsley,1,0,0,1,1,1,1912,1912
-672,Basra,basra,1,0,0,1,1,1,1978,1978
-673,Basseterre,basseterre,1,0,0,1,1,1,2021,2021
-674,Bathurst,bathurst,1,0,0,1,1,1,2018,2018
-675,Belfast,belfast,1,0,1,0,1,1,1999,1999
-676,Belleville,belleville,1,0,0,1,1,1,1947,1947
-677,Beloit,beloit,1,0,0,1,1,1,1995,1995
-678,Bend,bend,1,0,0,1,1,1,1979,1979
-679,Berkane,berkane,1,0,0,1,1,1,2025,2025
-680,Bishkek,bishkek,1,0,0,1,1,1,1992,1992
-681,Blackpool,blackpool,1,0,0,1,1,1,1953,1953
-682,Bloomsburg,bloomsburg,1,0,0,1,1,1,1901,1901
-683,Bogota,bogota,1,0,1,0,1,1,2015,2015
-684,Bozeman,bozeman,1,0,0,1,1,1,1929,1929
-685,Bratislava,bratislava,1,1,0,0,1,1,1969,1969
-686,Breda,breda,1,0,0,1,1,1,1921,1921
-687,Brive-la-Gaillarde,brive-la-gaillarde,1,0,1,0,1,1,1997,1997
-688,Bucharest,bucharest,1,0,1,0,1,1,1986,1986
-689,Cagliari,cagliari,1,0,0,1,1,1,1970,1970
-690,Campinas,campinas,1,0,0,1,1,1,1978,1978
-691,Castellon,castellon,1,0,1,0,1,1,2021,2021
-692,Castries,castries,1,0,0,1,1,1,2024,2024
-693,Chandigarh,chandigarh,1,0,0,1,1,1,2018,2018
-694,Changchun,changchun,1,0,0,1,1,1,1965,1965
-695,Chapecó,chapeco,1,0,1,0,1,1,2016,2016
-696,Chengdu,chengdu,1,0,0,1,1,1,2016,2016
-697,Chlef,chlef,1,0,0,1,1,1,2011,2011
-698,Chonburi,chonburi,1,0,0,1,1,1,2007,2007
-699,Ciudad Juárez,ciudad-juarez,1,0,0,1,1,1,1982,1982
-700,Ciudad Quesada,ciudad-quesada,1,0,0,1,1,1,2019,2019
-701,Corunna,corunna,1,0,0,1,1,1,2000,2000
-702,Coventry,coventry,1,0,0,1,1,1,1987,1987
-703,Cranbrook (BC),cranbrook-bc,1,0,0,1,1,1,2002,2002
-704,Cuernavaca,cuernavaca,1,0,0,1,1,1,1954,1954
-705,Cusco,cusco,1,0,1,0,1,1,2003,2003
-706,Daejeon,daejeon,1,0,0,1,1,1,1999,1999
-707,Den Bosch,den-bosch,1,0,0,1,1,1,1948,1948
-708,Donetsk,donetsk,1,0,1,0,1,1,2009,2009
-709,El-Mahalla El-Kubra,el-mahalla-el-kubra,1,0,0,1,1,1,1973,1973
-710,Fargo,fargo,1,0,0,1,1,1,2022,2022
-711,Fayetteville,fayetteville-nc,1,0,0,1,1,1,2026,2026
-712,Flin Flon,flin-flon,1,0,0,1,1,1,1957,1957
-713,Fort Wayne,fort-wayne,1,0,0,1,1,1,2009,2009
-714,Freiburg,freiburg,1,0,0,1,1,1,1907,1907
-715,Frejus,frejus,1,0,0,1,1,1,1912,1912
-716,Galle,galle,1,0,0,1,1,1,2026,2026
-717,Geneva,geneva,1,0,1,0,1,1,2024,2024
-718,Georgetown (GUY),georgetown-guy,1,0,0,1,1,1,2023,2023
-719,Gondar,gondar,1,0,0,1,1,1,2021,2021
-720,Granada,granada,1,0,0,1,1,1,1958,1958
-721,Grand Junction,grand-junction,1,0,0,1,1,1,2022,2022
-722,Grenoble,grenoble,1,0,0,1,1,1,1954,1954
-723,Groningen,groningen,1,0,0,1,1,1,1920,1920
-724,Guasave,guasave,1,0,0,1,1,1,1971,1971
-725,Halifax (NS),halifax-ns,1,0,0,1,1,1,2013,2013
-726,Hangzhou,hangzhou,1,0,0,1,1,1,2025,2025
-727,Hobart,hobart,1,0,0,1,1,1,2025,2025
-728,Holguín,holguin,1,0,0,1,1,1,2001,2001
-729,Jaipur,jaipur,1,0,0,1,1,1,2008,2008
-730,Jeju City,jeju-city,1,0,0,1,1,1,1989,1989
-731,Jinan,jinan,1,0,0,1,1,1,1999,1999
-732,Jinja,jinja,1,0,0,1,1,1,2005,2005
-733,Jos,jos,1,0,0,1,1,1,2017,2017
-734,Kairouan,kairouan,1,0,0,1,1,1,1977,1977
-735,Kananga,kananga,1,0,0,1,1,1,1985,1985
-736,Kandy,kandy,1,0,0,1,1,1,2023,2023
-737,Kaohsiung,kaohsiung,1,0,0,1,1,1,2016,2016
-738,Karachi,karachi,1,0,0,1,1,1,2021,2021
-739,Karlovy Vary,karlovy-vary,1,0,0,1,1,1,2009,2009
-740,Kathmandu,kathmandu,1,0,0,1,1,1,2023,2023
-741,Kaunas,kaunas,1,0,1,0,1,1,1999,1999
+595,Kaunas,kaunas,2,0,1,1,2,2,1999,2026
+596,Kediri,kediri,2,0,0,2,1,1,2003,2006
+597,Kerkrade,kerkrade,2,0,0,2,1,1,1950,1956
+598,Kozhikode,kozhikode,2,0,0,2,1,1,2021,2022
+599,Kyiv,kyiv,2,2,0,0,1,1,1975,1986
+600,La Guaira,la-guaira,2,0,0,2,1,1,1946,1946
+601,La Rochelle,la-rochelle,2,0,2,0,1,1,2022,2023
+602,Laramie,laramie,2,0,0,2,1,1,1934,1943
+603,Leogane,leogane,2,0,0,2,1,1,2007,2012
+604,Limerick City,limerick-city,2,0,2,0,1,1,2006,2008
+605,Linz,linz,2,0,0,2,1,1,2003,2012
+606,Malang,malang,2,0,0,2,1,1,1993,2010
+607,Malmo,malmo,2,0,0,2,1,1,1992,1994
+608,Marrakesh,marrakesh,2,0,0,2,1,1,1958,1992
+609,May Pen,may-pen,2,0,0,2,1,1,1993,2003
+610,Medellin,medellin,2,0,2,0,1,1,1989,2016
+611,Minden,minden,2,0,0,2,1,1,1971,1977
+612,Monroe,monroe,2,0,0,2,1,1,1982,1988
+613,Montbéliard,montbeliard,2,0,0,2,1,1,1935,1938
+614,Napier,napier,2,0,0,2,1,1,2019,2025
+615,Navojoa,navojoa,2,0,0,2,1,1,1978,1999
+616,Newcastle-Maitland,newcastle-maitland,2,0,0,2,1,1,1997,2001
+617,Nkongsamba,nkongsamba,2,0,0,2,1,1,1971,1994
+618,Omsk,omsk,2,0,0,2,2,1,2004,2021
+619,Örnsköldsvik,ornskoldsvik,2,0,0,2,1,1,1979,2007
+620,Owen Sound,owen-sound,2,0,0,2,1,1,1924,1927
+621,Pago Pago,pago-pago,2,0,0,2,1,1,2014,2015
+622,Pensacola,pensacola,2,0,0,2,1,1,2017,2022
+623,Peshawar,peshawar,2,0,0,2,1,1,2017,2026
+624,Pleiku,pleiku,2,0,0,2,1,1,2003,2004
+625,Pocatello,pocatello,2,0,0,2,1,1,1942,1949
+626,Pori,pori,2,0,0,2,1,1,1978,2013
+627,Port-Gentil,port-gentil,2,0,0,2,1,1,2009,2022
+628,Quincy,quincy,2,0,0,2,1,1,1961,1970
+629,Rajshahi,rajshahi,2,0,0,2,1,1,2020,2026
+630,Rocky Mount,rocky-mount,2,0,0,2,1,1,1966,1975
+631,Midland (Michigan),saginaw,2,0,0,2,2,2,2016,2024
+632,Saint John,saint-john,2,0,0,2,1,1,2011,2022
+633,Salisbury,salisbury-md,2,0,0,2,1,1,1997,2000
+634,Salvador,salvador,2,0,0,2,1,1,1959,1988
+635,San Francisco de Macorís,san-francisco-de-macoris,2,0,0,2,1,1,2014,2021
+636,San Sebastián,san-sebastian,2,0,0,2,1,1,1981,1982
+637,Sangmélima,sangmelima,2,0,0,2,1,1,2025,2026
+638,Santiago,santiago,2,0,2,0,2,1,1991,2011
+639,Sarnia,sarnia,2,0,0,2,1,1,1934,1936
+640,Sekondi-Takoradi,sekondi-takoradi,2,0,0,2,1,1,2023,2026
+641,Semarang,semarang,2,0,0,2,1,1,1987,1999
+642,Sendai,sendai,2,0,0,2,2,1,2013,2013
+643,Sincelejo,sincelejo,2,0,0,2,1,1,1996,2011
+644,Springfield,springfield-mo,2,0,0,2,1,1,2012,2025
+645,Tân An,tan-an,2,0,0,2,1,1,2005,2006
+646,Tarbes,tarbes,2,0,0,2,1,1,1920,1973
+647,Taunton,taunton,2,0,0,2,1,1,2023,2025
+648,Tbilisi,tbilisi,2,1,1,0,2,2,1962,1981
+649,Tétouan,tetouan,2,0,0,2,1,1,2012,2014
+650,Thunder Bay,thunder-bay,2,0,0,2,1,1,1922,1948
+651,Tianjin,tianjin,2,0,0,2,1,1,1960,1980
+652,Ufa,ufa,2,0,0,2,2,1,2008,2011
+653,Utica,utica,2,0,0,2,2,1,1886,1947
+654,Vientiane,vientiane,2,0,0,2,1,1,2025,2026
+655,Wenatchee,wenatchee,2,0,0,2,1,1,1957,1962
+656,West Lafayette,west-lafayette,2,0,0,2,2,2,1932,1999
+657,York,york,2,0,0,2,1,1,1925,1969
+658,Zacatepec,zacatepec,2,0,0,2,1,1,1955,1958
+659,Zaragoza,zaragoza,2,2,0,0,2,1,1964,1995
+660,Zlín,zlin,2,0,0,2,1,1,2004,2014
+661,Zurich,zurich,2,0,2,0,1,1,2009,2025
+662,Ahmedabad,ahmedabad,1,0,0,1,1,1,2022,2022
+663,Ahvaz,ahvaz,1,0,0,1,1,1,2005,2005
+664,Aizawl,aizawl,1,0,0,1,1,1,2017,2017
+665,Albi,albi,1,0,0,1,1,1,1951,1951
+666,Ängelholm,angelholm,1,0,1,0,1,1,2022,2022
+667,Ansbach,ansbach,1,0,0,1,1,1,1968,1968
+668,Auxerre,auxerre,1,0,0,1,1,1,1996,1996
+669,Awassa,awassa,1,0,0,1,1,1,2026,2026
+670,Bafang,bafang,1,0,0,1,1,1,1996,1996
+671,Bamenda,bamenda,1,0,0,1,1,1,2020,2020
+672,Barnsley,barnsley,1,0,0,1,1,1,1912,1912
+673,Basra,basra,1,0,0,1,1,1,1978,1978
+674,Basseterre,basseterre,1,0,0,1,1,1,2021,2021
+675,Bathurst,bathurst,1,0,0,1,1,1,2018,2018
+676,Belfast,belfast,1,0,1,0,1,1,1999,1999
+677,Belleville,belleville,1,0,0,1,1,1,1947,1947
+678,Beloit,beloit,1,0,0,1,1,1,1995,1995
+679,Bend,bend,1,0,0,1,1,1,1979,1979
+680,Berkane,berkane,1,0,0,1,1,1,2025,2025
+681,Bishkek,bishkek,1,0,0,1,1,1,1992,1992
+682,Blackpool,blackpool,1,0,0,1,1,1,1953,1953
+683,Bloomsburg,bloomsburg,1,0,0,1,1,1,1901,1901
+684,Bogota,bogota,1,0,1,0,1,1,2015,2015
+685,Bozeman,bozeman,1,0,0,1,1,1,1929,1929
+686,Bratislava,bratislava,1,1,0,0,1,1,1969,1969
+687,Breda,breda,1,0,0,1,1,1,1921,1921
+688,Brive-la-Gaillarde,brive-la-gaillarde,1,0,1,0,1,1,1997,1997
+689,Bucharest,bucharest,1,0,1,0,1,1,1986,1986
+690,Cagliari,cagliari,1,0,0,1,1,1,1970,1970
+691,Campinas,campinas,1,0,0,1,1,1,1978,1978
+692,Castellon,castellon,1,0,1,0,1,1,2021,2021
+693,Castries,castries,1,0,0,1,1,1,2024,2024
+694,Chandigarh,chandigarh,1,0,0,1,1,1,2018,2018
+695,Changchun,changchun,1,0,0,1,1,1,1965,1965
+696,Chapecó,chapeco,1,0,1,0,1,1,2016,2016
+697,Chengdu,chengdu,1,0,0,1,1,1,2016,2016
+698,Chlef,chlef,1,0,0,1,1,1,2011,2011
+699,Chonburi,chonburi,1,0,0,1,1,1,2007,2007
+700,Ciudad Juárez,ciudad-juarez,1,0,0,1,1,1,1982,1982
+701,Ciudad Quesada,ciudad-quesada,1,0,0,1,1,1,2019,2019
+702,Corunna,corunna,1,0,0,1,1,1,2000,2000
+703,Coventry,coventry,1,0,0,1,1,1,1987,1987
+704,Cranbrook (BC),cranbrook-bc,1,0,0,1,1,1,2002,2002
+705,Cuernavaca,cuernavaca,1,0,0,1,1,1,1954,1954
+706,Cusco,cusco,1,0,1,0,1,1,2003,2003
+707,Daejeon,daejeon,1,0,0,1,1,1,1999,1999
+708,Den Bosch,den-bosch,1,0,0,1,1,1,1948,1948
+709,Donetsk,donetsk,1,0,1,0,1,1,2009,2009
+710,El-Mahalla El-Kubra,el-mahalla-el-kubra,1,0,0,1,1,1,1973,1973
+711,Fargo,fargo,1,0,0,1,1,1,2022,2022
+712,Fayetteville,fayetteville-nc,1,0,0,1,1,1,2026,2026
+713,Flin Flon,flin-flon,1,0,0,1,1,1,1957,1957
+714,Fort Wayne,fort-wayne,1,0,0,1,1,1,2009,2009
+715,Freiburg,freiburg,1,0,0,1,1,1,1907,1907
+716,Frejus,frejus,1,0,0,1,1,1,1912,1912
+717,Galle,galle,1,0,0,1,1,1,2026,2026
+718,Geneva,geneva,1,0,1,0,1,1,2024,2024
+719,Georgetown (GUY),georgetown-guy,1,0,0,1,1,1,2023,2023
+720,Gondar,gondar,1,0,0,1,1,1,2021,2021
+721,Granada,granada,1,0,0,1,1,1,1958,1958
+722,Grand Junction,grand-junction,1,0,0,1,1,1,2022,2022
+723,Grenoble,grenoble,1,0,0,1,1,1,1954,1954
+724,Groningen,groningen,1,0,0,1,1,1,1920,1920
+725,Guasave,guasave,1,0,0,1,1,1,1971,1971
+726,Halifax (NS),halifax-ns,1,0,0,1,1,1,2013,2013
+727,Hangzhou,hangzhou,1,0,0,1,1,1,2025,2025
+728,Hobart,hobart,1,0,0,1,1,1,2025,2025
+729,Holguín,holguin,1,0,0,1,1,1,2001,2001
+730,Jaipur,jaipur,1,0,0,1,1,1,2008,2008
+731,Jeju City,jeju-city,1,0,0,1,1,1,1989,1989
+732,Jinan,jinan,1,0,0,1,1,1,1999,1999
+733,Jinja,jinja,1,0,0,1,1,1,2005,2005
+734,Jos,jos,1,0,0,1,1,1,2017,2017
+735,Kairouan,kairouan,1,0,0,1,1,1,1977,1977
+736,Kananga,kananga,1,0,0,1,1,1,1985,1985
+737,Kandy,kandy,1,0,0,1,1,1,2023,2023
+738,Kaohsiung,kaohsiung,1,0,0,1,1,1,2016,2016
+739,Karachi,karachi,1,0,0,1,1,1,2021,2021
+740,Karlovy Vary,karlovy-vary,1,0,0,1,1,1,2009,2009
+741,Kathmandu,kathmandu,1,0,0,1,1,1,2023,2023
 742,Kelowna,kelowna,1,0,0,1,1,1,2004,2004
 743,Kenora (ON),kenora-on,1,0,0,1,1,1,1907,1907
 744,Khouribga,khouribga,1,0,0,1,1,1,2007,2007
@@ -801,36 +801,42 @@ rank,metro,metro_slug,titles,international_titles,continental_titles,domestic_ti
 800,Rauma,rauma,1,0,0,1,1,1,2021,2021
 801,Recife,recife,1,0,0,1,1,1,1987,1987
 802,Red Deer,red-deer,1,0,0,1,1,1,2001,2001
-803,Reynosa,reynosa,1,0,0,1,1,1,1969,1969
-804,Rimouski,rimouski,1,0,0,1,1,1,2000,2000
-805,Rockford,rockford,1,0,0,1,1,1,2004,2004
-806,Rouyn-Noranda,rouyn-noranda,1,0,0,1,1,1,2019,2019
-807,Saint-Louis,saint-louis,1,0,0,1,1,1,2009,2009
-808,San Luis Potosí,san-luis-potosi,1,0,0,1,1,1,1925,1925
-809,San Miguel (El Sal),san-miguel-el-sal,1,0,1,0,1,1,1977,1977
-810,Sancti Spíritus,sancti-spiritus,1,0,0,1,1,1,1978,1978
-811,Santa Ana (El Sal),santa-ana-el-sal,1,0,1,0,1,1,1980,1980
-812,Sarajevo,sarajevo,1,0,1,0,1,1,1979,1979
-813,Sault Ste. Marie (ON),sault-ste-marie-on,1,0,0,1,1,1,1993,1993
-814,Shawinigan,shawinigan,1,0,0,1,1,1,2012,2012
-815,Sioux Falls,sioux-falls,1,0,0,1,1,1,2008,2008
-816,St. John's (ANT),st-johns-ant,1,0,0,1,1,1,2026,2026
-817,Starkville,starkville,1,0,0,1,1,1,2021,2021
-818,Strasbourg,strasbourg,1,0,0,1,1,1,1979,1979
-819,Sudbury (ON),sudbury-on,1,0,0,1,1,1,1932,1932
-820,Swift Current,swift-current,1,0,0,1,1,1,1989,1989
-821,Tanga,tanga,1,0,0,1,1,1,1988,1988
-822,Tangier,tangier,1,0,0,1,1,1,2018,2018
-823,Tolyatti,tolyatti,1,0,0,1,1,1,1994,1994
-824,Townsville,townsville,1,0,0,1,1,1,2015,2015
-825,Traverse City,traverse-city,1,0,0,1,1,1,2015,2015
-826,Urumqi,urumqi,1,0,0,1,1,1,2017,2017
-827,Utrecht,utrecht,1,0,0,1,1,1,1958,1958
-828,Uyo,uyo,1,0,0,1,1,1,2021,2021
-829,Valence,valence,1,0,0,1,1,1,1970,1970
-830,Verona,verona,1,0,0,1,1,1,1985,1985
-831,Wichita Falls,wichita-falls,1,0,0,1,1,1,1927,1927
-832,Witbank,witbank,1,0,0,1,1,1,1995,1995
-833,Workington,workington,1,0,0,1,1,1,1951,1951
-834,Xalapa,xalapa,1,0,0,1,1,1,1926,1926
-835,Yenagoa,yenagoa,1,0,0,1,1,1,2009,2009
+803,Reykjavík,reykjavik,1,0,0,1,1,1,2026,2026
+804,Reynosa,reynosa,1,0,0,1,1,1,1969,1969
+805,Rimouski,rimouski,1,0,0,1,1,1,2000,2000
+806,Rockford,rockford,1,0,0,1,1,1,2004,2004
+807,Rouyn-Noranda,rouyn-noranda,1,0,0,1,1,1,2019,2019
+808,Runavík,runavik,1,0,0,1,1,1,2026,2026
+809,Saint-Louis,saint-louis,1,0,0,1,1,1,2009,2009
+810,San Luis Potosí,san-luis-potosi,1,0,0,1,1,1,1925,1925
+811,San Miguel (El Sal),san-miguel-el-sal,1,0,1,0,1,1,1977,1977
+812,Sancti Spíritus,sancti-spiritus,1,0,0,1,1,1,1978,1978
+813,Santa Ana (El Sal),santa-ana-el-sal,1,0,1,0,1,1,1980,1980
+814,Sarajevo,sarajevo,1,0,1,0,1,1,1979,1979
+815,Sault Ste. Marie (ON),sault-ste-marie-on,1,0,0,1,1,1,1993,1993
+816,Shawinigan,shawinigan,1,0,0,1,1,1,2012,2012
+817,Shymkent,shymkent,1,0,0,1,1,1,2026,2026
+818,Sioux Falls,sioux-falls,1,0,0,1,1,1,2008,2008
+819,St. John's (ANT),st-johns-ant,1,0,0,1,1,1,2026,2026
+820,Starkville,starkville,1,0,0,1,1,1,2021,2021
+821,Strasbourg,strasbourg,1,0,0,1,1,1,1979,1979
+822,Sudbury (ON),sudbury-on,1,0,0,1,1,1,1932,1932
+823,Swift Current,swift-current,1,0,0,1,1,1,1989,1989
+824,Talinn,talinn,1,0,0,1,1,1,2026,2026
+825,Tanga,tanga,1,0,0,1,1,1,1988,1988
+826,Tangier,tangier,1,0,0,1,1,1,2018,2018
+827,Tolyatti,tolyatti,1,0,0,1,1,1,1994,1994
+828,Townsville,townsville,1,0,0,1,1,1,2015,2015
+829,Traverse City,traverse-city,1,0,0,1,1,1,2015,2015
+830,Uppsala,uppsala,1,0,0,1,1,1,2026,2026
+831,Urumqi,urumqi,1,0,0,1,1,1,2017,2017
+832,Utrecht,utrecht,1,0,0,1,1,1,1958,1958
+833,Uyo,uyo,1,0,0,1,1,1,2021,2021
+834,Valence,valence,1,0,0,1,1,1,1970,1970
+835,Verona,verona,1,0,0,1,1,1,1985,1985
+836,Vitebsk,vitebsk,1,0,0,1,1,1,2026,2026
+837,Wichita Falls,wichita-falls,1,0,0,1,1,1,1927,1927
+838,Witbank,witbank,1,0,0,1,1,1,1995,1995
+839,Workington,workington,1,0,0,1,1,1,1951,1951
+840,Xalapa,xalapa,1,0,0,1,1,1,1926,1926
+841,Yenagoa,yenagoa,1,0,0,1,1,1,2009,2009
