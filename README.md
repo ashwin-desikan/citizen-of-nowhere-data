@@ -17,10 +17,10 @@ Last updated: 2026-12-01. 26 datasets, 38 CSV files. The repository is rewritten
 | [IPL Elo ratings](#ipl-elo-ratings) | `data/ipl-elo.csv` | 15 | 2026-05-31 |
 | [World Club Elo](#world-club-elo) | `data/world-club-elo.csv` | 1,839 | 2026-11-30 |
 | [British and Irish club football Elo](#british-and-irish-club-football-elo) | `data/gbi-club-elo.csv` | 192 | 2026-11-30 |
-| [Football Elo ratings: men's national teams](#football-elo-ratings-mens-national-teams) | `data/football-elo-men.csv` | 256 | 2026-11-30 |
-| [Football Elo ratings: women's national teams](#football-elo-ratings-womens-national-teams) | `data/football-elo-women.csv` | 223 | 2026-11-30 |
+| [Football Elo ratings: men's national teams](#football-elo-ratings-mens-national-teams) | `data/football-elo-men.csv` | 256 | 2026-12-01 |
+| [Football Elo ratings: women's national teams](#football-elo-ratings-womens-national-teams) | `data/football-elo-women.csv` | 223 | 2026-12-01 |
 | [The Universal Index](#the-universal-index) | `data/universal-index.csv` | 578 | 2026-12-01 |
-| [The Universal Index: Nations](#the-universal-index-nations) | `data/universal-nations.csv` | 1,754 | 2026-11-30 |
+| [The Universal Index: Nations](#the-universal-index-nations) | `data/universal-nations.csv` | 1,754 | 2026-12-01 |
 | [The Women's Universal Index](#the-womens-universal-index) | `data/womens-universal-index.csv` | 103 | 2026-12-01 |
 | [Global Metro Power Rankings](#global-metro-power-rankings) | `data/global-metro-power-rankings.csv` | 4,319 | 2026-11-28 |
 | [Country composite ranking](#country-composite-ranking) | `data/country-composite.csv` | 247 | 2026-11-28 |
@@ -127,17 +127,17 @@ British and Irish club football Elo is the site's own Elo ranking of every men's
 
 ## Football Elo ratings: men's national teams
 
-Football Elo ratings: men's national teams is the site's own Elo rating of every men's national football team, computed from every international result since 1872 and updated each morning; the international hubs show it in place of the FIFA ranking. `data/football-elo-men.csv` holds 256 rows as of 2026-11-30, with columns `rank`, `nation`, `elo`, `last_game`, `days_idle`, `suspended`.
+Football Elo ratings: men's national teams is the site's own Elo rating of every men's national football team, computed from every international result since 1872 and updated each morning; the international hubs show it in place of the FIFA ranking. `data/football-elo-men.csv` holds 256 rows as of 2026-12-01, with columns `rank`, `nation`, `elo`, `last_game`, `days_idle`, `suspended`.
 
 - Page: https://rankings.citizenofnowhere.org/football/international
-- Cite: Desikan, A. (2026). Football Elo ratings: men's national teams (data as of 30 Nov 2026). Citizen of Nowhere. https://rankings.citizenofnowhere.org/football/international
+- Cite: Desikan, A. (2026). Football Elo ratings: men's national teams (data as of 1 Dec 2026). Citizen of Nowhere. https://rankings.citizenofnowhere.org/football/international
 
 ## Football Elo ratings: women's national teams
 
-Football Elo ratings: women's national teams is the site's own Elo rating of every women's national football team, computed from international results and updated each morning. `data/football-elo-women.csv` holds 223 rows as of 2026-11-30, with columns `rank`, `nation`, `elo`, `last_game`, `days_idle`, `suspended`.
+Football Elo ratings: women's national teams is the site's own Elo rating of every women's national football team, computed from international results and updated each morning. `data/football-elo-women.csv` holds 223 rows as of 2026-12-01, with columns `rank`, `nation`, `elo`, `last_game`, `days_idle`, `suspended`.
 
 - Page: https://rankings.citizenofnowhere.org/football/women/international
-- Cite: Desikan, A. (2026). Football Elo ratings: women's national teams (data as of 30 Nov 2026). Citizen of Nowhere. https://rankings.citizenofnowhere.org/football/women/international
+- Cite: Desikan, A. (2026). Football Elo ratings: women's national teams (data as of 1 Dec 2026). Citizen of Nowhere. https://rankings.citizenofnowhere.org/football/women/international
 
 ## The Universal Index
 
@@ -148,10 +148,10 @@ The Universal Index is a cross-sport, day-by-day leaderboard of the strongest te
 
 ## The Universal Index: Nations
 
-The Universal Index: Nations is a cross-sport leaderboard of national teams that puts every nation's Elo in 17 sports (football, basketball, rugby, cricket, ice hockey, handball, volleyball, baseball and Olympic codes, men's and women's) on one comparable scale. `data/universal-nations.csv` holds 1,754 rows as of 2026-11-30, with columns `rank`, `nation`, `board`, `sport`, `gender`, `elo`, `universal`, `z`, `rank_in_board`, `days_idle`, `last_game`, `suspended`.
+The Universal Index: Nations is a cross-sport leaderboard of national teams that puts every nation's Elo in 17 sports (football, basketball, rugby, cricket, ice hockey, handball, volleyball, baseball and Olympic codes, men's and women's) on one comparable scale. `data/universal-nations.csv` holds 1,754 rows as of 2026-12-01, with columns `rank`, `nation`, `board`, `sport`, `gender`, `elo`, `universal`, `z`, `rank_in_board`, `days_idle`, `last_game`, `suspended`.
 
 - Page: https://rankings.citizenofnowhere.org/sports/universal/nations
-- Cite: Desikan, A. (2026). The Universal Index: Nations (data as of 30 Nov 2026). Citizen of Nowhere. https://rankings.citizenofnowhere.org/sports/universal/nations
+- Cite: Desikan, A. (2026). The Universal Index: Nations (data as of 1 Dec 2026). Citizen of Nowhere. https://rankings.citizenofnowhere.org/sports/universal/nations
 
 ## The Women's Universal Index
 
