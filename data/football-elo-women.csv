@@ -1,224 +1,224 @@
 rank,nation,elo,last_game,days_idle,suspended
-1,Spain,2413.88,2026-11-28,4,false
-2,United States,2385.47,2026-11-28,4,false
-3,England,2286.3,2026-12-01,1,false
-4,Japan,2274.18,2026-11-29,3,false
-5,Germany,2253.99,2026-11-29,3,false
-6,France,2250.88,2026-11-27,5,false
-7,Brazil,2200.05,2026-11-29,3,false
-8,Sweden,2170.8,2026-12-01,1,false
-9,Canada,2167.39,2026-12-01,1,false
-10,North Korea,2128.8,2026-10-02,61,false
-11,Netherlands,2098.07,2026-12-01,1,false
-12,Denmark,2097.71,2026-10-12,51,false
-13,Australia,2068.14,2026-11-28,4,false
-14,Italy,2067.31,2026-12-01,1,false
-15,Norway,2040.51,2026-12-01,1,false
-16,South Korea,1985.57,2026-12-01,1,false
-17,China,1984.3,2026-12-01,1,false
-18,Colombia,1975.94,2026-11-28,4,false
-19,Mexico,1974.92,2026-12-01,1,false
-20,Iceland,1915.32,2026-12-01,1,false
-21,Republic of Ireland,1908.01,2026-12-01,1,false
-22,Nigeria,1902.48,2026-11-30,2,false
-23,Belgium,1897.06,2026-12-01,1,false
-24,Austria,1854.56,2026-12-01,1,false
-25,South Africa,1853.04,2026-12-01,1,false
-26,Russia,1850.24,2026-11-30,2,true
-27,Finland,1850.16,2026-12-01,1,false
-28,Portugal,1840.75,2026-12-01,1,false
-29,Ghana,1834.38,2026-12-01,1,false
-30,Scotland,1832.62,2026-12-01,1,false
-31,Argentina,1829.69,2026-11-29,3,false
-32,Switzerland,1815.4,2026-12-01,1,false
-33,New Zealand,1796.78,2026-11-29,3,false
-34,Poland,1789.84,2026-12-01,1,false
-35,Taiwan,1783.67,2026-12-01,1,false
-36,Zambia,1774.43,2026-10-13,50,false
-37,Haiti,1769.34,2026-11-28,4,false
-38,Cameroon,1761.63,2026-12-01,1,false
-39,Morocco,1755.07,2026-12-01,1,false
-40,Ivory Coast,1753.41,2026-12-01,1,false
-41,Wales,1747.8,2026-12-01,1,false
-42,Costa Rica,1729.59,2026-11-27,5,false
-43,Algeria,1729.32,2026-11-30,2,false
-44,Vietnam,1725.5,2026-09-25,68,false
-45,Philippines,1721.92,2026-11-29,3,false
-46,Jamaica,1718.51,2026-11-27,5,false
-47,Panama,1716.12,2026-11-28,4,false
-48,Malawi,1693.03,2026-12-01,1,false
-49,Tanzania,1676.45,2026-12-01,1,false
-50,Ukraine,1676.4,2026-12-01,1,false
-51,Senegal,1674.33,2026-12-01,1,false
-52,Puerto Rico,1671.21,2026-04-18,228,false
-53,Czech Republic,1670.1,2026-10-13,50,false
-54,Papua New Guinea,1666.99,2026-12-01,1,false
-55,Serbia,1657.28,2026-12-01,1,false
-56,El Salvador,1655.77,2026-11-28,4,false
-57,Slovenia,1655.67,2026-12-01,1,false
-58,Venezuela,1655.66,2026-12-01,1,false
-59,Kenya,1645.96,2026-12-01,1,false
-60,Uzbekistan,1645.91,2026-12-01,1,false
-61,Dominican Republic,1629.27,2026-11-29,3,false
-62,Thailand,1625.05,2026-12-01,1,false
-63,Paraguay,1624.52,2026-10-12,51,false
-64,Burkina Faso,1622.94,2026-10-13,50,false
-65,Myanmar,1622.72,2026-12-01,1,false
-66,Cuba,1619.16,2026-04-17,229,false
-67,Mali,1577.02,2026-10-13,50,false
-68,Chile,1565.52,2026-11-28,4,false
-69,Equatorial Guinea,1551.72,2026-10-13,50,false
-70,Guyana,1549.59,2026-04-18,228,false
-71,Ethiopia,1544.62,2026-10-13,50,false
-72,Uganda,1543.63,2026-10-13,50,false
-73,Turkey,1543.57,2026-12-01,1,false
-74,Guatemala,1533.55,2026-06-09,176,false
-75,India,1531.42,2026-10-11,52,false
-76,Bermuda,1523.84,2026-06-07,178,false
-77,Jordan,1519.38,2026-10-13,50,false
-78,Iran,1506.64,2026-03-08,269,false
-79,DR Congo,1506.56,2026-10-13,50,false
-80,Hungary,1504.92,2026-12-01,1,false
-81,Zimbabwe,1504.9,2026-10-13,50,false
-82,Cape Verde,1504.33,2026-08-06,118,false
-83,Liberia,1503.48,2025-05-31,550,false
-84,Tunisia,1501.89,2026-11-30,2,false
-85,Namibia,1491.98,2026-10-12,51,false
-86,Belarus,1491.97,2026-10-13,50,false
-87,Congo,1488.13,2026-11-07,25,false
-88,Nepal,1486.92,2025-12-02,365,false
-89,Trinidad and Tobago,1485.05,2026-04-17,229,false
-90,Botswana,1480.93,2026-10-13,50,false
-91,Northern Ireland,1479.48,2026-12-01,1,false
-92,Gambia,1478.6,2026-11-30,2,false
-93,Bangladesh,1476.97,2026-12-01,1,false
-94,Benin,1474.27,2026-10-13,50,false
-95,Nicaragua,1469.49,2026-04-18,228,false
-96,Uruguay,1469.49,2026-11-30,2,false
-97,Ecuador,1463.09,2026-12-01,1,false
-98,Togo,1461.56,2025-10-28,400,false
-99,Samoa,1457.26,2026-03-05,272,false
-100,Romania,1446.94,2026-10-13,50,false
-101,Fiji,1442.4,2026-09-29,64,false
-102,Slovakia,1437.42,2026-10-13,50,false
-103,Solomon Islands,1433.65,2026-09-29,64,false
-104,Egypt,1431.45,2026-08-05,119,false
-105,Vanuatu,1426.69,2026-10-03,60,false
-106,Hong Kong,1425.41,2026-12-01,1,false
-107,Belize,1421.85,2026-06-07,178,false
-108,Burundi,1416.31,2025-06-21,529,false
-109,Mozambique,1410.52,2025-11-23,374,false
-110,Greece,1408.93,2026-12-01,1,false
-111,Bosnia and Herzegovina,1405.61,2026-10-09,54,false
-112,Suriname,1402.45,2026-04-17,229,false
-113,Mauritania,1397.55,2026-11-30,2,false
-114,Israel,1394.59,2026-10-13,50,false
-115,Central African Republic,1390,2026-10-13,50,false
-116,Angola,1389.93,2026-10-12,51,false
-117,Martinique,1389.54,2023-12-03,1095,false
-118,Aruba,1389.46,2026-04-13,233,false
-119,Croatia,1383.65,2026-10-13,50,false
-120,Curaçao,1374.85,2026-04-17,229,false
-121,Rwanda,1374.59,2026-10-13,50,false
-122,Isle of Man,1372.75,2025-07-18,502,false
-123,Turkmenistan,1371.18,2025-07-05,515,false
-124,Albania,1368,2026-12-01,1,false
-125,Saint Lucia,1367.67,2026-04-18,228,false
-126,Sierra Leone,1366.28,2025-05-31,550,false
-127,Saint Kitts and Nevis,1364.89,2026-04-17,229,false
-128,Åland,1359.97,2023-07-13,1238,false
-129,Comoros,1359.09,2026-10-13,50,false
-130,Bonaire,1351.22,2023-12-04,1094,false
-131,Saudi Arabia,1345.83,2026-10-13,50,false
-132,Guam,1342.57,2025-07-05,515,false
-133,Azerbaijan,1341.73,2026-06-09,176,false
-134,Guinea-Bissau,1340.97,2025-05-26,555,false
-135,Lebanon,1338.29,2026-10-13,50,false
-136,Peru,1338.08,2026-11-29,3,false
-137,Honduras,1335.71,2026-04-17,229,false
-138,Gabon,1330.95,2026-11-10,22,false
-139,Grenada,1327.47,2026-04-18,228,false
-140,New Caledonia,1321.71,2026-09-29,64,false
-141,Saint Vincent and the Grenadines,1320.98,2026-04-18,228,false
-142,São Tomé and Príncipe,1320.75,2026-11-04,28,false
-143,Guadeloupe,1318.27,2023-12-01,1097,false
-144,Niger,1317.67,2025-02-24,646,false
-145,Pakistan,1311.02,2026-04-16,230,false
-146,Cambodia,1305.64,2026-07-22,133,false
-147,South Sudan,1304.66,2026-06-09,176,false
-148,Kosovo,1299.53,2026-11-29,3,false
-149,Libya,1299.45,2025-11-01,396,false
-150,Barbados,1295.58,2026-04-17,229,false
-151,Northern Mariana Islands,1294.4,2024-04-07,969,false
-152,Indonesia,1294.13,2026-10-13,50,false
-153,Montenegro,1289.59,2026-10-13,50,false
-154,American Samoa,1279.7,2026-04-11,235,false
-155,United Arab Emirates,1279.44,2025-11-28,369,false
-156,Lesotho,1275.79,2026-06-09,176,false
-157,Western Isles,1272,2025-07-18,502,false
-158,Bhutan,1269.33,2026-04-07,239,false
-159,Guinea,1263.51,2025-05-26,555,false
-160,Malaysia,1260.49,2026-10-13,50,false
-161,Sudan,1257.61,2026-06-08,177,false
-162,Bahamas,1255.23,2023-11-29,1099,false
-163,Palestine,1253.87,2026-10-13,50,false
-164,Tahiti,1253.34,2025-11-28,369,false
-165,Bahrain,1248.79,2026-06-07,178,false
-166,Madagascar,1245.62,2026-10-13,50,false
-167,Lithuania,1239.5,2026-12-01,1,false
-168,Eswatini,1236.62,2025-11-23,374,false
-169,Djibouti,1235.21,2026-06-08,177,false
-170,Kyrgyzstan,1232.35,2026-06-07,178,false
-171,Iraq,1231.44,2025-12-02,365,false
-172,Sápmi,1230.19,2024-06-08,907,false
-173,United States Virgin Islands,1229.51,2026-04-14,232,false
-174,Macau,1223.11,2026-04-07,239,false
-175,Estonia,1222.07,2026-12-01,1,false
-176,Tonga,1217.83,2025-11-28,369,false
-177,Malta,1216.81,2026-11-29,3,false
-178,Syria,1213.73,2024-02-24,1012,false
-179,Anguilla,1212.85,2026-04-13,233,false
-180,British Virgin Islands,1212.25,2025-10-25,403,false
-181,Cook Islands,1211.07,2025-12-01,366,false
-182,Jersey,1200.52,2025-07-17,503,false
-183,Latvia,1194.07,2026-12-01,1,false
-184,Chad,1193.23,2026-11-10,22,false
-185,Luxembourg,1193.03,2026-11-30,2,false
-186,Antigua and Barbuda,1185.96,2026-04-14,232,false
-187,Mauritius,1169.73,2026-10-13,50,false
-188,Cayman Islands,1167.88,2026-04-14,232,false
-189,Laos,1166.49,2026-07-22,133,false
-190,Mongolia,1165.05,2025-07-05,515,false
-191,Kazakhstan,1161.62,2026-10-13,50,false
-192,Bolivia,1153,2026-11-30,2,false
-193,Timor-Leste,1145.28,2026-07-13,142,false
-194,Isle of Wight,1143.38,2025-07-17,503,false
-195,Dominica,1138.14,2026-04-18,228,false
-196,Gozo,1133.49,2025-07-18,502,false
-197,Tajikistan,1130.02,2025-07-05,515,false
-198,Faroe Islands,1121.29,2026-12-01,1,false
-199,Sri Lanka,1117.13,2026-06-07,178,false
-200,Singapore,1114.91,2026-12-01,1,false
-201,Menorca,1103.29,2023-07-14,1237,false
-202,Moldova,1100.4,2026-10-12,51,false
-203,San Marino,1089.18,2026-11-28,4,false
-204,Tamil Eelam,1078.95,2024-06-08,907,false
-205,Bulgaria,1071.26,2026-06-09,176,false
-206,Turks and Caicos Islands,1068.14,2026-04-16,230,false
-207,Ynys Môn,1064.49,2025-07-17,503,false
-208,Székely Land,1062.36,2024-06-06,909,false
-209,Cyprus,1062.13,2026-11-30,2,false
-210,Froya,1053.61,2025-07-15,505,false
-211,North Macedonia,1045.72,2026-06-09,176,false
-212,Liechtenstein,1045.43,2026-11-28,4,false
-213,Afghanistan,1044.46,2025-11-01,396,false
-214,Georgia,1042.03,2026-10-12,51,false
-215,Orkney,1030.52,2025-07-17,503,false
-216,Seychelles,1026.07,2026-10-12,51,false
-217,Shetland,1015.77,2025-07-17,503,false
-218,Armenia,1002.3,2026-10-10,53,false
-219,Maldives,994.829,2025-07-05,515,false
-220,Hitra,976.003,2025-07-17,503,false
-221,Andorra,952.008,2026-10-12,51,false
-222,Guernsey,928.842,2023-07-13,1238,false
-223,Gibraltar,850.091,2026-10-10,53,false
+1,Spain,2413.88,2026-11-28,5,false
+2,United States,2345.95,2026-12-02,1,false
+3,England,2286.3,2026-12-01,2,false
+4,Japan,2274.18,2026-11-29,4,false
+5,Germany,2253.99,2026-11-29,4,false
+6,France,2250.88,2026-11-27,6,false
+7,Brazil,2200.05,2026-11-29,4,false
+8,Sweden,2170.8,2026-12-01,2,false
+9,Canada,2167.39,2026-12-01,2,false
+10,North Korea,2128.8,2026-10-02,62,false
+11,Netherlands,2098.07,2026-12-01,2,false
+12,Denmark,2097.71,2026-10-12,52,false
+13,Italy,2067.31,2026-12-01,2,false
+14,Australia,2065.62,2026-12-02,1,false
+15,Norway,2040.51,2026-12-01,2,false
+16,South Korea,1985.57,2026-12-01,2,false
+17,China,1984.3,2026-12-01,2,false
+18,Colombia,1978.46,2026-12-02,1,false
+19,Mexico,1974.92,2026-12-01,2,false
+20,Iceland,1915.32,2026-12-01,2,false
+21,Republic of Ireland,1908.01,2026-12-01,2,false
+22,Nigeria,1902.48,2026-11-30,3,false
+23,Belgium,1897.06,2026-12-01,2,false
+24,Austria,1854.56,2026-12-01,2,false
+25,South Africa,1853.04,2026-12-01,2,false
+26,Russia,1850.24,2026-11-30,3,true
+27,Finland,1850.16,2026-12-01,2,false
+28,Portugal,1840.75,2026-12-01,2,false
+29,Ghana,1834.38,2026-12-01,2,false
+30,Scotland,1832.62,2026-12-01,2,false
+31,Argentina,1829.69,2026-11-29,4,false
+32,Haiti,1817.53,2026-12-02,1,false
+33,Switzerland,1815.4,2026-12-01,2,false
+34,New Zealand,1796.78,2026-11-29,4,false
+35,Poland,1789.84,2026-12-01,2,false
+36,Taiwan,1783.67,2026-12-01,2,false
+37,Zambia,1774.43,2026-10-13,51,false
+38,Cameroon,1761.63,2026-12-01,2,false
+39,Jamaica,1758.03,2026-12-02,1,false
+40,Morocco,1755.07,2026-12-01,2,false
+41,Ivory Coast,1753.41,2026-12-01,2,false
+42,Wales,1747.8,2026-12-01,2,false
+43,Costa Rica,1731.1,2026-12-02,1,false
+44,Algeria,1729.32,2026-11-30,3,false
+45,Vietnam,1725.5,2026-09-25,69,false
+46,Philippines,1721.92,2026-11-29,4,false
+47,Malawi,1693.03,2026-12-01,2,false
+48,Tanzania,1676.45,2026-12-01,2,false
+49,Ukraine,1676.4,2026-12-01,2,false
+50,Senegal,1674.33,2026-12-01,2,false
+51,Puerto Rico,1671.21,2026-04-18,229,false
+52,Czech Republic,1670.1,2026-10-13,51,false
+53,Panama,1667.94,2026-12-02,1,false
+54,Papua New Guinea,1666.99,2026-12-01,2,false
+55,Serbia,1657.28,2026-12-01,2,false
+56,Slovenia,1655.67,2026-12-01,2,false
+57,Venezuela,1655.66,2026-12-01,2,false
+58,El Salvador,1654.27,2026-12-02,1,false
+59,Kenya,1645.96,2026-12-01,2,false
+60,Uzbekistan,1645.91,2026-12-01,2,false
+61,Dominican Republic,1629.27,2026-11-29,4,false
+62,Thailand,1625.05,2026-12-01,2,false
+63,Paraguay,1624.52,2026-10-12,52,false
+64,Burkina Faso,1622.94,2026-10-13,51,false
+65,Myanmar,1622.72,2026-12-01,2,false
+66,Cuba,1619.16,2026-04-17,230,false
+67,Mali,1577.02,2026-10-13,51,false
+68,Chile,1565.52,2026-11-28,5,false
+69,Equatorial Guinea,1551.72,2026-10-13,51,false
+70,Guyana,1549.59,2026-04-18,229,false
+71,Ethiopia,1544.62,2026-10-13,51,false
+72,Uganda,1543.63,2026-10-13,51,false
+73,Turkey,1543.57,2026-12-01,2,false
+74,Guatemala,1533.55,2026-06-09,177,false
+75,India,1531.42,2026-10-11,53,false
+76,Bermuda,1523.84,2026-06-07,179,false
+77,Jordan,1519.38,2026-10-13,51,false
+78,Iran,1506.64,2026-03-08,270,false
+79,DR Congo,1506.56,2026-10-13,51,false
+80,Hungary,1504.92,2026-12-01,2,false
+81,Zimbabwe,1504.9,2026-10-13,51,false
+82,Cape Verde,1504.33,2026-08-06,119,false
+83,Liberia,1503.48,2025-05-31,551,false
+84,Tunisia,1501.89,2026-11-30,3,false
+85,Namibia,1491.98,2026-10-12,52,false
+86,Belarus,1491.97,2026-10-13,51,false
+87,Congo,1488.13,2026-11-07,26,false
+88,Nepal,1486.92,2025-12-02,366,false
+89,Trinidad and Tobago,1485.05,2026-04-17,230,false
+90,Botswana,1480.93,2026-10-13,51,false
+91,Northern Ireland,1479.48,2026-12-01,2,false
+92,Gambia,1478.6,2026-11-30,3,false
+93,Bangladesh,1476.97,2026-12-01,2,false
+94,Benin,1474.27,2026-10-13,51,false
+95,Nicaragua,1469.49,2026-04-18,229,false
+96,Uruguay,1469.49,2026-11-30,3,false
+97,Ecuador,1463.09,2026-12-01,2,false
+98,Togo,1461.56,2025-10-28,401,false
+99,Samoa,1457.26,2026-03-05,273,false
+100,Romania,1446.94,2026-10-13,51,false
+101,Fiji,1442.4,2026-09-29,65,false
+102,Slovakia,1437.42,2026-10-13,51,false
+103,Solomon Islands,1433.65,2026-09-29,65,false
+104,Egypt,1431.45,2026-08-05,120,false
+105,Vanuatu,1426.69,2026-10-03,61,false
+106,Hong Kong,1425.41,2026-12-01,2,false
+107,Belize,1421.85,2026-06-07,179,false
+108,Burundi,1416.31,2025-06-21,530,false
+109,Mozambique,1410.52,2025-11-23,375,false
+110,Greece,1408.93,2026-12-01,2,false
+111,Bosnia and Herzegovina,1405.61,2026-10-09,55,false
+112,Suriname,1402.45,2026-04-17,230,false
+113,Mauritania,1397.55,2026-11-30,3,false
+114,Central African Republic,1390,2026-10-13,51,false
+115,Angola,1389.93,2026-10-12,52,false
+116,Israel,1389.66,2026-12-02,1,false
+117,Martinique,1389.54,2023-12-03,1096,false
+118,Aruba,1389.46,2026-04-13,234,false
+119,Croatia,1383.65,2026-10-13,51,false
+120,Curaçao,1374.85,2026-04-17,230,false
+121,Rwanda,1374.59,2026-10-13,51,false
+122,Isle of Man,1372.75,2025-07-18,503,false
+123,Turkmenistan,1371.18,2025-07-05,516,false
+124,Albania,1368,2026-12-01,2,false
+125,Saint Lucia,1367.67,2026-04-18,229,false
+126,Sierra Leone,1366.28,2025-05-31,551,false
+127,Saint Kitts and Nevis,1364.89,2026-04-17,230,false
+128,Åland,1359.97,2023-07-13,1239,false
+129,Comoros,1359.09,2026-10-13,51,false
+130,Bonaire,1351.22,2023-12-04,1095,false
+131,Azerbaijan,1348.12,2026-12-02,1,false
+132,Guam,1342.57,2025-07-05,516,false
+133,Guinea-Bissau,1340.97,2025-05-26,556,false
+134,Saudi Arabia,1339.44,2026-12-02,1,false
+135,Lebanon,1338.29,2026-10-13,51,false
+136,Peru,1338.08,2026-11-29,4,false
+137,Honduras,1335.71,2026-04-17,230,false
+138,Gabon,1330.95,2026-11-10,23,false
+139,Grenada,1327.47,2026-04-18,229,false
+140,New Caledonia,1321.71,2026-09-29,65,false
+141,Saint Vincent and the Grenadines,1320.98,2026-04-18,229,false
+142,São Tomé and Príncipe,1320.75,2026-11-04,29,false
+143,Guadeloupe,1318.27,2023-12-01,1098,false
+144,Niger,1317.67,2025-02-24,647,false
+145,Pakistan,1311.02,2026-04-16,231,false
+146,Cambodia,1305.64,2026-07-22,134,false
+147,South Sudan,1304.66,2026-06-09,177,false
+148,Kosovo,1304.46,2026-12-02,1,false
+149,Libya,1299.45,2025-11-01,397,false
+150,Barbados,1295.58,2026-04-17,230,false
+151,Indonesia,1295.19,2026-12-02,1,false
+152,Northern Mariana Islands,1294.4,2024-04-07,970,false
+153,Montenegro,1292.78,2026-12-02,1,false
+154,American Samoa,1279.7,2026-04-11,236,false
+155,United Arab Emirates,1279.44,2025-11-28,370,false
+156,Lesotho,1275.79,2026-06-09,177,false
+157,Western Isles,1272,2025-07-18,503,false
+158,Bhutan,1268.26,2026-12-02,1,false
+159,Guinea,1263.51,2025-05-26,556,false
+160,Malaysia,1260.49,2026-10-13,51,false
+161,Sudan,1257.61,2026-06-08,178,false
+162,Bahamas,1255.23,2023-11-29,1100,false
+163,Palestine,1253.87,2026-10-13,51,false
+164,Tahiti,1253.34,2025-11-28,370,false
+165,Bahrain,1248.79,2026-06-07,179,false
+166,Madagascar,1245.62,2026-10-13,51,false
+167,Lithuania,1239.5,2026-12-01,2,false
+168,Eswatini,1236.62,2025-11-23,375,false
+169,Djibouti,1235.21,2026-06-08,178,false
+170,Kyrgyzstan,1232.35,2026-06-07,179,false
+171,Iraq,1231.44,2025-12-02,366,false
+172,Sápmi,1230.19,2024-06-08,908,false
+173,United States Virgin Islands,1229.51,2026-04-14,233,false
+174,Macau,1223.11,2026-04-07,240,false
+175,Estonia,1222.07,2026-12-01,2,false
+176,Tonga,1217.83,2025-11-28,370,false
+177,Malta,1216.81,2026-11-29,4,false
+178,Syria,1213.73,2024-02-24,1013,false
+179,Anguilla,1212.85,2026-04-13,234,false
+180,British Virgin Islands,1212.25,2025-10-25,404,false
+181,Cook Islands,1211.07,2025-12-01,367,false
+182,Jersey,1200.52,2025-07-17,504,false
+183,Latvia,1194.07,2026-12-01,2,false
+184,Chad,1193.23,2026-11-10,23,false
+185,Luxembourg,1193.03,2026-11-30,3,false
+186,Antigua and Barbuda,1185.96,2026-04-14,233,false
+187,Mauritius,1169.73,2026-10-13,51,false
+188,Cayman Islands,1167.88,2026-04-14,233,false
+189,Laos,1166.49,2026-07-22,134,false
+190,Mongolia,1165.05,2025-07-05,516,false
+191,Kazakhstan,1161.62,2026-10-13,51,false
+192,Bolivia,1153,2026-11-30,3,false
+193,Timor-Leste,1145.28,2026-07-13,143,false
+194,Isle of Wight,1143.38,2025-07-17,504,false
+195,Dominica,1138.14,2026-04-18,229,false
+196,Gozo,1133.49,2025-07-18,503,false
+197,Tajikistan,1130.02,2025-07-05,516,false
+198,Faroe Islands,1121.29,2026-12-01,2,false
+199,Sri Lanka,1117.13,2026-06-07,179,false
+200,Singapore,1114.91,2026-12-01,2,false
+201,Menorca,1103.29,2023-07-14,1238,false
+202,Moldova,1097.22,2026-12-02,1,false
+203,San Marino,1089.18,2026-11-28,5,false
+204,Tamil Eelam,1078.95,2024-06-08,908,false
+205,Bulgaria,1071.26,2026-06-09,177,false
+206,Turks and Caicos Islands,1068.14,2026-04-16,231,false
+207,Ynys Môn,1064.49,2025-07-17,504,false
+208,Székely Land,1062.36,2024-06-06,910,false
+209,Cyprus,1062.13,2026-11-30,3,false
+210,Froya,1053.61,2025-07-15,506,false
+211,North Macedonia,1045.72,2026-06-09,177,false
+212,Liechtenstein,1045.43,2026-11-28,5,false
+213,Afghanistan,1044.46,2025-11-01,397,false
+214,Georgia,1042.03,2026-10-12,52,false
+215,Orkney,1030.52,2025-07-17,504,false
+216,Seychelles,1026.07,2026-10-12,52,false
+217,Shetland,1015.77,2025-07-17,504,false
+218,Armenia,1002.3,2026-10-10,54,false
+219,Maldives,994.829,2025-07-05,516,false
+220,Hitra,976.003,2025-07-17,504,false
+221,Andorra,952.008,2026-10-12,52,false
+222,Guernsey,928.842,2023-07-13,1239,false
+223,Gibraltar,850.091,2026-10-10,54,false
