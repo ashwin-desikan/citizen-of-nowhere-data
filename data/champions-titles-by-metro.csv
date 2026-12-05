@@ -102,12 +102,12 @@ rank,metro,metro_slug,titles,international_titles,continental_titles,domestic_ti
 101,Hanoi,hanoi,28,0,0,28,1,1,1955,2026
 102,Kansas City,kansas-city,28,0,0,28,7,5,1922,2026
 103,Ottawa,ottawa,28,0,0,28,6,4,1903,2026
-104,Seoul,seoul,28,0,4,24,3,2,1982,2025
-105,Banjul,banjul,27,0,0,27,1,1,1972,2026
-106,Colombo,colombo,27,0,0,27,1,1,1985,2022
-107,Guadalajara,guadalajara,27,0,3,24,5,2,1951,2026
-108,Ouagadougou,ouagadougou,27,0,0,27,1,1,1962,2014
-109,Rio de Janeiro,rio-de-janeiro,27,0,8,19,3,1,1968,2025
+104,Rio de Janeiro,rio-de-janeiro,28,0,8,20,3,1,1968,2026
+105,Seoul,seoul,28,0,4,24,3,2,1982,2025
+106,Banjul,banjul,27,0,0,27,1,1,1972,2026
+107,Colombo,colombo,27,0,0,27,1,1,1985,2022
+108,Guadalajara,guadalajara,27,0,3,24,5,2,1951,2026
+109,Ouagadougou,ouagadougou,27,0,0,27,1,1,1962,2014
 110,San Pedro Sula,san-pedro-sula,27,0,0,27,2,1,1945,2018
 111,Bangkok,bangkok,26,0,2,24,2,1,1968,2021
 112,Barranquilla,barranquilla,26,0,0,26,2,1,1949,2025

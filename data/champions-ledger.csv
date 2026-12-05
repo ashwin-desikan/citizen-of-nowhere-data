@@ -18272,7 +18272,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2025,2025,Football,Bhutan Premier League,bhutan-premier-league,Bhutan Premier League,Paro FC,Paro FC,Thimphu,thimphu,2025-12-31,Bhutan,Domestic,4,false
 2025,2024-25,Football,Botola Pro,botola-pro,Botola,RS Berkane,Renaissance Berkane,Berkane,berkane,2025-12-31,Morocco,Domestic,4,false
 2025,2025,Football,Botswana Premier League,botswana-premier-league,Botswana Premier League,Gaborone United,Gaborone United,Gaborone,gaborone,2025-12-31,Botswana,Domestic,4,false
-2025,2025,Football,Brasileiro Série A,brasileiro-serie-a,Brasileiro Série A,Flamengo,Flamengo,Rio de Janeiro,rio-de-janeiro,2025-12-03,Brazil,Domestic,3,true
+2025,2025,Football,Brasileiro Série A,brasileiro-serie-a,Brasileiro Série A,Flamengo,Flamengo,Rio de Janeiro,rio-de-janeiro,2025-12-03,Brazil,Domestic,3,false
 2025,2024-25,Football,Brunei Super League,brunei-super-league,Brunei Super League,Kasuka FC,Kasuka FC,,,2025-12-31,Brunei,Domestic,4,true
 2025,2024-25,Football,Bundesliga,bundesliga,Bundesliga,Bayern Munich,Bayern Munich,Munich,munich,2025-05-17,Germany,Domestic,2,false
 2025,2025,Football,Burkinabé Premier League,burkinabe-premier-league,Burkinabé Championnat National,Rahimo FC,Rahimo FC,,,2025-12-31,Burkina Faso,Domestic,4,false
@@ -18532,6 +18532,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2026,Football,Bhutan Premier League,bhutan-premier-league,Bhutan Premier League,Paro FC,Paro FC,Thimphu,thimphu,2026-10-08,Bhutan,Domestic,4,true
 2026,2025-26,Football,Botola Pro,botola-pro,Botola,MAS Fez,MAS Fez,Fez,fez,2026-07-05,Morocco,Domestic,4,true
 2026,2026,Football,Botswana Premier League,botswana-premier-league,Botswana Premier League,Gaborone United,Gaborone United,Gaborone,gaborone,2026-04-25,Botswana,Domestic,4,true
+2026,2026,Football,Brasileiro Série A,brasileiro-serie-a,Brasileiro Série A,Flamengo,Flamengo,Rio de Janeiro,rio-de-janeiro,2026-11-24,Brazil,Domestic,3,true
 2026,2025-26,Football,Bundesliga,bundesliga,Bundesliga,Bayern Munich,Bayern Munich,Munich,munich,2026-04-19,Germany,Domestic,2,true
 2026,2026,Football,Burkinabé Premier League,burkinabe-premier-league,Burkinabé Championnat National,Rahimo FC,Rahimo FC,,,2026-04-12,Burkina Faso,Domestic,4,true
 2026,2026,Football,Burundi Ligue A,burundi-ligue-a,Ligue A,Aigle Noir,Aigle Noir,,,2026-03-15,Burundi,Domestic,4,true
