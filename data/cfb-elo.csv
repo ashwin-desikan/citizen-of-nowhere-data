@@ -1,52 +1,52 @@
 rank,program,slug,elo,z,adj_z,season
-1,Georgia,georgia-cfb,2030.5,2.43,2.45,2026
-2,Indiana,indiana-cfb,1981.3,2.21,2.22,2026
+1,Georgia,georgia-cfb,2066.4,2.59,2.61,2026
+2,Indiana,indiana-cfb,1991.8,2.25,2.26,2026
 3,Notre Dame,notre-dame-cfb,1959.4,2.1,2.12,2026
 4,Utah,utah-cfb,1949.2,2.06,2.07,2026
-5,Miami (FL),miami-fl-cfb,1939.8,2.02,2.03,2026
-6,Texas,texas-cfb,1931,1.97,1.99,2026
-7,Iowa,iowa-cfb,1878,1.73,1.74,2026
-8,Tennessee,tennessee-cfb,1866.8,1.68,1.69,2026
-9,Texas Tech,texas-tech-cfb,1852.7,1.62,1.63,2026
-10,Wake Forest,wake-forest-cfb,1849.8,1.6,1.61,2026
+5,Miami (FL),miami-fl-cfb,1907.2,1.86,1.88,2026
+6,Texas,texas-cfb,1895.1,1.81,1.82,2026
+7,Wake Forest,wake-forest-cfb,1882.4,1.75,1.76,2026
+8,Iowa,iowa-cfb,1878,1.73,1.74,2026
+9,Tennessee,tennessee-cfb,1866.8,1.68,1.69,2026
+10,Texas Tech,texas-tech-cfb,1852.7,1.61,1.62,2026
 11,USC,usc-cfb,1838.1,1.55,1.56,2026
 12,Ohio State,ohio-state-cfb,1834.7,1.53,1.54,2026
 13,Oregon,oregon-cfb,1817.4,1.45,1.46,2026
 14,Alabama,alabama-cfb,1815,1.44,1.45,2026
-15,BYU,byu-cfb,1809.4,1.42,1.43,2026
+15,BYU,byu-cfb,1809.4,1.42,1.42,2026
 16,Washington,washington-cfb,1789.1,1.32,1.33,2026
 17,Oklahoma,oklahoma-cfb,1786.8,1.31,1.32,2026
 18,Mississippi,mississippi-cfb,1769.9,1.24,1.24,2026
 19,Arizona,arizona-cfb,1761.1,1.2,1.2,2026
-20,LSU,lsu-cfb,1734.8,1.08,1.08,2026
-21,Boise State,boise-state-cfb,1729,1.05,1.06,2026
+20,LSU,lsu-cfb,1734.8,1.07,1.08,2026
+21,Boise State,boise-state-cfb,1729,1.05,1.05,2026
 22,Louisville,louisville-cfb,1717.8,1,1,2026
 23,Auburn,auburn-cfb,1708.9,0.96,0.96,2026
 24,Missouri,missouri-cfb,1697.2,0.9,0.91,2026
 25,Georgia Southern,georgia-southern-cfb,1697.2,0.9,0.91,2026
-26,TX-San Antonio,tx-san-antonio-cfb,1678,0.82,0.82,2026
+26,TX-San Antonio,tx-san-antonio-cfb,1686.9,0.86,0.86,2026
 27,Florida,florida-cfb,1664.6,0.75,0.76,2026
-28,UCLA,ucla-cfb,1664.4,0.75,0.76,2026
-29,Penn State,penn-state-cfb,1661,0.74,0.74,2026
-30,Houston,houston-cfb,1660.1,0.73,0.74,2026
-31,Wisconsin,wisconsin-cfb,1656.3,0.72,0.72,2026
+28,Penn State,penn-state-cfb,1661,0.74,0.74,2026
+29,Houston,houston-cfb,1660.1,0.73,0.74,2026
+30,Wisconsin,wisconsin-cfb,1656.3,0.72,0.72,2026
+31,UCLA,ucla-cfb,1653.9,0.7,0.71,2026
 32,New Mexico,new-mexico-cfb,1653.3,0.7,0.71,2026
-33,Clemson,clemson-cfb,1640.1,0.64,0.65,2026
+33,Clemson,clemson-cfb,1640.1,0.64,0.64,2026
 34,Duke,duke-cfb,1624.9,0.57,0.58,2026
 35,Nebraska,nebraska-cfb,1622.2,0.56,0.56,2026
-36,Kentucky,kentucky-cfb,1618.3,0.54,0.55,2026
-37,SMU,smu-cfb,1616.8,0.54,0.54,2026
+36,Kentucky,kentucky-cfb,1618.3,0.54,0.54,2026
+37,SMU,smu-cfb,1616.8,0.53,0.54,2026
 38,Northwestern,northwestern-cfb,1614.9,0.53,0.53,2026
 39,Virginia,virginia-cfb,1611.6,0.51,0.51,2026
 40,James Madison,james-madison-cfb,1608.7,0.5,0.5,2026
 41,Michigan,michigan-cfb,1597.3,0.45,0.45,2026
 42,Florida Atlantic,florida-atlantic-cfb,1594.6,0.43,0.44,2026
 43,South Carolina,south-carolina-cfb,1592.7,0.42,0.43,2026
-44,Oklahoma State,oklahoma-state-cfb,1590.8,0.42,0.42,2026
-45,North Texas,north-texas-cfb,1585.4,0.39,0.39,2026
-46,Toledo,toledo-cfb,1581.3,0.37,0.37,2026
-47,Baylor,baylor-cfb,1578.4,0.36,0.36,2026
-48,Stanford,stanford-cfb,1576.8,0.35,0.35,2026
+44,Toledo,toledo-cfb,1591,0.42,0.42,2026
+45,Oklahoma State,oklahoma-state-cfb,1590.8,0.42,0.42,2026
+46,Baylor,baylor-cfb,1578.4,0.36,0.36,2026
+47,Stanford,stanford-cfb,1576.8,0.35,0.35,2026
+48,North Texas,north-texas-cfb,1576.6,0.35,0.35,2026
 49,Texas State,texas-state-cfb,1570.6,0.32,0.33,2026
 50,TCU,tcu-cfb,1569.4,0.32,0.32,2026
 51,Illinois,illinois-cfb,1557.9,0.27,0.27,2026
@@ -63,12 +63,12 @@ rank,program,slug,elo,z,adj_z,season
 62,Cincinnati,cincinnati-cfb,1517.8,0.08,0.08,2026
 63,Miami (OH),miami-oh-cfb,1514.8,0.07,0.07,2026
 64,Oregon State,oregon-state-cfb,1514.8,0.07,0.07,2026
-65,Buffalo,buffalo-cfb,1513.3,0.06,0.06,2026
-66,Tulsa,tulsa-cfb,1511.3,0.05,0.05,2026
-67,LA-Lafayette,la-lafayette-cfb,1510.4,0.05,0.05,2026
-68,Jacksonville State,jacksonville-state-cfb,1510.3,0.05,0.05,2026
-69,Louisiana Tech,louisiana-tech-cfb,1510.2,0.05,0.05,2026
-70,Navy,navy-cfb,1509.5,0.04,0.04,2026
+65,Tulsa,tulsa-cfb,1511.3,0.05,0.05,2026
+66,LA-Lafayette,la-lafayette-cfb,1510.4,0.05,0.05,2026
+67,Jacksonville State,jacksonville-state-cfb,1510.3,0.05,0.05,2026
+68,Louisiana Tech,louisiana-tech-cfb,1510.2,0.05,0.05,2026
+69,Navy,navy-cfb,1509.5,0.04,0.04,2026
+70,Buffalo,buffalo-cfb,1503.5,0.02,0.02,2026
 71,Vanderbilt,vanderbilt-cfb,1503.3,0.02,0.02,2026
 72,Minnesota,minnesota-cfb,1499.3,0,0,2026
 73,Army,army-cfb,1497.4,-0.01,-0.01,2026
@@ -86,7 +86,7 @@ rank,program,slug,elo,z,adj_z,season
 85,North Dakota State,north-dakota-state-cfb,1438,-0.28,-0.29,2026
 86,Tulane,tulane-cfb,1437.2,-0.29,-0.29,2026
 87,South Alabama,south-alabama-cfb,1437.2,-0.29,-0.29,2026
-88,Georgia Tech,georgia-tech-cfb,1436,-0.29,-0.3,2026
+88,Georgia Tech,georgia-tech-cfb,1436,-0.29,-0.29,2026
 89,Florida State,florida-state-cfb,1433.7,-0.3,-0.31,2026
 90,Fresno State,fresno-state-cfb,1416.5,-0.38,-0.38,2026
 91,San Diego State,san-diego-state-cfb,1414.9,-0.39,-0.39,2026
@@ -105,7 +105,7 @@ rank,program,slug,elo,z,adj_z,season
 104,Syracuse,syracuse-cfb,1374.7,-0.57,-0.58,2026
 105,Kansas State,kansas-state-cfb,1372.1,-0.59,-0.59,2026
 106,Delaware,delaware-cfb,1353.7,-0.67,-0.67,2026
-107,Arkansas State,arkansas-state-cfb,1349.1,-0.69,-0.7,2026
+107,Arkansas State,arkansas-state-cfb,1349.1,-0.69,-0.69,2026
 108,Appalachian State,appalachian-state-cfb,1340.9,-0.73,-0.73,2026
 109,Purdue,purdue-cfb,1335.5,-0.75,-0.76,2026
 110,Georgia State,georgia-state-cfb,1324.9,-0.8,-0.81,2026
@@ -114,14 +114,14 @@ rank,program,slug,elo,z,adj_z,season
 113,Nevada,nevada-cfb,1308.5,-0.88,-0.88,2026
 114,Coastal Carolina,coastal-carolina-cfb,1292.5,-0.95,-0.96,2026
 115,Middle Tennessee State,middle-tennessee-state-cfb,1283,-0.99,-1,2026
-116,Florida International,florida-international-cfb,1278.4,-1.02,-1.02,2026
+116,Florida International,florida-international-cfb,1278.4,-1.01,-1.02,2026
 117,Old Dominion,old-dominion-cfb,1272.2,-1.04,-1.05,2026
 118,Hawaii,hawaii-cfb,1269.2,-1.06,-1.06,2026
-119,Western Kentucky,western-kentucky-cfb,1269,-1.06,-1.07,2026
+119,Western Kentucky,western-kentucky-cfb,1269,-1.06,-1.06,2026
 120,Eastern Michigan,eastern-michigan-cfb,1249.7,-1.15,-1.15,2026
 121,Temple,temple-cfb,1230.8,-1.23,-1.24,2026
 122,Troy,troy-cfb,1228.5,-1.24,-1.25,2026
-123,San Jose State,san-jose-state-cfb,1217.1,-1.3,-1.3,2026
+123,San Jose State,san-jose-state-cfb,1217.1,-1.29,-1.3,2026
 124,Missouri State,missouri-state-cfb,1214.2,-1.31,-1.32,2026
 125,Rice,rice-cfb,1195.6,-1.39,-1.4,2026
 126,Bowling Green,bowling-green-cfb,1185.5,-1.44,-1.45,2026
@@ -134,6 +134,6 @@ rank,program,slug,elo,z,adj_z,season
 133,Kent State,kent-state-cfb,1119.5,-1.74,-1.75,2026
 134,LA-Monroe,la-monroe-cfb,1111.8,-1.78,-1.79,2026
 135,Sacramento State,sacramento-state-cfb,1057.3,-2.03,-2.04,2026
-136,Northern Illinois,northern-illinois-cfb,1049.6,-2.06,-2.08,2026
+136,Northern Illinois,northern-illinois-cfb,1049.6,-2.06,-2.07,2026
 137,Sam Houston State,sam-houston-state-cfb,1008.9,-2.25,-2.26,2026
 138,UTEP,utep-cfb,979.7,-2.38,-2.4,2026

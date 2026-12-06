@@ -40,85 +40,85 @@ season,rank,program,slug,elo,z,adj_z
 1877,6,Stevens,stevens-cfb,1487.8,-0.07,-0.04
 1877,7,Amherst,amherst-cfb,1249.2,-1.41,-0.78
 1877,8,Tufts,tufts-cfb,1193.4,-1.72,-0.96
-1878,1,Princeton,princeton-cfb,1781.8,1.54,0.86
-1878,2,Yale,yale-cfb,1683.1,1,0.56
-1878,3,Rutgers,rutgers-cfb,1577.6,0.42,0.24
-1878,4,Harvard,harvard-cfb,1556.2,0.31,0.17
+1878,1,Princeton,princeton-cfb,1781.2,1.57,0.87
+1878,2,Yale,yale-cfb,1669.7,0.95,0.53
+1878,3,Rutgers,rutgers-cfb,1577.6,0.43,0.24
+1878,4,Harvard,harvard-cfb,1555.6,0.31,0.17
 1878,5,Stevens,stevens-cfb,1521.7,0.12,0.07
-1878,6,Pennsylvania,pennsylvania-cfb,1373.8,-0.69,-0.38
-1878,7,Amherst,amherst-cfb,1311.2,-1.03,-0.57
-1878,8,Brown,brown-cfb,1194.6,-1.67,-0.93
-1879,1,Princeton,princeton-cfb,1703.5,1.8,0.97
-1879,2,Yale,yale-cfb,1624.1,1.1,0.59
-1879,3,Harvard,harvard-cfb,1481,-0.17,-0.09
-1879,4,Rutgers,rutgers-cfb,1463.8,-0.32,-0.17
-1879,5,Columbia,columbia-cfb,1444.9,-0.49,-0.26
-1879,6,Stevens,stevens-cfb,1436.5,-0.56,-0.3
-1879,7,Pennsylvania,pennsylvania-cfb,1346.2,-1.36,-0.73
-1880,1,Princeton,princeton-cfb,1738.7,1.67,0.93
-1880,2,Yale,yale-cfb,1682.9,1.28,0.71
-1880,3,Harvard,harvard-cfb,1512.7,0.09,0.05
-1880,4,Rutgers,rutgers-cfb,1495.2,-0.03,-0.02
-1880,5,Columbia,columbia-cfb,1467.3,-0.23,-0.13
-1880,6,Pennsylvania,pennsylvania-cfb,1457.5,-0.3,-0.17
-1880,7,Stevens,stevens-cfb,1383.1,-0.82,-0.45
-1880,8,Brown,brown-cfb,1262.5,-1.66,-0.92
-1881,1,Princeton,princeton-cfb,1798.5,1.68,0.98
-1881,2,Yale,yale-cfb,1739.7,1.35,0.79
-1881,3,Harvard,harvard-cfb,1611.7,0.63,0.37
-1881,4,Columbia,columbia-cfb,1561.2,0.34,0.2
-1881,5,Rutgers,rutgers-cfb,1533.3,0.19,0.11
-1881,6,Pennsylvania,pennsylvania-cfb,1454.3,-0.26,-0.15
-1881,7,Stevens,stevens-cfb,1434.5,-0.37,-0.22
-1881,8,Amherst,amherst-cfb,1377.9,-0.69,-0.4
-1881,9,Dartmouth,dartmouth-cfb,1261.9,-1.34,-0.78
-1881,10,Michigan,michigan-cfb,1227,-1.54,-0.9
-1882,1,Princeton,princeton-cfb,1871.9,1.72,1.06
-1882,2,Yale,yale-cfb,1864.5,1.68,1.04
-1882,3,Harvard,harvard-cfb,1714.6,0.99,0.61
-1882,4,Rutgers,rutgers-cfb,1624.6,0.58,0.36
-1882,5,Columbia,columbia-cfb,1568.2,0.32,0.19
-1882,6,Pennsylvania,pennsylvania-cfb,1510.5,0.05,0.03
-1882,7,Stevens,stevens-cfb,1498.4,-0.01,0
-1882,8,Amherst,amherst-cfb,1448,-0.24,-0.15
-1882,9,Dartmouth,dartmouth-cfb,1386,-0.53,-0.33
-1882,10,Wesleyan,wesleyan-cfb,1336,-0.76,-0.47
-1882,11,MIT,mit-cfb,1249.8,-1.16,-0.71
-1882,12,Lafayette,lafayette-cfb,1245.4,-1.18,-0.73
-1882,13,Massachusetts,massachusetts-cfb,1182.2,-1.47,-0.91
-1883,1,Yale,yale-cfb,1886.7,1.87,1.09
-1883,2,Princeton,princeton-cfb,1813.8,1.52,0.89
+1878,6,Pennsylvania,pennsylvania-cfb,1373.8,-0.7,-0.39
+1878,7,Amherst,amherst-cfb,1325.7,-0.97,-0.54
+1878,8,Brown,brown-cfb,1194.6,-1.7,-0.95
+1879,1,Princeton,princeton-cfb,1704.3,1.83,0.98
+1879,2,Yale,yale-cfb,1617.2,1.05,0.57
+1879,3,Harvard,harvard-cfb,1481.9,-0.16,-0.09
+1879,4,Rutgers,rutgers-cfb,1464.8,-0.32,-0.17
+1879,5,Columbia,columbia-cfb,1446,-0.48,-0.26
+1879,6,Stevens,stevens-cfb,1438.1,-0.55,-0.3
+1879,7,Pennsylvania,pennsylvania-cfb,1347.6,-1.37,-0.73
+1880,1,Princeton,princeton-cfb,1739.1,1.68,0.94
+1880,2,Yale,yale-cfb,1678.6,1.26,0.7
+1880,3,Harvard,harvard-cfb,1513.1,0.09,0.05
+1880,4,Rutgers,rutgers-cfb,1495.9,-0.03,-0.02
+1880,5,Columbia,columbia-cfb,1467.6,-0.23,-0.13
+1880,6,Pennsylvania,pennsylvania-cfb,1458,-0.3,-0.16
+1880,7,Stevens,stevens-cfb,1384.2,-0.82,-0.45
+1880,8,Brown,brown-cfb,1263.5,-1.67,-0.93
+1881,1,Princeton,princeton-cfb,1797.8,1.68,0.98
+1881,2,Yale,yale-cfb,1736.4,1.34,0.78
+1881,3,Harvard,harvard-cfb,1611,0.63,0.37
+1881,4,Columbia,columbia-cfb,1560.5,0.34,0.2
+1881,5,Rutgers,rutgers-cfb,1532.9,0.19,0.11
+1881,6,Pennsylvania,pennsylvania-cfb,1453.9,-0.26,-0.15
+1881,7,Stevens,stevens-cfb,1434.4,-0.37,-0.22
+1881,8,Amherst,amherst-cfb,1385.3,-0.65,-0.38
+1881,9,Dartmouth,dartmouth-cfb,1261.7,-1.35,-0.79
+1881,10,Michigan,michigan-cfb,1226,-1.55,-0.91
+1882,1,Princeton,princeton-cfb,1871.2,1.72,1.06
+1882,2,Yale,yale-cfb,1862.7,1.68,1.04
+1882,3,Harvard,harvard-cfb,1714.1,0.99,0.61
+1882,4,Rutgers,rutgers-cfb,1624,0.57,0.35
+1882,5,Columbia,columbia-cfb,1567.5,0.31,0.19
+1882,6,Pennsylvania,pennsylvania-cfb,1510,0.05,0.03
+1882,7,Stevens,stevens-cfb,1498.2,-0.01,-0.01
+1882,8,Amherst,amherst-cfb,1453.1,-0.22,-0.13
+1882,9,Dartmouth,dartmouth-cfb,1385.7,-0.53,-0.33
+1882,10,Wesleyan,wesleyan-cfb,1336.2,-0.76,-0.47
+1882,11,MIT,mit-cfb,1249.7,-1.16,-0.72
+1882,12,Lafayette,lafayette-cfb,1245.3,-1.18,-0.73
+1882,13,Massachusetts,massachusetts-cfb,1182.3,-1.47,-0.91
+1883,1,Yale,yale-cfb,1886.2,1.87,1.09
+1883,2,Princeton,princeton-cfb,1813.7,1.52,0.89
 1883,3,Harvard,harvard-cfb,1638.3,0.67,0.39
 1883,4,Pennsylvania,pennsylvania-cfb,1526.3,0.13,0.07
-1883,5,Stevens,stevens-cfb,1497.4,-0.01,-0.01
-1883,6,Wesleyan,wesleyan-cfb,1392.7,-0.52,-0.3
-1883,7,Columbia,columbia-cfb,1373.4,-0.61,-0.36
-1883,8,Lafayette,lafayette-cfb,1311.7,-0.91,-0.53
+1883,5,Stevens,stevens-cfb,1497.6,-0.01,-0.01
+1883,6,Wesleyan,wesleyan-cfb,1393,-0.52,-0.3
+1883,7,Columbia,columbia-cfb,1373.3,-0.61,-0.36
+1883,8,Lafayette,lafayette-cfb,1312,-0.91,-0.53
 1883,9,Rutgers,rutgers-cfb,1284.1,-1.04,-0.61
-1883,10,Michigan,michigan-cfb,1275.6,-1.09,-0.63
-1884,1,Yale,yale-cfb,1879.9,1.46,0.83
+1883,10,Michigan,michigan-cfb,1275.4,-1.09,-0.64
+1884,1,Yale,yale-cfb,1879.6,1.46,0.83
 1884,2,Princeton,princeton-cfb,1871.2,1.43,0.82
-1884,3,Pennsylvania,pennsylvania-cfb,1584.3,0.32,0.19
-1884,4,Wesleyan,wesleyan-cfb,1544,0.17,0.1
-1884,5,Harvard,harvard-cfb,1535,0.13,0.08
-1884,6,Stevens,stevens-cfb,1470.3,-0.11,-0.07
-1884,7,Rutgers,rutgers-cfb,1341,-0.61,-0.35
-1884,8,Lafayette,lafayette-cfb,1250.8,-0.96,-0.55
+1884,3,Pennsylvania,pennsylvania-cfb,1584.4,0.32,0.19
+1884,4,Wesleyan,wesleyan-cfb,1544.1,0.17,0.1
+1884,5,Harvard,harvard-cfb,1534.9,0.13,0.08
+1884,6,Stevens,stevens-cfb,1470.4,-0.11,-0.07
+1884,7,Rutgers,rutgers-cfb,1341.1,-0.61,-0.35
+1884,8,Lafayette,lafayette-cfb,1250.9,-0.96,-0.55
 1884,9,Lehigh,lehigh-cfb,1023.5,-1.83,-1.05
 1885,1,Princeton,princeton-cfb,1912.8,1.46,0.79
-1885,2,Yale,yale-cfb,1856.8,1.26,0.68
+1885,2,Yale,yale-cfb,1856.7,1.26,0.68
 1885,3,Wesleyan,wesleyan-cfb,1524.5,0.09,0.05
 1885,4,Pennsylvania,pennsylvania-cfb,1506.7,0.02,0.01
-1885,5,Stevens,stevens-cfb,1347.1,-0.54,-0.29
-1885,6,Lafayette,lafayette-cfb,1289.5,-0.75,-0.4
+1885,5,Stevens,stevens-cfb,1347.2,-0.54,-0.29
+1885,6,Lafayette,lafayette-cfb,1289.6,-0.75,-0.4
 1885,7,Lehigh,lehigh-cfb,1062.6,-1.55,-0.83
 1886,1,Princeton,princeton-cfb,2029.9,1.93,1.21
-1886,2,Yale,yale-cfb,2023,1.9,1.19
-1886,3,Harvard,harvard-cfb,1767.4,0.97,0.61
+1886,2,Yale,yale-cfb,2022.9,1.9,1.19
+1886,3,Harvard,harvard-cfb,1767.3,0.97,0.61
 1886,4,Lafayette,lafayette-cfb,1614.5,0.42,0.26
 1886,5,Wesleyan,wesleyan-cfb,1567.7,0.25,0.15
 1886,6,Pennsylvania,pennsylvania-cfb,1503.6,0.01,0.01
-1886,7,Lehigh,lehigh-cfb,1456.2,-0.16,-0.1
+1886,7,Lehigh,lehigh-cfb,1456.3,-0.16,-0.1
 1886,8,Williams,williams-cfb,1453.6,-0.17,-0.11
 1886,9,Rutgers,rutgers-cfb,1375.5,-0.45,-0.28
 1886,10,Dartmouth,dartmouth-cfb,1345.5,-0.56,-0.35
@@ -126,7 +126,7 @@ season,rank,program,slug,elo,z,adj_z
 1886,12,MIT,mit-cfb,1277.2,-0.81,-0.51
 1886,13,Amherst,amherst-cfb,1223.7,-1.01,-0.63
 1886,14,Tufts,tufts-cfb,1041.9,-1.67,-1.04
-1887,1,Yale,yale-cfb,2058.6,2.09,1.32
+1887,1,Yale,yale-cfb,2058.5,2.09,1.32
 1887,2,Princeton,princeton-cfb,1907.6,1.52,0.97
 1887,3,Harvard,harvard-cfb,1845.7,1.29,0.82
 1887,4,Lafayette,lafayette-cfb,1680.4,0.67,0.43
@@ -147,10 +147,10 @@ season,rank,program,slug,elo,z,adj_z
 1888,4,Pennsylvania,pennsylvania-cfb,1705.3,0.79,0.52
 1888,5,Lehigh,lehigh-cfb,1633.1,0.51,0.33
 1888,6,Lafayette,lafayette-cfb,1552.5,0.2,0.13
-1888,7,Wesleyan,wesleyan-cfb,1530.2,0.12,0.08
-1888,8,Williams,williams-cfb,1500.8,0,0
+1888,7,Wesleyan,wesleyan-cfb,1530.1,0.12,0.08
+1888,8,MIT,mit-cfb,1500.9,0,0
 1888,9,Dartmouth,dartmouth-cfb,1463.2,-0.14,-0.09
-1888,10,MIT,mit-cfb,1409.8,-0.35,-0.23
+1888,10,Williams,williams-cfb,1409.7,-0.35,-0.23
 1888,11,Cornell,cornell-cfb,1386.9,-0.43,-0.28
 1888,12,Trinity (CT),trinity-ct-cfb,1374.6,-0.48,-0.31
 1888,13,Rutgers,rutgers-cfb,1318.9,-0.69,-0.45
@@ -159,187 +159,187 @@ season,rank,program,slug,elo,z,adj_z
 1888,16,Worcester Tech,worcester-tech-cfb,1244.7,-0.98,-0.64
 1888,17,Bucknell,bucknell-cfb,1240.4,-0.99,-0.65
 1888,18,Swarthmore,swarthmore-cfb,1139,-1.38,-0.91
-1889,1,Princeton,princeton-cfb,2125.4,2.32,1.56
-1889,2,Yale,yale-cfb,2050.1,2.04,1.37
-1889,3,Harvard,harvard-cfb,1871.9,1.38,0.93
-1889,4,Lehigh,lehigh-cfb,1701.1,0.75,0.5
-1889,5,Dartmouth,dartmouth-cfb,1653.9,0.57,0.38
-1889,6,Wesleyan,wesleyan-cfb,1620.6,0.45,0.3
-1889,7,Cornell,cornell-cfb,1610.8,0.41,0.28
-1889,8,Pennsylvania,pennsylvania-cfb,1591.7,0.34,0.23
-1889,9,Williams,williams-cfb,1538.3,0.14,0.1
-1889,10,Lafayette,lafayette-cfb,1492.1,-0.03,-0.02
-1889,11,Trinity (CT),trinity-ct-cfb,1457.6,-0.16,-0.11
-1889,12,MIT,mit-cfb,1413.9,-0.32,-0.22
-1889,13,Amherst,amherst-cfb,1401.9,-0.36,-0.25
-1889,14,Franklin & Marshall,franklin-marshall-cfb,1389.6,-0.41,-0.28
-1889,15,Rutgers,rutgers-cfb,1324.3,-0.65,-0.44
-1889,16,Dickinson,dickinson-cfb,1291.9,-0.77,-0.52
-1889,17,Penn State,penn-state-cfb,1258,-0.9,-0.6
-1889,18,Columbia,columbia-cfb,1233.5,-0.99,-0.67
-1889,19,Bucknell,bucknell-cfb,1178.6,-1.19,-0.8
-1889,20,Stevens,stevens-cfb,1177.3,-1.2,-0.81
-1889,21,Swarthmore,swarthmore-cfb,1117.5,-1.42,-0.96
-1890,1,Yale,yale-cfb,1998,1.99,1.31
-1890,2,Princeton,princeton-cfb,1926.7,1.71,1.12
-1890,3,Harvard,harvard-cfb,1913.8,1.66,1.09
-1890,4,Pennsylvania,pennsylvania-cfb,1676.5,0.71,0.46
-1890,5,Lehigh,lehigh-cfb,1606.7,0.43,0.28
-1890,6,Williams,williams-cfb,1599.5,0.4,0.26
-1890,7,Wesleyan,wesleyan-cfb,1524.1,0.1,0.06
-1890,8,Cornell,cornell-cfb,1506,0.02,0.02
-1890,9,Dartmouth,dartmouth-cfb,1497.4,-0.01,-0.01
+1889,1,Princeton,princeton-cfb,2124.3,2.33,1.56
+1889,2,Yale,yale-cfb,2047.8,2.04,1.37
+1889,3,Harvard,harvard-cfb,1871.2,1.38,0.93
+1889,4,Lehigh,lehigh-cfb,1700.5,0.75,0.5
+1889,5,Dartmouth,dartmouth-cfb,1656.7,0.58,0.39
+1889,6,Wesleyan,wesleyan-cfb,1617.1,0.44,0.29
+1889,7,Cornell,cornell-cfb,1610.4,0.41,0.28
+1889,8,Pennsylvania,pennsylvania-cfb,1590.8,0.34,0.23
+1889,9,Williams,williams-cfb,1513.7,0.05,0.03
+1889,10,Lafayette,lafayette-cfb,1491.7,-0.03,-0.02
+1889,11,Trinity (CT),trinity-ct-cfb,1457.1,-0.16,-0.11
+1889,12,MIT,mit-cfb,1447.4,-0.2,-0.13
+1889,13,Amherst,amherst-cfb,1401.2,-0.37,-0.25
+1889,14,Franklin & Marshall,franklin-marshall-cfb,1389.2,-0.41,-0.28
+1889,15,Rutgers,rutgers-cfb,1323.9,-0.66,-0.44
+1889,16,Dickinson,dickinson-cfb,1291.5,-0.78,-0.52
+1889,17,Penn State,penn-state-cfb,1257.6,-0.9,-0.61
+1889,18,Columbia,columbia-cfb,1233.3,-0.99,-0.67
+1889,19,Stevens,stevens-cfb,1179.3,-1.2,-0.8
+1889,20,Bucknell,bucknell-cfb,1178.2,-1.2,-0.81
+1889,21,Swarthmore,swarthmore-cfb,1117.1,-1.43,-0.96
+1890,1,Yale,yale-cfb,1997.6,2,1.31
+1890,2,Princeton,princeton-cfb,1926.9,1.71,1.12
+1890,3,Harvard,harvard-cfb,1913.7,1.66,1.09
+1890,4,Pennsylvania,pennsylvania-cfb,1677.1,0.71,0.47
+1890,5,Lehigh,lehigh-cfb,1607.5,0.43,0.28
+1890,6,Williams,williams-cfb,1591.6,0.37,0.24
+1890,7,Wesleyan,wesleyan-cfb,1523.3,0.09,0.06
+1890,8,Cornell,cornell-cfb,1505.5,0.02,0.01
+1890,9,Dartmouth,dartmouth-cfb,1498.8,-0.01,0
 1890,10,Amherst,amherst-cfb,1481.9,-0.07,-0.05
-1890,11,Franklin & Marshall,franklin-marshall-cfb,1457.6,-0.17,-0.11
-1890,12,Rutgers,rutgers-cfb,1358,-0.57,-0.37
-1890,13,Trinity (CT),trinity-ct-cfb,1341.4,-0.64,-0.42
-1890,14,Virginia,virginia-cfb,1325.7,-0.7,-0.46
-1890,15,Lafayette,lafayette-cfb,1319.1,-0.72,-0.47
-1890,16,Bucknell,bucknell-cfb,1188.8,-1.25,-0.82
-1890,17,Dickinson,dickinson-cfb,1159.3,-1.36,-0.89
-1890,18,Columbia,columbia-cfb,1119.5,-1.52,-1
-1891,1,Yale,yale-cfb,2147.5,2.49,1.73
-1891,2,Princeton,princeton-cfb,2020.7,2,1.39
-1891,3,Harvard,harvard-cfb,1961.6,1.77,1.23
-1891,4,Pennsylvania,pennsylvania-cfb,1822.1,1.24,0.86
-1891,5,Williams,williams-cfb,1741.6,0.93,0.64
-1891,6,Amherst,amherst-cfb,1619.3,0.46,0.32
-1891,7,Cornell,cornell-cfb,1605.4,0.4,0.28
-1891,8,Dartmouth,dartmouth-cfb,1596.6,0.37,0.26
-1891,9,Lehigh,lehigh-cfb,1595,0.36,0.25
-1891,10,Penn State,penn-state-cfb,1548,0.18,0.13
-1891,11,Rutgers,rutgers-cfb,1488.6,-0.04,-0.03
-1891,12,Wesleyan,wesleyan-cfb,1464.5,-0.14,-0.09
-1891,13,Trinity (CT),trinity-ct-cfb,1462.4,-0.14,-0.1
-1891,14,Bucknell,bucknell-cfb,1460.4,-0.15,-0.11
-1891,15,Franklin & Marshall,franklin-marshall-cfb,1428.3,-0.28,-0.19
-1891,16,MIT,mit-cfb,1424.7,-0.29,-0.2
-1891,17,Army,army-cfb,1359,-0.54,-0.38
-1891,18,Lafayette,lafayette-cfb,1358.4,-0.54,-0.38
-1891,19,Springfield,springfield-cfb,1326.2,-0.67,-0.46
-1891,20,Navy,navy-cfb,1305.8,-0.75,-0.52
-1891,21,Massachusetts,massachusetts-cfb,1270.9,-0.88,-0.61
-1891,22,Dickinson,dickinson-cfb,1264.3,-0.9,-0.63
-1891,23,Stevens,stevens-cfb,1249,-0.96,-0.67
-1891,24,Brown,brown-cfb,1247.5,-0.97,-0.67
-1891,25,Columbia,columbia-cfb,1124,-1.44,-1
-1891,26,Haverford,haverford-cfb,1108.2,-1.5,-1.05
-1892,1,Yale,yale-cfb,2154.7,2.67,1.87
-1892,2,Harvard,harvard-cfb,1961.5,1.88,1.31
-1892,3,Princeton,princeton-cfb,1954.8,1.85,1.3
-1892,4,Pennsylvania,pennsylvania-cfb,1859.6,1.47,1.02
+1890,11,Franklin & Marshall,franklin-marshall-cfb,1458.7,-0.17,-0.11
+1890,12,Rutgers,rutgers-cfb,1359.1,-0.57,-0.37
+1890,13,Trinity (CT),trinity-ct-cfb,1340.5,-0.64,-0.42
+1890,14,Virginia,virginia-cfb,1327,-0.69,-0.45
+1890,15,Lafayette,lafayette-cfb,1320.2,-0.72,-0.47
+1890,16,Bucknell,bucknell-cfb,1189.7,-1.25,-0.82
+1890,17,Dickinson,dickinson-cfb,1160.5,-1.36,-0.89
+1890,18,Columbia,columbia-cfb,1120.6,-1.52,-1
+1891,1,Yale,yale-cfb,2146.4,2.49,1.73
+1891,2,Princeton,princeton-cfb,2020,2,1.39
+1891,3,Harvard,harvard-cfb,1960.9,1.77,1.23
+1891,4,Pennsylvania,pennsylvania-cfb,1821.8,1.24,0.86
+1891,5,Williams,williams-cfb,1738.4,0.92,0.64
+1891,6,Amherst,amherst-cfb,1619.5,0.46,0.32
+1891,7,Cornell,cornell-cfb,1604.6,0.4,0.28
+1891,8,Dartmouth,dartmouth-cfb,1597,0.37,0.26
+1891,9,Lehigh,lehigh-cfb,1594.5,0.36,0.25
+1891,10,Penn State,penn-state-cfb,1547.6,0.18,0.13
+1891,11,Rutgers,rutgers-cfb,1488,-0.05,-0.03
+1891,12,Trinity (CT),trinity-ct-cfb,1464.1,-0.14,-0.1
+1891,13,Wesleyan,wesleyan-cfb,1463.2,-0.14,-0.1
+1891,14,Bucknell,bucknell-cfb,1459.9,-0.15,-0.11
+1891,15,MIT,mit-cfb,1435.3,-0.25,-0.17
+1891,16,Franklin & Marshall,franklin-marshall-cfb,1428,-0.28,-0.19
+1891,17,Army,army-cfb,1358.2,-0.55,-0.38
+1891,18,Lafayette,lafayette-cfb,1358,-0.55,-0.38
+1891,19,Springfield,springfield-cfb,1325,-0.67,-0.47
+1891,20,Navy,navy-cfb,1305.1,-0.75,-0.52
+1891,21,Massachusetts,massachusetts-cfb,1270.1,-0.88,-0.61
+1891,22,Dickinson,dickinson-cfb,1263.9,-0.91,-0.63
+1891,23,Stevens,stevens-cfb,1251,-0.96,-0.67
+1891,24,Brown,brown-cfb,1247.9,-0.97,-0.67
+1891,25,Columbia,columbia-cfb,1123.9,-1.45,-1.01
+1891,26,Haverford,haverford-cfb,1107.6,-1.51,-1.05
+1892,1,Yale,yale-cfb,2153.9,2.67,1.86
+1892,2,Harvard,harvard-cfb,1961.1,1.88,1.31
+1892,3,Princeton,princeton-cfb,1954.2,1.85,1.3
+1892,4,Pennsylvania,pennsylvania-cfb,1859.1,1.46,1.02
 1892,5,Cornell,cornell-cfb,1765.6,1.08,0.76
-1892,6,Amherst,amherst-cfb,1747.1,1.01,0.7
-1892,7,Dartmouth,dartmouth-cfb,1555.3,0.23,0.16
-1892,8,MIT,mit-cfb,1515.6,0.06,0.04
-1892,9,Navy,navy-cfb,1514.8,0.06,0.04
-1892,10,Tufts,tufts-cfb,1505.9,0.02,0.02
+1892,6,Amherst,amherst-cfb,1747.7,1.01,0.71
+1892,7,Dartmouth,dartmouth-cfb,1555.2,0.23,0.16
+1892,8,MIT,mit-cfb,1520,0.08,0.06
+1892,9,Navy,navy-cfb,1514.4,0.06,0.04
+1892,10,Tufts,tufts-cfb,1506,0.02,0.02
 1892,11,Purdue,purdue-cfb,1492,-0.03,-0.02
-1892,12,Lehigh,lehigh-cfb,1480.2,-0.08,-0.06
-1892,13,Williams,williams-cfb,1480.2,-0.08,-0.06
-1892,14,Army,army-cfb,1433.7,-0.27,-0.19
-1892,15,Springfield,springfield-cfb,1430,-0.29,-0.2
-1892,16,Trinity (CT),trinity-ct-cfb,1390,-0.45,-0.31
-1892,17,Minnesota,minnesota-cfb,1377.9,-0.5,-0.35
-1892,18,Illinois,illinois-cfb,1368.7,-0.53,-0.37
-1892,19,Lafayette,lafayette-cfb,1347.5,-0.62,-0.43
+1892,12,Lehigh,lehigh-cfb,1479.9,-0.08,-0.06
+1892,13,Williams,williams-cfb,1479.1,-0.09,-0.06
+1892,14,Army,army-cfb,1433.4,-0.27,-0.19
+1892,15,Springfield,springfield-cfb,1429.2,-0.29,-0.2
+1892,16,Trinity (CT),trinity-ct-cfb,1391.2,-0.44,-0.31
+1892,17,Minnesota,minnesota-cfb,1377.8,-0.5,-0.35
+1892,18,Illinois,illinois-cfb,1368.7,-0.54,-0.37
+1892,19,Lafayette,lafayette-cfb,1347.2,-0.62,-0.44
 1892,20,Michigan,michigan-cfb,1343.1,-0.64,-0.45
-1892,21,Wesleyan,wesleyan-cfb,1298.4,-0.82,-0.57
-1892,22,Rutgers,rutgers-cfb,1298.2,-0.82,-0.58
-1892,23,Wisconsin,wisconsin-cfb,1291.1,-0.85,-0.6
+1892,21,Wesleyan,wesleyan-cfb,1297.9,-0.82,-0.58
+1892,22,Rutgers,rutgers-cfb,1297.9,-0.82,-0.58
+1892,23,Wisconsin,wisconsin-cfb,1291,-0.85,-0.6
 1892,24,Chicago,chicago-cfb,1257.3,-0.99,-0.69
-1892,25,Massachusetts,massachusetts-cfb,1249,-1.02,-0.72
-1892,26,Brown,brown-cfb,1233.6,-1.09,-0.76
-1892,27,Northwestern,northwestern-cfb,1194.1,-1.25,-0.87
-1893,1,Yale,yale-cfb,2089.1,2.22,1.55
-1893,2,Princeton,princeton-cfb,2080,2.19,1.52
-1893,3,Harvard,harvard-cfb,1996.4,1.87,1.3
-1893,4,Pennsylvania,pennsylvania-cfb,1833.1,1.26,0.87
-1893,5,Dartmouth,dartmouth-cfb,1696.7,0.74,0.52
-1893,6,Lehigh,lehigh-cfb,1659.9,0.6,0.42
-1893,7,Williams,williams-cfb,1601.3,0.38,0.27
-1893,8,Brown,brown-cfb,1582.5,0.31,0.22
-1893,9,Minnesota,minnesota-cfb,1566.8,0.25,0.18
-1893,10,Michigan,michigan-cfb,1537.7,0.14,0.1
-1893,11,Amherst,amherst-cfb,1527.4,0.1,0.07
-1893,12,Cornell,cornell-cfb,1497.9,-0.01,-0.01
-1893,13,Wesleyan,wesleyan-cfb,1468.3,-0.12,-0.08
-1893,14,Army,army-cfb,1452,-0.18,-0.13
-1893,15,Purdue,purdue-cfb,1430.9,-0.26,-0.18
-1893,16,Wisconsin,wisconsin-cfb,1416.9,-0.31,-0.22
-1893,17,MIT,mit-cfb,1372,-0.48,-0.34
-1893,18,Tufts,tufts-cfb,1363.3,-0.52,-0.36
-1893,19,Illinois,illinois-cfb,1324.3,-0.66,-0.46
-1893,20,Chicago,chicago-cfb,1303.5,-0.74,-0.52
-1893,21,Lafayette,lafayette-cfb,1301.9,-0.75,-0.52
-1893,22,Lake Forest,lake-forest-cfb,1254.2,-0.93,-0.65
-1893,23,Worcester Tech,worcester-tech-cfb,1212.5,-1.08,-0.75
-1893,24,Northwestern,northwestern-cfb,1208.5,-1.1,-0.76
-1893,25,Trinity (CT),trinity-ct-cfb,1176,-1.22,-0.85
-1893,26,Massachusetts,massachusetts-cfb,1046.9,-1.71,-1.19
-1894,1,Yale,yale-cfb,2127.1,2.5,1.75
-1894,2,Pennsylvania,pennsylvania-cfb,1971.3,1.88,1.31
-1894,3,Princeton,princeton-cfb,1923.2,1.69,1.18
-1894,4,Harvard,harvard-cfb,1906.2,1.62,1.13
-1894,5,Brown,brown-cfb,1705.9,0.82,0.57
-1894,6,Williams,williams-cfb,1625.5,0.5,0.35
+1892,25,Massachusetts,massachusetts-cfb,1248.7,-1.02,-0.72
+1892,26,Brown,brown-cfb,1234.6,-1.08,-0.76
+1892,27,Northwestern,northwestern-cfb,1194,-1.25,-0.87
+1893,1,Yale,yale-cfb,2088.5,2.22,1.55
+1893,2,Princeton,princeton-cfb,2079.5,2.19,1.52
+1893,3,Harvard,harvard-cfb,1996.2,1.87,1.3
+1893,4,Pennsylvania,pennsylvania-cfb,1832.7,1.26,0.87
+1893,5,Dartmouth,dartmouth-cfb,1696.6,0.74,0.52
+1893,6,Lehigh,lehigh-cfb,1659.6,0.6,0.42
+1893,7,Williams,williams-cfb,1601,0.38,0.27
+1893,8,Brown,brown-cfb,1583.5,0.32,0.22
+1893,9,Minnesota,minnesota-cfb,1566.7,0.25,0.18
+1893,10,Michigan,michigan-cfb,1537.6,0.14,0.1
+1893,11,Amherst,amherst-cfb,1527.8,0.1,0.07
+1893,12,Cornell,cornell-cfb,1497.7,-0.01,-0.01
+1893,13,Wesleyan,wesleyan-cfb,1468.1,-0.12,-0.08
+1893,14,Army,army-cfb,1451.8,-0.18,-0.13
+1893,15,Purdue,purdue-cfb,1430.8,-0.26,-0.18
+1893,16,Wisconsin,wisconsin-cfb,1416.8,-0.31,-0.22
+1893,17,MIT,mit-cfb,1373.7,-0.48,-0.33
+1893,18,Tufts,tufts-cfb,1363.4,-0.52,-0.36
+1893,19,Illinois,illinois-cfb,1324.2,-0.66,-0.46
+1893,20,Chicago,chicago-cfb,1303.4,-0.74,-0.52
+1893,21,Lafayette,lafayette-cfb,1301.7,-0.75,-0.52
+1893,22,Lake Forest,lake-forest-cfb,1254.1,-0.93,-0.65
+1893,23,Worcester Tech,worcester-tech-cfb,1212.7,-1.09,-0.75
+1893,24,Northwestern,northwestern-cfb,1208.4,-1.1,-0.77
+1893,25,Trinity (CT),trinity-ct-cfb,1176.6,-1.22,-0.85
+1893,26,Massachusetts,massachusetts-cfb,1046.8,-1.71,-1.19
+1894,1,Yale,yale-cfb,2126.8,2.5,1.75
+1894,2,Pennsylvania,pennsylvania-cfb,1971,1.88,1.31
+1894,3,Princeton,princeton-cfb,1922.9,1.69,1.18
+1894,4,Harvard,harvard-cfb,1906,1.62,1.13
+1894,5,Brown,brown-cfb,1706.2,0.82,0.58
+1894,6,Williams,williams-cfb,1625.4,0.5,0.35
 1894,7,Michigan,michigan-cfb,1590.3,0.36,0.25
 1894,8,Purdue,purdue-cfb,1589.1,0.36,0.25
 1894,9,Dartmouth,dartmouth-cfb,1585.2,0.34,0.24
-1894,10,Minnesota,minnesota-cfb,1580.2,0.32,0.22
-1894,11,Cornell,cornell-cfb,1568.7,0.27,0.19
-1894,12,Wisconsin,wisconsin-cfb,1539.5,0.16,0.11
-1894,13,Army,army-cfb,1529.9,0.12,0.08
-1894,14,Amherst,amherst-cfb,1474.7,-0.1,-0.07
-1894,15,Lafayette,lafayette-cfb,1383.9,-0.46,-0.32
-1894,16,MIT,mit-cfb,1365.5,-0.54,-0.38
-1894,17,Lehigh,lehigh-cfb,1361.5,-0.55,-0.39
+1894,10,Minnesota,minnesota-cfb,1580.1,0.32,0.22
+1894,11,Cornell,cornell-cfb,1568.6,0.27,0.19
+1894,12,Wisconsin,wisconsin-cfb,1539.4,0.16,0.11
+1894,13,Army,army-cfb,1530.1,0.12,0.08
+1894,14,Amherst,amherst-cfb,1474.8,-0.1,-0.07
+1894,15,Lafayette,lafayette-cfb,1383.8,-0.46,-0.32
+1894,16,MIT,mit-cfb,1366.3,-0.53,-0.37
+1894,17,Lehigh,lehigh-cfb,1361.3,-0.55,-0.39
 1894,18,Illinois,illinois-cfb,1357,-0.57,-0.4
-1894,19,Chicago,chicago-cfb,1346,-0.61,-0.43
+1894,19,Chicago,chicago-cfb,1345.9,-0.61,-0.43
 1894,20,Union (NY),union-ny-cfb,1334.8,-0.66,-0.46
-1894,21,Trinity (CT),trinity-ct-cfb,1311.5,-0.75,-0.53
-1894,22,Tufts,tufts-cfb,1298.5,-0.8,-0.56
+1894,21,Trinity (CT),trinity-ct-cfb,1311.9,-0.75,-0.52
+1894,22,Tufts,tufts-cfb,1298.6,-0.8,-0.56
 1894,23,Beloit,beloit-cfb,1282.2,-0.87,-0.61
 1894,24,Wesleyan,wesleyan-cfb,1213.7,-1.14,-0.8
 1894,25,Massachusetts,massachusetts-cfb,1184.4,-1.26,-0.88
 1894,26,Lake Forest,lake-forest-cfb,1178.5,-1.28,-0.9
-1894,27,Northwestern,northwestern-cfb,1165.8,-1.33,-0.93
-1895,1,Yale,yale-cfb,2058.4,2.48,1.73
-1895,2,Pennsylvania,pennsylvania-cfb,1965.1,2.07,1.44
-1895,3,Princeton,princeton-cfb,1891.9,1.74,1.22
-1895,4,Harvard,harvard-cfb,1839.3,1.51,1.05
-1895,5,Michigan,michigan-cfb,1681,0.8,0.56
-1895,6,Army,army-cfb,1642.6,0.63,0.44
+1894,27,Northwestern,northwestern-cfb,1165.7,-1.33,-0.93
+1895,1,Yale,yale-cfb,2058.2,2.48,1.73
+1895,2,Pennsylvania,pennsylvania-cfb,1964.9,2.07,1.44
+1895,3,Princeton,princeton-cfb,1891.7,1.74,1.22
+1895,4,Harvard,harvard-cfb,1839.2,1.51,1.05
+1895,5,Michigan,michigan-cfb,1680.9,0.8,0.56
+1895,6,Army,army-cfb,1642.8,0.63,0.44
 1895,7,Dartmouth,dartmouth-cfb,1575.2,0.33,0.23
-1895,8,Brown,brown-cfb,1570.7,0.31,0.22
-1895,9,Lafayette,lafayette-cfb,1546,0.2,0.14
-1895,10,Minnesota,minnesota-cfb,1535,0.16,0.11
+1895,8,Brown,brown-cfb,1570.9,0.31,0.22
+1895,9,Lafayette,lafayette-cfb,1545.9,0.2,0.14
+1895,10,Minnesota,minnesota-cfb,1534.9,0.16,0.11
 1895,11,Cornell,cornell-cfb,1501,0,0
 1895,12,Wisconsin,wisconsin-cfb,1478.8,-0.09,-0.07
 1895,13,Purdue,purdue-cfb,1468.6,-0.14,-0.1
 1895,14,Chicago,chicago-cfb,1463.4,-0.16,-0.11
 1895,15,Wesleyan,wesleyan-cfb,1453.1,-0.21,-0.15
 1895,16,Williams,williams-cfb,1427.7,-0.32,-0.22
-1895,17,Illinois,illinois-cfb,1426.5,-0.33,-0.23
-1895,18,Amherst,amherst-cfb,1383.1,-0.52,-0.36
-1895,19,Trinity (CT),trinity-ct-cfb,1366.2,-0.59,-0.42
-1895,20,Tufts,tufts-cfb,1356.4,-0.64,-0.45
-1895,21,Lehigh,lehigh-cfb,1347.4,-0.68,-0.47
-1895,22,MIT,mit-cfb,1341.5,-0.7,-0.49
+1895,17,Illinois,illinois-cfb,1426.4,-0.33,-0.23
+1895,18,Amherst,amherst-cfb,1383.2,-0.52,-0.36
+1895,19,Trinity (CT),trinity-ct-cfb,1366.4,-0.59,-0.42
+1895,20,Tufts,tufts-cfb,1356.5,-0.64,-0.45
+1895,21,Lehigh,lehigh-cfb,1347.3,-0.68,-0.47
+1895,22,MIT,mit-cfb,1342,-0.7,-0.49
 1895,23,Northwestern,northwestern-cfb,1337,-0.72,-0.51
 1895,24,Iowa State,iowa-state-cfb,1310.6,-0.84,-0.59
 1895,25,Union (NY),union-ny-cfb,1275.4,-1,-0.7
 1895,26,Lake Forest,lake-forest-cfb,1151,-1.55,-1.08
 1895,27,Massachusetts,massachusetts-cfb,1107.2,-1.74,-1.22
-1896,1,Princeton,princeton-cfb,2002.9,2.38,1.69
-1896,2,Yale,yale-cfb,1946.7,2.11,1.5
+1896,1,Princeton,princeton-cfb,2002.8,2.38,1.69
+1896,2,Yale,yale-cfb,1946.6,2.11,1.5
 1896,3,Pennsylvania,pennsylvania-cfb,1907.7,1.93,1.37
 1896,4,Michigan,michigan-cfb,1721.4,1.05,0.74
-1896,5,Lafayette,lafayette-cfb,1703.9,0.96,0.69
+1896,5,Lafayette,lafayette-cfb,1703.8,0.96,0.69
 1896,6,Harvard,harvard-cfb,1675.4,0.83,0.59
 1896,7,Dartmouth,dartmouth-cfb,1640,0.66,0.47
-1896,8,Army,army-cfb,1613.3,0.54,0.38
-1896,9,Brown,brown-cfb,1584.7,0.4,0.28
+1896,8,Army,army-cfb,1613.4,0.54,0.38
+1896,9,Brown,brown-cfb,1584.8,0.4,0.28
 1896,10,Minnesota,minnesota-cfb,1580.9,0.38,0.27
 1896,11,Chicago,chicago-cfb,1559.6,0.28,0.2
 1896,12,Cornell,cornell-cfb,1537.5,0.18,0.13
@@ -348,36 +348,36 @@ season,rank,program,slug,elo,z,adj_z
 1896,15,Williams,williams-cfb,1484.1,-0.08,-0.05
 1896,16,Northwestern,northwestern-cfb,1482,-0.09,-0.06
 1896,17,Purdue,purdue-cfb,1476.9,-0.11,-0.08
-1896,18,Trinity (CT),trinity-ct-cfb,1447.3,-0.25,-0.18
+1896,18,Trinity (CT),trinity-ct-cfb,1447.4,-0.25,-0.18
 1896,19,Illinois,illinois-cfb,1434.5,-0.31,-0.22
 1896,20,Carlisle,carlisle-cfb,1411.7,-0.42,-0.3
 1896,21,Amherst,amherst-cfb,1370.1,-0.61,-0.44
 1896,22,Lehigh,lehigh-cfb,1337.5,-0.77,-0.55
 1896,23,Navy,navy-cfb,1330.7,-0.8,-0.57
 1896,24,Bucknell,bucknell-cfb,1326,-0.82,-0.58
-1896,25,Dickinson,dickinson-cfb,1283.4,-1.02,-0.73
+1896,25,Dickinson,dickinson-cfb,1283.5,-1.02,-0.73
 1896,26,Bowdoin,bowdoin-cfb,1250.1,-1.18,-0.84
-1896,27,Tufts,tufts-cfb,1233.8,-1.26,-0.89
+1896,27,Tufts,tufts-cfb,1233.9,-1.26,-0.89
 1896,28,Lake Forest,lake-forest-cfb,1231.2,-1.27,-0.9
-1896,29,Franklin & Marshall,franklin-marshall-cfb,1220.6,-1.32,-0.94
+1896,29,Franklin & Marshall,franklin-marshall-cfb,1220.7,-1.32,-0.94
 1896,30,Penn State,penn-state-cfb,1182.4,-1.5,-1.07
 1897,1,Pennsylvania,pennsylvania-cfb,1935.9,2.08,1.46
 1897,2,Princeton,princeton-cfb,1912.4,1.96,1.38
-1897,3,Yale,yale-cfb,1909.2,1.95,1.37
+1897,3,Yale,yale-cfb,1909.1,1.95,1.37
 1897,4,Harvard,harvard-cfb,1760.3,1.24,0.87
 1897,5,Lafayette,lafayette-cfb,1689.8,0.9,0.64
-1897,6,Army,army-cfb,1668.4,0.8,0.56
+1897,6,Army,army-cfb,1668.5,0.8,0.56
 1897,7,Michigan,michigan-cfb,1632.7,0.63,0.44
 1897,8,Wisconsin,wisconsin-cfb,1618.7,0.57,0.4
 1897,9,Chicago,chicago-cfb,1610.9,0.53,0.37
-1897,10,Dartmouth,dartmouth-cfb,1595.5,0.45,0.32
-1897,11,Brown,brown-cfb,1555.3,0.26,0.19
+1897,10,Dartmouth,dartmouth-cfb,1595.6,0.45,0.32
+1897,11,Brown,brown-cfb,1555.4,0.26,0.19
 1897,12,Cornell,cornell-cfb,1551.6,0.25,0.17
 1897,13,Carlisle,carlisle-cfb,1527.3,0.13,0.09
 1897,14,Wesleyan,wesleyan-cfb,1470.9,-0.14,-0.1
 1897,15,Navy,navy-cfb,1440.1,-0.29,-0.2
 1897,16,Illinois,illinois-cfb,1417.8,-0.39,-0.28
-1897,17,Trinity (CT),trinity-ct-cfb,1398.3,-0.48,-0.34
+1897,17,Trinity (CT),trinity-ct-cfb,1398.4,-0.48,-0.34
 1897,18,Minnesota,minnesota-cfb,1390.7,-0.52,-0.37
 1897,19,Purdue,purdue-cfb,1384.1,-0.55,-0.39
 1897,20,Dickinson,dickinson-cfb,1381.9,-0.56,-0.4
@@ -385,9 +385,9 @@ season,rank,program,slug,elo,z,adj_z
 1897,22,Bucknell,bucknell-cfb,1311.5,-0.9,-0.63
 1897,23,Lehigh,lehigh-cfb,1283.9,-1.03,-0.72
 1897,24,Penn State,penn-state-cfb,1269.4,-1.1,-0.77
-1897,25,Tufts,tufts-cfb,1262.9,-1.13,-0.79
+1897,25,Tufts,tufts-cfb,1263,-1.13,-0.79
 1897,26,Williams,williams-cfb,1240.5,-1.24,-0.87
-1897,27,Amherst,amherst-cfb,1236,-1.26,-0.88
+1897,27,Amherst,amherst-cfb,1236.1,-1.26,-0.88
 1897,28,Franklin & Marshall,franklin-marshall-cfb,1165.7,-1.59,-1.12
 1898,1,Harvard,harvard-cfb,1965.4,2.09,1.49
 1898,2,Princeton,princeton-cfb,1942.5,1.99,1.42
@@ -400,17 +400,17 @@ season,rank,program,slug,elo,z,adj_z
 1898,9,Cornell,cornell-cfb,1662.9,0.73,0.52
 1898,10,Army,army-cfb,1638.9,0.62,0.45
 1898,11,Carlisle,carlisle-cfb,1611.3,0.5,0.36
-1898,12,Brown,brown-cfb,1595,0.43,0.3
+1898,12,Brown,brown-cfb,1595,0.43,0.31
 1898,13,Navy,navy-cfb,1567.7,0.3,0.22
 1898,14,Penn State,penn-state-cfb,1482.6,-0.08,-0.06
 1898,15,Bowdoin,bowdoin-cfb,1445.3,-0.25,-0.18
 1898,16,Dickinson,dickinson-cfb,1445.1,-0.25,-0.18
-1898,17,MIT,mit-cfb,1408,-0.41,-0.3
+1898,17,MIT,mit-cfb,1408.2,-0.41,-0.29
 1898,18,Lafayette,lafayette-cfb,1391.3,-0.49,-0.35
 1898,19,Dartmouth,dartmouth-cfb,1381.9,-0.53,-0.38
 1898,20,Northwestern,northwestern-cfb,1378.4,-0.55,-0.39
 1898,21,Amherst,amherst-cfb,1374.8,-0.56,-0.4
-1898,22,Minnesota,minnesota-cfb,1340.1,-0.72,-0.51
+1898,22,Minnesota,minnesota-cfb,1340,-0.72,-0.51
 1898,23,Lehigh,lehigh-cfb,1338.2,-0.73,-0.52
 1898,24,Purdue,purdue-cfb,1319.9,-0.81,-0.58
 1898,25,Illinois,illinois-cfb,1298.5,-0.91,-0.65
@@ -431,7 +431,7 @@ season,rank,program,slug,elo,z,adj_z
 1899,9,Lafayette,lafayette-cfb,1722.8,1.04,0.77
 1899,10,Cornell,cornell-cfb,1706.8,0.96,0.71
 1899,11,Michigan,michigan-cfb,1701.5,0.94,0.7
-1899,12,Brown,brown-cfb,1649,0.69,0.51
+1899,12,Brown,brown-cfb,1649,0.69,0.52
 1899,13,Army,army-cfb,1565.1,0.3,0.22
 1899,14,Navy,navy-cfb,1552.3,0.24,0.18
 1899,15,Columbia,columbia-cfb,1543.6,0.2,0.15
@@ -446,7 +446,7 @@ season,rank,program,slug,elo,z,adj_z
 1899,24,Minnesota,minnesota-cfb,1405.1,-0.44,-0.33
 1899,25,Dickinson,dickinson-cfb,1383.1,-0.54,-0.4
 1899,26,Notre Dame,notre-dame-cfb,1382.5,-0.55,-0.41
-1899,27,Penn State,penn-state-cfb,1372.2,-0.6,-0.44
+1899,27,Penn State,penn-state-cfb,1372.1,-0.6,-0.44
 1899,28,Tufts,tufts-cfb,1371.8,-0.6,-0.44
 1899,29,Amherst,amherst-cfb,1363.1,-0.64,-0.47
 1899,30,Syracuse,syracuse-cfb,1339.1,-0.75,-0.56
@@ -496,7 +496,7 @@ season,rank,program,slug,elo,z,adj_z
 1900,33,Trinity (CT),trinity-ct-cfb,1317.7,-0.91,-0.68
 1900,34,Massachusetts,massachusetts-cfb,1305.7,-0.97,-0.72
 1900,35,Purdue,purdue-cfb,1305.3,-0.97,-0.72
-1900,36,Holy Cross,holy-cross-cfb,1278.4,-1.11,-0.82
+1900,36,Holy Cross,holy-cross-cfb,1278.5,-1.11,-0.82
 1900,37,Penn State,penn-state-cfb,1268.9,-1.15,-0.86
 1900,38,Grinnell,grinnell-cfb,1268.4,-1.16,-0.86
 1900,39,Bucknell,bucknell-cfb,1261,-1.19,-0.89
@@ -1843,619 +1843,619 @@ season,rank,program,slug,elo,z,adj_z
 1918,70,Lafayette,lafayette-cfb,1207.6,-1.73,-1.43
 1918,71,Wofford,wofford-cfb,1199.2,-1.78,-1.47
 1918,72,Stanford,stanford-cfb,1000,-2.95,-2.45
-1919,1,Texas A&M,texas-a-m-cfb,1790.1,1.76,1.51
-1919,2,Illinois,illinois-cfb,1780.4,1.7,1.46
-1919,3,Pittsburgh,pittsburgh-cfb,1779,1.69,1.45
-1919,4,Notre Dame,notre-dame-cfb,1776.8,1.67,1.44
-1919,5,Georgia Tech,georgia-tech-cfb,1773.3,1.65,1.42
-1919,6,Penn State,penn-state-cfb,1757.7,1.56,1.34
-1919,7,Colgate,colgate-cfb,1737.2,1.43,1.23
-1919,8,West Virginia,west-virginia-cfb,1736.2,1.43,1.23
-1919,9,Georgetown,georgetown-cfb,1730.9,1.4,1.2
-1919,10,Harvard,harvard-cfb,1727,1.37,1.18
-1919,11,Minnesota,minnesota-cfb,1712.9,1.29,1.11
-1919,12,Ohio State,ohio-state-cfb,1711.8,1.28,1.1
-1919,13,Navy,navy-cfb,1708.5,1.26,1.09
-1919,14,Washington & Jefferson,washington-jefferson-cfb,1703.9,1.23,1.06
-1919,15,Syracuse,syracuse-cfb,1701.7,1.22,1.05
-1919,16,Alabama,alabama-cfb,1696.7,1.19,1.02
-1919,17,Washington & Lee,washington-lee-cfb,1694.1,1.17,1.01
-1919,18,Auburn,auburn-cfb,1688.4,1.14,0.98
-1919,19,Clemson,clemson-cfb,1656.6,0.95,0.82
-1919,20,Iowa,iowa-cfb,1646.5,0.89,0.76
-1919,21,Vanderbilt,vanderbilt-cfb,1642,0.86,0.74
-1919,22,Wisconsin,wisconsin-cfb,1633.9,0.81,0.7
-1919,23,Centre,centre-cfb,1631,0.79,0.68
-1919,24,Oklahoma,oklahoma-cfb,1625.5,0.76,0.65
-1919,25,North Carolina State,north-carolina-state-cfb,1623.3,0.75,0.64
-1919,26,Yale,yale-cfb,1620.3,0.73,0.63
-1919,27,Army,army-cfb,1619.6,0.72,0.62
-1919,28,Princeton,princeton-cfb,1618.3,0.72,0.62
-1919,29,Texas,texas-cfb,1617.8,0.71,0.61
-1919,30,Mississippi State,mississippi-state-cfb,1607.2,0.65,0.56
-1919,31,Colorado State,colorado-state-cfb,1605.7,0.64,0.55
-1919,32,Missouri,missouri-cfb,1604.7,0.63,0.55
-1919,33,Nebraska,nebraska-cfb,1586.8,0.53,0.45
-1919,34,LSU,lsu-cfb,1576.4,0.46,0.4
-1919,35,Pennsylvania,pennsylvania-cfb,1566.7,0.4,0.35
-1919,36,VMI,vmi-cfb,1565.6,0.4,0.34
-1919,37,Georgia,georgia-cfb,1562.1,0.38,0.32
-1919,38,Chicago,chicago-cfb,1550.8,0.31,0.26
-1919,39,Dartmouth,dartmouth-cfb,1542.9,0.26,0.22
-1919,40,Rutgers,rutgers-cfb,1539,0.24,0.2
-1919,41,Iowa State,iowa-state-cfb,1536.2,0.22,0.19
-1919,42,Virginia Tech,virginia-tech-cfb,1535.5,0.21,0.18
-1919,43,Washington University,washington-university-cfb,1535,0.21,0.18
-1919,44,Utah State,utah-state-cfb,1533.3,0.2,0.17
-1919,45,Rice,rice-cfb,1528,0.17,0.15
-1919,46,North Carolina,north-carolina-cfb,1520.8,0.13,0.11
-1919,47,Michigan,michigan-cfb,1519.5,0.12,0.1
-1919,48,Lehigh,lehigh-cfb,1515,0.09,0.08
-1919,49,Davidson,davidson-cfb,1512.9,0.08,0.07
-1919,50,Tulane,tulane-cfb,1508.6,0.05,0.05
-1919,51,Presbyterian,presbyterian-cfb,1507,0.04,0.04
-1919,52,Kansas,kansas-cfb,1506.1,0.04,0.03
-1919,53,Washington State,washington-state-cfb,1497.5,-0.02,-0.01
-1919,54,Indiana,indiana-cfb,1496.8,-0.02,-0.02
-1919,55,Colorado College,colorado-college-cfb,1495.6,-0.03,-0.02
-1919,56,Washington,washington-cfb,1495.5,-0.03,-0.02
-1919,57,Oregon,oregon-cfb,1494.9,-0.03,-0.03
-1919,58,Tennessee,tennessee-cfb,1488.8,-0.07,-0.06
-1919,59,Colorado,colorado-cfb,1477.4,-0.14,-0.12
-1919,60,Lafayette,lafayette-cfb,1475,-0.15,-0.13
-1919,61,Brown,brown-cfb,1468.6,-0.19,-0.16
-1919,62,Maryland,maryland-cfb,1466.8,-0.2,-0.17
-1919,63,Utah,utah-cfb,1459.5,-0.25,-0.21
-1919,64,Furman,furman-cfb,1437.2,-0.38,-0.33
-1919,65,Baylor,baylor-cfb,1428.3,-0.43,-0.37
-1919,66,Kentucky,kentucky-cfb,1427.2,-0.44,-0.38
-1919,67,California,california-cfb,1419.5,-0.49,-0.42
-1919,68,Florida,florida-cfb,1419.4,-0.49,-0.42
-1919,69,Bucknell,bucknell-cfb,1419.3,-0.49,-0.42
-1919,70,Colorado Mines,colorado-mines-cfb,1413.7,-0.52,-0.45
-1919,71,Oklahoma State,oklahoma-state-cfb,1382.1,-0.71,-0.61
-1919,72,Citadel,citadel-cfb,1379.7,-0.73,-0.63
-1919,73,Wake Forest,wake-forest-cfb,1376.4,-0.75,-0.64
-1919,74,Purdue,purdue-cfb,1376.2,-0.75,-0.64
-1919,75,Northwestern,northwestern-cfb,1371.8,-0.78,-0.67
-1919,76,Mississippi,mississippi-cfb,1370.5,-0.78,-0.67
-1919,77,Mississippi College,mississippi-college-cfb,1361.2,-0.84,-0.72
-1919,78,Kansas State,kansas-state-cfb,1360.8,-0.84,-0.72
-1919,79,Virginia,virginia-cfb,1356.9,-0.87,-0.74
-1919,80,Wofford,wofford-cfb,1342.4,-0.95,-0.82
-1919,81,Boston College,boston-college-cfb,1332.8,-1.01,-0.87
-1919,82,SMU,smu-cfb,1331,-1.02,-0.88
-1919,83,Southwestern,southwestern-cfb,1328.8,-1.04,-0.89
-1919,84,Sewanee,sewanee-cfb,1315.8,-1.11,-0.96
-1919,85,Drake,drake-cfb,1297.7,-1.22,-1.05
-1919,86,Cornell,cornell-cfb,1294.8,-1.24,-1.07
-1919,87,Oregon State,oregon-state-cfb,1291.2,-1.26,-1.09
-1919,88,Wyoming,wyoming-cfb,1291,-1.26,-1.09
-1919,89,Arkansas,arkansas-cfb,1277.9,-1.34,-1.16
-1919,90,TCU,tcu-cfb,1276.5,-1.35,-1.16
-1919,91,South Carolina,south-carolina-cfb,1260.8,-1.45,-1.25
-1919,92,Spring Hill,spring-hill-cfb,1247.2,-1.53,-1.32
-1919,93,Denver,denver-cfb,1228.1,-1.64,-1.42
-1919,94,Samford,samford-cfb,1216.2,-1.72,-1.48
-1919,95,Erskine,erskine-cfb,1204.4,-1.79,-1.54
-1919,96,Stanford,stanford-cfb,1201.5,-1.81,-1.55
-1919,97,Grinnell,grinnell-cfb,1149.4,-2.12,-1.83
-1919,98,Oglethorpe,oglethorpe-cfb,1147.1,-2.14,-1.84
-1919,99,Newberry,newberry-cfb,1141.8,-2.17,-1.87
-1920,1,Georgia Tech,georgia-tech-cfb,1861.7,1.92,1.65
-1920,2,Pittsburgh,pittsburgh-cfb,1842.2,1.82,1.56
-1920,3,Notre Dame,notre-dame-cfb,1818.3,1.69,1.45
-1920,4,Penn State,penn-state-cfb,1810.8,1.65,1.42
-1920,5,Harvard,harvard-cfb,1799.8,1.59,1.37
-1920,6,Princeton,princeton-cfb,1778,1.48,1.27
-1920,7,Georgia,georgia-cfb,1762.7,1.4,1.2
-1920,8,Texas A&M,texas-a-m-cfb,1758.4,1.37,1.18
-1920,9,Texas,texas-cfb,1753,1.34,1.15
-1920,10,VMI,vmi-cfb,1750.2,1.33,1.14
-1920,11,Alabama,alabama-cfb,1750.1,1.33,1.14
-1920,12,Oklahoma,oklahoma-cfb,1740.2,1.28,1.1
-1920,13,California,california-cfb,1732.6,1.24,1.06
-1920,14,Auburn,auburn-cfb,1731.1,1.23,1.05
-1920,15,Illinois,illinois-cfb,1719.1,1.16,1
-1920,16,Wisconsin,wisconsin-cfb,1710.9,1.12,0.96
-1920,17,Colorado State,colorado-state-cfb,1707.3,1.1,0.95
-1920,18,Ohio State,ohio-state-cfb,1703,1.08,0.93
-1920,19,Centre,centre-cfb,1700.9,1.07,0.92
-1920,20,Dartmouth,dartmouth-cfb,1689,1,0.86
-1920,21,Syracuse,syracuse-cfb,1676.6,0.94,0.81
-1920,22,Iowa,iowa-cfb,1667.8,0.89,0.77
-1920,23,Navy,navy-cfb,1647.3,0.78,0.67
-1920,24,Missouri,missouri-cfb,1635.6,0.72,0.62
-1920,25,Michigan,michigan-cfb,1628.2,0.68,0.59
-1920,26,Indiana,indiana-cfb,1628.1,0.68,0.58
-1920,27,Washington & Jefferson,washington-jefferson-cfb,1625.4,0.67,0.57
-1920,28,Furman,furman-cfb,1617.7,0.63,0.54
-1920,29,North Carolina State,north-carolina-state-cfb,1615.5,0.61,0.53
-1920,30,Maryland,maryland-cfb,1612.2,0.6,0.51
-1920,31,Tennessee,tennessee-cfb,1608.4,0.58,0.5
-1920,32,Vanderbilt,vanderbilt-cfb,1604.1,0.55,0.48
-1920,33,Washington & Lee,washington-lee-cfb,1598.3,0.52,0.45
-1920,34,Yale,yale-cfb,1596.8,0.51,0.44
-1920,35,Nebraska,nebraska-cfb,1594.1,0.5,0.43
-1920,36,Mississippi State,mississippi-state-cfb,1568.4,0.36,0.31
-1920,37,West Virginia,west-virginia-cfb,1566.8,0.35,0.31
-1920,38,Tulane,tulane-cfb,1565.1,0.35,0.3
-1920,39,Lafayette,lafayette-cfb,1549.5,0.26,0.23
-1920,40,Colorado College,colorado-college-cfb,1547.7,0.25,0.22
-1920,41,Kansas,kansas-cfb,1542.1,0.22,0.19
-1920,42,Rice,rice-cfb,1541.4,0.22,0.19
-1920,43,Presbyterian,presbyterian-cfb,1538.2,0.2,0.17
-1920,44,Washington State,washington-state-cfb,1535.1,0.19,0.16
-1920,45,Chicago,chicago-cfb,1530.8,0.16,0.14
-1920,46,Davidson,davidson-cfb,1528.6,0.15,0.13
-1920,47,Lehigh,lehigh-cfb,1525.2,0.13,0.11
-1920,48,Iowa State,iowa-state-cfb,1524.1,0.13,0.11
-1920,49,Pennsylvania,pennsylvania-cfb,1516.3,0.09,0.07
-1920,50,Colorado,colorado-cfb,1515.2,0.08,0.07
-1920,51,Brown,brown-cfb,1510.3,0.05,0.05
-1920,52,Virginia,virginia-cfb,1503.7,0.02,0.02
-1920,53,LSU,lsu-cfb,1499.3,0,0
-1920,54,TCU,tcu-cfb,1472.4,-0.15,-0.13
-1920,55,Clemson,clemson-cfb,1457.7,-0.22,-0.19
-1920,56,Utah State,utah-state-cfb,1452.4,-0.25,-0.22
-1920,57,Minnesota,minnesota-cfb,1451.4,-0.26,-0.22
-1920,58,Northwestern,northwestern-cfb,1448.1,-0.28,-0.24
-1920,59,Cornell,cornell-cfb,1437.6,-0.33,-0.29
-1920,60,Washington University,washington-university-cfb,1419.5,-0.43,-0.37
-1920,61,Colgate,colgate-cfb,1415,-0.45,-0.39
-1920,62,Birmingham Southern,birmingham-southern-cfb,1401.2,-0.52,-0.45
-1920,63,Arkansas,arkansas-cfb,1398.6,-0.54,-0.46
-1920,64,South Carolina,south-carolina-cfb,1388.2,-0.59,-0.51
-1920,65,Virginia Tech,virginia-tech-cfb,1382.6,-0.62,-0.54
-1920,66,Sewanee,sewanee-cfb,1379.5,-0.64,-0.55
-1920,67,Florida,florida-cfb,1375.4,-0.66,-0.57
-1920,68,Drake,drake-cfb,1375.1,-0.66,-0.57
-1920,69,Oglethorpe,oglethorpe-cfb,1372.8,-0.68,-0.58
-1920,70,Oregon,oregon-cfb,1371,-0.69,-0.59
-1920,71,Mississippi College,mississippi-college-cfb,1367.8,-0.7,-0.6
-1920,72,Stanford,stanford-cfb,1355.8,-0.77,-0.66
-1920,73,North Carolina,north-carolina-cfb,1352.1,-0.79,-0.68
-1920,74,Wyoming,wyoming-cfb,1351.4,-0.79,-0.68
-1920,75,Baylor,baylor-cfb,1343.2,-0.83,-0.72
-1920,76,Kansas State,kansas-state-cfb,1342.1,-0.84,-0.72
-1920,77,Purdue,purdue-cfb,1337.1,-0.87,-0.74
-1920,78,Oregon State,oregon-state-cfb,1330.6,-0.9,-0.77
-1920,79,Kentucky,kentucky-cfb,1327.9,-0.91,-0.79
-1920,80,Washington,washington-cfb,1319.2,-0.96,-0.83
-1920,81,Denver,denver-cfb,1309.4,-1.01,-0.87
-1920,82,Citadel,citadel-cfb,1300.1,-1.06,-0.91
-1920,83,Grinnell,grinnell-cfb,1292.2,-1.1,-0.95
-1920,84,Utah,utah-cfb,1292.1,-1.1,-0.95
-1920,85,Samford,samford-cfb,1286.9,-1.13,-0.97
-1920,86,Rutgers,rutgers-cfb,1279.6,-1.17,-1.01
-1920,87,Wake Forest,wake-forest-cfb,1267.2,-1.24,-1.06
-1920,88,Phillips,phillips-cfb,1244.8,-1.36,-1.17
-1920,89,Colorado Mines,colorado-mines-cfb,1227.2,-1.45,-1.25
-1920,90,SMU,smu-cfb,1211.3,-1.53,-1.32
-1920,91,UT-Chattanooga,ut-chattanooga-cfb,1187.8,-1.66,-1.43
-1920,92,Southwestern,southwestern-cfb,1171.3,-1.75,-1.5
-1920,93,Oklahoma State,oklahoma-state-cfb,1170.4,-1.75,-1.5
-1920,94,Wofford,wofford-cfb,1163,-1.79,-1.54
-1920,95,Newberry,newberry-cfb,1072.4,-2.27,-1.95
-1920,96,Mercer,mercer-cfb,1015.6,-2.57,-2.21
-1921,1,Penn State,penn-state-cfb,1884.4,2,1.74
-1921,2,Georgia Tech,georgia-tech-cfb,1842.8,1.79,1.55
-1921,3,Nebraska,nebraska-cfb,1822.2,1.68,1.46
-1921,4,Notre Dame,notre-dame-cfb,1816.8,1.65,1.43
-1921,5,Centre,centre-cfb,1811.5,1.62,1.41
-1921,6,Washington & Jefferson,washington-jefferson-cfb,1805.4,1.59,1.38
-1921,7,Vanderbilt,vanderbilt-cfb,1794.2,1.53,1.33
-1921,8,Iowa,iowa-cfb,1791.7,1.52,1.32
-1921,9,California,california-cfb,1789.2,1.51,1.31
-1921,10,Texas A&M,texas-a-m-cfb,1763.8,1.37,1.19
-1921,11,Lafayette,lafayette-cfb,1752.1,1.31,1.14
-1921,12,Harvard,harvard-cfb,1751,1.31,1.13
-1921,13,Georgia,georgia-cfb,1746.1,1.28,1.11
-1921,14,Wisconsin,wisconsin-cfb,1744.6,1.27,1.1
-1921,15,Navy,navy-cfb,1727,1.18,1.03
-1921,16,Pittsburgh,pittsburgh-cfb,1722.4,1.16,1
-1921,17,Texas,texas-cfb,1718.2,1.14,0.99
-1921,18,Cornell,cornell-cfb,1705,1.07,0.93
-1921,19,Chicago,chicago-cfb,1703.3,1.06,0.92
-1921,20,Ohio State,ohio-state-cfb,1699.1,1.04,0.9
-1921,21,Princeton,princeton-cfb,1695.6,1.02,0.88
-1921,22,Syracuse,syracuse-cfb,1687.2,0.98,0.85
-1921,23,Yale,yale-cfb,1686.7,0.97,0.84
-1921,24,Auburn,auburn-cfb,1664.9,0.86,0.74
-1921,25,Furman,furman-cfb,1660.8,0.84,0.73
-1921,26,Tennessee,tennessee-cfb,1656.7,0.82,0.71
-1921,27,Dartmouth,dartmouth-cfb,1656.6,0.82,0.71
-1921,28,Michigan,michigan-cfb,1653.8,0.8,0.69
+1919,1,Texas A&M,texas-a-m-cfb,1788.1,1.74,1.49
+1919,2,Illinois,illinois-cfb,1781,1.69,1.46
+1919,3,Pittsburgh,pittsburgh-cfb,1779.7,1.69,1.45
+1919,4,Notre Dame,notre-dame-cfb,1777.5,1.67,1.44
+1919,5,Georgia Tech,georgia-tech-cfb,1774,1.65,1.42
+1919,6,Penn State,penn-state-cfb,1758.4,1.56,1.34
+1919,7,Colgate,colgate-cfb,1737.8,1.43,1.23
+1919,8,West Virginia,west-virginia-cfb,1736.8,1.43,1.23
+1919,9,Georgetown,georgetown-cfb,1731.5,1.4,1.2
+1919,10,Harvard,harvard-cfb,1727.7,1.37,1.18
+1919,11,Minnesota,minnesota-cfb,1713.5,1.29,1.11
+1919,12,Ohio State,ohio-state-cfb,1712.5,1.28,1.1
+1919,13,Navy,navy-cfb,1709.1,1.26,1.08
+1919,14,Washington & Jefferson,washington-jefferson-cfb,1704.5,1.23,1.06
+1919,15,Syracuse,syracuse-cfb,1702.3,1.22,1.05
+1919,16,Alabama,alabama-cfb,1697.4,1.19,1.02
+1919,17,Washington & Lee,washington-lee-cfb,1694.8,1.17,1.01
+1919,18,Auburn,auburn-cfb,1689,1.14,0.98
+1919,19,Clemson,clemson-cfb,1657.3,0.95,0.82
+1919,20,Iowa,iowa-cfb,1647.2,0.89,0.76
+1919,21,Vanderbilt,vanderbilt-cfb,1642.7,0.86,0.74
+1919,22,Wisconsin,wisconsin-cfb,1634.6,0.81,0.7
+1919,23,Centre,centre-cfb,1631.6,0.79,0.68
+1919,24,Oklahoma,oklahoma-cfb,1624.8,0.75,0.65
+1919,25,North Carolina State,north-carolina-state-cfb,1623.9,0.75,0.64
+1919,26,Yale,yale-cfb,1621,0.73,0.63
+1919,27,Army,army-cfb,1620.3,0.72,0.62
+1919,28,Princeton,princeton-cfb,1619,0.72,0.62
+1919,29,Texas,texas-cfb,1618.3,0.71,0.61
+1919,30,Mississippi State,mississippi-state-cfb,1607.9,0.65,0.56
+1919,31,Colorado State,colorado-state-cfb,1606.3,0.64,0.55
+1919,32,Missouri,missouri-cfb,1605.3,0.63,0.55
+1919,33,Nebraska,nebraska-cfb,1587.5,0.53,0.45
+1919,34,LSU,lsu-cfb,1577,0.46,0.4
+1919,35,Pennsylvania,pennsylvania-cfb,1567.4,0.41,0.35
+1919,36,VMI,vmi-cfb,1566.2,0.4,0.34
+1919,37,Georgia,georgia-cfb,1562.7,0.38,0.33
+1919,38,Chicago,chicago-cfb,1551.5,0.31,0.27
+1919,39,Dartmouth,dartmouth-cfb,1543.6,0.26,0.23
+1919,40,Rutgers,rutgers-cfb,1539.6,0.24,0.21
+1919,41,Iowa State,iowa-state-cfb,1536.8,0.22,0.19
+1919,42,Virginia Tech,virginia-tech-cfb,1536.2,0.22,0.19
+1919,43,Washington University,washington-university-cfb,1535.6,0.21,0.18
+1919,44,Utah State,utah-state-cfb,1534,0.2,0.18
+1919,45,Rice,rice-cfb,1528.7,0.17,0.15
+1919,46,North Carolina,north-carolina-cfb,1521.5,0.13,0.11
+1919,47,Michigan,michigan-cfb,1520.1,0.12,0.1
+1919,48,Lehigh,lehigh-cfb,1515.7,0.09,0.08
+1919,49,Davidson,davidson-cfb,1513.6,0.08,0.07
+1919,50,Tulane,tulane-cfb,1509.3,0.06,0.05
+1919,51,Presbyterian,presbyterian-cfb,1507.7,0.05,0.04
+1919,52,Kansas,kansas-cfb,1506.8,0.04,0.04
+1919,53,Washington State,washington-state-cfb,1498.2,-0.01,-0.01
+1919,54,Indiana,indiana-cfb,1497.4,-0.02,-0.01
+1919,55,Colorado College,colorado-college-cfb,1496.2,-0.02,-0.02
+1919,56,Washington,washington-cfb,1496.2,-0.02,-0.02
+1919,57,Oregon,oregon-cfb,1495.6,-0.03,-0.02
+1919,58,Tennessee,tennessee-cfb,1489.5,-0.06,-0.05
+1919,59,Colorado,colorado-cfb,1478,-0.13,-0.11
+1919,60,Lafayette,lafayette-cfb,1475.7,-0.15,-0.13
+1919,61,Brown,brown-cfb,1469.2,-0.19,-0.16
+1919,62,Maryland,maryland-cfb,1467.5,-0.2,-0.17
+1919,63,Utah,utah-cfb,1460.1,-0.24,-0.21
+1919,64,Furman,furman-cfb,1437.9,-0.37,-0.32
+1919,65,Kentucky,kentucky-cfb,1427.9,-0.43,-0.37
+1919,66,Baylor,baylor-cfb,1422.2,-0.47,-0.4
+1919,67,California,california-cfb,1420.1,-0.48,-0.41
+1919,68,Florida,florida-cfb,1420,-0.48,-0.41
+1919,69,Bucknell,bucknell-cfb,1419.9,-0.48,-0.42
+1919,70,Colorado Mines,colorado-mines-cfb,1414.4,-0.52,-0.44
+1919,71,Citadel,citadel-cfb,1380.3,-0.72,-0.62
+1919,72,Wake Forest,wake-forest-cfb,1377,-0.74,-0.64
+1919,73,Purdue,purdue-cfb,1376.8,-0.74,-0.64
+1919,74,Oklahoma State,oklahoma-state-cfb,1375.9,-0.75,-0.64
+1919,75,Northwestern,northwestern-cfb,1372.4,-0.77,-0.66
+1919,76,Mississippi,mississippi-cfb,1371.1,-0.78,-0.67
+1919,77,Mississippi College,mississippi-college-cfb,1361.9,-0.83,-0.72
+1919,78,Kansas State,kansas-state-cfb,1361.5,-0.83,-0.72
+1919,79,Virginia,virginia-cfb,1357.6,-0.86,-0.74
+1919,80,Wofford,wofford-cfb,1343,-0.95,-0.81
+1919,81,Boston College,boston-college-cfb,1333.5,-1,-0.86
+1919,82,SMU,smu-cfb,1330.9,-1.02,-0.88
+1919,83,Southwestern,southwestern-cfb,1322.7,-1.07,-0.92
+1919,84,Sewanee,sewanee-cfb,1316.1,-1.11,-0.95
+1919,85,Drake,drake-cfb,1298.4,-1.21,-1.05
+1919,86,Cornell,cornell-cfb,1295.5,-1.23,-1.06
+1919,87,Oregon State,oregon-state-cfb,1291.8,-1.25,-1.08
+1919,88,Wyoming,wyoming-cfb,1291.6,-1.26,-1.08
+1919,89,Arkansas,arkansas-cfb,1278.6,-1.33,-1.15
+1919,90,South Carolina,south-carolina-cfb,1261.5,-1.44,-1.24
+1919,91,Spring Hill,spring-hill-cfb,1247.9,-1.52,-1.31
+1919,92,TCU,tcu-cfb,1237.3,-1.58,-1.36
+1919,93,Denver,denver-cfb,1228.8,-1.63,-1.41
+1919,94,Samford,samford-cfb,1216.8,-1.71,-1.47
+1919,95,Erskine,erskine-cfb,1205.1,-1.78,-1.53
+1919,96,Stanford,stanford-cfb,1202.2,-1.79,-1.54
+1919,97,Grinnell,grinnell-cfb,1150.1,-2.11,-1.81
+1919,98,Oglethorpe,oglethorpe-cfb,1147.8,-2.12,-1.83
+1919,99,Newberry,newberry-cfb,1142.4,-2.15,-1.85
+1920,1,Georgia Tech,georgia-tech-cfb,1862.1,1.92,1.65
+1920,2,Pittsburgh,pittsburgh-cfb,1842.6,1.82,1.56
+1920,3,Notre Dame,notre-dame-cfb,1818.7,1.69,1.45
+1920,4,Penn State,penn-state-cfb,1811.2,1.65,1.42
+1920,5,Harvard,harvard-cfb,1800.2,1.59,1.37
+1920,6,Princeton,princeton-cfb,1778.4,1.48,1.27
+1920,7,Georgia,georgia-cfb,1763.2,1.4,1.2
+1920,8,Texas A&M,texas-a-m-cfb,1756.8,1.36,1.17
+1920,9,Texas,texas-cfb,1752.4,1.34,1.15
+1920,10,VMI,vmi-cfb,1750.6,1.33,1.14
+1920,11,Alabama,alabama-cfb,1750.5,1.33,1.14
+1920,12,Oklahoma,oklahoma-cfb,1739.7,1.27,1.09
+1920,13,California,california-cfb,1733,1.24,1.06
+1920,14,Auburn,auburn-cfb,1731.5,1.23,1.06
+1920,15,Illinois,illinois-cfb,1719.6,1.17,1
+1920,16,Wisconsin,wisconsin-cfb,1711.3,1.12,0.96
+1920,17,Colorado State,colorado-state-cfb,1707.8,1.1,0.95
+1920,18,Ohio State,ohio-state-cfb,1703.4,1.08,0.93
+1920,19,Centre,centre-cfb,1698.7,1.05,0.91
+1920,20,Dartmouth,dartmouth-cfb,1689.4,1.01,0.86
+1920,21,Syracuse,syracuse-cfb,1677,0.94,0.81
+1920,22,Iowa,iowa-cfb,1668.2,0.89,0.77
+1920,23,Navy,navy-cfb,1647.7,0.78,0.67
+1920,24,Missouri,missouri-cfb,1635.8,0.72,0.62
+1920,25,Michigan,michigan-cfb,1628.6,0.68,0.59
+1920,26,Indiana,indiana-cfb,1628.5,0.68,0.59
+1920,27,Washington & Jefferson,washington-jefferson-cfb,1625.8,0.67,0.57
+1920,28,Furman,furman-cfb,1618.1,0.63,0.54
+1920,29,North Carolina State,north-carolina-state-cfb,1615.9,0.62,0.53
+1920,30,Maryland,maryland-cfb,1612.6,0.6,0.51
+1920,31,Tennessee,tennessee-cfb,1608.8,0.58,0.5
+1920,32,Vanderbilt,vanderbilt-cfb,1604.5,0.55,0.48
+1920,33,Washington & Lee,washington-lee-cfb,1598.7,0.52,0.45
+1920,34,Yale,yale-cfb,1597.3,0.52,0.44
+1920,35,Nebraska,nebraska-cfb,1594.5,0.5,0.43
+1920,36,Mississippi State,mississippi-state-cfb,1568.8,0.37,0.31
+1920,37,West Virginia,west-virginia-cfb,1567.3,0.36,0.31
+1920,38,Tulane,tulane-cfb,1565.5,0.35,0.3
+1920,39,Lafayette,lafayette-cfb,1549.9,0.26,0.23
+1920,40,Colorado College,colorado-college-cfb,1548.2,0.26,0.22
+1920,41,Kansas,kansas-cfb,1542.5,0.23,0.19
+1920,42,Rice,rice-cfb,1540.7,0.22,0.19
+1920,43,Presbyterian,presbyterian-cfb,1538.6,0.2,0.18
+1920,44,Washington State,washington-state-cfb,1535.5,0.19,0.16
+1920,45,Chicago,chicago-cfb,1531.3,0.17,0.14
+1920,46,Davidson,davidson-cfb,1529.1,0.15,0.13
+1920,47,Lehigh,lehigh-cfb,1525.6,0.14,0.12
+1920,48,Iowa State,iowa-state-cfb,1524.5,0.13,0.11
+1920,49,Pennsylvania,pennsylvania-cfb,1516.7,0.09,0.08
+1920,50,Colorado,colorado-cfb,1515.3,0.08,0.07
+1920,51,Brown,brown-cfb,1510.7,0.06,0.05
+1920,52,Virginia,virginia-cfb,1504,0.02,0.02
+1920,53,LSU,lsu-cfb,1499.6,0,0
+1920,54,TCU,tcu-cfb,1461.2,-0.21,-0.18
+1920,55,Clemson,clemson-cfb,1458.2,-0.22,-0.19
+1920,56,Utah State,utah-state-cfb,1452.7,-0.25,-0.22
+1920,57,Minnesota,minnesota-cfb,1451.9,-0.26,-0.22
+1920,58,Northwestern,northwestern-cfb,1448.5,-0.27,-0.23
+1920,59,Cornell,cornell-cfb,1437.9,-0.33,-0.28
+1920,60,Washington University,washington-university-cfb,1419.8,-0.43,-0.37
+1920,61,Colgate,colgate-cfb,1415.4,-0.45,-0.39
+1920,62,Birmingham Southern,birmingham-southern-cfb,1401.3,-0.52,-0.45
+1920,63,Arkansas,arkansas-cfb,1395.7,-0.55,-0.48
+1920,64,South Carolina,south-carolina-cfb,1388.7,-0.59,-0.51
+1920,65,Virginia Tech,virginia-tech-cfb,1383,-0.62,-0.53
+1920,66,Sewanee,sewanee-cfb,1379.7,-0.64,-0.55
+1920,67,Florida,florida-cfb,1375.8,-0.66,-0.57
+1920,68,Drake,drake-cfb,1375.3,-0.66,-0.57
+1920,69,Oglethorpe,oglethorpe-cfb,1373.1,-0.67,-0.58
+1920,70,Oregon,oregon-cfb,1371.3,-0.68,-0.59
+1920,71,Mississippi College,mississippi-college-cfb,1368.2,-0.7,-0.6
+1920,72,Stanford,stanford-cfb,1356.1,-0.76,-0.66
+1920,73,North Carolina,north-carolina-cfb,1352.6,-0.78,-0.67
+1920,74,Wyoming,wyoming-cfb,1351.8,-0.79,-0.68
+1920,75,Kansas State,kansas-state-cfb,1342.4,-0.84,-0.72
+1920,76,Baylor,baylor-cfb,1338.4,-0.86,-0.74
+1920,77,Purdue,purdue-cfb,1337.6,-0.86,-0.74
+1920,78,Oregon State,oregon-state-cfb,1331,-0.9,-0.77
+1920,79,Kentucky,kentucky-cfb,1328.3,-0.91,-0.78
+1920,80,Washington,washington-cfb,1319.7,-0.96,-0.82
+1920,81,Denver,denver-cfb,1309.9,-1.01,-0.87
+1920,82,Citadel,citadel-cfb,1300.5,-1.06,-0.91
+1920,83,Utah,utah-cfb,1292.5,-1.1,-0.95
+1920,84,Grinnell,grinnell-cfb,1292.4,-1.1,-0.95
+1920,85,Samford,samford-cfb,1287.2,-1.13,-0.97
+1920,86,Rutgers,rutgers-cfb,1279.9,-1.17,-1
+1920,87,Wake Forest,wake-forest-cfb,1267.5,-1.23,-1.06
+1920,88,Phillips,phillips-cfb,1243.2,-1.36,-1.17
+1920,89,Colorado Mines,colorado-mines-cfb,1227.7,-1.44,-1.24
+1920,90,SMU,smu-cfb,1210.7,-1.54,-1.32
+1920,91,UT-Chattanooga,ut-chattanooga-cfb,1187.8,-1.66,-1.42
+1920,92,Southwestern,southwestern-cfb,1168.4,-1.76,-1.51
+1920,93,Oklahoma State,oklahoma-state-cfb,1167.7,-1.76,-1.52
+1920,94,Wofford,wofford-cfb,1163.5,-1.79,-1.53
+1920,95,Newberry,newberry-cfb,1072.8,-2.27,-1.95
+1920,96,Mercer,mercer-cfb,1015.7,-2.57,-2.21
+1921,1,Penn State,penn-state-cfb,1884.7,2,1.74
+1921,2,Georgia Tech,georgia-tech-cfb,1843,1.79,1.55
+1921,3,Nebraska,nebraska-cfb,1822.4,1.68,1.45
+1921,4,Notre Dame,notre-dame-cfb,1817,1.65,1.43
+1921,5,Centre,centre-cfb,1810.7,1.62,1.4
+1921,6,Washington & Jefferson,washington-jefferson-cfb,1805.6,1.59,1.38
+1921,7,Vanderbilt,vanderbilt-cfb,1794.3,1.53,1.33
+1921,8,Iowa,iowa-cfb,1792.1,1.52,1.32
+1921,9,California,california-cfb,1789.4,1.51,1.31
+1921,10,Texas A&M,texas-a-m-cfb,1762.6,1.37,1.19
+1921,11,Lafayette,lafayette-cfb,1752.3,1.31,1.14
+1921,12,Harvard,harvard-cfb,1751.2,1.31,1.13
+1921,13,Georgia,georgia-cfb,1746.4,1.28,1.11
+1921,14,Wisconsin,wisconsin-cfb,1744.9,1.28,1.11
+1921,15,Navy,navy-cfb,1727.3,1.18,1.03
+1921,16,Pittsburgh,pittsburgh-cfb,1722.7,1.16,1.01
+1921,17,Texas,texas-cfb,1717.8,1.13,0.98
+1921,18,Cornell,cornell-cfb,1705.2,1.07,0.93
+1921,19,Chicago,chicago-cfb,1703.6,1.06,0.92
+1921,20,Ohio State,ohio-state-cfb,1699.4,1.04,0.9
+1921,21,Princeton,princeton-cfb,1695.9,1.02,0.88
+1921,22,Syracuse,syracuse-cfb,1687.5,0.98,0.85
+1921,23,Yale,yale-cfb,1687,0.97,0.84
+1921,24,Auburn,auburn-cfb,1665,0.86,0.74
+1921,25,Furman,furman-cfb,1661.1,0.84,0.73
+1921,26,Tennessee,tennessee-cfb,1656.9,0.82,0.71
+1921,27,Dartmouth,dartmouth-cfb,1656.8,0.82,0.71
+1921,28,Michigan,michigan-cfb,1654.1,0.8,0.7
 1921,29,Missouri,missouri-cfb,1649,0.78,0.67
-1921,30,Oklahoma,oklahoma-cfb,1614.8,0.6,0.52
-1921,31,Illinois,illinois-cfb,1611.2,0.58,0.5
-1921,32,Colorado,colorado-cfb,1603,0.54,0.47
-1921,33,North Carolina,north-carolina-cfb,1583.4,0.43,0.38
-1921,34,Sewanee,sewanee-cfb,1583.2,0.43,0.38
+1921,30,Oklahoma,oklahoma-cfb,1614.6,0.6,0.52
+1921,31,Illinois,illinois-cfb,1611.5,0.58,0.5
+1921,32,Colorado,colorado-cfb,1603.1,0.54,0.47
+1921,33,North Carolina,north-carolina-cfb,1583.6,0.44,0.38
+1921,34,Sewanee,sewanee-cfb,1583.4,0.43,0.38
 1921,35,LSU,lsu-cfb,1570.3,0.37,0.32
-1921,36,Kansas,kansas-cfb,1569.1,0.36,0.31
-1921,37,Washington & Lee,washington-lee-cfb,1557.4,0.3,0.26
-1921,38,Alabama,alabama-cfb,1556.7,0.3,0.26
-1921,39,Colorado State,colorado-state-cfb,1543.7,0.23,0.2
-1921,40,Indiana,indiana-cfb,1532.5,0.17,0.15
-1921,41,Mississippi College,mississippi-college-cfb,1532,0.17,0.14
-1921,42,West Virginia,west-virginia-cfb,1530.7,0.16,0.14
-1921,43,Virginia Tech,virginia-tech-cfb,1530.2,0.16,0.14
-1921,44,North Carolina State,north-carolina-state-cfb,1524.7,0.13,0.11
-1921,45,South Carolina,south-carolina-cfb,1524.6,0.13,0.11
-1921,46,Iowa State,iowa-state-cfb,1507.8,0.04,0.04
-1921,47,Virginia,virginia-cfb,1506.4,0.03,0.03
-1921,48,Lehigh,lehigh-cfb,1504.5,0.02,0.02
-1921,49,Erskine,erskine-cfb,1504.4,0.02,0.02
-1921,50,Baylor,baylor-cfb,1503.5,0.02,0.02
-1921,51,Brown,brown-cfb,1503.3,0.02,0.01
-1921,52,Mississippi State,mississippi-state-cfb,1498.7,-0.01,-0.01
-1921,53,Oregon,oregon-cfb,1495.4,-0.02,-0.02
-1921,54,Drake,drake-cfb,1491.2,-0.05,-0.04
-1921,55,Florida,florida-cfb,1491.2,-0.05,-0.04
-1921,56,Utah State,utah-state-cfb,1484.7,-0.08,-0.07
-1921,57,Rice,rice-cfb,1476.9,-0.12,-0.1
-1921,58,Davidson,davidson-cfb,1476.5,-0.12,-0.11
-1921,59,Pennsylvania,pennsylvania-cfb,1464.4,-0.19,-0.16
-1921,60,Washington State,washington-state-cfb,1460.2,-0.21,-0.18
-1921,61,Tulane,tulane-cfb,1460.1,-0.21,-0.18
-1921,62,Kansas State,kansas-state-cfb,1457.3,-0.22,-0.19
-1921,63,Minnesota,minnesota-cfb,1446.7,-0.28,-0.24
-1921,64,Rutgers,rutgers-cfb,1439.9,-0.31,-0.27
-1921,65,Kentucky,kentucky-cfb,1438.8,-0.32,-0.28
-1921,66,VMI,vmi-cfb,1435.3,-0.34,-0.29
-1921,67,Washington University,washington-university-cfb,1435.2,-0.34,-0.29
-1921,68,Denver,denver-cfb,1427.2,-0.38,-0.33
-1921,69,Oglethorpe,oglethorpe-cfb,1421.8,-0.41,-0.35
-1921,70,Colgate,colgate-cfb,1404,-0.5,-0.43
-1921,71,Arkansas,arkansas-cfb,1402,-0.51,-0.44
-1921,72,Colorado College,colorado-college-cfb,1399.6,-0.52,-0.45
-1921,73,TCU,tcu-cfb,1399,-0.53,-0.46
-1921,74,Spring Hill,spring-hill-cfb,1384.6,-0.6,-0.52
-1921,75,Maryland,maryland-cfb,1378,-0.64,-0.55
-1921,76,Clemson,clemson-cfb,1375.8,-0.65,-0.56
-1921,77,Citadel,citadel-cfb,1370.9,-0.67,-0.58
-1921,78,Oregon State,oregon-state-cfb,1359.7,-0.73,-0.63
-1921,79,Stanford,stanford-cfb,1353.5,-0.76,-0.66
-1921,80,Samford,samford-cfb,1333.2,-0.87,-0.75
-1921,81,Richmond,richmond-cfb,1333.1,-0.87,-0.75
-1921,82,Utah,utah-cfb,1333.1,-0.87,-0.75
-1921,83,Oklahoma State,oklahoma-state-cfb,1329.9,-0.89,-0.77
-1921,84,Washington,washington-cfb,1324.7,-0.91,-0.79
-1921,85,Northwestern,northwestern-cfb,1312.9,-0.97,-0.84
+1921,36,Kansas,kansas-cfb,1569.3,0.36,0.31
+1921,37,Washington & Lee,washington-lee-cfb,1557.5,0.3,0.26
+1921,38,Alabama,alabama-cfb,1556.9,0.3,0.26
+1921,39,Colorado State,colorado-state-cfb,1544,0.23,0.2
+1921,40,Indiana,indiana-cfb,1532.8,0.17,0.15
+1921,41,Mississippi College,mississippi-college-cfb,1531.8,0.17,0.14
+1921,42,West Virginia,west-virginia-cfb,1531,0.16,0.14
+1921,43,Virginia Tech,virginia-tech-cfb,1530.3,0.16,0.14
+1921,44,North Carolina State,north-carolina-state-cfb,1525,0.13,0.11
+1921,45,South Carolina,south-carolina-cfb,1524.9,0.13,0.11
+1921,46,Iowa State,iowa-state-cfb,1508,0.04,0.04
+1921,47,Virginia,virginia-cfb,1506.6,0.03,0.03
+1921,48,Lehigh,lehigh-cfb,1504.7,0.02,0.02
+1921,49,Erskine,erskine-cfb,1504.6,0.02,0.02
+1921,50,Brown,brown-cfb,1503.5,0.02,0.02
+1921,51,Baylor,baylor-cfb,1502,0.01,0.01
+1921,52,Mississippi State,mississippi-state-cfb,1498.8,-0.01,-0.01
+1921,53,Oregon,oregon-cfb,1495.5,-0.02,-0.02
+1921,54,Florida,florida-cfb,1491.3,-0.05,-0.04
+1921,55,Drake,drake-cfb,1491.3,-0.05,-0.04
+1921,56,Utah State,utah-state-cfb,1484.9,-0.08,-0.07
+1921,57,Davidson,davidson-cfb,1476.8,-0.12,-0.1
+1921,58,Rice,rice-cfb,1476.3,-0.12,-0.11
+1921,59,Pennsylvania,pennsylvania-cfb,1464.6,-0.18,-0.16
+1921,60,Washington State,washington-state-cfb,1460.4,-0.21,-0.18
+1921,61,Tulane,tulane-cfb,1460.2,-0.21,-0.18
+1921,62,Kansas State,kansas-state-cfb,1457.5,-0.22,-0.19
+1921,63,Minnesota,minnesota-cfb,1447,-0.28,-0.24
+1921,64,Rutgers,rutgers-cfb,1440,-0.31,-0.27
+1921,65,Kentucky,kentucky-cfb,1438.9,-0.32,-0.28
+1921,66,VMI,vmi-cfb,1435.5,-0.34,-0.29
+1921,67,Washington University,washington-university-cfb,1435.3,-0.34,-0.29
+1921,68,Denver,denver-cfb,1427.4,-0.38,-0.33
+1921,69,Oglethorpe,oglethorpe-cfb,1421.9,-0.41,-0.35
+1921,70,Colgate,colgate-cfb,1404.2,-0.5,-0.43
+1921,71,Arkansas,arkansas-cfb,1400,-0.52,-0.45
+1921,72,Colorado College,colorado-college-cfb,1399.9,-0.52,-0.45
+1921,73,TCU,tcu-cfb,1394.9,-0.55,-0.47
+1921,74,Spring Hill,spring-hill-cfb,1384.8,-0.6,-0.52
+1921,75,Maryland,maryland-cfb,1378.2,-0.63,-0.55
+1921,76,Clemson,clemson-cfb,1376,-0.65,-0.56
+1921,77,Citadel,citadel-cfb,1371.2,-0.67,-0.58
+1921,78,Oregon State,oregon-state-cfb,1359.8,-0.73,-0.63
+1921,79,Stanford,stanford-cfb,1353.6,-0.76,-0.66
+1921,80,Samford,samford-cfb,1333.3,-0.87,-0.75
+1921,81,Utah,utah-cfb,1333.2,-0.87,-0.75
+1921,82,Richmond,richmond-cfb,1333.1,-0.87,-0.75
+1921,83,Oklahoma State,oklahoma-state-cfb,1328.2,-0.89,-0.78
+1921,84,Washington,washington-cfb,1324.9,-0.91,-0.79
+1921,85,Northwestern,northwestern-cfb,1313.2,-0.97,-0.84
 1921,86,Birmingham Southern,birmingham-southern-cfb,1311.2,-0.98,-0.85
-1921,87,Idaho,idaho-cfb,1295.1,-1.07,-0.93
-1921,88,Purdue,purdue-cfb,1286,-1.11,-0.97
-1921,89,Newberry,newberry-cfb,1285.8,-1.12,-0.97
-1921,90,Wyoming,wyoming-cfb,1275,-1.17,-1.02
-1921,91,Grinnell,grinnell-cfb,1261.1,-1.24,-1.08
-1921,92,Colorado Mines,colorado-mines-cfb,1260.8,-1.25,-1.08
-1921,93,Mississippi,mississippi-cfb,1222.4,-1.45,-1.25
-1921,94,Mercer,mercer-cfb,1208.7,-1.52,-1.32
-1921,95,Presbyterian,presbyterian-cfb,1207.2,-1.53,-1.32
+1921,87,Idaho,idaho-cfb,1295.1,-1.07,-0.92
+1921,88,Purdue,purdue-cfb,1286.3,-1.11,-0.96
+1921,89,Newberry,newberry-cfb,1286,-1.11,-0.97
+1921,90,Wyoming,wyoming-cfb,1275.2,-1.17,-1.01
+1921,91,Grinnell,grinnell-cfb,1261.2,-1.24,-1.08
+1921,92,Colorado Mines,colorado-mines-cfb,1261.1,-1.24,-1.08
+1921,93,Mississippi,mississippi-cfb,1222.6,-1.44,-1.25
+1921,94,Mercer,mercer-cfb,1208.7,-1.52,-1.31
+1921,95,Presbyterian,presbyterian-cfb,1207.4,-1.52,-1.32
 1921,96,UT-Chattanooga,ut-chattanooga-cfb,1188.2,-1.62,-1.41
-1921,97,Phillips,phillips-cfb,1186,-1.64,-1.42
-1921,98,SMU,smu-cfb,1144.4,-1.85,-1.61
+1921,97,Phillips,phillips-cfb,1184.9,-1.64,-1.42
+1921,98,SMU,smu-cfb,1143.3,-1.86,-1.61
 1921,99,Columbia,columbia-cfb,1132,-1.92,-1.66
-1921,100,Wake Forest,wake-forest-cfb,1107.3,-2.05,-1.77
-1921,101,Wofford,wofford-cfb,1068.4,-2.25,-1.95
-1921,102,Southwestern,southwestern-cfb,1065.3,-2.26,-1.96
-1922,1,Nebraska,nebraska-cfb,1893.5,2.03,1.77
+1921,100,Wake Forest,wake-forest-cfb,1107.4,-2.04,-1.77
+1921,101,Wofford,wofford-cfb,1068.6,-2.25,-1.95
+1921,102,Southwestern,southwestern-cfb,1063.8,-2.27,-1.97
+1922,1,Nebraska,nebraska-cfb,1893.6,2.03,1.77
 1922,2,Vanderbilt,vanderbilt-cfb,1884.2,1.98,1.73
-1922,3,Iowa,iowa-cfb,1835.2,1.73,1.51
-1922,4,Notre Dame,notre-dame-cfb,1827.5,1.69,1.48
-1922,5,California,california-cfb,1825.9,1.68,1.47
-1922,6,Princeton,princeton-cfb,1816.8,1.63,1.43
-1922,7,Pittsburgh,pittsburgh-cfb,1801.8,1.55,1.36
-1922,8,Michigan,michigan-cfb,1795.7,1.52,1.33
-1922,9,Centre,centre-cfb,1793.1,1.51,1.32
-1922,10,Georgia Tech,georgia-tech-cfb,1786.5,1.48,1.29
-1922,11,Cornell,cornell-cfb,1777.2,1.43,1.25
+1922,3,Iowa,iowa-cfb,1835.4,1.73,1.51
+1922,4,Notre Dame,notre-dame-cfb,1827.6,1.69,1.48
+1922,5,California,california-cfb,1826,1.68,1.47
+1922,6,Princeton,princeton-cfb,1817,1.63,1.43
+1922,7,Pittsburgh,pittsburgh-cfb,1802,1.55,1.36
+1922,8,Michigan,michigan-cfb,1795.9,1.52,1.33
+1922,9,Centre,centre-cfb,1792.8,1.51,1.32
+1922,10,Georgia Tech,georgia-tech-cfb,1786.7,1.48,1.29
+1922,11,Cornell,cornell-cfb,1777.3,1.43,1.25
 1922,12,Harvard,harvard-cfb,1755,1.31,1.15
-1922,13,Chicago,chicago-cfb,1746.6,1.27,1.11
-1922,14,Navy,navy-cfb,1746.5,1.27,1.11
-1922,15,Auburn,auburn-cfb,1736.6,1.22,1.07
-1922,16,West Virginia,west-virginia-cfb,1733.6,1.2,1.05
-1922,17,Army,army-cfb,1733.5,1.2,1.05
-1922,18,North Carolina,north-carolina-cfb,1729.5,1.18,1.03
+1922,13,Chicago,chicago-cfb,1746.8,1.27,1.11
+1922,14,Navy,navy-cfb,1746.6,1.27,1.11
+1922,15,Auburn,auburn-cfb,1736.7,1.22,1.07
+1922,16,West Virginia,west-virginia-cfb,1733.7,1.2,1.05
+1922,17,Army,army-cfb,1733.6,1.2,1.05
+1922,18,North Carolina,north-carolina-cfb,1729.6,1.18,1.03
 1922,19,Lafayette,lafayette-cfb,1701.9,1.04,0.91
-1922,20,Wisconsin,wisconsin-cfb,1699.6,1.03,0.9
+1922,20,Wisconsin,wisconsin-cfb,1699.8,1.03,0.9
 1922,21,Tennessee,tennessee-cfb,1694.1,1,0.87
-1922,22,Syracuse,syracuse-cfb,1691.2,0.98,0.86
+1922,22,Syracuse,syracuse-cfb,1691.4,0.99,0.86
 1922,23,Drake,drake-cfb,1689.7,0.98,0.85
 1922,24,Florida,florida-cfb,1687.6,0.97,0.85
-1922,25,Texas,texas-cfb,1686.6,0.96,0.84
+1922,25,Texas,texas-cfb,1686.2,0.96,0.84
 1922,26,Virginia Tech,virginia-tech-cfb,1667.9,0.86,0.76
-1922,27,Yale,yale-cfb,1655,0.8,0.7
-1922,28,Penn State,penn-state-cfb,1646.7,0.76,0.66
-1922,29,Colorado State,colorado-state-cfb,1635.8,0.7,0.61
-1922,30,Georgia,georgia-cfb,1632.2,0.68,0.6
-1922,31,Texas A&M,texas-a-m-cfb,1631.2,0.68,0.59
-1922,32,Dartmouth,dartmouth-cfb,1629.2,0.67,0.58
-1922,33,Alabama,alabama-cfb,1622.9,0.63,0.55
-1922,34,VMI,vmi-cfb,1599.9,0.51,0.45
-1922,35,Kansas State,kansas-state-cfb,1594.4,0.49,0.43
-1922,36,Furman,furman-cfb,1592.1,0.47,0.42
+1922,27,Yale,yale-cfb,1655.2,0.8,0.7
+1922,28,Penn State,penn-state-cfb,1646.9,0.76,0.66
+1922,29,Colorado State,colorado-state-cfb,1636,0.7,0.61
+1922,30,Georgia,georgia-cfb,1632.3,0.68,0.6
+1922,31,Texas A&M,texas-a-m-cfb,1630.5,0.67,0.59
+1922,32,Dartmouth,dartmouth-cfb,1629.3,0.67,0.58
+1922,33,Alabama,alabama-cfb,1623,0.63,0.55
+1922,34,VMI,vmi-cfb,1600,0.51,0.45
+1922,35,Kansas State,kansas-state-cfb,1594.3,0.49,0.42
+1922,36,Furman,furman-cfb,1592.3,0.48,0.42
 1922,37,Missouri,missouri-cfb,1586.8,0.45,0.39
 1922,38,USC,usc-cfb,1583.4,0.43,0.38
-1922,39,Washington & Jefferson,washington-jefferson-cfb,1580,0.41,0.36
-1922,40,Pennsylvania,pennsylvania-cfb,1577.5,0.4,0.35
-1922,41,Ohio State,ohio-state-cfb,1568.1,0.35,0.31
-1922,42,Kansas,kansas-cfb,1566.5,0.34,0.3
-1922,43,South Carolina,south-carolina-cfb,1552.6,0.27,0.24
-1922,44,Brown,brown-cfb,1549,0.25,0.22
-1922,45,Colgate,colgate-cfb,1542.4,0.22,0.19
+1922,39,Washington & Jefferson,washington-jefferson-cfb,1580.1,0.41,0.36
+1922,40,Pennsylvania,pennsylvania-cfb,1577.6,0.4,0.35
+1922,41,Ohio State,ohio-state-cfb,1568.3,0.35,0.31
+1922,42,Kansas,kansas-cfb,1566.6,0.34,0.3
+1922,43,South Carolina,south-carolina-cfb,1552.7,0.27,0.24
+1922,44,Brown,brown-cfb,1549.1,0.25,0.22
+1922,45,Colgate,colgate-cfb,1542.5,0.22,0.19
 1922,46,Richmond,richmond-cfb,1539.5,0.2,0.18
 1922,47,Kentucky,kentucky-cfb,1534.6,0.18,0.16
-1922,48,Illinois,illinois-cfb,1528.8,0.15,0.13
+1922,48,Illinois,illinois-cfb,1529,0.15,0.13
 1922,49,Oregon,oregon-cfb,1524.4,0.13,0.11
-1922,50,Minnesota,minnesota-cfb,1519.4,0.1,0.09
-1922,51,Virginia,virginia-cfb,1517.8,0.09,0.08
+1922,50,Minnesota,minnesota-cfb,1519.6,0.1,0.09
+1922,51,Virginia,virginia-cfb,1517.9,0.09,0.08
 1922,52,Washington & Lee,washington-lee-cfb,1516.2,0.08,0.07
 1922,53,Colorado,colorado-cfb,1515.8,0.08,0.07
 1922,54,Sewanee,sewanee-cfb,1514.6,0.08,0.07
-1922,55,Denver,denver-cfb,1506.5,0.03,0.03
-1922,56,Oklahoma,oklahoma-cfb,1494.6,-0.03,-0.02
-1922,57,Utah,utah-cfb,1491.5,-0.04,-0.04
+1922,55,Denver,denver-cfb,1506.6,0.03,0.03
+1922,56,Oklahoma,oklahoma-cfb,1494.5,-0.03,-0.02
+1922,57,Utah,utah-cfb,1491.6,-0.04,-0.04
 1922,58,Washington,washington-cfb,1491.1,-0.05,-0.04
-1922,59,Mississippi College,mississippi-college-cfb,1480.4,-0.1,-0.09
-1922,60,Presbyterian,presbyterian-cfb,1470.2,-0.15,-0.13
-1922,61,Colorado Mines,colorado-mines-cfb,1467.9,-0.17,-0.14
-1922,62,Clemson,clemson-cfb,1462.5,-0.19,-0.17
-1922,63,North Carolina State,north-carolina-state-cfb,1442.1,-0.3,-0.26
+1922,59,Mississippi College,mississippi-college-cfb,1480.2,-0.1,-0.09
+1922,60,Presbyterian,presbyterian-cfb,1470.3,-0.15,-0.13
+1922,61,Colorado Mines,colorado-mines-cfb,1468,-0.16,-0.14
+1922,62,Clemson,clemson-cfb,1462.6,-0.19,-0.17
+1922,63,North Carolina State,north-carolina-state-cfb,1442.2,-0.3,-0.26
 1922,64,Maryland,maryland-cfb,1432.6,-0.35,-0.3
 1922,65,William & Mary,william-mary-cfb,1428,-0.37,-0.32
-1922,66,Baylor,baylor-cfb,1420,-0.41,-0.36
-1922,67,Tulane,tulane-cfb,1419.6,-0.41,-0.36
+1922,66,Tulane,tulane-cfb,1419.5,-0.41,-0.36
+1922,67,Baylor,baylor-cfb,1419.3,-0.42,-0.36
 1922,68,Carnegie Mellon,carnegie-mellon-cfb,1418.6,-0.42,-0.37
-1922,69,Rice,rice-cfb,1409.1,-0.47,-0.41
-1922,70,Northwestern,northwestern-cfb,1408.7,-0.47,-0.41
+1922,69,Northwestern,northwestern-cfb,1408.8,-0.47,-0.41
+1922,70,Rice,rice-cfb,1408.5,-0.47,-0.41
 1922,71,Duke,duke-cfb,1406.5,-0.48,-0.42
-1922,72,Mississippi State,mississippi-state-cfb,1402.4,-0.5,-0.44
-1922,73,Indiana,indiana-cfb,1398.5,-0.52,-0.46
+1922,72,Mississippi State,mississippi-state-cfb,1402.5,-0.5,-0.44
+1922,73,Indiana,indiana-cfb,1398.6,-0.52,-0.46
 1922,74,Rutgers,rutgers-cfb,1391.9,-0.56,-0.49
-1922,75,SMU,smu-cfb,1391.3,-0.56,-0.49
-1922,76,Utah State,utah-state-cfb,1390.9,-0.56,-0.49
-1922,77,Colorado College,colorado-college-cfb,1390.2,-0.57,-0.5
-1922,78,Iowa State,iowa-state-cfb,1387.9,-0.58,-0.51
-1922,79,Spring Hill,spring-hill-cfb,1386.9,-0.58,-0.51
-1922,80,Oklahoma State,oklahoma-state-cfb,1380.5,-0.62,-0.54
-1922,81,Citadel,citadel-cfb,1350.6,-0.77,-0.67
+1922,75,Utah State,utah-state-cfb,1391,-0.56,-0.49
+1922,76,SMU,smu-cfb,1390.6,-0.56,-0.49
+1922,77,Colorado College,colorado-college-cfb,1390.3,-0.56,-0.49
+1922,78,Iowa State,iowa-state-cfb,1388,-0.58,-0.5
+1922,79,Spring Hill,spring-hill-cfb,1386.8,-0.58,-0.51
+1922,80,Oklahoma State,oklahoma-state-cfb,1379.6,-0.62,-0.54
+1922,81,Citadel,citadel-cfb,1350.8,-0.77,-0.67
 1922,82,Idaho,idaho-cfb,1347.8,-0.78,-0.69
 1922,83,Gonzaga,gonzaga-cfb,1346.7,-0.79,-0.69
-1922,84,LSU,lsu-cfb,1343.6,-0.81,-0.7
-1922,85,Davidson,davidson-cfb,1342.6,-0.81,-0.71
-1922,86,Lehigh,lehigh-cfb,1337.7,-0.84,-0.73
+1922,84,LSU,lsu-cfb,1343.4,-0.81,-0.71
+1922,85,Davidson,davidson-cfb,1342.7,-0.81,-0.71
+1922,86,Lehigh,lehigh-cfb,1337.8,-0.84,-0.73
 1922,87,Oregon State,oregon-state-cfb,1334.3,-0.85,-0.75
-1922,88,Washington State,washington-state-cfb,1326.5,-0.89,-0.78
-1922,89,Arkansas,arkansas-cfb,1319,-0.93,-0.82
-1922,90,Stanford,stanford-cfb,1316.9,-0.94,-0.83
+1922,88,Washington State,washington-state-cfb,1326.6,-0.89,-0.78
+1922,89,Arkansas,arkansas-cfb,1318.1,-0.94,-0.82
+1922,90,Stanford,stanford-cfb,1316.9,-0.94,-0.82
 1922,91,UT-Chattanooga,ut-chattanooga-cfb,1306.6,-1,-0.87
 1922,92,Oglethorpe,oglethorpe-cfb,1305.6,-1,-0.88
 1922,93,Fort Benning,fort-benning-cfb,1298.6,-1.04,-0.91
 1922,94,Mississippi,mississippi-cfb,1295.9,-1.05,-0.92
 1922,95,Grinnell,grinnell-cfb,1289.7,-1.08,-0.95
-1922,96,Purdue,purdue-cfb,1281.4,-1.13,-0.99
-1922,97,Mercer,mercer-cfb,1271.2,-1.18,-1.03
-1922,98,Newberry,newberry-cfb,1269.3,-1.19,-1.04
+1922,96,Purdue,purdue-cfb,1281.5,-1.12,-0.98
+1922,97,Mercer,mercer-cfb,1271.1,-1.18,-1.03
+1922,98,Newberry,newberry-cfb,1269.4,-1.19,-1.04
 1922,99,Washington University,washington-university-cfb,1261.2,-1.23,-1.08
-1922,100,Birmingham Southern,birmingham-southern-cfb,1259.3,-1.24,-1.08
-1922,101,Columbia,columbia-cfb,1243.8,-1.32,-1.15
-1922,102,TCU,tcu-cfb,1242.7,-1.33,-1.16
+1922,100,Birmingham Southern,birmingham-southern-cfb,1259.2,-1.24,-1.08
+1922,101,Columbia,columbia-cfb,1243.7,-1.32,-1.15
+1922,102,TCU,tcu-cfb,1241.4,-1.33,-1.16
 1922,103,Samford,samford-cfb,1180.8,-1.64,-1.44
 1922,104,Wake Forest,wake-forest-cfb,1151.3,-1.8,-1.57
 1922,105,Wyoming,wyoming-cfb,1147.1,-1.82,-1.59
-1922,106,Erskine,erskine-cfb,1121,-1.95,-1.71
+1922,106,Erskine,erskine-cfb,1121.1,-1.95,-1.71
 1922,107,BYU,byu-cfb,1112.5,-2,-1.75
-1922,108,Wofford,wofford-cfb,1067.9,-2.23,-1.95
-1922,109,Hampden-Sydney,hampden-sydney-cfb,1064,-2.25,-1.96
-1923,1,Notre Dame,notre-dame-cfb,1869.7,1.89,1.66
-1923,2,Michigan,michigan-cfb,1857.5,1.83,1.6
-1923,3,Yale,yale-cfb,1853.3,1.81,1.58
+1922,108,Wofford,wofford-cfb,1068,-2.22,-1.95
+1922,109,Hampden-Sydney,hampden-sydney-cfb,1064,-2.24,-1.96
+1923,1,Notre Dame,notre-dame-cfb,1869.8,1.89,1.66
+1923,2,Michigan,michigan-cfb,1857.6,1.83,1.6
+1923,3,Yale,yale-cfb,1853.4,1.81,1.58
 1923,4,Cornell,cornell-cfb,1838.8,1.73,1.52
 1923,5,California,california-cfb,1812.2,1.6,1.4
 1923,6,Vanderbilt,vanderbilt-cfb,1801.9,1.54,1.35
-1923,7,Texas,texas-cfb,1787,1.47,1.29
-1923,8,Illinois,illinois-cfb,1782.9,1.45,1.27
-1923,9,Centre,centre-cfb,1782.3,1.44,1.27
-1923,10,VMI,vmi-cfb,1768.8,1.37,1.2
+1923,7,Texas,texas-cfb,1786.8,1.47,1.29
+1923,8,Illinois,illinois-cfb,1783,1.45,1.27
+1923,9,Centre,centre-cfb,1782.2,1.44,1.26
+1923,10,VMI,vmi-cfb,1768.9,1.37,1.2
 1923,11,Nebraska,nebraska-cfb,1758.1,1.32,1.16
-1923,12,Chicago,chicago-cfb,1750.4,1.28,1.12
+1923,12,Chicago,chicago-cfb,1750.6,1.28,1.12
 1923,13,Syracuse,syracuse-cfb,1747.6,1.27,1.11
 1923,14,West Virginia,west-virginia-cfb,1739.9,1.23,1.08
-1923,15,Army,army-cfb,1719.7,1.12,0.98
-1923,16,Colorado,colorado-cfb,1716.4,1.11,0.97
+1923,15,Army,army-cfb,1719.8,1.12,0.99
+1923,16,Colorado,colorado-cfb,1716.5,1.11,0.97
 1923,17,Florida,florida-cfb,1714.5,1.1,0.96
 1923,18,Pittsburgh,pittsburgh-cfb,1703.5,1.04,0.91
-1923,19,Penn State,penn-state-cfb,1697.5,1.01,0.89
-1923,20,Furman,furman-cfb,1692.1,0.98,0.86
-1923,21,Lafayette,lafayette-cfb,1689.4,0.97,0.85
-1923,22,Navy,navy-cfb,1684.7,0.94,0.83
-1923,23,Iowa,iowa-cfb,1673.6,0.89,0.78
+1923,19,Penn State,penn-state-cfb,1697.6,1.01,0.89
+1923,20,Furman,furman-cfb,1692.2,0.98,0.86
+1923,21,Lafayette,lafayette-cfb,1689.5,0.97,0.85
+1923,22,Navy,navy-cfb,1684.8,0.94,0.83
+1923,23,Iowa,iowa-cfb,1673.8,0.89,0.78
 1923,24,Dartmouth,dartmouth-cfb,1672.6,0.88,0.77
-1923,25,Georgia Tech,georgia-tech-cfb,1658,0.81,0.71
-1923,26,Washington & Jefferson,washington-jefferson-cfb,1649.9,0.77,0.67
+1923,25,Georgia Tech,georgia-tech-cfb,1658.1,0.81,0.71
+1923,26,Washington & Jefferson,washington-jefferson-cfb,1650,0.77,0.67
 1923,27,Alabama,alabama-cfb,1646.3,0.75,0.66
-1923,28,Colorado State,colorado-state-cfb,1644.2,0.74,0.65
-1923,29,Kansas,kansas-cfb,1640,0.72,0.63
-1923,30,Washington,washington-cfb,1635.4,0.69,0.61
-1923,31,Princeton,princeton-cfb,1633.4,0.68,0.6
+1923,28,Colorado State,colorado-state-cfb,1644.3,0.74,0.65
+1923,29,Kansas,kansas-cfb,1639.9,0.72,0.63
+1923,30,Washington,washington-cfb,1635.5,0.69,0.61
+1923,31,Princeton,princeton-cfb,1633.5,0.68,0.6
 1923,32,Colgate,colgate-cfb,1622.8,0.63,0.55
-1923,33,SMU,smu-cfb,1615.4,0.59,0.52
-1923,34,Wisconsin,wisconsin-cfb,1613.7,0.58,0.51
-1923,35,Minnesota,minnesota-cfb,1613,0.58,0.51
-1923,36,North Carolina,north-carolina-cfb,1608.1,0.55,0.48
+1923,33,SMU,smu-cfb,1614.9,0.59,0.52
+1923,34,Wisconsin,wisconsin-cfb,1613.9,0.58,0.51
+1923,35,Minnesota,minnesota-cfb,1613.1,0.58,0.51
+1923,36,North Carolina,north-carolina-cfb,1608.2,0.55,0.48
 1923,37,Georgia,georgia-cfb,1606.8,0.55,0.48
 1923,38,Washington & Lee,washington-lee-cfb,1605.9,0.54,0.47
 1923,39,Drake,drake-cfb,1603.4,0.53,0.46
-1923,40,Maryland,maryland-cfb,1599.8,0.51,0.45
+1923,40,Maryland,maryland-cfb,1599.9,0.51,0.45
 1923,41,Virginia Tech,virginia-tech-cfb,1590,0.46,0.4
 1923,42,Auburn,auburn-cfb,1576.8,0.39,0.34
 1923,43,USC,usc-cfb,1574.3,0.38,0.33
 1923,44,Tennessee,tennessee-cfb,1571.7,0.37,0.32
-1923,45,Harvard,harvard-cfb,1565.9,0.34,0.3
+1923,45,Harvard,harvard-cfb,1566,0.34,0.3
 1923,46,Kansas State,kansas-state-cfb,1564.2,0.33,0.29
-1923,47,Pennsylvania,pennsylvania-cfb,1561.1,0.31,0.27
+1923,47,Pennsylvania,pennsylvania-cfb,1561.2,0.31,0.27
 1923,48,William & Mary,william-mary-cfb,1558.7,0.3,0.26
-1923,49,Texas A&M,texas-a-m-cfb,1545.5,0.23,0.2
-1923,50,Clemson,clemson-cfb,1545.3,0.23,0.2
+1923,49,Clemson,clemson-cfb,1545.3,0.23,0.2
+1923,50,Texas A&M,texas-a-m-cfb,1545.1,0.23,0.2
 1923,51,Rutgers,rutgers-cfb,1540,0.2,0.18
 1923,52,Brown,brown-cfb,1532.2,0.16,0.14
 1923,53,Colorado College,colorado-college-cfb,1529.8,0.15,0.13
 1923,54,Stanford,stanford-cfb,1520.1,0.1,0.09
-1923,55,Ohio State,ohio-state-cfb,1509.9,0.05,0.04
-1923,56,Utah State,utah-state-cfb,1508,0.04,0.04
-1923,57,Baylor,baylor-cfb,1497.4,-0.01,-0.01
-1923,58,Oklahoma,oklahoma-cfb,1493.9,-0.03,-0.03
-1923,59,Sewanee,sewanee-cfb,1492.8,-0.04,-0.03
+1923,55,Ohio State,ohio-state-cfb,1510.1,0.05,0.05
+1923,56,Utah State,utah-state-cfb,1508.1,0.04,0.04
+1923,57,Baylor,baylor-cfb,1497,-0.02,-0.01
+1923,58,Oklahoma,oklahoma-cfb,1493.7,-0.03,-0.03
+1923,59,Sewanee,sewanee-cfb,1492.7,-0.04,-0.03
 1923,60,Lehigh,lehigh-cfb,1490.2,-0.05,-0.04
 1923,61,Tulane,tulane-cfb,1486.7,-0.07,-0.06
-1923,62,Mississippi College,mississippi-college-cfb,1480.2,-0.1,-0.09
+1923,62,Mississippi College,mississippi-college-cfb,1480.1,-0.1,-0.09
 1923,63,Mississippi State,mississippi-state-cfb,1472.2,-0.14,-0.12
-1923,64,Arkansas,arkansas-cfb,1456.4,-0.22,-0.2
+1923,64,Arkansas,arkansas-cfb,1456,-0.22,-0.2
 1923,65,Carnegie Mellon,carnegie-mellon-cfb,1454.7,-0.23,-0.2
 1923,66,Idaho,idaho-cfb,1452.3,-0.24,-0.21
 1923,67,Iowa State,iowa-state-cfb,1451.8,-0.25,-0.22
-1923,68,Virginia,virginia-cfb,1451,-0.25,-0.22
+1923,68,Virginia,virginia-cfb,1451.1,-0.25,-0.22
 1923,69,Kentucky,kentucky-cfb,1450.6,-0.25,-0.22
-1923,70,South Carolina,south-carolina-cfb,1448.4,-0.26,-0.23
+1923,70,South Carolina,south-carolina-cfb,1448.5,-0.26,-0.23
 1923,71,Presbyterian,presbyterian-cfb,1447.1,-0.27,-0.24
-1923,72,Denver,denver-cfb,1445.3,-0.28,-0.25
+1923,72,Denver,denver-cfb,1445.4,-0.28,-0.24
 1923,73,Missouri,missouri-cfb,1438.9,-0.31,-0.27
-1923,74,Utah,utah-cfb,1438.2,-0.32,-0.28
-1923,75,Citadel,citadel-cfb,1418.2,-0.42,-0.37
+1923,74,Utah,utah-cfb,1438.3,-0.32,-0.28
+1923,75,Citadel,citadel-cfb,1418.3,-0.42,-0.37
 1923,76,Duke,duke-cfb,1381.1,-0.61,-0.53
 1923,77,Wake Forest,wake-forest-cfb,1380.2,-0.61,-0.54
 1923,78,Oglethorpe,oglethorpe-cfb,1362.7,-0.7,-0.62
 1923,79,Montana State,montana-state-cfb,1358.2,-0.72,-0.64
 1923,80,Oregon,oregon-cfb,1354.9,-0.74,-0.65
-1923,81,Northwestern,northwestern-cfb,1341.1,-0.81,-0.71
+1923,81,Northwestern,northwestern-cfb,1341.2,-0.81,-0.71
 1923,82,Richmond,richmond-cfb,1336.3,-0.84,-0.73
-1923,83,North Carolina State,north-carolina-state-cfb,1324,-0.9,-0.79
-1923,84,Washington State,washington-state-cfb,1321.9,-0.91,-0.8
-1923,85,Samford,samford-cfb,1311.4,-0.96,-0.85
-1923,86,Gonzaga,gonzaga-cfb,1311.2,-0.97,-0.85
+1923,83,North Carolina State,north-carolina-state-cfb,1324.1,-0.9,-0.79
+1923,84,Washington State,washington-state-cfb,1322,-0.91,-0.8
+1923,85,Samford,samford-cfb,1311.3,-0.96,-0.85
+1923,86,Gonzaga,gonzaga-cfb,1311.2,-0.96,-0.85
 1923,87,Oregon State,oregon-state-cfb,1307.9,-0.98,-0.86
-1923,88,Colorado Mines,colorado-mines-cfb,1300.7,-1.02,-0.89
-1923,89,Purdue,purdue-cfb,1282.1,-1.11,-0.98
+1923,88,Colorado Mines,colorado-mines-cfb,1300.8,-1.02,-0.89
+1923,89,Purdue,purdue-cfb,1282.2,-1.11,-0.98
 1923,90,Davidson,davidson-cfb,1281.8,-1.12,-0.98
-1923,91,LSU,lsu-cfb,1280.3,-1.12,-0.98
-1923,92,Indiana,indiana-cfb,1280,-1.12,-0.99
+1923,91,LSU,lsu-cfb,1280.1,-1.12,-0.99
+1923,92,Indiana,indiana-cfb,1280.1,-1.12,-0.99
 1923,93,Mississippi,mississippi-cfb,1269.8,-1.18,-1.03
 1923,94,Montana,montana-cfb,1265.2,-1.2,-1.05
 1923,95,Washington University,washington-university-cfb,1263.3,-1.21,-1.06
 1923,96,Columbia,columbia-cfb,1260.6,-1.22,-1.07
 1923,97,Mercer,mercer-cfb,1233.5,-1.36,-1.19
-1923,98,Wofford,wofford-cfb,1230.1,-1.38,-1.21
+1923,98,Wofford,wofford-cfb,1230.2,-1.38,-1.21
 1923,99,UT-Chattanooga,ut-chattanooga-cfb,1227.2,-1.39,-1.22
-1923,100,Oklahoma State,oklahoma-state-cfb,1223.4,-1.41,-1.24
-1923,101,Rice,rice-cfb,1218.6,-1.44,-1.26
+1923,100,Oklahoma State,oklahoma-state-cfb,1223,-1.42,-1.24
+1923,101,Rice,rice-cfb,1218.2,-1.44,-1.26
 1923,102,Newberry,newberry-cfb,1179.1,-1.64,-1.44
 1923,103,Northern Colorado,northern-colorado-cfb,1173.9,-1.67,-1.46
 1923,104,BYU,byu-cfb,1165.4,-1.71,-1.5
 1923,105,Whitman,whitman-cfb,1151.8,-1.78,-1.56
-1923,106,TCU,tcu-cfb,1149.8,-1.79,-1.57
+1923,106,TCU,tcu-cfb,1149.4,-1.79,-1.57
 1923,107,Grinnell,grinnell-cfb,1135.1,-1.87,-1.64
 1923,108,Boston University,boston-university-cfb,1122.8,-1.93,-1.69
-1923,109,Wyoming,wyoming-cfb,1044.1,-2.33,-2.04
+1923,109,Wyoming,wyoming-cfb,1044.2,-2.33,-2.04
 1924,1,Notre Dame,notre-dame-cfb,1967.7,2.49,2.19
-1924,2,Yale,yale-cfb,1877.7,2.01,1.77
+1924,2,Yale,yale-cfb,1877.8,2.01,1.77
 1924,3,Centre,centre-cfb,1848.8,1.86,1.64
 1924,4,California,california-cfb,1816.8,1.69,1.49
-1924,5,West Virginia,west-virginia-cfb,1806.7,1.63,1.44
+1924,5,West Virginia,west-virginia-cfb,1806.8,1.63,1.44
 1924,6,Alabama,alabama-cfb,1792.7,1.56,1.37
-1924,7,Illinois,illinois-cfb,1785.5,1.52,1.34
-1924,8,Michigan,michigan-cfb,1778.1,1.48,1.3
+1924,7,Illinois,illinois-cfb,1785.6,1.52,1.34
+1924,8,Michigan,michigan-cfb,1778.2,1.48,1.3
 1924,9,Dartmouth,dartmouth-cfb,1774.7,1.46,1.29
-1924,10,Iowa,iowa-cfb,1774.2,1.46,1.29
+1924,10,Iowa,iowa-cfb,1774.3,1.46,1.29
 1924,11,Nebraska,nebraska-cfb,1746.8,1.32,1.16
 1924,12,Florida,florida-cfb,1743.3,1.3,1.14
 1924,13,Army,army-cfb,1730.3,1.23,1.08
-1924,14,Chicago,chicago-cfb,1710,1.12,0.99
+1924,14,Chicago,chicago-cfb,1710.1,1.12,0.99
 1924,15,USC,usc-cfb,1700.5,1.07,0.94
 1924,16,Vanderbilt,vanderbilt-cfb,1685.8,0.99,0.87
-1924,17,Georgia,georgia-cfb,1680,0.96,0.84
-1924,18,Colorado,colorado-cfb,1673.7,0.93,0.82
-1924,19,Tulane,tulane-cfb,1670,0.91,0.8
+1924,17,Georgia,georgia-cfb,1680.1,0.96,0.84
+1924,18,Colorado,colorado-cfb,1673.8,0.93,0.82
+1924,19,Tulane,tulane-cfb,1669.9,0.91,0.8
 1924,20,Washington & Lee,washington-lee-cfb,1664.3,0.88,0.77
 1924,21,Syracuse,syracuse-cfb,1660.1,0.85,0.75
 1924,22,Pennsylvania,pennsylvania-cfb,1658.2,0.84,0.74
-1924,23,Colorado State,colorado-state-cfb,1657.2,0.84,0.74
-1924,24,VMI,vmi-cfb,1656.1,0.83,0.73
-1924,25,Princeton,princeton-cfb,1654.4,0.82,0.72
-1924,26,Washington,washington-cfb,1652.3,0.81,0.71
+1924,23,Colorado State,colorado-state-cfb,1657.3,0.84,0.74
+1924,24,VMI,vmi-cfb,1656.2,0.83,0.73
+1924,25,Princeton,princeton-cfb,1654.5,0.82,0.72
+1924,26,Washington,washington-cfb,1652.4,0.81,0.71
 1924,27,Georgia Tech,georgia-tech-cfb,1649.9,0.8,0.7
 1924,28,Stanford,stanford-cfb,1637.6,0.73,0.65
-1924,29,Penn State,penn-state-cfb,1635.7,0.72,0.64
+1924,29,Penn State,penn-state-cfb,1635.8,0.72,0.64
 1924,30,William & Mary,william-mary-cfb,1624.4,0.66,0.58
 1924,31,Pittsburgh,pittsburgh-cfb,1622.3,0.65,0.57
-1924,32,Washington & Jefferson,washington-jefferson-cfb,1621.1,0.65,0.57
+1924,32,Washington & Jefferson,washington-jefferson-cfb,1621.2,0.65,0.57
 1924,33,Missouri,missouri-cfb,1620,0.64,0.56
-1924,34,Baylor,baylor-cfb,1613,0.6,0.53
+1924,34,Baylor,baylor-cfb,1612.7,0.6,0.53
 1924,35,Minnesota,minnesota-cfb,1603.1,0.55,0.48
-1924,36,SMU,smu-cfb,1598.8,0.53,0.46
+1924,36,SMU,smu-cfb,1598.5,0.52,0.46
 1924,37,Drake,drake-cfb,1595.1,0.51,0.45
-1924,38,Texas,texas-cfb,1593.9,0.5,0.44
+1924,38,Texas,texas-cfb,1593.7,0.5,0.44
 1924,39,Sewanee,sewanee-cfb,1586.2,0.46,0.4
 1924,40,Iowa State,iowa-state-cfb,1585.9,0.46,0.4
-1924,41,Virginia Tech,virginia-tech-cfb,1585.3,0.45,0.4
-1924,42,Brown,brown-cfb,1566.5,0.35,0.31
+1924,41,Virginia Tech,virginia-tech-cfb,1585.4,0.45,0.4
+1924,42,Brown,brown-cfb,1566.6,0.35,0.31
 1924,43,Virginia,virginia-cfb,1559,0.31,0.28
-1924,44,North Carolina,north-carolina-cfb,1553,0.28,0.25
+1924,44,North Carolina,north-carolina-cfb,1553.1,0.28,0.25
 1924,45,Wake Forest,wake-forest-cfb,1551.5,0.27,0.24
-1924,46,Texas A&M,texas-a-m-cfb,1550.9,0.27,0.24
+1924,46,Texas A&M,texas-a-m-cfb,1550.6,0.27,0.24
 1924,47,Utah State,utah-state-cfb,1548.3,0.26,0.23
-1924,48,Cornell,cornell-cfb,1547.1,0.25,0.22
-1924,49,Wisconsin,wisconsin-cfb,1542.6,0.23,0.2
+1924,48,Cornell,cornell-cfb,1547.2,0.25,0.22
+1924,49,Wisconsin,wisconsin-cfb,1542.7,0.23,0.2
 1924,50,Idaho,idaho-cfb,1539.6,0.21,0.19
 1924,51,Kansas,kansas-cfb,1539.3,0.21,0.18
-1924,52,Maryland,maryland-cfb,1536.6,0.2,0.17
+1924,52,Maryland,maryland-cfb,1536.7,0.2,0.17
 1924,53,Auburn,auburn-cfb,1531.8,0.17,0.15
-1924,54,Colorado College,colorado-college-cfb,1527.9,0.15,0.13
+1924,54,Colorado College,colorado-college-cfb,1528,0.15,0.13
 1924,55,Colgate,colgate-cfb,1521,0.11,0.1
 1924,56,Davidson,davidson-cfb,1497.3,-0.01,-0.01
 1924,57,Oglethorpe,oglethorpe-cfb,1493.2,-0.04,-0.03
 1924,58,Montana State,montana-state-cfb,1491.4,-0.05,-0.04
-1924,59,Arkansas,arkansas-cfb,1491.1,-0.05,-0.04
-1924,60,South Carolina,south-carolina-cfb,1489.7,-0.05,-0.05
-1924,61,Citadel,citadel-cfb,1486.9,-0.07,-0.06
-1924,62,Oklahoma State,oklahoma-state-cfb,1486.5,-0.07,-0.06
+1924,59,Arkansas,arkansas-cfb,1490.9,-0.05,-0.04
+1924,60,South Carolina,south-carolina-cfb,1489.8,-0.05,-0.05
+1924,61,Citadel,citadel-cfb,1487,-0.07,-0.06
+1924,62,Oklahoma State,oklahoma-state-cfb,1486.3,-0.07,-0.06
 1924,63,Carnegie Mellon,carnegie-mellon-cfb,1480.6,-0.1,-0.09
 1924,64,Gonzaga,gonzaga-cfb,1474.8,-0.13,-0.12
 1924,65,Purdue,purdue-cfb,1461.7,-0.2,-0.18
-1924,66,Ohio State,ohio-state-cfb,1460.8,-0.21,-0.18
-1924,67,Furman,furman-cfb,1460.5,-0.21,-0.19
+1924,66,Ohio State,ohio-state-cfb,1460.9,-0.21,-0.18
+1924,67,Furman,furman-cfb,1460.6,-0.21,-0.19
 1924,68,Mercer,mercer-cfb,1458.8,-0.22,-0.19
 1924,69,Harvard,harvard-cfb,1453.4,-0.25,-0.22
 1924,70,Kansas State,kansas-state-cfb,1453.1,-0.25,-0.22
-1924,71,Denver,denver-cfb,1438.9,-0.33,-0.29
+1924,71,Denver,denver-cfb,1439,-0.33,-0.29
 1924,72,Oregon,oregon-cfb,1436.8,-0.34,-0.3
 1924,73,Mississippi State,mississippi-state-cfb,1434.4,-0.35,-0.31
-1924,74,Utah,utah-cfb,1426.5,-0.39,-0.35
-1924,75,Oklahoma,oklahoma-cfb,1424.4,-0.4,-0.35
+1924,74,Utah,utah-cfb,1426.5,-0.39,-0.34
+1924,75,Oklahoma,oklahoma-cfb,1424.3,-0.4,-0.36
 1924,76,Columbia,columbia-cfb,1424.2,-0.4,-0.36
 1924,77,Kentucky,kentucky-cfb,1420.5,-0.42,-0.37
-1924,78,Northwestern,northwestern-cfb,1408.3,-0.49,-0.43
+1924,78,Northwestern,northwestern-cfb,1408.4,-0.49,-0.43
 1924,79,Navy,navy-cfb,1399,-0.54,-0.47
-1924,80,LSU,lsu-cfb,1398.8,-0.54,-0.47
+1924,80,LSU,lsu-cfb,1398.7,-0.54,-0.48
 1924,81,Newberry,newberry-cfb,1397,-0.55,-0.48
 1924,82,Tennessee,tennessee-cfb,1387,-0.6,-0.53
 1924,83,Montana,montana-cfb,1378.2,-0.65,-0.57
 1924,84,Mississippi College,mississippi-college-cfb,1370,-0.69,-0.61
-1924,85,Colorado Mines,colorado-mines-cfb,1359.2,-0.75,-0.66
+1924,85,Colorado Mines,colorado-mines-cfb,1359.3,-0.75,-0.66
 1924,86,Indiana,indiana-cfb,1352.1,-0.79,-0.69
 1924,87,Duke,duke-cfb,1346.5,-0.82,-0.72
-1924,88,North Carolina State,north-carolina-state-cfb,1345.1,-0.83,-0.73
-1924,89,Rice,rice-cfb,1341.2,-0.85,-0.75
+1924,88,North Carolina State,north-carolina-state-cfb,1345.2,-0.83,-0.73
+1924,89,Rice,rice-cfb,1340.9,-0.85,-0.75
 1924,90,Washington State,washington-state-cfb,1340,-0.85,-0.75
 1924,91,Clemson,clemson-cfb,1327.5,-0.92,-0.81
-1924,92,Mississippi,mississippi-cfb,1307.9,-1.02,-0.9
-1924,93,Washington University,washington-university-cfb,1307.2,-1.03,-0.9
-1924,94,Oregon State,oregon-state-cfb,1307.2,-1.03,-0.9
+1924,92,Mississippi,mississippi-cfb,1307.8,-1.02,-0.9
+1924,93,Oregon State,oregon-state-cfb,1307.2,-1.03,-0.9
+1924,94,Washington University,washington-university-cfb,1307.2,-1.03,-0.9
 1924,95,Birmingham Southern,birmingham-southern-cfb,1305,-1.04,-0.91
 1924,96,BYU,byu-cfb,1304.8,-1.04,-0.92
-1924,97,Presbyterian,presbyterian-cfb,1259.2,-1.28,-1.13
-1924,98,TCU,tcu-cfb,1246.7,-1.35,-1.19
+1924,97,Presbyterian,presbyterian-cfb,1259.3,-1.28,-1.13
+1924,98,TCU,tcu-cfb,1246.4,-1.35,-1.19
 1924,99,Grinnell,grinnell-cfb,1244,-1.36,-1.2
 1924,100,Richmond,richmond-cfb,1233.7,-1.42,-1.25
 1924,101,Samford,samford-cfb,1230.7,-1.43,-1.26
@@ -2469,323 +2469,323 @@ season,rank,program,slug,elo,z,adj_z
 1924,109,Whitman,whitman-cfb,1126.5,-1.99,-1.75
 1924,110,Regis,regis-cfb,1116.1,-2.05,-1.8
 1924,111,Erskine,erskine-cfb,1075.7,-2.26,-1.99
-1925,1,Alabama,alabama-cfb,1884.8,2.38,2.08
-1925,2,Dartmouth,dartmouth-cfb,1826.9,2.02,1.77
-1925,3,Michigan,michigan-cfb,1809.9,1.92,1.68
-1925,4,Notre Dame,notre-dame-cfb,1774.1,1.69,1.48
-1925,5,West Virginia,west-virginia-cfb,1762.3,1.62,1.42
-1925,6,Illinois,illinois-cfb,1748.1,1.53,1.34
-1925,7,Tulane,tulane-cfb,1741.1,1.49,1.31
-1925,8,Yale,yale-cfb,1740,1.48,1.3
-1925,9,Washington,washington-cfb,1738.3,1.47,1.29
-1925,10,Nebraska,nebraska-cfb,1733.6,1.44,1.27
-1925,11,Pittsburgh,pittsburgh-cfb,1720.8,1.36,1.2
-1925,12,Georgia Tech,georgia-tech-cfb,1709.3,1.29,1.13
-1925,13,North Carolina,north-carolina-cfb,1698.7,1.23,1.08
-1925,14,Florida,florida-cfb,1697.5,1.22,1.07
-1925,15,Princeton,princeton-cfb,1691.8,1.19,1.04
-1925,16,USC,usc-cfb,1679.2,1.11,0.97
-1925,17,Wisconsin,wisconsin-cfb,1675.3,1.08,0.95
-1925,18,Army,army-cfb,1657.9,0.98,0.86
-1925,19,Colgate,colgate-cfb,1656.5,0.97,0.85
-1925,20,Syracuse,syracuse-cfb,1650.6,0.93,0.82
-1925,21,Texas A&M,texas-a-m-cfb,1649.1,0.92,0.81
-1925,22,Missouri,missouri-cfb,1638.5,0.86,0.75
-1925,23,Georgia,georgia-cfb,1630.8,0.81,0.71
-1925,24,Washington & Lee,washington-lee-cfb,1628.6,0.79,0.7
-1925,25,Stanford,stanford-cfb,1624.3,0.77,0.67
-1925,26,Utah State,utah-state-cfb,1617.2,0.72,0.63
-1925,27,Minnesota,minnesota-cfb,1611.9,0.69,0.61
-1925,28,Pennsylvania,pennsylvania-cfb,1610.5,0.68,0.6
-1925,29,Virginia,virginia-cfb,1609.1,0.67,0.59
-1925,30,Colorado,colorado-cfb,1608,0.67,0.59
-1925,31,Vanderbilt,vanderbilt-cfb,1603.8,0.64,0.56
-1925,32,Iowa,iowa-cfb,1583.8,0.52,0.45
-1925,33,Colorado State,colorado-state-cfb,1582.7,0.51,0.45
-1925,34,California,california-cfb,1580,0.49,0.43
-1925,35,Texas,texas-cfb,1577.4,0.48,0.42
-1925,36,Kentucky,kentucky-cfb,1563.5,0.39,0.34
-1925,37,Washington & Jefferson,washington-jefferson-cfb,1559.7,0.37,0.32
-1925,38,Wake Forest,wake-forest-cfb,1557.5,0.36,0.31
-1925,39,Drake,drake-cfb,1556,0.35,0.3
-1925,40,Utah,utah-cfb,1548.4,0.3,0.26
-1925,41,SMU,smu-cfb,1547.6,0.29,0.26
-1925,42,Kansas State,kansas-state-cfb,1535.1,0.22,0.19
-1925,43,Chicago,chicago-cfb,1529.9,0.18,0.16
-1925,44,Cornell,cornell-cfb,1527.9,0.17,0.15
-1925,45,Penn State,penn-state-cfb,1518.8,0.12,0.1
-1925,46,Tennessee,tennessee-cfb,1518.8,0.12,0.1
-1925,47,Davidson,davidson-cfb,1516.7,0.1,0.09
-1925,48,South Carolina,south-carolina-cfb,1516.3,0.1,0.09
-1925,49,William & Mary,william-mary-cfb,1514.4,0.09,0.08
-1925,50,Oklahoma,oklahoma-cfb,1509.3,0.06,0.05
-1925,51,Oregon State,oregon-state-cfb,1498.6,-0.01,-0.01
-1925,52,Carnegie Mellon,carnegie-mellon-cfb,1498.2,-0.01,-0.01
-1925,53,Iowa State,iowa-state-cfb,1493,-0.04,-0.04
-1925,54,Virginia Tech,virginia-tech-cfb,1492.2,-0.05,-0.04
-1925,55,Auburn,auburn-cfb,1489.2,-0.07,-0.06
-1925,56,Gonzaga,gonzaga-cfb,1488.9,-0.07,-0.06
-1925,57,Columbia,columbia-cfb,1483.7,-0.1,-0.09
-1925,58,Navy,navy-cfb,1479.3,-0.13,-0.11
-1925,59,Brown,brown-cfb,1477.6,-0.14,-0.12
-1925,60,Furman,furman-cfb,1473,-0.17,-0.15
-1925,61,Ohio State,ohio-state-cfb,1470.4,-0.18,-0.16
-1925,62,Oglethorpe,oglethorpe-cfb,1470.4,-0.18,-0.16
-1925,63,Mercer,mercer-cfb,1469.2,-0.19,-0.17
-1925,64,Northwestern,northwestern-cfb,1459,-0.25,-0.22
-1925,65,Harvard,harvard-cfb,1457.9,-0.26,-0.23
-1925,66,Sewanee,sewanee-cfb,1457.5,-0.26,-0.23
-1925,67,VMI,vmi-cfb,1455.9,-0.27,-0.24
-1925,68,Arkansas,arkansas-cfb,1442.3,-0.36,-0.31
-1925,69,Colorado College,colorado-college-cfb,1437.2,-0.39,-0.34
-1925,70,Montana,montana-cfb,1434,-0.41,-0.36
-1925,71,Citadel,citadel-cfb,1431.2,-0.43,-0.37
-1925,72,Maryland,maryland-cfb,1429,-0.44,-0.38
-1925,73,Kansas,kansas-cfb,1421.6,-0.48,-0.42
-1925,74,Newberry,newberry-cfb,1421.2,-0.49,-0.43
-1925,75,Baylor,baylor-cfb,1415,-0.53,-0.46
-1925,76,TCU,tcu-cfb,1406.1,-0.58,-0.51
-1925,77,Mississippi State,mississippi-state-cfb,1405,-0.59,-0.51
-1925,78,Wyoming,wyoming-cfb,1390.3,-0.68,-0.59
-1925,79,Mississippi,mississippi-cfb,1385.6,-0.71,-0.62
-1925,80,North Carolina State,north-carolina-state-cfb,1385.2,-0.71,-0.62
-1925,81,LSU,lsu-cfb,1384.6,-0.71,-0.63
-1925,82,Washington State,washington-state-cfb,1377.5,-0.76,-0.66
-1925,83,Purdue,purdue-cfb,1369.5,-0.81,-0.71
-1925,84,BYU,byu-cfb,1363.5,-0.84,-0.74
-1925,85,Indiana,indiana-cfb,1346.4,-0.95,-0.83
-1925,86,Grinnell,grinnell-cfb,1344,-0.96,-0.84
-1925,87,Centre,centre-cfb,1343,-0.97,-0.85
-1925,88,Montana State,montana-state-cfb,1338.4,-1,-0.88
-1925,89,Oregon,oregon-cfb,1311.6,-1.16,-1.02
-1925,90,Duke,duke-cfb,1307.2,-1.19,-1.04
-1925,91,Washington University,washington-university-cfb,1298.7,-1.24,-1.09
-1925,92,Rice,rice-cfb,1285.3,-1.33,-1.16
-1925,93,Idaho,idaho-cfb,1270.1,-1.42,-1.25
-1925,94,Oklahoma State,oklahoma-state-cfb,1258.7,-1.49,-1.31
-1925,95,Michigan State,michigan-state-cfb,1238.7,-1.62,-1.42
-1925,96,Hampden-Sydney,hampden-sydney-cfb,1232.2,-1.66,-1.45
-1925,97,Presbyterian,presbyterian-cfb,1229.6,-1.67,-1.46
-1925,98,Clemson,clemson-cfb,1222.9,-1.71,-1.5
-1925,99,Denver,denver-cfb,1218.8,-1.74,-1.52
-1925,100,Wofford,wofford-cfb,1215.3,-1.76,-1.54
-1925,101,Western State,western-state-cfb,1211.1,-1.79,-1.56
-1925,102,Richmond,richmond-cfb,1192.5,-1.9,-1.67
-1925,103,Northern Colorado,northern-colorado-cfb,1187.8,-1.93,-1.69
-1925,104,Colorado Mines,colorado-mines-cfb,1163,-2.08,-1.83
-1926,1,Alabama,alabama-cfb,1915.8,2.48,2.16
-1926,2,Michigan,michigan-cfb,1803.7,1.81,1.58
+1925,1,Alabama,alabama-cfb,1886,2.38,2.08
+1925,2,Dartmouth,dartmouth-cfb,1828.1,2.02,1.77
+1925,3,Michigan,michigan-cfb,1811.1,1.92,1.68
+1925,4,Notre Dame,notre-dame-cfb,1775.3,1.7,1.49
+1925,5,West Virginia,west-virginia-cfb,1763.5,1.62,1.42
+1925,6,Illinois,illinois-cfb,1749.3,1.54,1.35
+1925,7,Tulane,tulane-cfb,1742.2,1.49,1.31
+1925,8,Yale,yale-cfb,1741.2,1.49,1.3
+1925,9,Washington,washington-cfb,1739.5,1.47,1.29
+1925,10,Nebraska,nebraska-cfb,1734.8,1.45,1.27
+1925,11,Pittsburgh,pittsburgh-cfb,1721.9,1.37,1.2
+1925,12,Georgia Tech,georgia-tech-cfb,1710.5,1.3,1.14
+1925,13,North Carolina,north-carolina-cfb,1699.9,1.23,1.08
+1925,14,Florida,florida-cfb,1698.7,1.22,1.07
+1925,15,Princeton,princeton-cfb,1693,1.19,1.04
+1925,16,USC,usc-cfb,1680.3,1.11,0.97
+1925,17,Wisconsin,wisconsin-cfb,1676.5,1.09,0.95
+1925,18,Army,army-cfb,1659.1,0.98,0.86
+1925,19,Colgate,colgate-cfb,1657.7,0.97,0.85
+1925,20,Syracuse,syracuse-cfb,1651.8,0.93,0.82
+1925,21,Texas A&M,texas-a-m-cfb,1650.1,0.92,0.81
+1925,22,Missouri,missouri-cfb,1639.6,0.86,0.75
+1925,23,Georgia,georgia-cfb,1631.9,0.81,0.71
+1925,24,Washington & Lee,washington-lee-cfb,1629.8,0.8,0.7
+1925,25,Stanford,stanford-cfb,1625.4,0.77,0.68
+1925,26,Utah State,utah-state-cfb,1618.4,0.73,0.64
+1925,27,Minnesota,minnesota-cfb,1613.1,0.7,0.61
+1925,28,Pennsylvania,pennsylvania-cfb,1611.7,0.69,0.6
+1925,29,Virginia,virginia-cfb,1610.3,0.68,0.6
+1925,30,Colorado,colorado-cfb,1609.2,0.67,0.59
+1925,31,Vanderbilt,vanderbilt-cfb,1605,0.65,0.57
+1925,32,Iowa,iowa-cfb,1585,0.52,0.46
+1925,33,Colorado State,colorado-state-cfb,1583.9,0.52,0.45
+1925,34,California,california-cfb,1581.1,0.5,0.44
+1925,35,Texas,texas-cfb,1578.4,0.48,0.42
+1925,36,Kentucky,kentucky-cfb,1564.6,0.4,0.35
+1925,37,Washington & Jefferson,washington-jefferson-cfb,1560.9,0.37,0.33
+1925,38,Wake Forest,wake-forest-cfb,1558.7,0.36,0.32
+1925,39,Drake,drake-cfb,1557.2,0.35,0.31
+1925,40,Utah,utah-cfb,1549.6,0.31,0.27
+1925,41,SMU,smu-cfb,1548.6,0.3,0.26
+1925,42,Kansas State,kansas-state-cfb,1536.2,0.22,0.2
+1925,43,Chicago,chicago-cfb,1531.1,0.19,0.17
+1925,44,Cornell,cornell-cfb,1529.1,0.18,0.16
+1925,45,Penn State,penn-state-cfb,1520,0.12,0.11
+1925,46,Tennessee,tennessee-cfb,1519.9,0.12,0.11
+1925,47,Davidson,davidson-cfb,1517.9,0.11,0.1
+1925,48,South Carolina,south-carolina-cfb,1517.5,0.11,0.09
+1925,49,William & Mary,william-mary-cfb,1515.5,0.1,0.08
+1925,50,Oklahoma,oklahoma-cfb,1510.4,0.06,0.06
+1925,51,Oregon State,oregon-state-cfb,1499.7,0,0
+1925,52,Carnegie Mellon,carnegie-mellon-cfb,1499.4,0,0
+1925,53,Iowa State,iowa-state-cfb,1494.1,-0.04,-0.03
+1925,54,Virginia Tech,virginia-tech-cfb,1493.4,-0.04,-0.04
+1925,55,Auburn,auburn-cfb,1490.3,-0.06,-0.05
+1925,56,Gonzaga,gonzaga-cfb,1490,-0.06,-0.05
+1925,57,Columbia,columbia-cfb,1484.8,-0.09,-0.08
+1925,58,Navy,navy-cfb,1480.5,-0.12,-0.11
+1925,59,Brown,brown-cfb,1478.7,-0.13,-0.11
+1925,60,Furman,furman-cfb,1474.2,-0.16,-0.14
+1925,61,Ohio State,ohio-state-cfb,1471.6,-0.17,-0.15
+1925,62,Oglethorpe,oglethorpe-cfb,1471.6,-0.18,-0.15
+1925,63,Northwestern,northwestern-cfb,1460.2,-0.24,-0.21
+1925,64,Harvard,harvard-cfb,1459,-0.25,-0.22
+1925,65,Sewanee,sewanee-cfb,1458.6,-0.25,-0.22
+1925,66,VMI,vmi-cfb,1457.1,-0.26,-0.23
+1925,67,Arkansas,arkansas-cfb,1443.3,-0.35,-0.31
+1925,68,Colorado College,colorado-college-cfb,1438.3,-0.38,-0.33
+1925,69,Montana,montana-cfb,1435.1,-0.4,-0.35
+1925,70,Citadel,citadel-cfb,1432.4,-0.42,-0.36
+1925,71,Maryland,maryland-cfb,1430.2,-0.43,-0.38
+1925,72,Kansas,kansas-cfb,1422.7,-0.48,-0.42
+1925,73,Newberry,newberry-cfb,1422.3,-0.48,-0.42
+1925,74,Baylor,baylor-cfb,1416,-0.52,-0.45
+1925,75,TCU,tcu-cfb,1407.2,-0.57,-0.5
+1925,76,Mississippi State,mississippi-state-cfb,1406.1,-0.58,-0.51
+1925,77,Wyoming,wyoming-cfb,1391.5,-0.67,-0.59
+1925,78,Mississippi,mississippi-cfb,1386.7,-0.7,-0.61
+1925,79,North Carolina State,north-carolina-state-cfb,1386.3,-0.7,-0.61
+1925,80,LSU,lsu-cfb,1385.7,-0.7,-0.62
+1925,81,Washington State,washington-state-cfb,1378.6,-0.75,-0.65
+1925,82,Purdue,purdue-cfb,1370.7,-0.8,-0.7
+1925,83,BYU,byu-cfb,1364.7,-0.83,-0.73
+1925,84,Mercer,mercer-cfb,1349.2,-0.93,-0.81
+1925,85,Indiana,indiana-cfb,1347.6,-0.94,-0.82
+1925,86,Grinnell,grinnell-cfb,1345.2,-0.95,-0.84
+1925,87,Centre,centre-cfb,1344.1,-0.96,-0.84
+1925,88,Montana State,montana-state-cfb,1339.6,-0.99,-0.87
+1925,89,Oregon,oregon-cfb,1312.8,-1.15,-1.01
+1925,90,Duke,duke-cfb,1308.4,-1.18,-1.03
+1925,91,Washington University,washington-university-cfb,1299.9,-1.23,-1.08
+1925,92,Rice,rice-cfb,1286.4,-1.32,-1.15
+1925,93,Idaho,idaho-cfb,1271.2,-1.41,-1.23
+1925,94,Oklahoma State,oklahoma-state-cfb,1259.8,-1.48,-1.3
+1925,95,Michigan State,michigan-state-cfb,1239.8,-1.6,-1.4
+1925,96,Hampden-Sydney,hampden-sydney-cfb,1233.4,-1.64,-1.44
+1925,97,Presbyterian,presbyterian-cfb,1230.7,-1.66,-1.45
+1925,98,Clemson,clemson-cfb,1224.1,-1.7,-1.49
+1925,99,Denver,denver-cfb,1220,-1.72,-1.51
+1925,100,Wofford,wofford-cfb,1216.5,-1.75,-1.53
+1925,101,Western State,western-state-cfb,1212.3,-1.77,-1.55
+1925,102,Richmond,richmond-cfb,1193.7,-1.89,-1.65
+1925,103,Northern Colorado,northern-colorado-cfb,1189,-1.92,-1.68
+1925,104,Colorado Mines,colorado-mines-cfb,1164.2,-2.07,-1.81
+1926,1,Alabama,alabama-cfb,1915.9,2.48,2.16
+1926,2,Michigan,michigan-cfb,1803.9,1.81,1.58
 1926,3,Notre Dame,notre-dame-cfb,1779,1.66,1.45
-1926,4,Stanford,stanford-cfb,1739.1,1.43,1.24
-1926,5,Missouri,missouri-cfb,1736.1,1.41,1.22
-1926,6,Army,army-cfb,1726.9,1.35,1.18
+1926,4,Stanford,stanford-cfb,1739.1,1.42,1.24
+1926,5,Missouri,missouri-cfb,1736.2,1.41,1.22
+1926,6,Army,army-cfb,1727,1.35,1.18
 1926,7,USC,usc-cfb,1726.9,1.35,1.18
 1926,8,Vanderbilt,vanderbilt-cfb,1725.6,1.34,1.17
-1926,9,Utah,utah-cfb,1719.9,1.31,1.14
-1926,10,Navy,navy-cfb,1716.5,1.29,1.12
-1926,11,Illinois,illinois-cfb,1713.2,1.27,1.11
-1926,12,Nebraska,nebraska-cfb,1686,1.11,0.96
-1926,13,Brown,brown-cfb,1682.8,1.09,0.95
+1926,9,Utah,utah-cfb,1720,1.31,1.14
+1926,10,Navy,navy-cfb,1716.6,1.29,1.12
+1926,11,Illinois,illinois-cfb,1713.4,1.27,1.11
+1926,12,Nebraska,nebraska-cfb,1686.1,1.11,0.97
+1926,13,Brown,brown-cfb,1682.7,1.09,0.95
 1926,14,Washington,washington-cfb,1671.6,1.02,0.89
-1926,15,Minnesota,minnesota-cfb,1667.1,1,0.87
-1926,16,Carnegie Mellon,carnegie-mellon-cfb,1666.3,0.99,0.86
-1926,17,SMU,smu-cfb,1665.4,0.99,0.86
-1926,18,Furman,furman-cfb,1664.3,0.98,0.85
-1926,19,Ohio State,ohio-state-cfb,1664,0.98,0.85
-1926,20,Pennsylvania,pennsylvania-cfb,1653.2,0.91,0.79
-1926,21,Tennessee,tennessee-cfb,1647.3,0.88,0.76
+1926,15,Minnesota,minnesota-cfb,1667.2,1,0.87
+1926,16,Carnegie Mellon,carnegie-mellon-cfb,1666.2,0.99,0.86
+1926,17,SMU,smu-cfb,1665.3,0.99,0.86
+1926,18,Furman,furman-cfb,1664.4,0.98,0.85
+1926,19,Ohio State,ohio-state-cfb,1664.1,0.98,0.85
+1926,20,Pennsylvania,pennsylvania-cfb,1653.3,0.91,0.79
+1926,21,Tennessee,tennessee-cfb,1647.4,0.88,0.76
 1926,22,Northwestern,northwestern-cfb,1634.1,0.8,0.7
 1926,23,Princeton,princeton-cfb,1629.6,0.77,0.67
-1926,24,Virginia,virginia-cfb,1626.6,0.75,0.66
-1926,25,Georgia,georgia-cfb,1625.4,0.75,0.65
-1926,26,Wisconsin,wisconsin-cfb,1625.1,0.75,0.65
-1926,27,Syracuse,syracuse-cfb,1620.8,0.72,0.63
+1926,24,Virginia,virginia-cfb,1626.7,0.75,0.66
+1926,25,Georgia,georgia-cfb,1625.5,0.75,0.65
+1926,26,Wisconsin,wisconsin-cfb,1625.3,0.75,0.65
+1926,27,Syracuse,syracuse-cfb,1620.7,0.72,0.63
 1926,28,Dartmouth,dartmouth-cfb,1615.8,0.69,0.6
 1926,29,Colgate,colgate-cfb,1614,0.68,0.59
 1926,30,Oregon State,oregon-state-cfb,1611.8,0.67,0.58
-1926,31,Utah State,utah-state-cfb,1611.3,0.66,0.58
-1926,32,Georgia Tech,georgia-tech-cfb,1609.3,0.65,0.57
-1926,33,Washington & Jefferson,washington-jefferson-cfb,1609.1,0.65,0.57
+1926,31,Utah State,utah-state-cfb,1611.4,0.66,0.58
+1926,32,Georgia Tech,georgia-tech-cfb,1609.4,0.65,0.57
+1926,33,Washington & Jefferson,washington-jefferson-cfb,1609,0.65,0.57
 1926,34,Pittsburgh,pittsburgh-cfb,1602.8,0.61,0.53
-1926,35,Oklahoma,oklahoma-cfb,1583.3,0.5,0.43
-1926,36,Washington & Lee,washington-lee-cfb,1583,0.49,0.43
+1926,35,Oklahoma,oklahoma-cfb,1583.4,0.5,0.43
+1926,36,Washington & Lee,washington-lee-cfb,1583.1,0.5,0.43
 1926,37,LSU,lsu-cfb,1557.6,0.34,0.3
-1926,38,Colorado State,colorado-state-cfb,1556.3,0.34,0.29
+1926,38,Colorado State,colorado-state-cfb,1556.5,0.34,0.29
 1926,39,Cornell,cornell-cfb,1546.4,0.28,0.24
-1926,40,Texas,texas-cfb,1540.3,0.24,0.21
-1926,41,Washington State,washington-state-cfb,1533.7,0.2,0.18
-1926,42,Colorado College,colorado-college-cfb,1532.9,0.2,0.17
-1926,43,Presbyterian,presbyterian-cfb,1530.4,0.18,0.16
-1926,44,South Carolina,south-carolina-cfb,1528.6,0.17,0.15
+1926,40,Texas,texas-cfb,1540.2,0.24,0.21
+1926,41,Washington State,washington-state-cfb,1533.7,0.2,0.17
+1926,42,Colorado College,colorado-college-cfb,1533,0.2,0.17
+1926,43,Presbyterian,presbyterian-cfb,1530.3,0.18,0.16
+1926,44,South Carolina,south-carolina-cfb,1528.7,0.17,0.15
 1926,45,Yale,yale-cfb,1528.1,0.17,0.15
 1926,46,Maryland,maryland-cfb,1525.9,0.15,0.13
-1926,47,Texas A&M,texas-a-m-cfb,1523.8,0.14,0.12
+1926,47,Texas A&M,texas-a-m-cfb,1523.7,0.14,0.12
 1926,48,Davidson,davidson-cfb,1513.4,0.08,0.07
 1926,49,Kansas State,kansas-state-cfb,1509.4,0.06,0.05
 1926,50,West Virginia,west-virginia-cfb,1499.8,0,0
-1926,51,North Carolina,north-carolina-cfb,1494.2,-0.03,-0.03
-1926,52,TCU,tcu-cfb,1487.4,-0.08,-0.07
+1926,51,North Carolina,north-carolina-cfb,1494.3,-0.03,-0.03
+1926,52,TCU,tcu-cfb,1487.3,-0.08,-0.07
 1926,53,Grinnell,grinnell-cfb,1481.6,-0.11,-0.1
-1926,54,Purdue,purdue-cfb,1479.9,-0.12,-0.1
-1926,55,Iowa State,iowa-state-cfb,1478.3,-0.13,-0.11
-1926,56,Penn State,penn-state-cfb,1460.3,-0.24,-0.21
-1926,57,Virginia Tech,virginia-tech-cfb,1454.5,-0.27,-0.24
+1926,54,Purdue,purdue-cfb,1479.8,-0.12,-0.1
+1926,55,Iowa State,iowa-state-cfb,1478.4,-0.13,-0.11
+1926,56,Penn State,penn-state-cfb,1460.2,-0.24,-0.21
+1926,57,Virginia Tech,virginia-tech-cfb,1454.6,-0.27,-0.24
 1926,58,Columbia,columbia-cfb,1454.4,-0.27,-0.24
 1926,59,Tulane,tulane-cfb,1449.6,-0.3,-0.26
-1926,60,Florida,florida-cfb,1439,-0.36,-0.32
-1926,61,Wake Forest,wake-forest-cfb,1434.9,-0.39,-0.34
-1926,62,Citadel,citadel-cfb,1433.9,-0.39,-0.34
-1926,63,Iowa,iowa-cfb,1421.9,-0.47,-0.41
+1926,60,Florida,florida-cfb,1439.1,-0.36,-0.32
+1926,61,Wake Forest,wake-forest-cfb,1434.8,-0.39,-0.34
+1926,62,Citadel,citadel-cfb,1433.8,-0.39,-0.34
+1926,63,Iowa,iowa-cfb,1422,-0.46,-0.4
 1926,64,Mississippi State,mississippi-state-cfb,1419.4,-0.48,-0.42
 1926,65,Drake,drake-cfb,1412.1,-0.52,-0.46
 1926,66,Mississippi,mississippi-cfb,1410.2,-0.54,-0.47
 1926,67,Kentucky,kentucky-cfb,1410.1,-0.54,-0.47
-1926,68,Arkansas,arkansas-cfb,1405,-0.57,-0.49
-1926,69,Baylor,baylor-cfb,1394.1,-0.63,-0.55
-1926,70,VMI,vmi-cfb,1389.2,-0.66,-0.57
+1926,68,Arkansas,arkansas-cfb,1404.9,-0.57,-0.49
+1926,69,Baylor,baylor-cfb,1393.8,-0.63,-0.55
+1926,70,VMI,vmi-cfb,1389.3,-0.66,-0.57
 1926,71,Sewanee,sewanee-cfb,1383.9,-0.69,-0.6
-1926,72,Chicago,chicago-cfb,1379,-0.72,-0.63
+1926,72,Chicago,chicago-cfb,1379.1,-0.72,-0.63
 1926,73,Montana State,montana-state-cfb,1378.2,-0.73,-0.63
 1926,74,Indiana,indiana-cfb,1373.1,-0.76,-0.66
-1926,75,Colorado,colorado-cfb,1372.3,-0.76,-0.66
-1926,76,Montana,montana-cfb,1370.6,-0.77,-0.67
-1926,77,Auburn,auburn-cfb,1369.2,-0.78,-0.68
-1926,78,Denver,denver-cfb,1356,-0.86,-0.75
-1926,79,Harvard,harvard-cfb,1355.3,-0.86,-0.75
-1926,80,Oregon,oregon-cfb,1354.3,-0.87,-0.76
-1926,81,Idaho,idaho-cfb,1346.1,-0.92,-0.8
+1926,75,Colorado,colorado-cfb,1372.4,-0.76,-0.66
+1926,76,Montana,montana-cfb,1370.5,-0.77,-0.67
+1926,77,Auburn,auburn-cfb,1369.1,-0.78,-0.68
+1926,78,Denver,denver-cfb,1356.1,-0.86,-0.75
+1926,79,Harvard,harvard-cfb,1355.1,-0.86,-0.75
+1926,80,Oregon,oregon-cfb,1354.2,-0.87,-0.76
+1926,81,Idaho,idaho-cfb,1346,-0.92,-0.8
 1926,82,North Carolina State,north-carolina-state-cfb,1344.7,-0.93,-0.81
-1926,83,Oklahoma State,oklahoma-state-cfb,1332.5,-1,-0.87
-1926,84,California,california-cfb,1327.4,-1.03,-0.9
-1926,85,Northern Colorado,northern-colorado-cfb,1323.9,-1.05,-0.91
-1926,86,Kansas,kansas-cfb,1316.5,-1.09,-0.95
-1926,87,Rice,rice-cfb,1295.6,-1.22,-1.06
-1926,88,Duke,duke-cfb,1271.3,-1.36,-1.19
-1926,89,Wyoming,wyoming-cfb,1266.3,-1.39,-1.21
-1926,90,BYU,byu-cfb,1256.2,-1.45,-1.26
-1926,91,Michigan State,michigan-state-cfb,1212.2,-1.72,-1.49
-1926,92,Washington University,washington-university-cfb,1172.7,-1.95,-1.7
-1926,93,Clemson,clemson-cfb,1167.8,-1.98,-1.72
-1926,94,Wofford,wofford-cfb,1136.5,-2.17,-1.89
+1926,83,Oklahoma State,oklahoma-state-cfb,1332.4,-1,-0.87
+1926,84,California,california-cfb,1327.3,-1.03,-0.9
+1926,85,Northern Colorado,northern-colorado-cfb,1323.8,-1.05,-0.91
+1926,86,Kansas,kansas-cfb,1316.6,-1.09,-0.95
+1926,87,Rice,rice-cfb,1295.4,-1.22,-1.06
+1926,88,Duke,duke-cfb,1271.2,-1.36,-1.19
+1926,89,Wyoming,wyoming-cfb,1266.1,-1.39,-1.21
+1926,90,BYU,byu-cfb,1256.3,-1.45,-1.26
+1926,91,Michigan State,michigan-state-cfb,1211.9,-1.72,-1.49
+1926,92,Washington University,washington-university-cfb,1172.5,-1.95,-1.7
+1926,93,Clemson,clemson-cfb,1167.9,-1.98,-1.72
+1926,94,Wofford,wofford-cfb,1136.4,-2.17,-1.89
 1926,95,Colorado Mines,colorado-mines-cfb,1120.5,-2.26,-1.97
 1926,96,Western State,western-state-cfb,1008.7,-2.93,-2.55
-1927,1,Illinois,illinois-cfb,1811,1.82,1.59
+1927,1,Illinois,illinois-cfb,1811.1,1.82,1.6
 1927,2,Army,army-cfb,1785.1,1.67,1.46
 1927,3,USC,usc-cfb,1781.1,1.65,1.44
 1927,4,Georgia,georgia-cfb,1776.9,1.62,1.42
-1927,5,Notre Dame,notre-dame-cfb,1770.7,1.59,1.39
-1927,6,Minnesota,minnesota-cfb,1769.3,1.58,1.38
-1927,7,Georgia Tech,georgia-tech-cfb,1765.4,1.56,1.36
-1927,8,Michigan,michigan-cfb,1758.8,1.52,1.33
+1927,5,Notre Dame,notre-dame-cfb,1770.8,1.59,1.39
+1927,6,Minnesota,minnesota-cfb,1769.4,1.58,1.38
+1927,7,Georgia Tech,georgia-tech-cfb,1765.5,1.56,1.36
+1927,8,Michigan,michigan-cfb,1758.9,1.52,1.33
 1927,9,Vanderbilt,vanderbilt-cfb,1752.3,1.48,1.29
 1927,10,Yale,yale-cfb,1747.5,1.45,1.27
-1927,11,Tennessee,tennessee-cfb,1746.2,1.44,1.26
+1927,11,Tennessee,tennessee-cfb,1746.3,1.44,1.26
 1927,12,Pittsburgh,pittsburgh-cfb,1745.8,1.44,1.26
 1927,13,Nebraska,nebraska-cfb,1736.9,1.39,1.21
 1927,14,Texas A&M,texas-a-m-cfb,1728.1,1.34,1.17
-1927,15,Colorado State,colorado-state-cfb,1715.7,1.26,1.11
-1927,16,Washington & Jefferson,washington-jefferson-cfb,1701,1.18,1.03
+1927,15,Colorado State,colorado-state-cfb,1715.8,1.26,1.11
+1927,16,Washington & Jefferson,washington-jefferson-cfb,1700.9,1.18,1.03
 1927,17,Furman,furman-cfb,1700,1.17,1.03
-1927,18,Princeton,princeton-cfb,1695.8,1.15,1
+1927,18,Princeton,princeton-cfb,1695.9,1.15,1
 1927,19,Missouri,missouri-cfb,1693.4,1.13,0.99
-1927,20,Dartmouth,dartmouth-cfb,1667.9,0.98,0.86
+1927,20,Dartmouth,dartmouth-cfb,1668,0.98,0.86
 1927,21,Washington,washington-cfb,1663.5,0.96,0.84
 1927,22,Navy,navy-cfb,1655.2,0.91,0.8
-1927,23,SMU,smu-cfb,1647.3,0.86,0.76
+1927,23,SMU,smu-cfb,1647.2,0.86,0.75
 1927,24,Stanford,stanford-cfb,1645.1,0.85,0.74
 1927,25,Purdue,purdue-cfb,1639.1,0.81,0.71
-1927,26,Arkansas,arkansas-cfb,1623.8,0.73,0.63
+1927,26,Arkansas,arkansas-cfb,1623.7,0.72,0.63
 1927,27,Virginia,virginia-cfb,1621,0.71,0.62
 1927,28,Alabama,alabama-cfb,1620.3,0.7,0.62
 1927,29,North Carolina State,north-carolina-state-cfb,1619,0.7,0.61
-1927,30,Texas,texas-cfb,1589.4,0.52,0.46
-1927,31,Ohio State,ohio-state-cfb,1568.5,0.4,0.35
+1927,30,Texas,texas-cfb,1589.3,0.52,0.46
+1927,31,Ohio State,ohio-state-cfb,1568.6,0.4,0.35
 1927,32,Florida,florida-cfb,1567.1,0.39,0.34
-1927,33,Colorado College,colorado-college-cfb,1562,0.36,0.32
-1927,34,Penn State,penn-state-cfb,1556.8,0.33,0.29
+1927,33,Colorado College,colorado-college-cfb,1562.1,0.36,0.32
+1927,34,Penn State,penn-state-cfb,1556.7,0.33,0.29
 1927,35,Pennsylvania,pennsylvania-cfb,1539.4,0.23,0.2
-1927,36,Northwestern,northwestern-cfb,1535.3,0.21,0.18
+1927,36,Northwestern,northwestern-cfb,1535.4,0.21,0.18
 1927,37,Oregon State,oregon-state-cfb,1534.2,0.2,0.18
-1927,38,Utah,utah-cfb,1532.9,0.19,0.17
-1927,39,Virginia Tech,virginia-tech-cfb,1523.4,0.14,0.12
+1927,38,Utah,utah-cfb,1533,0.19,0.17
+1927,39,Virginia Tech,virginia-tech-cfb,1523.5,0.14,0.12
 1927,40,California,california-cfb,1519.8,0.12,0.1
 1927,41,Colgate,colgate-cfb,1512.5,0.07,0.06
 1927,42,North Carolina,north-carolina-cfb,1509.1,0.05,0.05
 1927,43,Mississippi,mississippi-cfb,1508.6,0.05,0.04
 1927,44,Georgetown,georgetown-cfb,1502,0.01,0.01
 1927,45,Syracuse,syracuse-cfb,1501.7,0.01,0.01
-1927,46,Denver,denver-cfb,1497.3,-0.02,-0.01
+1927,46,Denver,denver-cfb,1497.4,-0.02,-0.01
 1927,47,Washington State,washington-state-cfb,1495.5,-0.03,-0.02
 1927,48,Iowa,iowa-cfb,1493.7,-0.04,-0.03
-1927,49,Chicago,chicago-cfb,1492.1,-0.05,-0.04
+1927,49,Chicago,chicago-cfb,1492.2,-0.05,-0.04
 1927,50,NYU,nyu-cfb,1487.1,-0.08,-0.07
 1927,51,Carnegie Mellon,carnegie-mellon-cfb,1486,-0.08,-0.07
 1927,52,Washington & Lee,washington-lee-cfb,1484.5,-0.09,-0.08
 1927,53,Oklahoma,oklahoma-cfb,1483.5,-0.1,-0.08
-1927,54,Detroit,detroit-cfb,1480.8,-0.11,-0.1
+1927,54,Detroit,detroit-cfb,1480.7,-0.11,-0.1
 1927,55,Columbia,columbia-cfb,1476.6,-0.14,-0.12
-1927,56,VMI,vmi-cfb,1476.2,-0.14,-0.12
-1927,57,Wisconsin,wisconsin-cfb,1473.1,-0.16,-0.14
+1927,56,VMI,vmi-cfb,1476.3,-0.14,-0.12
+1927,57,Wisconsin,wisconsin-cfb,1473.2,-0.16,-0.14
 1927,58,Mississippi State,mississippi-state-cfb,1461.5,-0.23,-0.2
 1927,59,Marquette,marquette-cfb,1461.3,-0.23,-0.2
 1927,60,Iowa State,iowa-state-cfb,1455.4,-0.26,-0.23
 1927,61,Maryland,maryland-cfb,1454.8,-0.26,-0.23
-1927,62,Oklahoma State,oklahoma-state-cfb,1453.9,-0.27,-0.24
+1927,62,Oklahoma State,oklahoma-state-cfb,1453.8,-0.27,-0.24
 1927,63,Utah State,utah-state-cfb,1446.7,-0.31,-0.27
 1927,64,Cornell,cornell-cfb,1439.5,-0.35,-0.31
 1927,65,Duke,duke-cfb,1439.4,-0.36,-0.31
-1927,66,Idaho,idaho-cfb,1436,-0.38,-0.33
+1927,66,Idaho,idaho-cfb,1435.9,-0.38,-0.33
 1927,67,Creighton,creighton-cfb,1430.7,-0.41,-0.36
 1927,68,Indiana,indiana-cfb,1423.5,-0.45,-0.39
 1927,69,Kansas,kansas-cfb,1420.2,-0.47,-0.41
-1927,70,TCU,tcu-cfb,1412.5,-0.51,-0.45
+1927,70,TCU,tcu-cfb,1412.4,-0.51,-0.45
 1927,71,Drake,drake-cfb,1410.9,-0.52,-0.46
 1927,72,Kentucky,kentucky-cfb,1407.4,-0.54,-0.47
 1927,73,Kansas State,kansas-state-cfb,1406,-0.55,-0.48
 1927,74,Brown,brown-cfb,1398.4,-0.6,-0.52
-1927,75,LSU,lsu-cfb,1397.6,-0.6,-0.53
+1927,75,LSU,lsu-cfb,1397.5,-0.6,-0.53
 1927,76,Harvard,harvard-cfb,1395.9,-0.61,-0.53
-1927,77,Clemson,clemson-cfb,1394.4,-0.62,-0.54
+1927,77,Clemson,clemson-cfb,1394.5,-0.62,-0.54
 1927,78,Tulane,tulane-cfb,1388.6,-0.65,-0.57
 1927,79,West Virginia,west-virginia-cfb,1384.5,-0.68,-0.59
 1927,80,Lafayette,lafayette-cfb,1378.3,-0.71,-0.62
 1927,81,Montana State,montana-state-cfb,1369.2,-0.77,-0.67
 1927,82,Washington University,washington-university-cfb,1366.3,-0.78,-0.69
-1927,83,Montana,montana-cfb,1352.4,-0.87,-0.76
+1927,83,Montana,montana-cfb,1352.3,-0.87,-0.76
 1927,84,Colorado,colorado-cfb,1351.1,-0.87,-0.76
-1927,85,South Carolina,south-carolina-cfb,1336.8,-0.96,-0.84
+1927,85,South Carolina,south-carolina-cfb,1336.9,-0.96,-0.84
 1927,86,Sewanee,sewanee-cfb,1327.4,-1.01,-0.88
 1927,87,Wyoming,wyoming-cfb,1318.9,-1.06,-0.93
 1927,88,Oregon,oregon-cfb,1308.2,-1.12,-0.98
 1927,89,Davidson,davidson-cfb,1293.2,-1.21,-1.06
-1927,90,BYU,byu-cfb,1263.4,-1.39,-1.21
-1927,91,Michigan State,michigan-state-cfb,1260.7,-1.4,-1.23
+1927,90,BYU,byu-cfb,1263.5,-1.39,-1.21
+1927,91,Michigan State,michigan-state-cfb,1260.6,-1.4,-1.23
 1927,92,Auburn,auburn-cfb,1233.2,-1.56,-1.37
-1927,93,Baylor,baylor-cfb,1223.1,-1.62,-1.42
+1927,93,Baylor,baylor-cfb,1223,-1.62,-1.42
 1927,94,Colorado Mines,colorado-mines-cfb,1195.1,-1.79,-1.56
-1927,95,Rice,rice-cfb,1194.9,-1.79,-1.56
-1927,96,Grinnell,grinnell-cfb,1160.2,-1.99,-1.74
+1927,95,Rice,rice-cfb,1194.8,-1.79,-1.56
+1927,96,Grinnell,grinnell-cfb,1160.1,-1.99,-1.74
 1927,97,Wake Forest,wake-forest-cfb,1153.5,-2.03,-1.78
 1927,98,Northern Colorado,northern-colorado-cfb,1106.2,-2.31,-2.02
 1927,99,Western State,western-state-cfb,1016.3,-2.83,-2.48
 1928,1,Georgia Tech,georgia-tech-cfb,1874.6,2.14,1.88
 1928,2,USC,usc-cfb,1829.9,1.88,1.65
 1928,3,Tennessee,tennessee-cfb,1798.5,1.7,1.49
-1928,4,Minnesota,minnesota-cfb,1791.8,1.66,1.46
+1928,4,Minnesota,minnesota-cfb,1791.9,1.66,1.46
 1928,5,Illinois,illinois-cfb,1779.8,1.6,1.4
 1928,6,Nebraska,nebraska-cfb,1774,1.56,1.37
 1928,7,Florida,florida-cfb,1737.5,1.35,1.19
 1928,8,Vanderbilt,vanderbilt-cfb,1716.8,1.24,1.09
 1928,9,Stanford,stanford-cfb,1708.9,1.19,1.05
 1928,10,Army,army-cfb,1707.7,1.18,1.04
-1928,11,Wisconsin,wisconsin-cfb,1690.7,1.09,0.96
+1928,11,Wisconsin,wisconsin-cfb,1690.8,1.09,0.96
 1928,12,Alabama,alabama-cfb,1688.9,1.08,0.95
 1928,13,Pittsburgh,pittsburgh-cfb,1683.3,1.05,0.92
-1928,14,Texas,texas-cfb,1679.6,1.02,0.9
+1928,14,Texas,texas-cfb,1679.5,1.02,0.9
 1928,15,Colorado State,colorado-state-cfb,1674.6,1,0.87
 1928,16,Carnegie Mellon,carnegie-mellon-cfb,1674.3,0.99,0.87
 1928,17,Princeton,princeton-cfb,1668.7,0.96,0.84
-1928,18,Utah,utah-cfb,1661.8,0.92,0.81
+1928,18,Utah,utah-cfb,1661.9,0.92,0.81
 1928,19,Pennsylvania,pennsylvania-cfb,1659.7,0.91,0.8
 1928,20,Purdue,purdue-cfb,1658.1,0.9,0.79
 1928,21,Arkansas,arkansas-cfb,1648.6,0.85,0.74
@@ -2793,22 +2793,22 @@ season,rank,program,slug,elo,z,adj_z
 1928,23,Detroit,detroit-cfb,1643.9,0.82,0.72
 1928,24,Oregon State,oregon-state-cfb,1632.3,0.75,0.66
 1928,25,NYU,nyu-cfb,1631.2,0.75,0.66
-1928,26,Navy,navy-cfb,1622.3,0.7,0.61
-1928,27,Drake,drake-cfb,1617.2,0.67,0.59
+1928,26,Navy,navy-cfb,1622.4,0.7,0.61
+1928,27,Drake,drake-cfb,1617.3,0.67,0.59
 1928,28,Ohio State,ohio-state-cfb,1611.5,0.64,0.56
 1928,29,Oregon,oregon-cfb,1590.7,0.52,0.45
 1928,30,Harvard,harvard-cfb,1583.9,0.48,0.42
 1928,31,Georgetown,georgetown-cfb,1580.6,0.46,0.4
-1928,32,TCU,tcu-cfb,1579.2,0.45,0.4
+1928,32,TCU,tcu-cfb,1579.1,0.45,0.4
 1928,33,Oklahoma,oklahoma-cfb,1579,0.45,0.4
-1928,34,Iowa,iowa-cfb,1574,0.42,0.37
+1928,34,Iowa,iowa-cfb,1574.1,0.42,0.37
 1928,35,Brown,brown-cfb,1573.7,0.42,0.37
-1928,36,SMU,smu-cfb,1572.3,0.41,0.36
+1928,36,SMU,smu-cfb,1572.2,0.41,0.36
 1928,37,Maryland,maryland-cfb,1568,0.39,0.34
 1928,38,Georgia,georgia-cfb,1567.7,0.39,0.34
 1928,39,Northwestern,northwestern-cfb,1566.2,0.38,0.33
 1928,40,Colgate,colgate-cfb,1566.1,0.38,0.33
-1928,41,Michigan,michigan-cfb,1564.8,0.37,0.32
+1928,41,Michigan,michigan-cfb,1564.9,0.37,0.32
 1928,42,California,california-cfb,1559,0.34,0.3
 1928,43,West Virginia,west-virginia-cfb,1555.5,0.32,0.28
 1928,44,Colorado,colorado-cfb,1549,0.28,0.25
@@ -2820,7 +2820,7 @@ season,rank,program,slug,elo,z,adj_z
 1928,50,Tulane,tulane-cfb,1531.8,0.18,0.16
 1928,51,Virginia Tech,virginia-tech-cfb,1526.9,0.15,0.13
 1928,52,LSU,lsu-cfb,1524.3,0.14,0.12
-1928,53,Utah State,utah-state-cfb,1523.7,0.14,0.12
+1928,53,Utah State,utah-state-cfb,1523.8,0.14,0.12
 1928,54,Texas A&M,texas-a-m-cfb,1520.5,0.12,0.1
 1928,55,Colorado College,colorado-college-cfb,1516.3,0.09,0.08
 1928,56,Dartmouth,dartmouth-cfb,1514.2,0.08,0.07
@@ -2832,23 +2832,23 @@ season,rank,program,slug,elo,z,adj_z
 1928,62,Furman,furman-cfb,1477.4,-0.13,-0.11
 1928,63,North Carolina State,north-carolina-state-cfb,1458.1,-0.24,-0.21
 1928,64,South Carolina,south-carolina-cfb,1454.5,-0.26,-0.23
-1928,65,Baylor,baylor-cfb,1452.7,-0.27,-0.24
+1928,65,Baylor,baylor-cfb,1452.6,-0.27,-0.24
 1928,66,Syracuse,syracuse-cfb,1437.4,-0.36,-0.31
 1928,67,Marquette,marquette-cfb,1428.2,-0.41,-0.36
 1928,68,Idaho,idaho-cfb,1424.8,-0.43,-0.38
-1928,69,Denver,denver-cfb,1421,-0.45,-0.4
+1928,69,Denver,denver-cfb,1421.1,-0.45,-0.4
 1928,70,Iowa State,iowa-state-cfb,1418.5,-0.46,-0.41
 1928,71,Columbia,columbia-cfb,1411.1,-0.51,-0.45
 1928,72,Duke,duke-cfb,1408.2,-0.52,-0.46
 1928,73,Virginia,virginia-cfb,1403.1,-0.55,-0.49
 1928,74,Cornell,cornell-cfb,1384.8,-0.66,-0.58
-1928,75,Penn State,penn-state-cfb,1379.1,-0.69,-0.61
+1928,75,Penn State,penn-state-cfb,1379,-0.69,-0.61
 1928,76,Washington & Jefferson,washington-jefferson-cfb,1373.8,-0.72,-0.63
 1928,77,Kansas,kansas-cfb,1369.9,-0.74,-0.65
 1928,78,Kansas State,kansas-state-cfb,1359.4,-0.8,-0.7
 1928,79,Washington & Lee,washington-lee-cfb,1357,-0.82,-0.72
 1928,80,Creighton,creighton-cfb,1351.8,-0.85,-0.74
-1928,81,Michigan State,michigan-state-cfb,1339.2,-0.92,-0.81
+1928,81,Michigan State,michigan-state-cfb,1339.1,-0.92,-0.81
 1928,82,Mississippi State,mississippi-state-cfb,1335.8,-0.94,-0.82
 1928,83,Northern Colorado,northern-colorado-cfb,1332.8,-0.95,-0.84
 1928,84,Chicago,chicago-cfb,1331.8,-0.96,-0.84
@@ -2873,8 +2873,8 @@ season,rank,program,slug,elo,z,adj_z
 1929,3,Tennessee,tennessee-cfb,1840.8,1.87,1.65
 1929,4,Utah,utah-cfb,1777.1,1.52,1.34
 1929,5,Purdue,purdue-cfb,1776.9,1.52,1.34
-1929,6,Illinois,illinois-cfb,1774.8,1.51,1.33
-1929,7,Minnesota,minnesota-cfb,1759.6,1.43,1.26
+1929,6,Illinois,illinois-cfb,1774.9,1.51,1.33
+1929,7,Minnesota,minnesota-cfb,1759.7,1.43,1.26
 1929,8,Pittsburgh,pittsburgh-cfb,1757,1.41,1.24
 1929,9,North Carolina,north-carolina-cfb,1754,1.4,1.23
 1929,10,Stanford,stanford-cfb,1728.1,1.25,1.1
@@ -2885,37 +2885,37 @@ season,rank,program,slug,elo,z,adj_z
 1929,15,TCU,tcu-cfb,1701.6,1.11,0.98
 1929,16,Tulane,tulane-cfb,1700.6,1.1,0.97
 1929,17,California,california-cfb,1668.5,0.93,0.82
-1929,18,SMU,smu-cfb,1662.7,0.9,0.79
+1929,18,SMU,smu-cfb,1662.7,0.89,0.79
 1929,19,Kentucky,kentucky-cfb,1661.4,0.89,0.78
 1929,20,Arkansas,arkansas-cfb,1654.2,0.85,0.75
-1929,21,Washington State,washington-state-cfb,1649.9,0.82,0.73
+1929,21,Washington State,washington-state-cfb,1649.8,0.82,0.73
 1929,22,Carnegie Mellon,carnegie-mellon-cfb,1648.2,0.82,0.72
-1929,23,Detroit,detroit-cfb,1647.4,0.81,0.71
+1929,23,Detroit,detroit-cfb,1647.3,0.81,0.71
 1929,24,Navy,navy-cfb,1637.8,0.76,0.67
 1929,25,Alabama,alabama-cfb,1635.7,0.75,0.66
 1929,26,Dartmouth,dartmouth-cfb,1634,0.74,0.65
 1929,27,Iowa,iowa-cfb,1632.8,0.73,0.64
-1929,28,Texas,texas-cfb,1627,0.7,0.61
+1929,28,Texas,texas-cfb,1626.9,0.7,0.61
 1929,29,Missouri,missouri-cfb,1626.4,0.7,0.61
 1929,30,Georgia,georgia-cfb,1624.3,0.68,0.6
 1929,31,Pennsylvania,pennsylvania-cfb,1611.4,0.61,0.54
 1929,32,VMI,vmi-cfb,1611,0.61,0.54
 1929,33,Yale,yale-cfb,1596.8,0.53,0.47
 1929,34,Harvard,harvard-cfb,1596.8,0.53,0.47
-1929,35,Colorado,colorado-cfb,1592.9,0.51,0.45
+1929,35,Colorado,colorado-cfb,1593,0.51,0.45
 1929,36,Northwestern,northwestern-cfb,1590.7,0.5,0.44
 1929,37,Oregon State,oregon-state-cfb,1588.9,0.49,0.43
-1929,38,Army,army-cfb,1575.1,0.41,0.36
+1929,38,Army,army-cfb,1575.2,0.41,0.36
 1929,39,Georgetown,georgetown-cfb,1574.4,0.41,0.36
-1929,40,Texas A&M,texas-a-m-cfb,1561.8,0.34,0.3
-1929,41,Georgia Tech,georgia-tech-cfb,1556.6,0.31,0.27
-1929,42,Denver,denver-cfb,1549.2,0.27,0.24
+1929,40,Texas A&M,texas-a-m-cfb,1561.7,0.34,0.3
+1929,41,Georgia Tech,georgia-tech-cfb,1556.7,0.31,0.27
+1929,42,Denver,denver-cfb,1549.3,0.27,0.24
 1929,43,Michigan,michigan-cfb,1545.8,0.25,0.22
 1929,44,Drake,drake-cfb,1534.9,0.19,0.17
 1929,45,Wisconsin,wisconsin-cfb,1534,0.19,0.16
-1929,46,Ohio State,ohio-state-cfb,1523.8,0.13,0.12
+1929,46,Ohio State,ohio-state-cfb,1523.9,0.13,0.12
 1929,47,Clemson,clemson-cfb,1522.8,0.13,0.11
-1929,48,Oregon,oregon-cfb,1522.7,0.12,0.11
+1929,48,Oregon,oregon-cfb,1522.6,0.12,0.11
 1929,49,NYU,nyu-cfb,1522.3,0.12,0.11
 1929,50,Colorado State,colorado-state-cfb,1502.7,0.01,0.01
 1929,51,Cornell,cornell-cfb,1489.5,-0.06,-0.05
@@ -2949,7 +2949,7 @@ season,rank,program,slug,elo,z,adj_z
 1929,79,Duke,duke-cfb,1359.8,-0.77,-0.68
 1929,80,Washington & Lee,washington-lee-cfb,1357.5,-0.78,-0.69
 1929,81,Kansas State,kansas-state-cfb,1350.3,-0.82,-0.72
-1929,82,Oklahoma State,oklahoma-state-cfb,1330.5,-0.93,-0.82
+1929,82,Oklahoma State,oklahoma-state-cfb,1330.4,-0.93,-0.82
 1929,83,UCLA,ucla-cfb,1321,-0.98,-0.87
 1929,84,Washington University,washington-university-cfb,1319.4,-0.99,-0.87
 1929,85,Davidson,davidson-cfb,1305.9,-1.07,-0.94
@@ -2961,12 +2961,12 @@ season,rank,program,slug,elo,z,adj_z
 1929,91,Iowa State,iowa-state-cfb,1255.6,-1.34,-1.18
 1929,92,Mississippi State,mississippi-state-cfb,1241.6,-1.42,-1.25
 1929,93,Auburn,auburn-cfb,1223.5,-1.52,-1.34
-1929,94,Colorado Mines,colorado-mines-cfb,1190.9,-1.7,-1.5
+1929,94,Colorado Mines,colorado-mines-cfb,1191,-1.7,-1.5
 1929,95,Creighton,creighton-cfb,1160.3,-1.87,-1.64
 1929,96,Regis,regis-cfb,1158.3,-1.88,-1.65
 1929,97,North Carolina State,north-carolina-state-cfb,1150.9,-1.92,-1.69
 1929,98,Wyoming,wyoming-cfb,1111.9,-2.13,-1.88
-1929,99,Rice,rice-cfb,1081.3,-2.3,-2.03
+1929,99,Rice,rice-cfb,1081.2,-2.3,-2.03
 1929,100,Western State,western-state-cfb,1066.6,-2.38,-2.1
 1930,1,Notre Dame,notre-dame-cfb,2054.6,2.87,2.55
 1930,2,Alabama,alabama-cfb,1922.9,2.19,1.94
@@ -2990,14 +2990,14 @@ season,rank,program,slug,elo,z,adj_z
 1930,20,Colorado,colorado-cfb,1681,0.94,0.83
 1930,21,North Carolina,north-carolina-cfb,1667.8,0.87,0.77
 1930,22,Oregon State,oregon-state-cfb,1664,0.85,0.75
-1930,23,TCU,tcu-cfb,1659.5,0.83,0.73
-1930,24,Ohio State,ohio-state-cfb,1659.4,0.83,0.73
+1930,23,Ohio State,ohio-state-cfb,1659.5,0.83,0.73
+1930,24,TCU,tcu-cfb,1659.4,0.83,0.73
 1930,25,Wisconsin,wisconsin-cfb,1658.6,0.82,0.73
 1930,26,Carnegie Mellon,carnegie-mellon-cfb,1653.5,0.8,0.71
-1930,27,NYU,nyu-cfb,1621.3,0.63,0.56
+1930,27,NYU,nyu-cfb,1621.2,0.63,0.56
 1930,28,Nebraska,nebraska-cfb,1619.2,0.62,0.55
 1930,29,Duke,duke-cfb,1612,0.58,0.51
-1930,30,SMU,smu-cfb,1610,0.57,0.51
+1930,30,SMU,smu-cfb,1609.9,0.57,0.51
 1930,31,Kentucky,kentucky-cfb,1609.2,0.57,0.5
 1930,32,Baylor,baylor-cfb,1604.9,0.54,0.48
 1930,33,Marquette,marquette-cfb,1603.4,0.54,0.48
@@ -3019,7 +3019,7 @@ season,rank,program,slug,elo,z,adj_z
 1930,49,Syracuse,syracuse-cfb,1515.9,0.08,0.07
 1930,50,LSU,lsu-cfb,1512.2,0.06,0.06
 1930,51,Washington,washington-cfb,1496.3,-0.02,-0.02
-1930,52,Denver,denver-cfb,1493.2,-0.04,-0.03
+1930,52,Denver,denver-cfb,1493.3,-0.03,-0.03
 1930,53,Pennsylvania,pennsylvania-cfb,1487.2,-0.07,-0.06
 1930,54,Virginia Tech,virginia-tech-cfb,1482.9,-0.09,-0.08
 1930,55,West Virginia,west-virginia-cfb,1476,-0.12,-0.11
@@ -3042,8 +3042,8 @@ season,rank,program,slug,elo,z,adj_z
 1930,72,Indiana,indiana-cfb,1382.3,-0.61,-0.54
 1930,73,Mississippi,mississippi-cfb,1381.8,-0.61,-0.54
 1930,74,Missouri,missouri-cfb,1381.3,-0.62,-0.55
-1930,75,Texas A&M,texas-a-m-cfb,1380.7,-0.62,-0.55
-1930,76,Georgetown,georgetown-cfb,1379.1,-0.63,-0.56
+1930,75,Texas A&M,texas-a-m-cfb,1380.6,-0.62,-0.55
+1930,76,Georgetown,georgetown-cfb,1379,-0.63,-0.56
 1930,77,Davidson,davidson-cfb,1374.4,-0.65,-0.58
 1930,78,Washington University,washington-university-cfb,1373.6,-0.66,-0.58
 1930,79,Temple,temple-cfb,1358.1,-0.74,-0.65
@@ -3052,13 +3052,13 @@ season,rank,program,slug,elo,z,adj_z
 1930,82,Wake Forest,wake-forest-cfb,1352.6,-0.76,-0.68
 1930,83,Colorado State,colorado-state-cfb,1351.1,-0.77,-0.68
 1930,84,Auburn,auburn-cfb,1350.6,-0.77,-0.69
-1930,85,Regis,regis-cfb,1347.1,-0.79,-0.7
+1930,85,Regis,regis-cfb,1347.2,-0.79,-0.7
 1930,86,Penn State,penn-state-cfb,1344.4,-0.81,-0.72
-1930,87,Columbia,columbia-cfb,1343.7,-0.81,-0.72
+1930,87,Columbia,columbia-cfb,1343.6,-0.81,-0.72
 1930,88,Chicago,chicago-cfb,1342.9,-0.81,-0.72
 1930,89,Arkansas,arkansas-cfb,1339.1,-0.83,-0.74
 1930,90,UCLA,ucla-cfb,1337.9,-0.84,-0.75
-1930,91,Utah State,utah-state-cfb,1319.6,-0.93,-0.83
+1930,91,Utah State,utah-state-cfb,1319.7,-0.93,-0.83
 1930,92,South Carolina,south-carolina-cfb,1316.8,-0.95,-0.84
 1930,93,Villanova,villanova-cfb,1312.5,-0.97,-0.86
 1930,94,Northern Colorado,northern-colorado-cfb,1310.9,-0.98,-0.87
@@ -3067,7 +3067,7 @@ season,rank,program,slug,elo,z,adj_z
 1930,97,Washington & Lee,washington-lee-cfb,1273.5,-1.17,-1.04
 1930,98,Idaho,idaho-cfb,1244.4,-1.32,-1.18
 1930,99,Sewanee,sewanee-cfb,1224.4,-1.43,-1.27
-1930,100,Colorado Mines,colorado-mines-cfb,1194.4,-1.58,-1.41
+1930,100,Colorado Mines,colorado-mines-cfb,1194.4,-1.58,-1.4
 1930,101,Iowa State,iowa-state-cfb,1159,-1.77,-1.57
 1930,102,North Carolina State,north-carolina-state-cfb,1158.9,-1.77,-1.57
 1930,103,Gonzaga,gonzaga-cfb,1126.7,-1.94,-1.72
@@ -3093,7 +3093,7 @@ season,rank,program,slug,elo,z,adj_z
 1931,17,Nebraska,nebraska-cfb,1705.3,1.01,0.91
 1931,18,Vanderbilt,vanderbilt-cfb,1699.8,0.99,0.88
 1931,19,Ohio State,ohio-state-cfb,1689.6,0.94,0.84
-1931,20,Minnesota,minnesota-cfb,1682.2,0.9,0.8
+1931,20,Minnesota,minnesota-cfb,1682.3,0.9,0.8
 1931,21,Fordham,fordham-cfb,1674.7,0.86,0.77
 1931,22,California,california-cfb,1670.2,0.84,0.75
 1931,23,Marquette,marquette-cfb,1669.5,0.84,0.75
@@ -3109,13 +3109,13 @@ season,rank,program,slug,elo,z,adj_z
 1931,33,St. Mary's,st-mary-s-cfb,1615,0.57,0.51
 1931,34,Texas A&M,texas-a-m-cfb,1612.2,0.55,0.49
 1931,35,Washington State,washington-state-cfb,1609,0.54,0.48
-1931,36,Yale,yale-cfb,1608.7,0.54,0.48
+1931,36,Yale,yale-cfb,1608.8,0.54,0.48
 1931,37,Oregon,oregon-cfb,1608.4,0.54,0.48
 1931,38,North Carolina,north-carolina-cfb,1602.6,0.51,0.45
 1931,39,Harvard,harvard-cfb,1595.6,0.47,0.42
 1931,40,Dartmouth,dartmouth-cfb,1590,0.44,0.4
 1931,41,Carnegie Mellon,carnegie-mellon-cfb,1585.8,0.42,0.38
-1931,42,Detroit,detroit-cfb,1580.1,0.4,0.35
+1931,42,Detroit,detroit-cfb,1580,0.4,0.35
 1931,43,Temple,temple-cfb,1576.2,0.38,0.34
 1931,44,Washington,washington-cfb,1561.2,0.3,0.27
 1931,45,Wisconsin,wisconsin-cfb,1559.7,0.3,0.26
@@ -3127,7 +3127,7 @@ season,rank,program,slug,elo,z,adj_z
 1931,51,Michigan State,michigan-state-cfb,1530.2,0.15,0.13
 1931,52,Colorado State,colorado-state-cfb,1529.3,0.14,0.13
 1931,53,Oklahoma State,oklahoma-state-cfb,1521.4,0.11,0.09
-1931,54,Utah State,utah-state-cfb,1520.5,0.1,0.09
+1931,54,Utah State,utah-state-cfb,1520.6,0.1,0.09
 1931,55,Rice,rice-cfb,1519.6,0.1,0.09
 1931,56,LSU,lsu-cfb,1517.8,0.09,0.08
 1931,57,Pennsylvania,pennsylvania-cfb,1505.7,0.03,0.03
@@ -3146,7 +3146,7 @@ season,rank,program,slug,elo,z,adj_z
 1931,70,Baylor,baylor-cfb,1399.4,-0.5,-0.44
 1931,71,Illinois,illinois-cfb,1397.1,-0.51,-0.45
 1931,72,Virginia Tech,virginia-tech-cfb,1394.2,-0.52,-0.47
-1931,73,Wyoming,wyoming-cfb,1389.6,-0.55,-0.49
+1931,73,Wyoming,wyoming-cfb,1389.7,-0.55,-0.49
 1931,74,Georgetown,georgetown-cfb,1383,-0.58,-0.52
 1931,75,West Virginia,west-virginia-cfb,1380.5,-0.59,-0.53
 1931,76,BYU,byu-cfb,1369.7,-0.64,-0.57
@@ -3157,7 +3157,7 @@ season,rank,program,slug,elo,z,adj_z
 1931,81,Montana,montana-cfb,1351.8,-0.73,-0.65
 1931,82,Oklahoma,oklahoma-cfb,1351,-0.74,-0.66
 1931,83,Davidson,davidson-cfb,1348.2,-0.75,-0.67
-1931,84,Denver,denver-cfb,1331.3,-0.83,-0.74
+1931,84,Denver,denver-cfb,1331.4,-0.83,-0.74
 1931,85,Clemson,clemson-cfb,1331,-0.83,-0.75
 1931,86,Wake Forest,wake-forest-cfb,1328.4,-0.85,-0.76
 1931,87,Grinnell,grinnell-cfb,1327.7,-0.85,-0.76
@@ -3195,7 +3195,7 @@ season,rank,program,slug,elo,z,adj_z
 1932,9,Utah,utah-cfb,1837.8,1.66,1.49
 1932,10,TCU,tcu-cfb,1805.3,1.5,1.35
 1932,11,Army,army-cfb,1784.2,1.39,1.26
-1932,12,Auburn,auburn-cfb,1771.4,1.33,1.2
+1932,12,Auburn,auburn-cfb,1771.3,1.33,1.2
 1932,13,Nebraska,nebraska-cfb,1765.3,1.3,1.17
 1932,14,Vanderbilt,vanderbilt-cfb,1762,1.28,1.16
 1932,15,Ohio State,ohio-state-cfb,1748.1,1.22,1.1
@@ -3329,7 +3329,7 @@ season,rank,program,slug,elo,z,adj_z
 1933,23,Utah,utah-cfb,1682.1,0.91,0.83
 1933,24,Detroit,detroit-cfb,1679.8,0.9,0.82
 1933,25,Notre Dame,notre-dame-cfb,1679.5,0.9,0.82
-1933,26,Washington State,washington-state-cfb,1669.4,0.85,0.77
+1933,26,Washington State,washington-state-cfb,1669.3,0.85,0.77
 1933,27,Vanderbilt,vanderbilt-cfb,1655.5,0.78,0.71
 1933,28,California,california-cfb,1655.3,0.78,0.71
 1933,29,Michigan State,michigan-state-cfb,1649,0.75,0.68
@@ -3371,7 +3371,7 @@ season,rank,program,slug,elo,z,adj_z
 1933,65,Northwestern,northwestern-cfb,1495.7,-0.02,-0.02
 1933,66,Chicago,chicago-cfb,1495.6,-0.02,-0.02
 1933,67,Davidson,davidson-cfb,1492.4,-0.04,-0.03
-1933,68,Texas,texas-cfb,1488.8,-0.06,-0.05
+1933,68,Texas,texas-cfb,1488.7,-0.06,-0.05
 1933,69,Kentucky,kentucky-cfb,1476.8,-0.12,-0.11
 1933,70,North Carolina,north-carolina-cfb,1476.5,-0.12,-0.11
 1933,71,Oklahoma,oklahoma-cfb,1474.7,-0.13,-0.12
@@ -3381,7 +3381,7 @@ season,rank,program,slug,elo,z,adj_z
 1933,75,Temple,temple-cfb,1464.6,-0.18,-0.16
 1933,76,Idaho,idaho-cfb,1447.1,-0.27,-0.24
 1933,77,SMU,smu-cfb,1437.6,-0.31,-0.28
-1933,78,Pennsylvania,pennsylvania-cfb,1436.5,-0.32,-0.29
+1933,78,Pennsylvania,pennsylvania-cfb,1436.6,-0.32,-0.29
 1933,79,Northern Colorado,northern-colorado-cfb,1434.7,-0.33,-0.3
 1933,80,Dartmouth,dartmouth-cfb,1431.2,-0.34,-0.31
 1933,81,Utah State,utah-state-cfb,1422.2,-0.39,-0.35
@@ -3511,12 +3511,12 @@ season,rank,program,slug,elo,z,adj_z
 1934,79,San Francisco,san-francisco-cfb,1432.3,-0.36,-0.33
 1934,80,Cornell,cornell-cfb,1429.5,-0.37,-0.34
 1934,81,Washington University,washington-university-cfb,1423.6,-0.4,-0.37
-1934,82,Baylor,baylor-cfb,1421.7,-0.41,-0.38
+1934,82,Baylor,baylor-cfb,1421.6,-0.41,-0.38
 1934,83,Auburn,auburn-cfb,1421.4,-0.42,-0.38
 1934,84,Davidson,davidson-cfb,1420,-0.42,-0.39
 1934,85,Oregon State,oregon-state-cfb,1419.4,-0.43,-0.39
 1934,86,California,california-cfb,1407.3,-0.49,-0.45
-1934,87,BYU,byu-cfb,1404.7,-0.5,-0.46
+1934,87,BYU,byu-cfb,1404.8,-0.5,-0.46
 1934,88,Denver,denver-cfb,1395,-0.56,-0.51
 1934,89,Oklahoma State,oklahoma-state-cfb,1385.5,-0.61,-0.55
 1934,90,Virginia Tech,virginia-tech-cfb,1384.5,-0.61,-0.56
@@ -3582,7 +3582,7 @@ season,rank,program,slug,elo,z,adj_z
 1935,26,Duquesne,duquesne-cfb,1640.5,0.72,0.66
 1935,27,Baylor,baylor-cfb,1630.8,0.67,0.61
 1935,28,Fordham,fordham-cfb,1629.3,0.66,0.61
-1935,29,Tulane,tulane-cfb,1628.8,0.66,0.61
+1935,29,Tulane,tulane-cfb,1628.7,0.66,0.61
 1935,30,Utah,utah-cfb,1628.1,0.66,0.6
 1935,31,Mississippi,mississippi-cfb,1619,0.61,0.56
 1935,32,Navy,navy-cfb,1617.8,0.61,0.55
@@ -3717,7 +3717,7 @@ season,rank,program,slug,elo,z,adj_z
 1936,33,Texas A&M,texas-a-m-cfb,1642.1,0.72,0.66
 1936,34,Yale,yale-cfb,1640.9,0.71,0.65
 1936,35,Dartmouth,dartmouth-cfb,1638.6,0.7,0.64
-1936,36,SMU,smu-cfb,1636.7,0.69,0.63
+1936,36,SMU,smu-cfb,1636.6,0.69,0.63
 1936,37,Stanford,stanford-cfb,1635.1,0.68,0.63
 1936,38,Villanova,villanova-cfb,1635.1,0.68,0.63
 1936,39,Detroit,detroit-cfb,1633.7,0.67,0.62
@@ -4110,7 +4110,7 @@ season,rank,program,slug,elo,z,adj_z
 1939,47,Gonzaga,gonzaga-cfb,1545.3,0.26,0.24
 1939,48,Washington University,washington-university-cfb,1543.3,0.25,0.23
 1939,49,LSU,lsu-cfb,1536.5,0.21,0.19
-1939,50,Denver,denver-cfb,1533.5,0.19,0.18
+1939,50,Denver,denver-cfb,1533.6,0.19,0.18
 1939,51,Carnegie Mellon,carnegie-mellon-cfb,1527.8,0.16,0.15
 1939,52,Dartmouth,dartmouth-cfb,1522.8,0.13,0.12
 1939,53,California,california-cfb,1521.2,0.12,0.11
@@ -14408,54 +14408,54 @@ season,rank,program,slug,elo,z,adj_z
 2025,134,Sam Houston State,sam-houston-state-cfb,1087.9,-1.82,-1.83
 2025,135,UTEP,utep-cfb,1069.7,-1.9,-1.91
 2025,136,Massachusetts,massachusetts-cfb,926.3,-2.53,-2.54
-2026,1,Georgia,georgia-cfb,2030.5,2.43,2.45
-2026,2,Indiana,indiana-cfb,1981.3,2.21,2.22
+2026,1,Georgia,georgia-cfb,2066.4,2.59,2.61
+2026,2,Indiana,indiana-cfb,1991.8,2.25,2.26
 2026,3,Notre Dame,notre-dame-cfb,1959.4,2.1,2.12
 2026,4,Utah,utah-cfb,1949.2,2.06,2.07
-2026,5,Miami (FL),miami-fl-cfb,1939.8,2.02,2.03
-2026,6,Texas,texas-cfb,1931,1.97,1.99
-2026,7,Iowa,iowa-cfb,1878,1.73,1.74
-2026,8,Tennessee,tennessee-cfb,1866.8,1.68,1.69
-2026,9,Texas Tech,texas-tech-cfb,1852.7,1.62,1.63
-2026,10,Wake Forest,wake-forest-cfb,1849.8,1.6,1.61
+2026,5,Miami (FL),miami-fl-cfb,1907.2,1.86,1.88
+2026,6,Texas,texas-cfb,1895.1,1.81,1.82
+2026,7,Wake Forest,wake-forest-cfb,1882.4,1.75,1.76
+2026,8,Iowa,iowa-cfb,1878,1.73,1.74
+2026,9,Tennessee,tennessee-cfb,1866.8,1.68,1.69
+2026,10,Texas Tech,texas-tech-cfb,1852.7,1.61,1.62
 2026,11,USC,usc-cfb,1838.1,1.55,1.56
 2026,12,Ohio State,ohio-state-cfb,1834.7,1.53,1.54
 2026,13,Oregon,oregon-cfb,1817.4,1.45,1.46
 2026,14,Alabama,alabama-cfb,1815,1.44,1.45
-2026,15,BYU,byu-cfb,1809.4,1.42,1.43
+2026,15,BYU,byu-cfb,1809.4,1.42,1.42
 2026,16,Washington,washington-cfb,1789.1,1.32,1.33
 2026,17,Oklahoma,oklahoma-cfb,1786.8,1.31,1.32
 2026,18,Mississippi,mississippi-cfb,1769.9,1.24,1.24
 2026,19,Arizona,arizona-cfb,1761.1,1.2,1.2
-2026,20,LSU,lsu-cfb,1734.8,1.08,1.08
-2026,21,Boise State,boise-state-cfb,1729,1.05,1.06
+2026,20,LSU,lsu-cfb,1734.8,1.07,1.08
+2026,21,Boise State,boise-state-cfb,1729,1.05,1.05
 2026,22,Louisville,louisville-cfb,1717.8,1,1
 2026,23,Auburn,auburn-cfb,1708.9,0.96,0.96
 2026,24,Missouri,missouri-cfb,1697.2,0.9,0.91
 2026,25,Georgia Southern,georgia-southern-cfb,1697.2,0.9,0.91
-2026,26,TX-San Antonio,tx-san-antonio-cfb,1678,0.82,0.82
+2026,26,TX-San Antonio,tx-san-antonio-cfb,1686.9,0.86,0.86
 2026,27,Florida,florida-cfb,1664.6,0.75,0.76
-2026,28,UCLA,ucla-cfb,1664.4,0.75,0.76
-2026,29,Penn State,penn-state-cfb,1661,0.74,0.74
-2026,30,Houston,houston-cfb,1660.1,0.73,0.74
-2026,31,Wisconsin,wisconsin-cfb,1656.3,0.72,0.72
+2026,28,Penn State,penn-state-cfb,1661,0.74,0.74
+2026,29,Houston,houston-cfb,1660.1,0.73,0.74
+2026,30,Wisconsin,wisconsin-cfb,1656.3,0.72,0.72
+2026,31,UCLA,ucla-cfb,1653.9,0.7,0.71
 2026,32,New Mexico,new-mexico-cfb,1653.3,0.7,0.71
-2026,33,Clemson,clemson-cfb,1640.1,0.64,0.65
+2026,33,Clemson,clemson-cfb,1640.1,0.64,0.64
 2026,34,Duke,duke-cfb,1624.9,0.57,0.58
 2026,35,Nebraska,nebraska-cfb,1622.2,0.56,0.56
-2026,36,Kentucky,kentucky-cfb,1618.3,0.54,0.55
-2026,37,SMU,smu-cfb,1616.8,0.54,0.54
+2026,36,Kentucky,kentucky-cfb,1618.3,0.54,0.54
+2026,37,SMU,smu-cfb,1616.8,0.53,0.54
 2026,38,Northwestern,northwestern-cfb,1614.9,0.53,0.53
 2026,39,Virginia,virginia-cfb,1611.6,0.51,0.51
 2026,40,James Madison,james-madison-cfb,1608.7,0.5,0.5
 2026,41,Michigan,michigan-cfb,1597.3,0.45,0.45
 2026,42,Florida Atlantic,florida-atlantic-cfb,1594.6,0.43,0.44
 2026,43,South Carolina,south-carolina-cfb,1592.7,0.42,0.43
-2026,44,Oklahoma State,oklahoma-state-cfb,1590.8,0.42,0.42
-2026,45,North Texas,north-texas-cfb,1585.4,0.39,0.39
-2026,46,Toledo,toledo-cfb,1581.3,0.37,0.37
-2026,47,Baylor,baylor-cfb,1578.4,0.36,0.36
-2026,48,Stanford,stanford-cfb,1576.8,0.35,0.35
+2026,44,Toledo,toledo-cfb,1591,0.42,0.42
+2026,45,Oklahoma State,oklahoma-state-cfb,1590.8,0.42,0.42
+2026,46,Baylor,baylor-cfb,1578.4,0.36,0.36
+2026,47,Stanford,stanford-cfb,1576.8,0.35,0.35
+2026,48,North Texas,north-texas-cfb,1576.6,0.35,0.35
 2026,49,Texas State,texas-state-cfb,1570.6,0.32,0.33
 2026,50,TCU,tcu-cfb,1569.4,0.32,0.32
 2026,51,Illinois,illinois-cfb,1557.9,0.27,0.27
@@ -14472,12 +14472,12 @@ season,rank,program,slug,elo,z,adj_z
 2026,62,Cincinnati,cincinnati-cfb,1517.8,0.08,0.08
 2026,63,Miami (OH),miami-oh-cfb,1514.8,0.07,0.07
 2026,64,Oregon State,oregon-state-cfb,1514.8,0.07,0.07
-2026,65,Buffalo,buffalo-cfb,1513.3,0.06,0.06
-2026,66,Tulsa,tulsa-cfb,1511.3,0.05,0.05
-2026,67,LA-Lafayette,la-lafayette-cfb,1510.4,0.05,0.05
-2026,68,Jacksonville State,jacksonville-state-cfb,1510.3,0.05,0.05
-2026,69,Louisiana Tech,louisiana-tech-cfb,1510.2,0.05,0.05
-2026,70,Navy,navy-cfb,1509.5,0.04,0.04
+2026,65,Tulsa,tulsa-cfb,1511.3,0.05,0.05
+2026,66,LA-Lafayette,la-lafayette-cfb,1510.4,0.05,0.05
+2026,67,Jacksonville State,jacksonville-state-cfb,1510.3,0.05,0.05
+2026,68,Louisiana Tech,louisiana-tech-cfb,1510.2,0.05,0.05
+2026,69,Navy,navy-cfb,1509.5,0.04,0.04
+2026,70,Buffalo,buffalo-cfb,1503.5,0.02,0.02
 2026,71,Vanderbilt,vanderbilt-cfb,1503.3,0.02,0.02
 2026,72,Minnesota,minnesota-cfb,1499.3,0,0
 2026,73,Army,army-cfb,1497.4,-0.01,-0.01
@@ -14495,7 +14495,7 @@ season,rank,program,slug,elo,z,adj_z
 2026,85,North Dakota State,north-dakota-state-cfb,1438,-0.28,-0.29
 2026,86,Tulane,tulane-cfb,1437.2,-0.29,-0.29
 2026,87,South Alabama,south-alabama-cfb,1437.2,-0.29,-0.29
-2026,88,Georgia Tech,georgia-tech-cfb,1436,-0.29,-0.3
+2026,88,Georgia Tech,georgia-tech-cfb,1436,-0.29,-0.29
 2026,89,Florida State,florida-state-cfb,1433.7,-0.3,-0.31
 2026,90,Fresno State,fresno-state-cfb,1416.5,-0.38,-0.38
 2026,91,San Diego State,san-diego-state-cfb,1414.9,-0.39,-0.39
@@ -14514,7 +14514,7 @@ season,rank,program,slug,elo,z,adj_z
 2026,104,Syracuse,syracuse-cfb,1374.7,-0.57,-0.58
 2026,105,Kansas State,kansas-state-cfb,1372.1,-0.59,-0.59
 2026,106,Delaware,delaware-cfb,1353.7,-0.67,-0.67
-2026,107,Arkansas State,arkansas-state-cfb,1349.1,-0.69,-0.7
+2026,107,Arkansas State,arkansas-state-cfb,1349.1,-0.69,-0.69
 2026,108,Appalachian State,appalachian-state-cfb,1340.9,-0.73,-0.73
 2026,109,Purdue,purdue-cfb,1335.5,-0.75,-0.76
 2026,110,Georgia State,georgia-state-cfb,1324.9,-0.8,-0.81
@@ -14523,14 +14523,14 @@ season,rank,program,slug,elo,z,adj_z
 2026,113,Nevada,nevada-cfb,1308.5,-0.88,-0.88
 2026,114,Coastal Carolina,coastal-carolina-cfb,1292.5,-0.95,-0.96
 2026,115,Middle Tennessee State,middle-tennessee-state-cfb,1283,-0.99,-1
-2026,116,Florida International,florida-international-cfb,1278.4,-1.02,-1.02
+2026,116,Florida International,florida-international-cfb,1278.4,-1.01,-1.02
 2026,117,Old Dominion,old-dominion-cfb,1272.2,-1.04,-1.05
 2026,118,Hawaii,hawaii-cfb,1269.2,-1.06,-1.06
-2026,119,Western Kentucky,western-kentucky-cfb,1269,-1.06,-1.07
+2026,119,Western Kentucky,western-kentucky-cfb,1269,-1.06,-1.06
 2026,120,Eastern Michigan,eastern-michigan-cfb,1249.7,-1.15,-1.15
 2026,121,Temple,temple-cfb,1230.8,-1.23,-1.24
 2026,122,Troy,troy-cfb,1228.5,-1.24,-1.25
-2026,123,San Jose State,san-jose-state-cfb,1217.1,-1.3,-1.3
+2026,123,San Jose State,san-jose-state-cfb,1217.1,-1.29,-1.3
 2026,124,Missouri State,missouri-state-cfb,1214.2,-1.31,-1.32
 2026,125,Rice,rice-cfb,1195.6,-1.39,-1.4
 2026,126,Bowling Green,bowling-green-cfb,1185.5,-1.44,-1.45
@@ -14543,6 +14543,6 @@ season,rank,program,slug,elo,z,adj_z
 2026,133,Kent State,kent-state-cfb,1119.5,-1.74,-1.75
 2026,134,LA-Monroe,la-monroe-cfb,1111.8,-1.78,-1.79
 2026,135,Sacramento State,sacramento-state-cfb,1057.3,-2.03,-2.04
-2026,136,Northern Illinois,northern-illinois-cfb,1049.6,-2.06,-2.08
+2026,136,Northern Illinois,northern-illinois-cfb,1049.6,-2.06,-2.07
 2026,137,Sam Houston State,sam-houston-state-cfb,1008.9,-2.25,-2.26
 2026,138,UTEP,utep-cfb,979.7,-2.38,-2.4
