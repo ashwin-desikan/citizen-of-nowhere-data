@@ -18320,7 +18320,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2025,2024-25,Football,Jordanian Pro League,jordanian-pro-league,Jordanian League,Al-Hussein,Hussein Irbid,Irbid,irbid,2025-12-31,Jordan,Domestic,4,false
 2025,2025,Football,Kenyan Premier League,kenyan-premier-league,Kenyan Premier League,Kenya Police,Kenya Police FC,Nairobi,nairobi,2025-12-31,Kenya,Domestic,4,false
 2025,2024-25,Football,Kuwaiti Premier League,kuwaiti-premier-league,Kuwaiti Premier League,Al-Kuwait,Al-Kuwait,Kuwait City,kuwait-city,2025-12-31,Kuwait,Domestic,4,true
-2025,2025,Football,Kyrgyz Premier League,kyrgyz-premier-league,Kyrgyzstan League,FC Bars Karakol,FC Bars Karakol,,,2025-12-31,Kyrgyzstan,Domestic,4,true
+2025,2025,Football,Kyrgyz Premier League,kyrgyz-premier-league,Kyrgyzstan League,FC Bars Karakol,FC Bars Karakol,,,2025-12-31,Kyrgyzstan,Domestic,4,false
 2025,2024-25,Football,LFA First Division,lfa-first-division,LFA First Division,FC Fassell,FC Fassell,,,2025-12-31,Liberia,Domestic,4,false
 2025,2024-25,Football,La Liga,la-liga,La Liga,FC Barcelona,FC Barcelona,Barcelona,barcelona,2025-05-25,Spain,Domestic,1,false
 2025,2024-25,Football,Lao League 1,lao-league-1,Lao championship,Ezra FC,Ezra FC,Vientiane,vientiane,2025-12-31,Laos,Domestic,4,false
@@ -18573,6 +18573,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2025-26,Football,Jordanian Pro League,jordanian-pro-league,Jordanian League,Al-Hussein,Hussein Irbid,Irbid,irbid,2026-05-08,Jordan,Domestic,4,true
 2026,2026,Football,Kazakhstan Premier League,football-kazakhstan-premier-league-kazakhstan,,FC Ordabasy,FC Ordabasy,Shymkent,shymkent,2026-10-31,Kazakhstan,Domestic,,true
 2026,2026,Football,Kenyan Premier League,kenyan-premier-league,Kenyan Premier League,GOR Mahia,GOR Mahia,Nairobi,nairobi,2026-05-31,Kenya,Domestic,4,true
+2026,2026,Football,Kyrgyz Premier League,kyrgyz-premier-league,Kyrgyzstan League,FC Bars Karakol,FC Bars Karakol,,,2026-11-09,Kyrgyzstan,Domestic,4,true
 2026,2025-26,Football,LFA First Division,lfa-first-division,LFA First Division,Watanga FC,Watanga FC,,,2026-05-18,Liberia,Domestic,4,true
 2026,2025-26,Football,La Liga,la-liga,La Liga,FC Barcelona,FC Barcelona,Barcelona,barcelona,2026-05-10,Spain,Domestic,1,true
 2026,2025-26,Football,Lao League 1,lao-league-1,Lao championship,Ezra FC,Ezra FC,Vientiane,vientiane,2026-03-08,Laos,Domestic,4,true
