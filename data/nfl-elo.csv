@@ -1,33 +1,33 @@
 rank,team,name,city,league,conference,division,elo,season,season_status,week,ratings_date,season_start_elo,season_peak_elo,record
-1,Buffalo Bills,Bills,Buffalo,NFL,AFC,AFC East,1704.1,2026,live,13,2026-12-06,1609.4,1718.6,10-2-0
-2,San Francisco 49ers,49ers,San Francisco,NFL,NFC,NFC West,1703.4,2026,live,13,2026-12-06,1563.1,1703.4,11-1-0
-3,Chicago Bears,Bears,Chicago,NFL,NFC,NFC North,1677,2026,live,13,2026-12-06,1531.6,1677,10-2-0
-4,Seattle Seahawks,Seahawks,Seattle,NFL,NFC,NFC West,1635.8,2026,live,13,2026-12-06,1676.3,1699.8,6-5-0
-5,Detroit Lions,Lions,Detroit,NFL,NFC,NFC North,1630.8,2026,live,13,2026-12-06,1558.7,1638,9-3-0
-6,Denver Broncos,Broncos,Denver,NFL,AFC,AFC West,1623.6,2026,live,13,2026-12-06,1607.9,1654.2,9-3-0
-7,Kansas City Chiefs,Chiefs,Kansas City,NFL,AFC,AFC West,1622,2026,live,13,2026-12-06,1491.7,1622,9-3-0
-8,Minnesota Vikings,Vikings,Minnesota,NFL,NFC,NFC North,1618,2026,live,13,2026-12-06,1552.2,1636,9-3-0
-9,Los Angeles Rams,Rams,Los Angeles,NFL,NFC,NFC West,1611.3,2026,live,13,2026-12-06,1612.5,1640,7-5-0
-10,Jacksonville Jaguars,Jaguars,Jacksonville,NFL,AFC,AFC South,1611.2,2026,live,13,2026-12-06,1571.4,1653.7,8-4-0
-11,Pittsburgh Steelers,Steelers,Pittsburgh,NFL,AFC,AFC North,1580.7,2026,live,13,2026-12-06,1512.1,1580.7,8-4-0
-12,New England Patriots,Patriots,New England,NFL,AFC,AFC East,1573.4,2026,live,13,2026-12-06,1598.8,1616.8,7-5-0
-13,Cincinnati  Bengals,Bengals,Cincinnati ,NFL,AFC,AFC North,1568.9,2026,live,13,2026-12-06,1483,1615.2,8-4-0
-14,Green Bay Packers,Packers,Green Bay,NFL,NFC,NFC North,1549.2,2026,live,13,2026-12-06,1529.3,1580.5,7-5-0
-15,Houston Texans,Texans,Houston,NFL,AFC,AFC South,1538.2,2026,live,13,2026-12-06,1610.3,1610.3,5-7-0
-16,New York Giants,Giants,New York,NFL,NFC,NFC East,1489.5,2026,live,13,2026-12-06,1426.9,1504.8,7-4-1
-17,Cleveland Browns,Browns,Cleveland,NFL,AFC,AFC North,1480.5,2026,live,13,2026-12-06,1426.7,1480.5,7-5-0
-18,Carolina Panthers,Panthers,Carolina,NFL,NFC,NFC South,1478.1,2026,live,13,2026-12-06,1433.3,1500.2,6-6-0
-19,Dallas Cowboys,Cowboys,Dallas,NFL,NFC,NFC East,1458.8,2026,live,13,2026-12-06,1461.5,1479.5,5-7-0
-20,Tampa Bay Buccaneers,Buccaneers,Tampa Bay,NFL,NFC,NFC South,1455.9,2026,live,13,2026-12-06,1482.8,1500.4,4-8-0
-21,Washington Commanders,Commanders,Washington,NFL,NFC,NFC East,1453,2026,live,13,2026-12-06,1464.9,1483.5,5-6-1
-22,Baltimore Ravens,Ravens,Baltimore,NFL,AFC,AFC North,1438.6,2026,live,13,2026-12-06,1546.6,1576.9,4-8-0
-23,Philadelphia Eagles,Eagles,Philadelphia,NFL,NFC,NFC East,1416.3,2026,live,13,2026-12-06,1559.6,1573.5,4-8-0
-24,Las Vegas Raiders,Raiders,Las Vegas,NFL,AFC,AFC West,1411.7,2026,live,13,2026-12-06,1351.1,1453.3,5-7-0
-25,Atlanta Falcons,Falcons,Atlanta,NFL,NFC,NFC South,1396.9,2026,live,13,2026-12-06,1475.3,1496.9,3-9-0
-26,New York Jets,Jets,New York,NFL,AFC,AFC East,1378.2,2026,live,13,2026-12-06,1364.3,1396.1,4-8-0
-27,Indianapolis Colts,Colts,Indianapolis,NFL,AFC,AFC South,1368.6,2026,live,13,2026-12-06,1470.7,1476.8,3-9-0
-28,New Orleans Saints,Saints,New Orleans,NFL,NFC,NFC South,1367.1,2026,live,13,2026-12-06,1440.8,1472.4,3-9-0
-29,Arizona Cardinals,Cardinals,Arizona,NFL,NFC,NFC West,1349.9,2026,live,13,2026-12-06,1395.3,1438.2,4-9-0
-30,Los Angeles Chargers,Chargers,Los Angeles,NFL,AFC,AFC West,1339.8,2026,live,13,2026-12-06,1530.5,1530.5,1-11-0
-31,Miami Dolphins,Dolphins,Miami,NFL,AFC,AFC East,1316.8,2026,live,13,2026-12-06,1461.5,1461.5,1-11-0
-32,Tennessee Titans,Titans,Tennessee,NFL,AFC,AFC South,1311.8,2026,live,13,2026-12-06,1359.6,1359.6,2-10-0
+1,Buffalo Bills,Bills,Buffalo,NFL,AFC,AFC East,1704.1,2026,live,13,2026-12-07,1609.4,1718.6,10-2-0
+2,San Francisco 49ers,49ers,San Francisco,NFL,NFC,NFC West,1703.4,2026,live,13,2026-12-07,1563.1,1703.4,11-1-0
+3,Chicago Bears,Bears,Chicago,NFL,NFC,NFC North,1677,2026,live,13,2026-12-07,1531.6,1677,10-2-0
+4,Seattle Seahawks,Seahawks,Seattle,NFL,NFC,NFC West,1647.6,2026,live,13,2026-12-07,1676.3,1699.8,7-5-0
+5,Detroit Lions,Lions,Detroit,NFL,NFC,NFC North,1630.8,2026,live,13,2026-12-07,1558.7,1638,9-3-0
+6,Denver Broncos,Broncos,Denver,NFL,AFC,AFC West,1623.6,2026,live,13,2026-12-07,1607.9,1654.2,9-3-0
+7,Kansas City Chiefs,Chiefs,Kansas City,NFL,AFC,AFC West,1622,2026,live,13,2026-12-07,1491.7,1622,9-3-0
+8,Minnesota Vikings,Vikings,Minnesota,NFL,NFC,NFC North,1618,2026,live,13,2026-12-07,1552.2,1636,9-3-0
+9,Los Angeles Rams,Rams,Los Angeles,NFL,NFC,NFC West,1611.3,2026,live,13,2026-12-07,1612.5,1640,7-5-0
+10,Jacksonville Jaguars,Jaguars,Jacksonville,NFL,AFC,AFC South,1611.2,2026,live,13,2026-12-07,1571.4,1653.7,8-4-0
+11,Pittsburgh Steelers,Steelers,Pittsburgh,NFL,AFC,AFC North,1580.7,2026,live,13,2026-12-07,1512.1,1580.7,8-4-0
+12,New England Patriots,Patriots,New England,NFL,AFC,AFC East,1573.4,2026,live,13,2026-12-07,1598.8,1616.8,7-5-0
+13,Cincinnati  Bengals,Bengals,Cincinnati ,NFL,AFC,AFC North,1568.9,2026,live,13,2026-12-07,1483,1615.2,8-4-0
+14,Green Bay Packers,Packers,Green Bay,NFL,NFC,NFC North,1549.2,2026,live,13,2026-12-07,1529.3,1580.5,7-5-0
+15,Houston Texans,Texans,Houston,NFL,AFC,AFC South,1538.2,2026,live,13,2026-12-07,1610.3,1610.3,5-7-0
+16,New York Giants,Giants,New York,NFL,NFC,NFC East,1489.5,2026,live,13,2026-12-07,1426.9,1504.8,7-4-1
+17,Cleveland Browns,Browns,Cleveland,NFL,AFC,AFC North,1480.5,2026,live,13,2026-12-07,1426.7,1480.5,7-5-0
+18,Carolina Panthers,Panthers,Carolina,NFL,NFC,NFC South,1478.1,2026,live,13,2026-12-07,1433.3,1500.2,6-6-0
+19,Tampa Bay Buccaneers,Buccaneers,Tampa Bay,NFL,NFC,NFC South,1455.9,2026,live,13,2026-12-07,1482.8,1500.4,4-8-0
+20,Washington Commanders,Commanders,Washington,NFL,NFC,NFC East,1453,2026,live,13,2026-12-07,1464.9,1483.5,5-6-1
+21,Dallas Cowboys,Cowboys,Dallas,NFL,NFC,NFC East,1447,2026,live,13,2026-12-07,1461.5,1479.5,5-8-0
+22,Baltimore Ravens,Ravens,Baltimore,NFL,AFC,AFC North,1438.6,2026,live,13,2026-12-07,1546.6,1576.9,4-8-0
+23,Philadelphia Eagles,Eagles,Philadelphia,NFL,NFC,NFC East,1416.3,2026,live,13,2026-12-07,1559.6,1573.5,4-8-0
+24,Las Vegas Raiders,Raiders,Las Vegas,NFL,AFC,AFC West,1411.7,2026,live,13,2026-12-07,1351.1,1453.3,5-7-0
+25,Atlanta Falcons,Falcons,Atlanta,NFL,NFC,NFC South,1396.9,2026,live,13,2026-12-07,1475.3,1496.9,3-9-0
+26,New York Jets,Jets,New York,NFL,AFC,AFC East,1378.2,2026,live,13,2026-12-07,1364.3,1396.1,4-8-0
+27,Indianapolis Colts,Colts,Indianapolis,NFL,AFC,AFC South,1368.6,2026,live,13,2026-12-07,1470.7,1476.8,3-9-0
+28,New Orleans Saints,Saints,New Orleans,NFL,NFC,NFC South,1367.1,2026,live,13,2026-12-07,1440.8,1472.4,3-9-0
+29,Arizona Cardinals,Cardinals,Arizona,NFL,NFC,NFC West,1349.9,2026,live,13,2026-12-07,1395.3,1438.2,4-9-0
+30,Los Angeles Chargers,Chargers,Los Angeles,NFL,AFC,AFC West,1339.8,2026,live,13,2026-12-07,1530.5,1530.5,1-11-0
+31,Miami Dolphins,Dolphins,Miami,NFL,AFC,AFC East,1316.8,2026,live,13,2026-12-07,1461.5,1461.5,1-11-0
+32,Tennessee Titans,Titans,Tennessee,NFL,AFC,AFC South,1311.8,2026,live,13,2026-12-07,1359.6,1359.6,2-10-0

@@ -2417,7 +2417,7 @@ season,team,name,city,league,start_elo,end_elo,peak_elo,low_elo,regular_season_r
 2026,Buffalo Bills,Bills,Buffalo,NFL,1609.4,1704.1,1718.6,1609.4,10-2-0,,,live
 2026,San Francisco 49ers,49ers,San Francisco,NFL,1563.1,1703.4,1703.4,1563.1,11-1-0,,,live
 2026,Chicago Bears,Bears,Chicago,NFL,1531.6,1677,1677,1531.6,10-2-0,,,live
-2026,Seattle Seahawks,Seahawks,Seattle,NFL,1676.3,1635.8,1699.8,1626.1,6-5-0,,,live
+2026,Seattle Seahawks,Seahawks,Seattle,NFL,1676.3,1647.6,1699.8,1626.1,7-5-0,,,live
 2026,Detroit Lions,Lions,Detroit,NFL,1558.7,1630.8,1638,1533.1,9-3-0,,,live
 2026,Denver Broncos,Broncos,Denver,NFL,1607.9,1623.6,1654.2,1571.6,9-3-0,,,live
 2026,Kansas City Chiefs,Chiefs,Kansas City,NFL,1491.7,1622,1622,1491.7,9-3-0,,,live
@@ -2432,9 +2432,9 @@ season,team,name,city,league,start_elo,end_elo,peak_elo,low_elo,regular_season_r
 2026,New York Giants,Giants,New York,NFL,1426.9,1489.5,1504.8,1426.9,7-4-1,,,live
 2026,Cleveland Browns,Browns,Cleveland,NFL,1426.7,1480.5,1480.5,1413.2,7-5-0,,,live
 2026,Carolina Panthers,Panthers,Carolina,NFL,1433.3,1478.1,1500.2,1405.4,6-6-0,,,live
-2026,Dallas Cowboys,Cowboys,Dallas,NFL,1461.5,1458.8,1479.5,1433.8,5-7-0,,,live
 2026,Tampa Bay Buccaneers,Buccaneers,Tampa Bay,NFL,1482.8,1455.9,1500.4,1414.7,4-8-0,,,live
 2026,Washington Commanders,Commanders,Washington,NFL,1464.9,1453,1483.5,1417.7,5-6-1,,,live
+2026,Dallas Cowboys,Cowboys,Dallas,NFL,1461.5,1447,1479.5,1433.8,5-8-0,,,live
 2026,Baltimore Ravens,Ravens,Baltimore,NFL,1546.6,1438.6,1576.9,1438.6,4-8-0,,,live
 2026,Philadelphia Eagles,Eagles,Philadelphia,NFL,1559.6,1416.3,1573.5,1395.7,4-8-0,,,live
 2026,Las Vegas Raiders,Raiders,Las Vegas,NFL,1351.1,1411.7,1453.3,1351.1,5-7-0,,,live
