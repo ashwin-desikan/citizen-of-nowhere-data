@@ -1816,16 +1816,16 @@ season,team,name,city,league,start_elo,end_elo,peak_elo,low_elo,regular_season_r
 2026,Utah Jazz,Jazz,Utah,NBA,1333.8,1302.7,1376.9,1291.9,22-60,,false,final
 2026,Brooklyn Nets,Nets,Brooklyn,NBA,1335.1,1284.7,1387.8,1284.7,20-62,,false,final
 2026,Washington Wizards,Wizards,Washington,NBA,1331.9,1245.9,1331.9,1245.9,17-65,,false,final
-2027,San Antonio Spurs,Spurs,San Antonio,NBA,1693.9,1702,1713.6,1680.9,19-5,,,live
-2027,Boston Celtics,Celtics,Boston,NBA,1585.8,1631.6,1636.8,1585.8,15-8,,,live
+2027,San Antonio Spurs,Spurs,San Antonio,NBA,1693.9,1707.6,1713.6,1680.9,20-5,,,live
+2027,Boston Celtics,Celtics,Boston,NBA,1585.8,1640,1640,1585.8,16-8,,,live
 2027,Detroit Pistons,Pistons,Detroit,NBA,1620.7,1625.8,1639.8,1620.7,14-8,,,live
 2027,Houston Rockets,Rockets,Houston,NBA,1573.8,1624.5,1624.5,1573.8,18-5,,,live
 2027,New York Knicks,Knicks,New York,NBA,1673.2,1613.6,1673.2,1613.6,12-11,,,live
 2027,Los Angeles Lakers,Lakers,Los Angeles,NBA,1555.7,1596.8,1600.7,1555.7,18-5,,,live
 2027,Oklahoma City Thunder,Thunder,Oklahoma City,NBA,1662.9,1595.7,1678.2,1595.7,11-12,,,live
 2027,Minnesota Timberwolves,Timberwolves,Minnesota,NBA,1534.4,1595,1595,1534.4,18-6,,,live
-2027,Atlanta Hawks,Hawks,Atlanta,NBA,1533.3,1566.7,1577.6,1533.3,14-8,,,live
 2027,Philadelphia 76ers,76ers,Philadelphia,NBA,1533.1,1558.9,1564.9,1533.1,18-6,,,live
+2027,Atlanta Hawks,Hawks,Atlanta,NBA,1533.3,1558.2,1577.6,1533.3,14-9,,,live
 2027,Denver Nuggets,Nuggets,Denver,NBA,1589.2,1555.5,1589.2,1555.5,12-9,,,live
 2027,Portland Trail Blazers,Trail Blazers,Portland,NBA,1504.6,1551.4,1570.7,1504.6,15-8,,,live
 2027,Miami Heat,Heat,Miami,NBA,1517.6,1533.8,1549.1,1492.7,14-8,,,live
@@ -1833,7 +1833,7 @@ season,team,name,city,league,start_elo,end_elo,peak_elo,low_elo,regular_season_r
 2027,Cleveland Cavaliers,Cavaliers,Cleveland,NBA,1563.7,1519.5,1569.6,1519.5,10-13,,,live
 2027,Toronto Raptors,Raptors,Toronto,NBA,1543.8,1515.2,1549.6,1512.5,9-13,,,live
 2027,Phoenix Suns,Suns,Phoenix,NBA,1520.2,1499.7,1522.8,1498.8,10-12,,,live
-2027,Memphis Grizzlies,Grizzlies,Memphis,NBA,1379.7,1492.6,1492.6,1379.7,16-8,,,live
+2027,Memphis Grizzlies,Grizzlies,Memphis,NBA,1379.7,1487,1492.6,1379.7,16-9,,,live
 2027,Golden State Warriors,Warriors,Golden State,NBA,1477,1482.2,1516.7,1462.8,12-10,,,live
 2027,Charlotte Hornets,Hornets,Charlotte,NBA,1572.8,1467.7,1572.8,1467.7,5-16,,,live
 2027,Los Angeles Clippers,Clippers,Los Angeles,NBA,1526.2,1458.7,1526.2,1452.2,5-17,,,live
