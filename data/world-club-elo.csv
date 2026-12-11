@@ -1,460 +1,460 @@
 rank,name,country,confederation,rating,games,xconf_games,provisional,last_match
-1,Barcelona,Spain,UEFA,1901.7,587,2,false,2026-12-08
-2,Real Madrid,Spain,UEFA,1894.5,615,11,false,2026-12-09
-3,Arsenal,England,UEFA,1880.6,624,0,false,2026-12-09
-4,Paris Saint Germain,France,UEFA,1873.7,585,4,false,2026-12-08
-5,Inter,Italy,UEFA,1823.3,564,4,false,2026-12-09
-6,Bayern München,Germany,UEFA,1817.2,563,4,false,2026-12-08
+1,Real Madrid,Spain,UEFA,1923.3,615,11,false,2026-12-09
+2,Barcelona,Spain,UEFA,1901.7,587,2,false,2026-12-08
+3,Paris Saint Germain,France,UEFA,1873.7,585,4,false,2026-12-08
+4,Arsenal,England,UEFA,1852.4,624,0,false,2026-12-09
+5,Bayern München,Germany,UEFA,1817.2,563,4,false,2026-12-08
+6,Inter,Italy,UEFA,1805.7,564,4,false,2026-12-09
 7,Manchester City,England,UEFA,1800.5,668,5,false,2026-12-08
-8,Liverpool,England,UEFA,1779.6,633,2,false,2026-12-09
-9,Borussia Dortmund,Germany,UEFA,1767.4,547,4,false,2026-12-09
-10,Atletico Madrid,Spain,UEFA,1765.3,583,2,false,2026-12-09
-11,Bayer Leverkusen,Germany,UEFA,1757.1,525,0,false,2026-12-05
-12,Bournemouth,England,UEFA,1753.6,508,0,false,2026-12-05
+8,Borussia Dortmund,Germany,UEFA,1784.1,547,4,false,2026-12-09
+9,Bayer Leverkusen,Germany,UEFA,1772,526,0,false,2026-12-10
+10,Atletico Madrid,Spain,UEFA,1763.3,583,2,false,2026-12-09
+11,Liverpool,England,UEFA,1756.5,633,2,false,2026-12-09
+12,Benfica,Portugal,UEFA,1745.3,569,1,false,2026-12-10
 13,AS Roma,Italy,UEFA,1739.9,586,0,false,2026-12-08
-14,Benfica,Portugal,UEFA,1729.8,568,1,false,2026-12-05
-15,Como,Italy,UEFA,1718.5,220,0,false,2026-12-09
-16,Brighton,England,UEFA,1714.8,525,0,false,2026-12-05
-17,Flamengo,Brazil,CONMEBOL,1713,591,11,false,2026-12-03
-18,Chelsea,England,UEFA,1705.7,637,7,false,2026-12-05
-19,Juventus,Italy,UEFA,1704.6,581,2,false,2026-12-06
-20,FC Porto,Portugal,UEFA,1697.9,545,3,false,2026-12-09
-21,Real Betis,Spain,UEFA,1696.9,525,0,false,2026-12-09
-22,Brentford,England,UEFA,1687,541,0,false,2026-12-05
-23,Newcastle,England,UEFA,1685.8,525,0,false,2026-12-06
-24,Sporting CP,Portugal,UEFA,1684.8,530,0,false,2026-12-08
-25,Bodo/Glimt,Norway,UEFA,1676.8,398,0,false,2026-12-09
-26,AC Milan,Italy,UEFA,1672.3,542,0,false,2026-12-06
+14,Bournemouth,England,UEFA,1723,509,0,false,2026-12-10
+15,FC Porto,Portugal,UEFA,1720.4,545,3,false,2026-12-09
+16,Como,Italy,UEFA,1719.8,220,0,false,2026-12-09
+17,Juventus,Italy,UEFA,1718.4,582,2,false,2026-12-10
+18,Flamengo,Brazil,CONMEBOL,1712.9,591,11,false,2026-12-03
+19,Brighton,England,UEFA,1708.6,526,0,false,2026-12-10
+20,Chelsea,England,UEFA,1705.7,637,7,false,2026-12-05
+21,Real Betis,Spain,UEFA,1696.3,525,0,false,2026-12-09
+22,AC Milan,Italy,UEFA,1691.6,543,0,false,2026-12-10
+23,Brentford,England,UEFA,1687,541,0,false,2026-12-05
+24,Newcastle,England,UEFA,1685.8,525,0,false,2026-12-06
+25,Sporting CP,Portugal,UEFA,1684.8,530,0,false,2026-12-08
+26,Monaco,France,UEFA,1663.7,523,0,false,2026-12-10
 27,Galatasaray,Turkey,UEFA,1663.6,538,0,false,2026-12-08
 28,Zenit,Russia,UEFA,1663,439,0,false,2026-12-05
 29,Lazio,Italy,UEFA,1660.2,550,0,false,2026-12-06
 30,RB Leipzig,Germany,UEFA,1659.6,509,0,false,2026-12-08
-31,Monaco,France,UEFA,1658.6,522,0,false,2026-12-05
-32,Aston Villa,England,UEFA,1657.9,559,0,false,2026-12-08
-33,VfB Stuttgart,Germany,UEFA,1653.3,449,0,false,2026-12-09
-34,Ajax,Netherlands,UEFA,1643.8,549,0,false,2026-12-06
-35,PSV Eindhoven,Netherlands,UEFA,1636.5,522,0,false,2026-12-09
-36,Villarreal,Spain,UEFA,1634,551,0,false,2026-12-08
-37,Napoli,Italy,UEFA,1632.7,551,0,false,2026-12-08
+31,Aston Villa,England,UEFA,1657.9,559,0,false,2026-12-08
+32,PSV Eindhoven,Netherlands,UEFA,1639.2,522,0,false,2026-12-09
+33,Bodo/Glimt,Norway,UEFA,1634.7,398,0,false,2026-12-09
+34,Villarreal,Spain,UEFA,1634,551,0,false,2026-12-08
+35,Napoli,Italy,UEFA,1632.7,551,0,false,2026-12-08
+36,SC Freiburg,Germany,UEFA,1631.8,458,0,false,2026-12-10
+37,VfB Stuttgart,Germany,UEFA,1630.3,449,0,false,2026-12-09
 38,Everton,England,UEFA,1628.8,502,0,false,2026-12-06
 39,Nottingham Forest,England,UEFA,1627.8,559,0,false,2026-12-05
 40,Genk,Belgium,UEFA,1627.6,527,0,false,2026-12-05
 41,Leeds,England,UEFA,1627.2,544,0,false,2026-12-05
-42,Palmeiras,Brazil,CONMEBOL,1625,589,8,false,2026-12-03
-43,Anderlecht,Belgium,UEFA,1624.3,550,0,false,2026-11-29
-44,SC Freiburg,Germany,UEFA,1618.6,457,0,false,2026-12-05
+42,Athletic Club,Spain,UEFA,1626.3,528,0,false,2026-12-09
+43,Atalanta,Italy,UEFA,1625.1,550,0,false,2026-12-10
+44,Palmeiras,Brazil,CONMEBOL,1625,589,8,false,2026-12-03
 45,Manchester United,England,UEFA,1613.7,636,0,false,2026-12-08
-46,Bologna,Italy,UEFA,1610,478,0,false,2026-12-04
-47,Club Brugge KV,Belgium,UEFA,1608.6,581,0,false,2026-12-08
-48,Atalanta,Italy,UEFA,1608.2,549,0,false,2026-12-06
+46,Ajax,Netherlands,UEFA,1613.2,550,0,false,2026-12-10
+47,Bologna,Italy,UEFA,1610,478,0,false,2026-12-04
+48,Club Brugge KV,Belgium,UEFA,1608.6,581,0,false,2026-12-08
 49,Tottenham,England,UEFA,1607.3,601,0,false,2026-12-06
-50,Al-Hilal Saudi FC,Saudi Arabia,AFC,1601.9,448,13,false,2026-12-07
-51,Fulham,England,UEFA,1601.9,539,0,false,2026-12-06
-52,Athletic Club,Spain,UEFA,1597.2,528,0,false,2026-12-09
-53,Lyon,France,UEFA,1595.4,529,0,false,2026-12-06
-54,Rayo Vallecano,Spain,UEFA,1592.3,486,0,false,2026-12-09
-55,Ferencvarosi TC,Hungary,UEFA,1590,509,0,false,2026-12-06
+50,1899 Hoffenheim,Germany,UEFA,1602.9,442,0,false,2026-12-10
+51,Al-Hilal Saudi FC,Saudi Arabia,AFC,1601.9,448,13,false,2026-12-07
+52,Fulham,England,UEFA,1601.9,539,0,false,2026-12-06
+53,Lille,France,UEFA,1596.7,494,0,false,2026-12-09
+54,Lyon,France,UEFA,1593.8,530,0,false,2026-12-10
+55,Anderlecht,Belgium,UEFA,1587.2,551,0,false,2026-12-10
 56,Sevilla,Spain,UEFA,1586,559,0,false,2026-12-07
 57,Valencia,Spain,UEFA,1579,494,0,false,2026-12-06
 58,FC Krasnodar,Russia,UEFA,1578.2,428,0,false,2026-12-06
 59,FC Augsburg,Germany,UEFA,1575.4,409,0,false,2026-12-05
 60,Eintracht Frankfurt,Germany,UEFA,1575.2,494,0,false,2026-12-05
-61,Lille,France,UEFA,1573.8,494,0,false,2026-12-09
-62,Hull City,England,UEFA,1573.3,565,0,false,2026-12-05
-63,Castellón,Spain,UEFA,1570.3,151,0,false,2026-12-09
-64,1899 Hoffenheim,Germany,UEFA,1566.5,441,0,false,2026-12-05
-65,Union St. Gilloise,Belgium,UEFA,1564.3,444,0,false,2026-12-04
-66,Crystal Palace,England,UEFA,1564,512,0,false,2026-12-05
+61,Hull City,England,UEFA,1573.3,565,0,false,2026-12-05
+62,Castellón,Spain,UEFA,1570.3,151,0,false,2026-12-09
+63,Ferencvarosi TC,Hungary,UEFA,1567.2,510,0,false,2026-12-10
+64,Union St. Gilloise,Belgium,UEFA,1567.1,445,0,false,2026-12-10
+65,Real Sociedad,Spain,UEFA,1566.7,526,0,false,2026-12-10
+66,Rayo Vallecano,Spain,UEFA,1563.9,486,0,false,2026-12-09
 67,Al-Nassr,Saudi Arabia,AFC,1563.4,408,0,false,2026-12-08
 68,Boca Juniors,Argentina,CONMEBOL,1562.7,474,2,false,2026-11-29
-69,Panathinaikos,Greece,UEFA,1560.4,465,0,false,2026-12-06
-70,Marseille,France,UEFA,1559.8,521,0,false,2026-12-06
+69,Pyramids FC,Egypt,CAF,1561.5,399,2,false,2026-12-10
+70,St. Truiden,Belgium,UEFA,1561.4,417,0,false,2026-12-10
 71,Alaves,Spain,UEFA,1558.5,414,0,false,2026-12-04
-72,Pyramids FC,Egypt,CAF,1558.4,398,2,false,2026-12-06
-73,Real Sociedad,Spain,UEFA,1556.9,525,0,false,2026-12-05
-74,Fenerbahçe,Turkey,UEFA,1556.6,583,0,false,2026-12-09
-75,FSV Mainz 05,Germany,UEFA,1551.4,424,0,false,2026-12-05
-76,Cruzeiro,Brazil,CONMEBOL,1551,397,0,false,2026-12-03
-77,Osasuna,Spain,UEFA,1549.9,425,0,false,2026-12-06
-78,Dinamo Moscow,Russia,UEFA,1548.4,384,0,false,2026-12-06
-79,Spartak Moscow,Russia,UEFA,1544.5,412,0,false,2026-12-06
-80,Almeria,Spain,UEFA,1542.1,454,0,false,2026-12-06
-81,Deportivo La Coruna,Spain,UEFA,1541.4,307,0,false,2026-12-05
-82,Racing Santander,Spain,UEFA,1540.7,232,0,false,2026-12-05
-83,Twente,Netherlands,UEFA,1540.7,442,0,false,2026-12-06
-84,Toluca,Mexico,CONCACAF,1539.5,435,8,false,2026-11-21
-85,Sunderland,England,UEFA,1535,548,0,false,2026-12-06
-86,St. Truiden,Belgium,UEFA,1534.2,416,0,false,2026-12-05
-87,SC Braga,Portugal,UEFA,1533.7,543,0,false,2026-12-05
-88,Girona,Spain,UEFA,1532.6,451,0,false,2026-12-06
-89,Mallorca,Spain,UEFA,1530.7,391,0,false,2026-12-09
-90,Werder Bremen,Germany,UEFA,1529.3,413,0,false,2026-12-05
-91,Espanyol,Spain,UEFA,1524.9,473,0,false,2026-12-04
-92,Beşiktaş,Turkey,UEFA,1524.7,542,0,false,2026-12-06
-93,Rennes,France,UEFA,1524.4,486,0,false,2026-12-06
-94,Paris FC,France,UEFA,1524.4,387,0,false,2026-12-05
-95,Stade Brestois 29,France,UEFA,1522.2,432,0,false,2026-12-06
-96,Frosinone,Italy,UEFA,1521.5,466,0,false,2026-12-05
-97,Olympiakos Piraeus,Greece,UEFA,1520.4,520,0,false,2026-11-29
-98,Southampton,England,UEFA,1518.6,542,0,false,2026-12-09
-99,Lens,France,UEFA,1515.9,443,0,false,2026-12-09
-100,Celta Vigo,Spain,UEFA,1514.9,476,0,false,2026-12-05
+72,Crystal Palace,England,UEFA,1558.2,513,0,false,2026-12-10
+73,Marseille,France,UEFA,1557.5,522,0,false,2026-12-10
+74,Lens,France,UEFA,1556.7,443,0,false,2026-12-09
+75,Fenerbahçe,Turkey,UEFA,1555.1,583,0,false,2026-12-09
+76,FSV Mainz 05,Germany,UEFA,1551.4,424,0,false,2026-12-05
+77,Cruzeiro,Brazil,CONMEBOL,1551,397,0,false,2026-12-03
+78,Osasuna,Spain,UEFA,1550.1,425,0,false,2026-12-06
+79,Dinamo Moscow,Russia,UEFA,1548.4,384,0,false,2026-12-06
+80,Panathinaikos,Greece,UEFA,1546.9,466,0,false,2026-12-10
+81,Spartak Moscow,Russia,UEFA,1544.5,412,0,false,2026-12-06
+82,Almeria,Spain,UEFA,1543,454,0,false,2026-12-06
+83,Deportivo La Coruna,Spain,UEFA,1541.4,307,0,false,2026-12-05
+84,Racing Santander,Spain,UEFA,1540.7,232,0,false,2026-12-05
+85,Toluca,Mexico,CONCACAF,1539.5,435,8,false,2026-11-21
+86,Rennes,France,UEFA,1538.6,487,0,false,2026-12-10
+87,Girona,Spain,UEFA,1533.6,451,0,false,2026-12-06
+88,Mallorca,Spain,UEFA,1531.6,391,0,false,2026-12-09
+89,Werder Bremen,Germany,UEFA,1529.3,413,0,false,2026-12-05
+90,Espanyol,Spain,UEFA,1525.1,473,0,false,2026-12-04
+91,Paris FC,France,UEFA,1524.4,387,0,false,2026-12-05
+92,FC Midtjylland,Denmark,UEFA,1522.2,509,0,false,2026-12-10
+93,Stade Brestois 29,France,UEFA,1522.2,432,0,false,2026-12-06
+94,Frosinone,Italy,UEFA,1521.5,466,0,false,2026-12-05
+95,Celta Vigo,Spain,UEFA,1519.2,477,0,false,2026-12-10
+96,Twente,Netherlands,UEFA,1517.8,443,0,false,2026-12-10
+97,Southampton,England,UEFA,1516.2,542,0,false,2026-12-09
+98,Sunderland,England,UEFA,1515,549,0,false,2026-12-10
+99,SC Braga,Portugal,UEFA,1514.8,544,0,false,2026-12-10
+100,Shakhtar Donetsk,Ukraine,UEFA,1513.9,463,0,false,2026-12-09
 101,Coventry,England,UEFA,1513.9,565,0,false,2026-12-05
 102,Al-Ahli Jeddah,Saudi Arabia,AFC,1513.1,377,2,false,2026-12-08
-103,Wolves,England,UEFA,1511,542,0,false,2026-12-08
+103,Beşiktaş,Turkey,UEFA,1511.2,543,0,false,2026-12-10
 104,Independiente del Valle,Ecuador,CONMEBOL,1511,465,2,false,2026-12-05
-105,FC Midtjylland,Denmark,UEFA,1509.8,508,0,false,2026-12-06
-106,West Ham,England,UEFA,1509.2,544,0,false,2026-12-08
+105,Olympiakos Piraeus,Greece,UEFA,1510.6,521,0,false,2026-12-10
+106,Wolves,England,UEFA,1508.6,542,0,false,2026-12-08
 107,Fluminense,Brazil,CONMEBOL,1508.2,559,8,false,2026-12-03
 108,SV Elversberg,Germany,UEFA,1506.8,122,0,false,2026-12-06
 109,Genoa,Italy,UEFA,1506.8,459,0,false,2026-12-06
-110,Levante,Spain,UEFA,1505.5,468,0,false,2026-12-05
-111,SC Paderborn 07,Germany,UEFA,1505,340,0,false,2026-12-04
-112,River Plate,Argentina,CONMEBOL,1503.5,498,11,false,2026-11-29
-113,Toulouse,France,UEFA,1500.3,441,0,false,2026-12-04
-114,Eibar,Spain,UEFA,1499.5,468,0,false,2026-12-09
-115,Fiorentina,Italy,UEFA,1499.5,541,0,false,2026-12-07
-116,Hamburger SV,Germany,UEFA,1498.7,409,0,false,2026-12-05
-117,Elche,Spain,UEFA,1497.9,393,0,false,2026-12-06
-118,AEK Larnaca,Cyprus,UEFA,1496.4,354,0,false,2026-12-07
-119,Torino,Italy,UEFA,1496,465,0,false,2026-12-06
-120,Al-Qadisiyah FC,Saudi Arabia,AFC,1494.5,200,0,false,2026-12-07
-121,Shakhtar Donetsk,Ukraine,UEFA,1494.3,463,0,false,2026-12-09
-122,Rangers,Scotland,UEFA,1493.2,601,0,false,2026-12-07
-123,Palermo,Italy,UEFA,1492.7,344,0,false,2026-12-09
+110,West Ham,England,UEFA,1506.8,544,0,false,2026-12-08
+111,Levante,Spain,UEFA,1505.6,468,0,false,2026-12-05
+112,SC Paderborn 07,Germany,UEFA,1505,340,0,false,2026-12-04
+113,River Plate,Argentina,CONMEBOL,1503.5,498,11,false,2026-11-29
+114,Eibar,Spain,UEFA,1500.5,468,0,false,2026-12-09
+115,Toulouse,France,UEFA,1500.3,441,0,false,2026-12-04
+116,Fiorentina,Italy,UEFA,1499.5,541,0,false,2026-12-07
+117,Hamburger SV,Germany,UEFA,1498.7,409,0,false,2026-12-05
+118,Elche,Spain,UEFA,1497.5,393,0,false,2026-12-06
+119,AEK Larnaca,Cyprus,UEFA,1496.4,354,0,false,2026-12-07
+120,Torino,Italy,UEFA,1496,465,0,false,2026-12-06
+121,Palermo,Italy,UEFA,1495,344,0,false,2026-12-09
+122,Al-Qadisiyah FC,Saudi Arabia,AFC,1494.5,200,0,false,2026-12-07
+123,Rangers,Scotland,UEFA,1493.2,601,0,false,2026-12-07
 124,CSKA Moscow,Russia,UEFA,1489.4,431,0,false,2026-12-05
-125,OFI,Greece,UEFA,1489,283,0,false,2026-12-06
+125,FC Nordsjaelland,Denmark,UEFA,1489.1,413,0,false,2026-12-10
 126,Rosario Central,Argentina,CONMEBOL,1488.4,398,0,false,2026-11-29
 127,1. FC Köln,Germany,UEFA,1487.3,425,0,false,2026-12-05
 128,Strasbourg,France,UEFA,1485.2,407,0,false,2026-12-05
-129,Middlesbrough,England,UEFA,1484.7,578,0,false,2026-12-08
-130,Borussia Mönchengladbach,Germany,UEFA,1483.3,443,0,false,2026-12-05
-131,Lorient,France,UEFA,1481.9,427,0,false,2026-12-05
-132,Udinese,Italy,UEFA,1478.6,453,0,false,2026-12-06
-133,Charleroi,Belgium,UEFA,1478.1,451,0,false,2026-12-05
-134,Las Palmas,Spain,UEFA,1476.6,468,0,false,2026-12-07
-135,NEC Nijmegen,Netherlands,UEFA,1475.9,435,0,false,2026-12-05
-136,Malaga,Spain,UEFA,1475.1,436,0,false,2026-12-07
-137,Cruz Azul,Mexico,CONCACAF,1474.8,451,1,false,2026-11-22
-138,Feyenoord,Netherlands,UEFA,1469.2,509,0,false,2026-12-08
-139,Burgos,Spain,UEFA,1469.2,233,0,false,2026-12-07
-140,FC Schalke 04,Germany,UEFA,1463.1,435,0,false,2026-12-06
-141,Club America,Mexico,CONCACAF,1462.9,507,5,false,2026-11-22
-142,Al Ahly,Egypt,CAF,1462,498,17,false,2026-12-06
-143,Red Bull Salzburg,Austria,UEFA,1461.9,507,2,false,2026-12-04
-144,Celtic,Scotland,UEFA,1461.6,623,0,false,2026-12-05
-145,Union Berlin,Germany,UEFA,1461.2,432,0,false,2026-12-05
-146,Hertha BSC,Germany,UEFA,1460.5,425,0,false,2026-12-05
-147,Rosenborg,Norway,UEFA,1460,409,0,false,2026-12-05
-148,Granada CF,Spain,UEFA,1459.9,483,0,false,2026-12-09
-149,Nashville SC,USA,CONCACAF,1459.7,264,0,false,2026-11-28
-150,Ipswich,England,UEFA,1459.3,547,0,false,2026-12-05
-151,Vasco DA Gama,Brazil,CONMEBOL,1458.4,382,0,false,2026-12-03
-152,Dinamo Zagreb,Croatia,UEFA,1458.2,522,0,false,2026-12-06
-153,FC Lugano,Switzerland,UEFA,1457.2,432,0,false,2026-12-05
-154,Santos,Brazil,CONMEBOL,1456.3,491,0,false,2026-12-03
-155,FK Jablonec,Czech Republic,UEFA,1456.2,329,0,false,2026-12-05
-156,Cordoba,Spain,UEFA,1454,235,0,false,2026-12-07
-157,Sassuolo,Italy,UEFA,1453.4,464,0,false,2026-12-07
-158,AEK Athens FC,Greece,UEFA,1453.2,463,0,false,2026-12-08
-159,FC Nordsjaelland,Denmark,UEFA,1451.5,412,0,false,2026-12-06
-160,Cagliari,Italy,UEFA,1451.5,424,0,false,2026-12-07
-161,Mamelodi Sundowns,South Africa,CAF,1450.6,418,6,false,2026-12-05
-162,VfL Wolfsburg,Germany,UEFA,1449.9,441,0,false,2026-12-06
-163,Trabzonspor,Turkey,UEFA,1449.4,497,0,false,2026-12-06
-164,CD Olimpia,Honduras,CONCACAF,1449.1,556,0,false,2026-11-29
-165,Inter Miami,USA,CONCACAF,1449.1,279,4,false,2026-11-28
-166,Famalicao,Portugal,UEFA,1448.3,384,0,false,2026-12-06
-167,HNK Hajduk Split,Croatia,UEFA,1448.3,431,0,false,2026-11-29
-168,Lask Linz,Austria,UEFA,1448.2,373,0,false,2026-12-09
-169,Plzen,Czech Republic,UEFA,1447.8,416,0,false,2026-12-06
-170,Atletico Paranaense,Brazil,CONMEBOL,1445.6,510,0,false,2026-12-03
-171,Monza,Italy,UEFA,1445.3,265,0,false,2026-12-05
-172,Cremonese,Italy,UEFA,1444.9,389,0,false,2026-12-09
-173,Le Mans,France,UEFA,1444.2,81,0,false,2026-12-05
-174,Oviedo,Spain,UEFA,1444.1,447,0,false,2026-12-05
+129,Borussia Mönchengladbach,Germany,UEFA,1483.3,443,0,false,2026-12-05
+130,NEC Nijmegen,Netherlands,UEFA,1483.2,436,0,false,2026-12-10
+131,Middlesbrough,England,UEFA,1482.3,578,0,false,2026-12-08
+132,Lorient,France,UEFA,1481.9,427,0,false,2026-12-05
+133,Plzen,Czech Republic,UEFA,1478.7,417,0,false,2026-12-10
+134,Charleroi,Belgium,UEFA,1478.6,451,0,false,2026-12-05
+135,Udinese,Italy,UEFA,1478.6,453,0,false,2026-12-06
+136,Las Palmas,Spain,UEFA,1477.5,468,0,false,2026-12-07
+137,Celtic,Scotland,UEFA,1477.2,624,0,false,2026-12-10
+138,Malaga,Spain,UEFA,1475.3,436,0,false,2026-12-07
+139,Cruz Azul,Mexico,CONCACAF,1474.8,451,1,false,2026-11-22
+140,Red Bull Salzburg,Austria,UEFA,1473.2,508,2,false,2026-12-10
+141,Trabzonspor,Turkey,UEFA,1473.1,498,0,false,2026-12-10
+142,OFI,Greece,UEFA,1470.9,284,0,false,2026-12-10
+143,Feyenoord,Netherlands,UEFA,1469.2,509,0,false,2026-12-08
+144,Burgos,Spain,UEFA,1469.2,233,0,false,2026-12-07
+145,Al Ahly,Egypt,CAF,1464.5,499,17,false,2026-12-10
+146,Hertha BSC,Germany,UEFA,1463.8,425,0,false,2026-12-05
+147,FC Schalke 04,Germany,UEFA,1463.1,435,0,false,2026-12-06
+148,Club America,Mexico,CONCACAF,1462.9,507,5,false,2026-11-22
+149,Rosenborg,Norway,UEFA,1461.5,409,0,false,2026-12-05
+150,Union Berlin,Germany,UEFA,1461.2,432,0,false,2026-12-05
+151,Granada CF,Spain,UEFA,1460.9,483,0,false,2026-12-09
+152,Nashville SC,USA,CONCACAF,1459.7,264,0,false,2026-11-28
+153,Ipswich,England,UEFA,1459.3,547,0,false,2026-12-05
+154,Vasco DA Gama,Brazil,CONMEBOL,1458.4,382,0,false,2026-12-03
+155,FC Lugano,Switzerland,UEFA,1458.4,433,0,false,2026-12-10
+156,AZ Alkmaar,Netherlands,UEFA,1456.6,543,0,false,2026-12-10
+157,Santos,Brazil,CONMEBOL,1456.3,491,0,false,2026-12-03
+158,Cordoba,Spain,UEFA,1454,235,0,false,2026-12-07
+159,Sassuolo,Italy,UEFA,1453.4,464,0,false,2026-12-07
+160,AEK Athens FC,Greece,UEFA,1453.2,463,0,false,2026-12-08
+161,VfL Wolfsburg,Germany,UEFA,1453.2,441,0,false,2026-12-06
+162,Cagliari,Italy,UEFA,1451.5,424,0,false,2026-12-07
+163,Brann,Norway,UEFA,1450.7,341,0,false,2026-12-10
+164,Mamelodi Sundowns,South Africa,CAF,1450.4,418,6,false,2026-12-05
+165,Lask Linz,Austria,UEFA,1450.4,373,0,false,2026-12-09
+166,CD Olimpia,Honduras,CONCACAF,1449.1,556,0,false,2026-11-29
+167,Inter Miami,USA,CONCACAF,1449.1,279,4,false,2026-11-28
+168,Famalicao,Portugal,UEFA,1448.3,384,0,false,2026-12-06
+169,FK Crvena Zvezda,Serbia,UEFA,1448,513,0,false,2026-12-10
+170,Cremonese,Italy,UEFA,1447.2,389,0,false,2026-12-09
+171,Atletico Paranaense,Brazil,CONMEBOL,1445.6,510,0,false,2026-12-03
+172,Monza,Italy,UEFA,1445.3,265,0,false,2026-12-05
+173,Oviedo,Spain,UEFA,1445.1,447,0,false,2026-12-05
+174,Le Mans,France,UEFA,1444.2,81,0,false,2026-12-05
 175,LDU de Quito,Ecuador,CONMEBOL,1444,467,2,false,2026-12-05
-176,AZ Alkmaar,Netherlands,UEFA,1443.8,542,0,false,2026-12-05
-177,Nice,France,UEFA,1443.1,487,0,false,2026-12-06
+176,Nice,France,UEFA,1443.1,487,0,false,2026-12-06
+177,Getafe,Spain,UEFA,1443.1,470,0,false,2026-12-10
 178,Mirassol,Brazil,CONMEBOL,1442.7,84,0,false,2026-12-03
-179,Bahia,Brazil,CONMEBOL,1441.4,382,0,false,2026-12-03
-180,NK Varazdin,Croatia,UEFA,1441,236,0,false,2026-12-06
-181,Sporting Gijon,Spain,UEFA,1440.5,493,0,false,2026-12-06
-182,Heerenveen,Netherlands,UEFA,1440.5,414,0,false,2026-12-06
-183,Estudiantes L.P.,Argentina,CONMEBOL,1440.4,439,0,false,2026-11-28
-184,Sao Paulo,Brazil,CONMEBOL,1440.3,555,2,false,2026-12-03
-185,Independ. Rivadavia,Argentina,CONMEBOL,1439.8,102,0,false,2026-11-26
-186,FC Copenhagen,Denmark,UEFA,1439.6,533,0,false,2026-12-06
-187,West Brom,England,UEFA,1439.3,542,0,false,2026-12-08
-188,FK Crvena Zvezda,Serbia,UEFA,1438.2,512,0,false,2026-12-05
-189,Renaissance Berkane,Morocco,CAF,1438.1,410,0,false,2026-12-05
-190,Guadalajara Chivas,Mexico,CONCACAF,1438.1,418,2,false,2026-11-22
-191,FC Rostov,Russia,UEFA,1437.9,385,0,false,2026-12-06
-192,Orlando Pirates,South Africa,CAF,1436.6,363,0,false,2026-12-05
-193,Los Angeles FC,USA,CONCACAF,1436.4,363,3,false,2026-11-29
-194,Columbus Crew,USA,CONCACAF,1435.6,458,0,false,2026-11-28
-195,Parma,Italy,UEFA,1435.6,381,0,false,2026-12-06
-196,Raków Częstochowa,Poland,UEFA,1435.3,300,0,false,2026-12-06
-197,FC Basel 1893,Switzerland,UEFA,1435.2,480,0,false,2026-12-06
-198,Corinthians,Brazil,CONMEBOL,1435.2,560,0,false,2026-12-03
-199,Atletico Nacional,Colombia,CONMEBOL,1432.7,594,2,false,2026-11-14
-200,GIL Vicente,Portugal,UEFA,1431.7,348,0,false,2026-12-06
-201,Brann,Norway,UEFA,1431.6,340,0,false,2026-12-06
-202,Getafe,Spain,UEFA,1431.3,469,0,false,2026-12-06
-203,Norwich,England,UEFA,1430.8,557,0,false,2026-12-08
-204,Albacete,Spain,UEFA,1429.8,366,0,false,2026-12-06
-205,Zamalek SC,Egypt,CAF,1429.6,467,0,false,2026-12-09
+179,Dinamo Zagreb,Croatia,UEFA,1441.8,523,0,false,2026-12-10
+180,Sporting Gijon,Spain,UEFA,1441.5,493,0,false,2026-12-06
+181,Bahia,Brazil,CONMEBOL,1441.4,382,0,false,2026-12-03
+182,NK Varazdin,Croatia,UEFA,1441,236,0,false,2026-12-06
+183,Heerenveen,Netherlands,UEFA,1440.5,414,0,false,2026-12-06
+184,Estudiantes L.P.,Argentina,CONMEBOL,1440.4,439,0,false,2026-11-28
+185,Sao Paulo,Brazil,CONMEBOL,1440.3,555,2,false,2026-12-03
+186,Independ. Rivadavia,Argentina,CONMEBOL,1439.8,102,0,false,2026-11-26
+187,FC Copenhagen,Denmark,UEFA,1439.6,534,0,false,2026-12-10
+188,Guadalajara Chivas,Mexico,CONCACAF,1438.1,418,2,false,2026-11-22
+189,Renaissance Berkane,Morocco,CAF,1438,410,0,false,2026-12-05
+190,FC Rostov,Russia,UEFA,1437.9,385,0,false,2026-12-06
+191,Gent,Belgium,UEFA,1437.2,579,0,false,2026-12-10
+192,West Brom,England,UEFA,1436.9,542,0,false,2026-12-08
+193,Orlando Pirates,South Africa,CAF,1436.4,363,0,false,2026-12-05
+194,Los Angeles FC,USA,CONCACAF,1436.4,363,3,false,2026-11-29
+195,Columbus Crew,USA,CONCACAF,1435.6,458,0,false,2026-11-28
+196,Parma,Italy,UEFA,1435.6,381,0,false,2026-12-06
+197,Raków Częstochowa,Poland,UEFA,1435.3,300,0,false,2026-12-06
+198,FC Basel 1893,Switzerland,UEFA,1435.2,480,0,false,2026-12-06
+199,Corinthians,Brazil,CONMEBOL,1435.2,560,0,false,2026-12-03
+200,FK Jablonec,Czech Republic,UEFA,1434,330,0,false,2026-12-10
+201,Atletico Nacional,Colombia,CONMEBOL,1432.7,594,2,false,2026-11-14
+202,GIL Vicente,Portugal,UEFA,1431.7,348,0,false,2026-12-06
+203,Albacete,Spain,UEFA,1429.8,366,0,false,2026-12-06
+204,Zamalek SC,Egypt,CAF,1429.5,467,0,false,2026-12-09
+205,Norwich,England,UEFA,1428.4,557,0,false,2026-12-08
 206,LNZ Cherkasy,Ukraine,UEFA,1427.8,108,0,false,2026-12-05
 207,Hradec Králové,Czech Republic,UEFA,1427.3,196,0,false,2026-12-06
-208,Argentinos JRS,Argentina,CONMEBOL,1426.1,356,0,false,2026-11-21
-209,Vancouver Whitecaps,USA,CONCACAF,1423.8,419,0,false,2026-11-28
-210,Sheffield Utd,England,UEFA,1422.4,554,0,false,2026-12-08
+208,Lech Poznan,Poland,UEFA,1426.6,376,0,false,2026-12-10
+209,Argentinos JRS,Argentina,CONMEBOL,1426.1,356,0,false,2026-11-21
+210,Vancouver Whitecaps,USA,CONCACAF,1423.8,419,0,false,2026-11-28
 211,Machida Zelvia,Japan,AFC,1421.7,132,0,false,2026-12-06
 212,Baltika,Russia,UEFA,1421.6,401,0,false,2026-12-05
-213,Levski Sofia,Bulgaria,UEFA,1421.5,333,0,false,2026-12-06
-214,Gent,Belgium,UEFA,1421.3,578,0,false,2026-11-29
-215,Auxerre,France,UEFA,1420.4,428,0,false,2026-12-05
-216,Lecce,Italy,UEFA,1420.4,331,0,false,2026-12-05
-217,PAOK,Greece,UEFA,1420.3,513,0,false,2026-12-06
-218,Birmingham,England,UEFA,1419.4,571,0,false,2026-12-08
-219,Lokomotiv,Russia,UEFA,1418.9,410,0,false,2026-12-05
-220,LD Alajuelense,Costa Rica,CONCACAF,1417.9,577,0,false,2026-12-07
-221,RB Bragantino,Brazil,CONMEBOL,1417.4,317,0,false,2026-12-03
+213,Auxerre,France,UEFA,1420.4,428,0,false,2026-12-05
+214,Lecce,Italy,UEFA,1420.4,331,0,false,2026-12-05
+215,PAOK,Greece,UEFA,1420.3,513,0,false,2026-12-06
+216,Sheffield Utd,England,UEFA,1420,554,0,false,2026-12-08
+217,Birmingham,England,UEFA,1419.4,571,0,false,2026-12-08
+218,Lokomotiv,Russia,UEFA,1418.9,410,0,false,2026-12-05
+219,LD Alajuelense,Costa Rica,CONCACAF,1417.9,577,0,false,2026-12-07
+220,RB Bragantino,Brazil,CONMEBOL,1417.4,317,0,false,2026-12-03
+221,Levski Sofia,Bulgaria,UEFA,1416.1,334,0,false,2026-12-10
 222,Viking,Norway,UEFA,1414.6,318,0,false,2026-12-08
 223,Kashima,Japan,AFC,1414.6,477,6,false,2026-12-05
 224,Sigma Olomouc,Czech Republic,UEFA,1414.2,302,0,false,2026-12-05
 225,Olimpia,Paraguay,CONMEBOL,1412.6,554,2,false,2026-12-04
 226,Velez Sarsfield,Argentina,CONMEBOL,1412.4,389,0,false,2026-11-28
-227,Swansea,England,UEFA,1410.8,556,0,false,2026-12-08
+227,HNK Hajduk Split,Croatia,UEFA,1411,432,0,false,2026-12-10
 228,Arouca,Portugal,UEFA,1409.8,377,0,false,2026-12-05
 229,Venezia,Italy,UEFA,1409.5,384,0,false,2026-12-07
 230,Vissel Kobe,Japan,AFC,1409,466,0,false,2026-12-06
-231,Hapoel Tel Aviv,Israel,UEFA,1407.2,291,0,false,2026-12-07
-232,Sabadell,Spain,UEFA,1406.2,61,0,false,2026-12-05
-233,FC Cincinnati,USA,CONCACAF,1406,303,0,false,2026-11-28
-234,Tenerife,Spain,UEFA,1405.6,416,0,false,2026-12-09
-235,Standard Liege,Belgium,UEFA,1405.5,473,0,false,2026-12-05
-236,Apollon Limassol,Cyprus,UEFA,1405.4,342,0,false,2026-12-06
-237,CF Pachuca,Mexico,CONCACAF,1405.3,428,9,false,2026-11-21
-238,Wrexham,England,UEFA,1404.6,538,0,false,2026-12-08
-239,Modena,Italy,UEFA,1404.6,174,0,false,2026-12-08
-240,Philadelphia Union,USA,CONCACAF,1404.5,456,0,false,2026-11-28
-241,SK Beveren,Belgium,UEFA,1403.5,376,0,false,2026-12-04
-242,Atletico-MG,Brazil,CONMEBOL,1403.4,576,2,false,2026-12-03
-243,Lech Poznan,Poland,UEFA,1403.3,375,0,false,2026-12-05
-244,Wisla Krakow,Poland,UEFA,1403.1,163,0,false,2026-12-04
-245,Charlotte,USA,CONCACAF,1401.3,192,0,false,2026-11-28
-246,Simba,Tanzania,CAF,1400.4,406,0,false,2026-12-06
-247,Jagiellonia,Poland,UEFA,1399.8,343,0,false,2026-12-06
-248,Al Ain,United Arab Emirates,AFC,1399.2,375,7,false,2026-12-07
-249,Vitória SC,Portugal,UEFA,1398.6,451,0,false,2026-12-06
-250,Santa Clara,Portugal,UEFA,1397.1,397,0,false,2026-12-05
-251,Botafogo,Brazil,CONMEBOL,1396.9,462,4,false,2026-12-03
-252,Racing Club,Argentina,CONMEBOL,1395.2,461,0,false,2026-11-06
-253,Viborg,Denmark,UEFA,1394.8,250,0,false,2026-12-07
-254,FAR Rabat,Morocco,CAF,1394.8,360,0,false,2026-12-05
-255,Bolívar,Bolivia,CONMEBOL,1394.3,422,0,false,2026-12-06
+231,Swansea,England,UEFA,1408.4,556,0,false,2026-12-08
+232,Hapoel Tel Aviv,Israel,UEFA,1407.2,291,0,false,2026-12-07
+233,Sabadell,Spain,UEFA,1406.2,61,0,false,2026-12-05
+234,Standard Liege,Belgium,UEFA,1406,473,0,false,2026-12-05
+235,FC Cincinnati,USA,CONCACAF,1406,303,0,false,2026-11-28
+236,Tenerife,Spain,UEFA,1405.6,416,0,false,2026-12-09
+237,Apollon Limassol,Cyprus,UEFA,1405.4,342,0,false,2026-12-06
+238,CF Pachuca,Mexico,CONCACAF,1405.3,428,9,false,2026-11-21
+239,Wrexham,England,UEFA,1404.6,538,0,false,2026-12-08
+240,Modena,Italy,UEFA,1404.6,174,0,false,2026-12-08
+241,Philadelphia Union,USA,CONCACAF,1404.5,456,0,false,2026-11-28
+242,Wisla Krakow,Poland,UEFA,1404.4,163,0,false,2026-12-04
+243,Jagiellonia,Poland,UEFA,1404.2,344,0,false,2026-12-10
+244,SK Beveren,Belgium,UEFA,1404,376,0,false,2026-12-04
+245,Atletico-MG,Brazil,CONMEBOL,1403.4,576,2,false,2026-12-03
+246,Charlotte,USA,CONCACAF,1401.3,192,0,false,2026-11-28
+247,Viborg,Denmark,UEFA,1400.6,250,0,false,2026-12-07
+248,Simba,Tanzania,CAF,1400.3,406,0,false,2026-12-06
+249,Al Ain,United Arab Emirates,AFC,1399.2,375,7,false,2026-12-07
+250,Vitória SC,Portugal,UEFA,1398.6,451,0,false,2026-12-06
+251,Santa Clara,Portugal,UEFA,1397.1,397,0,false,2026-12-05
+252,Botafogo,Brazil,CONMEBOL,1396.9,462,4,false,2026-12-03
+253,Racing Club,Argentina,CONMEBOL,1395.2,461,0,false,2026-11-06
+254,FAR Rabat,Morocco,CAF,1394.6,360,0,false,2026-12-05
+255,Bolívar,Bolivia,CONMEBOL,1394.2,422,0,false,2026-12-06
 256,Seattle Sounders,USA,CONCACAF,1393.7,489,4,false,2026-11-20
 257,Lanus,Argentina,CONMEBOL,1392,434,0,false,2026-11-22
-258,Independiente,Argentina,CONMEBOL,1390.3,426,0,false,2026-11-28
-259,Slovan Liberec,Czech Republic,UEFA,1389.9,316,0,false,2026-12-05
-260,ES Tunis,Tunisia,CAF,1389.2,403,7,false,2026-12-09
-261,Tigres UANL,Mexico,CONCACAF,1389,531,15,false,2026-11-22
-262,1. FC Heidenheim,Germany,UEFA,1387.4,417,0,false,2026-12-06
+258,1. FC Heidenheim,Germany,UEFA,1390.6,417,0,false,2026-12-06
+259,Independiente,Argentina,CONMEBOL,1390.3,426,0,false,2026-11-28
+260,Slovan Liberec,Czech Republic,UEFA,1389.6,316,0,false,2026-12-05
+261,ES Tunis,Tunisia,CAF,1389.1,403,7,false,2026-12-09
+262,Tigres UANL,Mexico,CONCACAF,1389,531,15,false,2026-11-22
 263,Monterrey,Mexico,CONCACAF,1387,472,9,false,2026-11-22
 264,Slavia Praha,Czech Republic,UEFA,1386.6,414,0,false,2026-12-08
 265,Sanfrecce Hiroshima,Japan,AFC,1386.2,465,2,false,2026-12-06
-266,Tromso,Norway,UEFA,1385.7,309,0,false,2026-12-06
-267,America de Cali,Colombia,CONMEBOL,1385.3,483,0,false,2026-11-14
-268,Alverca,Portugal,UEFA,1384.8,86,0,false,2026-12-07
-269,FC Andorra,Spain,UEFA,1382.9,147,0,false,2026-12-09
-270,VfL Bochum,Germany,UEFA,1382.6,408,0,false,2026-12-05
+266,VfL Bochum,Germany,UEFA,1385.8,408,0,false,2026-12-05
+267,Tromso,Norway,UEFA,1385.7,309,0,false,2026-12-06
+268,America de Cali,Colombia,CONMEBOL,1385.3,483,0,false,2026-11-14
+269,Alverca,Portugal,UEFA,1384.8,86,0,false,2026-12-07
+270,FC Andorra,Spain,UEFA,1382.9,147,0,false,2026-12-09
 271,HNK Rijeka,Croatia,UEFA,1382.3,448,0,false,2026-12-07
-272,1. FC Magdeburg,Germany,UEFA,1381.5,195,0,false,2026-12-06
-273,Al Ahli Tripoli,Libya,CAF,1381.4,230,0,false,2026-12-09
-274,Qarabag,Azerbaijan,UEFA,1381.1,510,0,false,2026-12-07
-275,Sparta Praha,Czech Republic,UEFA,1381.1,399,0,false,2026-12-05
-276,Leganes,Spain,UEFA,1380.7,433,0,false,2026-12-05
-277,Djurgardens IF,Sweden,UEFA,1380.7,369,0,false,2026-11-29
-278,FC Tokyo,Japan,AFC,1380.5,441,0,false,2026-12-04
-279,FC Dallas,USA,CONCACAF,1380,433,0,false,2026-11-29
-280,Al Hilal Omdurman,Sudan,CAF,1379.7,337,0,false,2026-12-05
-281,Stoke City,England,UEFA,1379.7,557,0,false,2026-12-09
-282,FC ST. Gallen,Switzerland,UEFA,1379.7,403,0,false,2026-12-06
-283,Millwall,England,UEFA,1378.8,585,0,false,2026-12-08
-284,Polessya,Ukraine,UEFA,1378.5,115,0,false,2026-12-09
+272,Leganes,Spain,UEFA,1381.7,433,0,false,2026-12-05
+273,1. FC Magdeburg,Germany,UEFA,1381.5,195,0,false,2026-12-06
+274,Al Ahli Tripoli,Libya,CAF,1381.3,230,0,false,2026-12-09
+275,Qarabag,Azerbaijan,UEFA,1381.1,510,0,false,2026-12-07
+276,FC Tokyo,Japan,AFC,1380.5,441,0,false,2026-12-04
+277,FC Dallas,USA,CONCACAF,1380,433,0,false,2026-11-29
+278,Djurgardens IF,Sweden,UEFA,1379.8,369,0,false,2026-11-29
+279,FC ST. Gallen,Switzerland,UEFA,1379.7,403,0,false,2026-12-06
+280,Al Hilal Omdurman,Sudan,CAF,1379.6,337,0,false,2026-12-05
+281,FC St. Pauli,Germany,UEFA,1379.5,403,0,false,2026-12-06
+282,Millwall,England,UEFA,1378.8,585,0,false,2026-12-08
+283,Polessya,Ukraine,UEFA,1378.5,115,0,false,2026-12-09
+284,Stoke City,England,UEFA,1377.3,557,0,false,2026-12-09
 285,CSKA 1948,Bulgaria,UEFA,1377.2,235,0,false,2026-12-05
-286,Internacional,Brazil,CONMEBOL,1376.9,498,2,false,2026-12-03
-287,Apoel Nicosia,Cyprus,UEFA,1376.6,374,0,false,2026-12-05
-288,FK Partizan,Serbia,UEFA,1376.6,482,0,false,2026-11-28
-289,FC St. Pauli,Germany,UEFA,1376.3,403,0,false,2026-12-06
-290,Kashiwa Reysol,Japan,AFC,1376.2,413,0,false,2026-12-06
-291,Gremio,Brazil,CONMEBOL,1375.8,514,4,false,2026-12-03
-292,Johor Darul Takzim FC,Malaysia,AFC,1375.7,296,0,false,2026-12-06
-293,Aris,Cyprus,UEFA,1375.3,207,0,false,2026-12-07
-294,Burnley,England,UEFA,1375.2,517,0,false,2026-12-09
-295,Reims,France,UEFA,1374.8,427,0,false,2026-12-07
-296,Hellas Verona,Italy,UEFA,1374.7,452,0,false,2026-12-09
-297,GKS Katowice,Poland,UEFA,1374.3,89,0,false,2026-12-05
-298,Belgrano Cordoba,Argentina,CONMEBOL,1374.2,250,0,false,2026-11-20
-299,Catanzaro,Italy,UEFA,1374.1,144,0,false,2026-12-09
-300,Academico Viseu,Portugal,UEFA,1374.1,368,0,false,2026-12-06
-301,Pisa,Italy,UEFA,1373.5,345,0,false,2026-12-08
-302,Valladolid,Spain,UEFA,1373.5,431,0,false,2026-12-06
-303,Saint Etienne,France,UEFA,1373.4,470,0,false,2026-12-05
-304,Hannover 96,Germany,UEFA,1373.3,404,0,false,2026-12-05
-305,Pogon Szczecin,Poland,UEFA,1371.6,300,0,false,2026-12-06
-306,Utrecht,Netherlands,UEFA,1371.3,450,0,false,2026-12-06
-307,Sturm Graz,Austria,UEFA,1371.1,448,0,false,2026-12-06
-308,Rubin,Russia,UEFA,1369.4,366,0,false,2026-12-06
-309,Santa Fe,Colombia,CONMEBOL,1368.8,565,2,false,2026-11-14
-310,Gimnasia L.P.,Argentina,CONMEBOL,1368.6,361,0,false,2026-11-29
-311,Eldense,Spain,UEFA,1368,107,0,false,2026-12-05
-312,Corvinul Hunedoara,Romania,UEFA,1367.1,24,0,true,2026-12-07
-313,Macara,Ecuador,CONMEBOL,1366.9,296,0,false,2026-12-06
-314,Leon,Mexico,CONCACAF,1366.7,420,1,false,2026-11-21
-315,Zulte Waregem,Belgium,UEFA,1366,415,0,false,2026-12-05
-316,Molde,Norway,UEFA,1365.8,422,0,false,2026-12-04
-317,Al-Ittihad FC,Saudi Arabia,AFC,1365.8,362,1,false,2026-12-07
-318,Deportivo Saprissa,Costa Rica,CONCACAF,1365.7,596,0,false,2026-11-29
-319,Holstein Kiel,Germany,UEFA,1365.6,339,0,false,2026-12-05
-320,Omonia Nicosia,Cyprus,UEFA,1365.3,362,0,false,2026-12-07
+286,Hellas Verona,Italy,UEFA,1376.9,452,0,false,2026-12-09
+287,Internacional,Brazil,CONMEBOL,1376.9,498,2,false,2026-12-03
+288,Apoel Nicosia,Cyprus,UEFA,1376.8,374,0,false,2026-12-05
+289,FK Partizan,Serbia,UEFA,1376.6,483,0,false,2026-12-10
+290,Hannover 96,Germany,UEFA,1376.6,404,0,false,2026-12-05
+291,Kashiwa Reysol,Japan,AFC,1376.2,413,0,false,2026-12-06
+292,Gremio,Brazil,CONMEBOL,1375.8,514,4,false,2026-12-03
+293,Pisa,Italy,UEFA,1375.8,345,0,false,2026-12-08
+294,Johor Darul Takzim FC,Malaysia,AFC,1375.7,296,0,false,2026-12-06
+295,Aris,Cyprus,UEFA,1375.4,207,0,false,2026-12-07
+296,Reims,France,UEFA,1375.1,427,0,false,2026-12-07
+297,Valladolid,Spain,UEFA,1374.5,431,0,false,2026-12-06
+298,GKS Katowice,Poland,UEFA,1374.3,89,0,false,2026-12-05
+299,Belgrano Cordoba,Argentina,CONMEBOL,1374.2,250,0,false,2026-11-20
+300,Catanzaro,Italy,UEFA,1374.1,144,0,false,2026-12-09
+301,Academico Viseu,Portugal,UEFA,1374.1,368,0,false,2026-12-06
+302,Saint Etienne,France,UEFA,1373.7,470,0,false,2026-12-05
+303,Sparta Praha,Czech Republic,UEFA,1373.1,400,0,false,2026-12-10
+304,Pogon Szczecin,Poland,UEFA,1372.9,300,0,false,2026-12-06
+305,Burnley,England,UEFA,1372.8,517,0,false,2026-12-09
+306,Aarhus,Denmark,UEFA,1371.8,402,0,false,2026-12-10
+307,Utrecht,Netherlands,UEFA,1371.3,450,0,false,2026-12-06
+308,Universitatea Craiova,Romania,UEFA,1369.6,449,0,false,2026-12-10
+309,Rubin,Russia,UEFA,1369.4,366,0,false,2026-12-06
+310,Holstein Kiel,Germany,UEFA,1368.9,339,0,false,2026-12-05
+311,Santa Fe,Colombia,CONMEBOL,1368.8,565,2,false,2026-11-14
+312,Gimnasia L.P.,Argentina,CONMEBOL,1368.6,361,0,false,2026-11-29
+313,Corvinul Hunedoara,Romania,UEFA,1368.3,24,0,true,2026-12-07
+314,Eldense,Spain,UEFA,1368,107,0,false,2026-12-05
+315,Molde,Norway,UEFA,1367.3,422,0,false,2026-12-04
+316,Macara,Ecuador,CONMEBOL,1366.9,296,0,false,2026-12-06
+317,Leon,Mexico,CONCACAF,1366.7,420,1,false,2026-11-21
+318,Zulte Waregem,Belgium,UEFA,1366.5,415,0,false,2026-12-05
+319,Al-Ittihad FC,Saudi Arabia,AFC,1365.8,362,1,false,2026-12-07
+320,Deportivo Saprissa,Costa Rica,CONCACAF,1365.7,596,0,false,2026-11-29
 321,FC Sion,Switzerland,UEFA,1365.3,364,0,false,2026-12-06
 322,Plaza Amador,Panama,CONCACAF,1363.9,348,0,false,2026-11-14
 323,1. FC Kaiserslautern,Germany,UEFA,1363.7,273,0,false,2026-12-05
 324,Estac Troyes,France,UEFA,1363.4,426,0,false,2026-12-06
-325,Servette FC,Switzerland,UEFA,1362.3,302,0,false,2026-12-06
-326,Aris Thessalonikis,Greece,UEFA,1361,304,0,false,2026-12-06
+325,Pafos,Cyprus,UEFA,1362,325,0,false,2026-12-10
+326,Servette FC,Switzerland,UEFA,1361,302,0,false,2026-12-06
 327,Le Havre,France,UEFA,1360.7,418,0,false,2026-12-05
-328,Hapoel Beer Sheva,Israel,UEFA,1360.5,466,0,false,2026-12-06
-329,Sirius,Sweden,UEFA,1359.9,300,0,false,2026-11-29
-330,Cercle Brugge,Belgium,UEFA,1359.3,394,0,false,2026-12-05
-331,Sabah FA,Azerbaijan,UEFA,1359.2,286,0,false,2026-12-08
-332,Instituto Cordoba,Argentina,CONMEBOL,1358.9,121,0,false,2026-11-29
-333,Železničar Pančevo,Serbia,UEFA,1358.9,135,0,false,2026-12-05
-334,Samsunspor,Turkey,UEFA,1358.6,355,0,false,2026-12-06
-335,Antwerp,Belgium,UEFA,1358.5,449,0,false,2026-12-06
-336,Moreirense,Portugal,UEFA,1357.5,405,0,false,2026-12-07
-337,Mantova,Italy,UEFA,1357.1,95,0,false,2026-12-08
-338,Ascoli,Italy,UEFA,1356.6,339,0,false,2026-12-08
-339,Chicago Fire,USA,CONCACAF,1356.5,413,0,false,2026-11-28
-340,Penarol,Uruguay,CONMEBOL,1356.2,505,0,false,2026-11-19
-341,Rapid,Romania,UEFA,1355.7,217,0,false,2026-12-05
-342,KVC Westerlo,Belgium,UEFA,1355.7,401,0,false,2026-12-04
-343,Piast Gliwice,Poland,UEFA,1355.3,300,0,false,2026-12-06
-344,Cadiz,Spain,UEFA,1355.1,435,0,false,2026-12-07
-345,QPR,England,UEFA,1354,566,0,false,2026-12-08
-346,Göztepe,Turkey,UEFA,1353.7,427,0,false,2026-12-07
-347,GO Ahead Eagles,Netherlands,UEFA,1352.6,402,0,false,2026-12-06
-348,Mlada Boleslav,Czech Republic,UEFA,1351.6,317,0,false,2026-12-05
-349,SV Darmstadt 98,Germany,UEFA,1351.3,407,0,false,2026-12-06
-350,Huracan,Argentina,CONMEBOL,1351.3,406,0,false,2026-11-23
-351,1. FC Nürnberg,Germany,UEFA,1350.9,406,0,false,2026-12-05
-352,Shabab Al Ahli Dubai,United Arab Emirates,AFC,1350.9,383,0,false,2026-12-08
-353,Colo Colo,Chile,CONMEBOL,1350.2,339,2,false,2026-12-06
-354,Hammarby FF,Sweden,UEFA,1349.6,348,0,false,2026-11-29
-355,Millonarios,Colombia,CONMEBOL,1349,534,0,false,2026-11-14
-356,Austria Vienna,Austria,UEFA,1348.3,440,0,false,2026-12-06
-357,Portsmouth,England,UEFA,1348.2,565,0,false,2026-12-09
-358,Aarhus,Denmark,UEFA,1348.1,401,0,false,2026-12-05
-359,Universitatea Cluj,Romania,UEFA,1348,184,0,false,2026-12-06
-360,Başakşehir,Turkey,UEFA,1347.7,516,0,false,2026-12-05
-361,Ludogorets,Bulgaria,UEFA,1347.4,439,0,false,2026-12-07
-362,Universidad de Chile,Chile,CONMEBOL,1347.2,307,0,false,2026-12-06
-363,Pafos,Cyprus,UEFA,1347.1,324,0,false,2026-12-06
-364,Young Africans,Tanzania,CAF,1346.9,407,0,false,2026-12-05
-365,Krylya Sovetov,Russia,UEFA,1346.8,384,0,false,2026-12-04
-366,Blackburn,England,UEFA,1346.2,579,0,false,2026-12-08
-367,BSC Young Boys,Switzerland,UEFA,1345.6,483,0,false,2026-12-05
-368,KV Mechelen,Belgium,UEFA,1344.6,418,0,false,2026-11-28
-369,Universitatea Craiova,Romania,UEFA,1344.2,448,0,false,2026-12-06
-370,Arminia Bielefeld,Germany,UEFA,1344,339,0,false,2026-12-04
-371,Nizhny Novgorod,Russia,UEFA,1343,355,0,false,2026-12-05
-372,Heart Of Midlothian,Scotland,UEFA,1342.6,510,0,false,2026-12-05
+328,Cercle Brugge,Belgium,UEFA,1359.8,394,0,false,2026-12-05
+329,Aris Thessalonikis,Greece,UEFA,1359.3,304,0,false,2026-12-06
+330,Sabah FA,Azerbaijan,UEFA,1359.2,286,0,false,2026-12-08
+331,Antwerp,Belgium,UEFA,1359,449,0,false,2026-12-06
+332,Sirius,Sweden,UEFA,1359,300,0,false,2026-11-29
+333,Instituto Cordoba,Argentina,CONMEBOL,1358.9,121,0,false,2026-11-29
+334,Železničar Pančevo,Serbia,UEFA,1358.9,135,0,false,2026-12-05
+335,Samsunspor,Turkey,UEFA,1358.6,355,0,false,2026-12-06
+336,Sturm Graz,Austria,UEFA,1358.3,449,0,false,2026-12-10
+337,Moreirense,Portugal,UEFA,1357.5,405,0,false,2026-12-07
+338,Mantova,Italy,UEFA,1357.1,95,0,false,2026-12-08
+339,Rapid,Romania,UEFA,1356.9,217,0,false,2026-12-05
+340,Piast Gliwice,Poland,UEFA,1356.6,300,0,false,2026-12-06
+341,Ascoli,Italy,UEFA,1356.6,339,0,false,2026-12-08
+342,Chicago Fire,USA,CONCACAF,1356.5,413,0,false,2026-11-28
+343,KVC Westerlo,Belgium,UEFA,1356.2,401,0,false,2026-12-04
+344,Penarol,Uruguay,CONMEBOL,1356.2,505,0,false,2026-11-19
+345,Cadiz,Spain,UEFA,1356,435,0,false,2026-12-07
+346,Heart Of Midlothian,Scotland,UEFA,1355.8,511,0,false,2026-12-10
+347,SV Darmstadt 98,Germany,UEFA,1354.6,407,0,false,2026-12-06
+348,1. FC Nürnberg,Germany,UEFA,1354.2,406,0,false,2026-12-05
+349,Göztepe,Turkey,UEFA,1354,427,0,false,2026-12-07
+350,QPR,England,UEFA,1354,566,0,false,2026-12-08
+351,GO Ahead Eagles,Netherlands,UEFA,1352.6,402,0,false,2026-12-06
+352,Mlada Boleslav,Czech Republic,UEFA,1351.3,317,0,false,2026-12-05
+353,Huracan,Argentina,CONMEBOL,1351.3,406,0,false,2026-11-23
+354,Shabab Al Ahli Dubai,United Arab Emirates,AFC,1350.9,383,0,false,2026-12-08
+355,Colo Colo,Chile,CONMEBOL,1350.2,339,2,false,2026-12-06
+356,Omonia Nicosia,Cyprus,UEFA,1349.8,363,0,false,2026-12-10
+357,Hammarby FF,Sweden,UEFA,1349.6,348,0,false,2026-11-29
+358,Millonarios,Colombia,CONMEBOL,1349,534,0,false,2026-11-14
+359,Austria Vienna,Austria,UEFA,1348.3,440,0,false,2026-12-06
+360,Portsmouth,England,UEFA,1348.2,565,0,false,2026-12-09
+361,Universitatea Cluj,Romania,UEFA,1348,184,0,false,2026-12-06
+362,Başakşehir,Turkey,UEFA,1347.7,516,0,false,2026-12-05
+363,Ludogorets,Bulgaria,UEFA,1347.4,439,0,false,2026-12-07
+364,Arminia Bielefeld,Germany,UEFA,1347.3,339,0,false,2026-12-04
+365,Universidad de Chile,Chile,CONMEBOL,1347.2,307,0,false,2026-12-06
+366,Krylya Sovetov,Russia,UEFA,1346.8,384,0,false,2026-12-04
+367,Young Africans,Tanzania,CAF,1346.8,407,0,false,2026-12-05
+368,Hapoel Beer Sheva,Israel,UEFA,1346.6,467,0,false,2026-12-10
+369,Blackburn,England,UEFA,1346.2,579,0,false,2026-12-08
+370,BSC Young Boys,Switzerland,UEFA,1345.6,483,0,false,2026-12-05
+371,KV Mechelen,Belgium,UEFA,1345.1,418,0,false,2026-11-28
+372,Nizhny Novgorod,Russia,UEFA,1343,355,0,false,2026-12-05
 373,Angers,France,UEFA,1342.3,429,0,false,2026-12-05
 374,Rapid Vienna,Austria,UEFA,1342.2,488,0,false,2026-12-05
-375,U. Catolica,Chile,CONMEBOL,1340.9,327,0,false,2026-12-06
-376,Fortuna Sittard,Netherlands,UEFA,1340.8,375,0,false,2026-12-05
-377,Lausanne,Switzerland,UEFA,1340.6,288,0,false,2026-12-06
-378,Malmo FF,Sweden,UEFA,1340.5,438,0,false,2026-11-29
-379,Vitoria,Brazil,CONMEBOL,1340.4,234,0,false,2026-12-03
-380,Zaglebie Lubin,Poland,UEFA,1340.3,297,0,false,2026-12-04
-381,Cerro Porteno,Paraguay,CONMEBOL,1339.8,566,0,false,2026-12-03
-382,Real Sociedad II,Spain,UEFA,1339.6,101,0,false,2026-12-05
-383,Minnesota United FC,USA,CONCACAF,1338.8,356,0,false,2026-11-08
-384,Maccabi Haifa,Israel,UEFA,1338.8,430,0,false,2026-12-05
-385,Benevento,Italy,UEFA,1338.7,301,0,false,2026-12-08
-386,Paks,Hungary,UEFA,1338.6,395,0,false,2026-12-05
-387,Home United,Singapore,AFC,1338,309,0,false,2026-12-03
-388,Maccabi Tel Aviv,Israel,UEFA,1337.9,505,0,false,2026-12-05
-389,Cardiff,England,UEFA,1336.5,563,0,false,2026-12-08
-390,CS Cartagines,Costa Rica,CONCACAF,1336.5,486,0,false,2026-12-07
+375,Zaglebie Lubin,Poland,UEFA,1341.6,297,0,false,2026-12-04
+376,Benevento,Italy,UEFA,1341,301,0,false,2026-12-08
+377,U. Catolica,Chile,CONMEBOL,1340.8,327,0,false,2026-12-06
+378,Fortuna Sittard,Netherlands,UEFA,1340.8,375,0,false,2026-12-05
+379,Lausanne,Switzerland,UEFA,1340.6,288,0,false,2026-12-06
+380,Malmo FF,Sweden,UEFA,1340.5,438,0,false,2026-11-29
+381,Vitoria,Brazil,CONMEBOL,1340.4,234,0,false,2026-12-03
+382,Cerro Porteno,Paraguay,CONMEBOL,1339.8,566,0,false,2026-12-03
+383,Real Sociedad II,Spain,UEFA,1339.6,101,0,false,2026-12-05
+384,Minnesota United FC,USA,CONCACAF,1338.8,356,0,false,2026-11-08
+385,Paks,Hungary,UEFA,1338.6,395,0,false,2026-12-05
+386,Home United,Singapore,AFC,1338,309,0,false,2026-12-03
+387,Maccabi Tel Aviv,Israel,UEFA,1337.9,505,0,false,2026-12-05
+388,Maccabi Haifa,Israel,UEFA,1337.8,430,0,false,2026-12-05
+389,CS Cartagines,Costa Rica,CONCACAF,1336.5,486,0,false,2026-12-07
+390,Dinamo Bucuresti,Romania,UEFA,1336.5,373,0,false,2026-12-07
 391,Gais,Sweden,UEFA,1336.3,92,0,false,2026-11-29
-392,Lincoln,England,UEFA,1335.8,563,0,false,2026-12-09
-393,Persib Bandung,Indonesia,AFC,1335.8,313,0,false,2026-12-06
-394,Universidad Catolica,Ecuador,CONMEBOL,1335.6,399,0,false,2026-12-05
-395,Beerschot VA,Belgium,UEFA,1335.5,327,0,false,2026-12-05
-396,Raja Casablanca,Morocco,CAF,1335.4,391,0,false,2026-12-05
-397,Dinamo Bucuresti,Romania,UEFA,1335.3,373,0,false,2026-12-07
-398,Avellino,Italy,UEFA,1335.1,142,0,false,2026-12-09
-399,IFK Goteborg,Sweden,UEFA,1334.7,347,0,false,2026-11-29
-400,Platense,Argentina,CONMEBOL,1334.6,211,0,false,2026-11-06
-401,Ural,Russia,UEFA,1334.4,370,0,false,2026-12-06
-402,Luton,England,UEFA,1334.1,573,0,false,2026-12-06
-403,Al-Wasl FC,United Arab Emirates,AFC,1334.1,321,0,false,2026-12-07
-404,Dunajska Streda,Slovakia,UEFA,1333.4,299,0,false,2026-12-06
-405,Once Caldas,Colombia,CONMEBOL,1332.9,457,0,false,2026-11-14
-406,Bucaramanga,Colombia,CONMEBOL,1332.5,452,0,false,2026-11-14
-407,Coritiba,Brazil,CONMEBOL,1331.9,266,0,false,2026-12-03
+392,Beerschot VA,Belgium,UEFA,1336,327,0,false,2026-12-05
+393,Lincoln,England,UEFA,1335.8,563,0,false,2026-12-09
+394,Persib Bandung,Indonesia,AFC,1335.8,313,0,false,2026-12-06
+395,Universidad Catolica,Ecuador,CONMEBOL,1335.6,399,0,false,2026-12-05
+396,Raja Casablanca,Morocco,CAF,1335.2,391,0,false,2026-12-05
+397,Avellino,Italy,UEFA,1335.1,142,0,false,2026-12-09
+398,IFK Goteborg,Sweden,UEFA,1334.7,347,0,false,2026-11-29
+399,Platense,Argentina,CONMEBOL,1334.6,211,0,false,2026-11-06
+400,Ural,Russia,UEFA,1334.4,370,0,false,2026-12-06
+401,Cardiff,England,UEFA,1334.1,563,0,false,2026-12-08
+402,Al-Wasl FC,United Arab Emirates,AFC,1334.1,321,0,false,2026-12-07
+403,Dunajska Streda,Slovakia,UEFA,1333.4,299,0,false,2026-12-06
+404,Once Caldas,Colombia,CONMEBOL,1332.9,457,0,false,2026-11-14
+405,Bucaramanga,Colombia,CONMEBOL,1332.5,452,0,false,2026-11-14
+406,Coritiba,Brazil,CONMEBOL,1331.9,266,0,false,2026-12-03
+407,Luton,England,UEFA,1331.7,573,0,false,2026-12-06
 408,Tigre,Argentina,CONMEBOL,1331.4,304,0,false,2026-11-07
 409,Groningen,Netherlands,UEFA,1331.3,415,0,false,2026-12-04
-410,TSV Hartberg,Austria,UEFA,1331.1,278,0,false,2026-12-05
-411,Jeonbuk Motors,South Korea,AFC,1331,464,2,false,2026-12-06
-412,OH Leuven,Belgium,UEFA,1330.6,405,0,false,2026-12-06
+410,OH Leuven,Belgium,UEFA,1331.1,405,0,false,2026-12-06
+411,TSV Hartberg,Austria,UEFA,1331.1,278,0,false,2026-12-05
+412,Jeonbuk Motors,South Korea,AFC,1331,464,2,false,2026-12-06
 413,Karpaty,Ukraine,UEFA,1330.3,222,0,false,2026-12-09
 414,Atletico Torque,Uruguay,CONMEBOL,1329.9,259,0,false,2026-11-19
 415,Portland Timbers,USA,CONCACAF,1329.8,448,0,false,2026-11-29
-416,Akhmat,Russia,UEFA,1328.7,365,0,false,2026-12-05
-417,Orlando City SC,USA,CONCACAF,1327,437,0,false,2026-11-20
-418,FC Thun,Switzerland,UEFA,1327,222,0,false,2026-12-05
+416,Lillestrom,Norway,UEFA,1329.7,283,0,false,2026-12-10
+417,Akhmat,Russia,UEFA,1328.7,365,0,false,2026-12-05
+418,Orlando City SC,USA,CONCACAF,1327,437,0,false,2026-11-20
 419,Gamba Osaka,Japan,AFC,1326.9,477,0,false,2026-12-06
 420,Always Ready,Bolivia,CONMEBOL,1326,313,0,false,2026-12-06
 421,Gornik Zabrze,Poland,UEFA,1325.8,301,0,false,2026-12-06
 422,San Lorenzo,Argentina,CONMEBOL,1324.9,428,2,false,2026-11-06
 423,Juve Stabia,Italy,UEFA,1324.5,139,0,false,2026-12-08
 424,Independiente Medellin,Colombia,CONMEBOL,1324.5,548,0,false,2026-11-14
-425,Lillestrom,Norway,UEFA,1324.3,282,0,false,2026-12-06
-426,New England Revolution,USA,CONCACAF,1324.1,424,0,false,2026-11-28
-427,Carrarese,Italy,UEFA,1324,94,0,false,2026-12-08
+425,New England Revolution,USA,CONCACAF,1324.1,424,0,false,2026-11-28
+426,Carrarese,Italy,UEFA,1324,94,0,false,2026-12-08
+427,Leicester,England,UEFA,1324,556,0,false,2026-12-10
 428,Rodina Moskva,Russia,UEFA,1323.9,167,0,false,2026-12-05
 429,St. Louis City,USA,CONCACAF,1323.9,148,0,false,2026-11-29
-430,Coquimbo Unido,Chile,CONMEBOL,1323.2,232,0,false,2026-12-06
-431,Tondela,Portugal,UEFA,1323,406,0,false,2026-12-05
-432,Orenburg,Russia,UEFA,1322.6,388,0,false,2026-12-05
-433,Žilina,Slovakia,UEFA,1322.3,302,0,false,2026-12-05
-434,U.N.A.M. - Pumas,Mexico,CONCACAF,1322.2,436,10,false,2026-11-22
-435,Beitar Jerusalem,Israel,UEFA,1321.6,387,0,false,2026-12-06
-436,TP Mazembe,Congo DR,CAF,1320.3,295,2,false,2026-12-04
-437,Leicester,England,UEFA,1320.3,555,0,false,2026-12-05
-438,San Diego,USA,CONCACAF,1319.9,83,0,false,2026-11-08
-439,Los Angeles Galaxy,USA,CONCACAF,1319.7,440,0,false,2026-11-08
-440,Montpellier,France,UEFA,1319.7,424,0,false,2026-12-04
-441,FC Luzern,Switzerland,UEFA,1319,400,0,false,2026-12-05
-442,Cracovia Krakow,Poland,UEFA,1318.7,296,0,false,2026-12-05
+430,TP Mazembe,Congo DR,CAF,1323.7,296,2,false,2026-12-10
+431,Coquimbo Unido,Chile,CONMEBOL,1323.2,232,0,false,2026-12-06
+432,CSKA Sofia,Bulgaria,UEFA,1323,344,0,false,2026-12-10
+433,Orenburg,Russia,UEFA,1322.6,388,0,false,2026-12-05
+434,Tondela,Portugal,UEFA,1322.5,406,0,false,2026-12-05
+435,Žilina,Slovakia,UEFA,1322.3,302,0,false,2026-12-05
+436,U.N.A.M. - Pumas,Mexico,CONCACAF,1322.2,436,10,false,2026-11-22
+437,Beitar Jerusalem,Israel,UEFA,1321.6,387,0,false,2026-12-06
+438,Montpellier,France,UEFA,1320,424,0,false,2026-12-04
+439,San Diego,USA,CONCACAF,1319.9,83,0,false,2026-11-08
+440,Cracovia Krakow,Poland,UEFA,1319.9,296,0,false,2026-12-05
+441,Los Angeles Galaxy,USA,CONCACAF,1319.7,440,0,false,2026-11-08
+442,Odense,Denmark,UEFA,1319.3,353,0,false,2026-12-06
 443,New York City FC,USA,CONCACAF,1318.1,450,0,false,2026-11-07
-444,Lommel United,Belgium,UEFA,1317.3,306,0,false,2026-11-28
-445,Yokohama F. Marinos,Japan,AFC,1317.1,463,0,false,2026-12-06
-446,Defensa Y Justicia,Argentina,CONMEBOL,1316.3,414,0,false,2026-11-21
-447,Estrela,Portugal,UEFA,1316,189,0,false,2026-12-06
-448,Cesena,Italy,UEFA,1315.9,187,0,false,2026-12-09
-449,Fredrikstad,Norway,UEFA,1315.3,93,0,false,2026-12-06
-450,Petro de Luanda,Angola,CAF,1314.9,423,0,false,2026-12-09
-451,Kawasaki Frontale,Japan,AFC,1314,481,0,false,2026-12-04
-452,Odense,Denmark,UEFA,1313.6,353,0,false,2026-12-06
-453,IF Elfsborg,Sweden,UEFA,1313.5,360,0,false,2026-11-29
-454,Teplice,Czech Republic,UEFA,1313,292,0,false,2026-12-06
+444,Lommel United,Belgium,UEFA,1317.8,306,0,false,2026-11-28
+445,FC Luzern,Switzerland,UEFA,1317.7,400,0,false,2026-12-05
+446,Yokohama F. Marinos,Japan,AFC,1317.1,463,0,false,2026-12-06
+447,Fredrikstad,Norway,UEFA,1316.8,93,0,false,2026-12-06
+448,Defensa Y Justicia,Argentina,CONMEBOL,1316.3,414,0,false,2026-11-21
+449,Estrela,Portugal,UEFA,1316,189,0,false,2026-12-06
+450,Cesena,Italy,UEFA,1315.9,187,0,false,2026-12-09
+451,Petro de Luanda,Angola,CAF,1314.8,423,0,false,2026-12-09
+452,Kawasaki Frontale,Japan,AFC,1314,481,0,false,2026-12-04
+453,Teplice,Czech Republic,UEFA,1312.7,292,0,false,2026-12-06
+454,IF Elfsborg,Sweden,UEFA,1312.7,360,0,false,2026-11-29
 455,Al Taawon,Saudi Arabia,AFC,1312.7,356,0,false,2026-12-09
-456,Nantes,France,UEFA,1312.3,443,0,false,2026-12-04
+456,Nantes,France,UEFA,1312.6,443,0,false,2026-12-04
 457,Nacional,Portugal,UEFA,1312,395,0,false,2026-12-05
 458,Sudtirol,Italy,UEFA,1311.7,178,0,false,2026-12-09
 459,Municipal,Guatemala,CONCACAF,1311.2,564,0,false,2026-11-28
@@ -467,13 +467,13 @@ rank,name,country,confederation,rating,games,xconf_games,provisional,last_match
 466,Excelsior,Netherlands,UEFA,1310,424,0,false,2026-12-01
 467,Club Nacional,Uruguay,CONMEBOL,1309.6,518,0,false,2026-11-20
 468,CD Motagua,Honduras,CONCACAF,1309.5,567,0,false,2026-11-29
-469,Cambuur,Netherlands,UEFA,1309.1,433,0,false,2026-12-06
-470,Shkendija,Macedonia,UEFA,1308.7,411,0,false,2026-12-06
-471,FK Sarajevo,Bosnia,UEFA,1308.7,365,0,false,2026-12-06
-472,CSKA Sofia,Bulgaria,UEFA,1308.2,343,0,false,2026-12-05
+469,FC Thun,Switzerland,UEFA,1309.3,223,0,false,2026-12-10
+470,Cambuur,Netherlands,UEFA,1309.1,433,0,false,2026-12-06
+471,Shkendija,Macedonia,UEFA,1308.7,411,0,false,2026-12-06
+472,FK Sarajevo,Bosnia,UEFA,1308.7,365,0,false,2026-12-06
 473,Stockport County,England,UEFA,1307.6,360,0,false,2026-12-05
 474,Derby,England,UEFA,1307.5,583,0,false,2026-12-09
-475,Bohemians 1905,Czech Republic,UEFA,1307.1,295,0,false,2026-12-06
+475,Bohemians 1905,Czech Republic,UEFA,1306.8,295,0,false,2026-12-06
 476,Casa Pia,Portugal,UEFA,1306.5,253,0,false,2026-12-06
 477,Real Salt Lake,USA,CONCACAF,1305.8,442,0,false,2026-11-28
 478,CD Marathon,Honduras,CONCACAF,1305.4,492,0,false,2026-11-29
@@ -484,230 +484,230 @@ rank,name,country,confederation,rating,games,xconf_games,provisional,last_match
 483,AD Ceuta FC,Spain,UEFA,1304.2,60,0,false,2026-12-06
 484,Barracas Central,Argentina,CONMEBOL,1304,170,0,false,2026-11-29
 485,Dinamo Makhachkala,Russia,UEFA,1303.3,172,0,false,2026-12-04
-486,USM Alger,Algeria,CAF,1303.1,429,0,false,2026-12-06
-487,BK Hacken,Sweden,UEFA,1301.8,374,0,false,2026-11-29
-488,Hibernian,Scotland,UEFA,1301.1,516,0,false,2026-12-07
-489,Metz,France,UEFA,1300.4,427,0,false,2026-12-04
-490,Zira,Azerbaijan,UEFA,1300.2,371,0,false,2026-12-04
-491,Maccabi Netanya,Israel,UEFA,1299.9,327,0,false,2026-12-07
-492,CR Belouizdad,Algeria,CAF,1299.6,421,0,false,2026-12-05
-493,Riga,Latvia,UEFA,1299.5,400,0,false,2026-11-26
-494,Widzew Łódź,Poland,UEFA,1299,153,0,false,2026-12-05
-495,Sparta Rotterdam,Netherlands,UEFA,1298.9,374,0,false,2026-12-05
-496,FC Kharkiv,Ukraine,UEFA,1298.9,125,0,false,2026-12-09
-497,Motor Lublin,Poland,UEFA,1298.7,85,0,false,2026-12-05
-498,Vojvodina,Serbia,UEFA,1298.6,415,0,false,2026-12-06
-499,RAAL La Louvière,Belgium,UEFA,1298.5,83,0,false,2026-12-05
-500,Debreceni VSC,Hungary,UEFA,1297.4,368,0,false,2026-12-05
-501,Bristol City,England,UEFA,1297.1,581,0,false,2026-12-09
-502,Istra 1961,Croatia,UEFA,1296.9,375,0,false,2026-11-27
+486,USM Alger,Algeria,CAF,1302.9,429,0,false,2026-12-06
+487,Celje,Slovenia,UEFA,1302.3,365,0,false,2026-12-10
+488,BK Hacken,Sweden,UEFA,1301.8,374,0,false,2026-11-29
+489,Hibernian,Scotland,UEFA,1301.1,516,0,false,2026-12-07
+490,Brondby,Denmark,UEFA,1301.1,441,0,false,2026-12-06
+491,Metz,France,UEFA,1300.8,427,0,false,2026-12-04
+492,Widzew Łódź,Poland,UEFA,1300.2,153,0,false,2026-12-05
+493,Zira,Azerbaijan,UEFA,1300.2,371,0,false,2026-12-04
+494,Motor Lublin,Poland,UEFA,1299.9,85,0,false,2026-12-05
+495,CR Belouizdad,Algeria,CAF,1299.4,421,0,false,2026-12-05
+496,RAAL La Louvière,Belgium,UEFA,1299,83,0,false,2026-12-05
+497,Sparta Rotterdam,Netherlands,UEFA,1298.9,374,0,false,2026-12-05
+498,Maccabi Netanya,Israel,UEFA,1298.9,327,0,false,2026-12-07
+499,FC Kharkiv,Ukraine,UEFA,1298.8,125,0,false,2026-12-09
+500,Vojvodina,Serbia,UEFA,1298.6,415,0,false,2026-12-06
+501,Debreceni VSC,Hungary,UEFA,1297.4,368,0,false,2026-12-05
+502,Bristol City,England,UEFA,1297.1,581,0,false,2026-12-09
 503,Remo,Brazil,CONMEBOL,1296.7,38,0,true,2026-12-03
 504,FC Noah,Armenia,UEFA,1296.2,300,0,false,2026-12-06
-505,Celje,Slovenia,UEFA,1295.8,364,0,false,2026-12-06
+505,Sampdoria,Italy,UEFA,1295.8,461,0,false,2026-12-08
 506,Barcelona SC,Ecuador,CONMEBOL,1295.5,447,0,false,2026-12-06
-507,Brondby,Denmark,UEFA,1295.3,441,0,false,2026-12-06
-508,Club Tijuana,Mexico,CONCACAF,1295,385,0,false,2026-11-21
-509,Dynamo Dresden,Germany,UEFA,1294.9,234,0,false,2026-12-04
-510,Ordabasy,Kazakhstan,UEFA,1294.7,362,0,false,2026-10-31
-511,MC Alger,Algeria,CAF,1294.3,396,0,false,2026-12-04
-512,Newells Old Boys,Argentina,CONMEBOL,1294.1,361,0,false,2026-11-23
-513,Kasımpaşa,Turkey,UEFA,1294,430,0,false,2026-12-07
-514,Sampdoria,Italy,UEFA,1293.6,461,0,false,2026-12-08
-515,Ried,Austria,UEFA,1293.6,218,0,false,2026-12-06
-516,Gimnasia M.,Argentina,CONMEBOL,1293.3,33,0,true,2026-11-22
-517,Heracles,Netherlands,UEFA,1292.9,416,0,false,2026-12-06
-518,Aucas,Ecuador,CONMEBOL,1292.8,352,0,false,2026-12-05
-519,Al Sadd,Qatar,AFC,1292.2,353,2,false,2026-12-07
-520,Mjallby AIF,Sweden,UEFA,1292,220,0,false,2026-11-29
-521,Amed,Turkey,UEFA,1292,92,0,false,2026-12-05
-522,Al-Jazira,United Arab Emirates,AFC,1291.9,326,3,false,2026-12-09
-523,Korona Kielce,Poland,UEFA,1291.4,227,0,false,2026-12-04
-524,Junior,Colombia,CONMEBOL,1289.9,608,0,false,2026-11-12
-525,Rizespor,Turkey,UEFA,1289.7,436,0,false,2026-12-04
-526,Oxford United,England,UEFA,1288.5,577,0,false,2026-12-05
-527,New York Red Bulls,USA,CONCACAF,1288.2,447,0,false,2026-11-07
-528,Torreense,Portugal,UEFA,1288.1,166,0,false,2026-12-06
-529,Alianza Lima,Peru,CONMEBOL,1287.9,469,0,false,2026-11-21
-530,Houston Dynamo,USA,CONCACAF,1286.8,430,0,false,2026-11-28
-531,Maghreb Fès,Morocco,CAF,1286.8,199,0,false,2026-12-05
-532,FC Seoul,South Korea,AFC,1286.6,417,0,false,2026-12-06
-533,AEL,Cyprus,UEFA,1286.4,291,0,false,2026-12-06
-534,Fakel,Russia,UEFA,1286.2,395,0,false,2026-12-06
-535,San Jose Earthquakes,USA,CONCACAF,1285.6,410,0,false,2026-11-28
-536,Telstar,Netherlands,UEFA,1285.2,399,0,false,2026-12-04
-537,Konyaspor,Turkey,UEFA,1284,461,0,false,2026-12-05
-538,Club Guarani,Paraguay,CONMEBOL,1283.9,537,0,false,2026-12-04
-539,Zorya Luhansk,Ukraine,UEFA,1283,383,0,false,2026-12-07
+507,Club Tijuana,Mexico,CONCACAF,1295,385,0,false,2026-11-21
+508,Dynamo Dresden,Germany,UEFA,1294.9,234,0,false,2026-12-04
+509,Kasımpaşa,Turkey,UEFA,1294.3,430,0,false,2026-12-07
+510,Newells Old Boys,Argentina,CONMEBOL,1294.1,361,0,false,2026-11-23
+511,Ried,Austria,UEFA,1293.6,218,0,false,2026-12-06
+512,Gimnasia M.,Argentina,CONMEBOL,1293.3,33,0,true,2026-11-22
+513,Ordabasy,Kazakhstan,UEFA,1292.8,362,0,false,2026-10-31
+514,Aucas,Ecuador,CONMEBOL,1292.8,352,0,false,2026-12-05
+515,Korona Kielce,Poland,UEFA,1292.7,227,0,false,2026-12-04
+516,Amed,Turkey,UEFA,1292.3,92,0,false,2026-12-05
+517,Al Sadd,Qatar,AFC,1292.2,353,2,false,2026-12-07
+518,Istra 1961,Croatia,UEFA,1291.9,375,0,false,2026-11-27
+519,Al-Jazira,United Arab Emirates,AFC,1291.9,326,3,false,2026-12-09
+520,Heracles,Netherlands,UEFA,1291.5,416,0,false,2026-12-06
+521,MC Alger,Algeria,CAF,1290.2,397,0,false,2026-12-10
+522,Rizespor,Turkey,UEFA,1290,436,0,false,2026-12-04
+523,Junior,Colombia,CONMEBOL,1289.9,608,0,false,2026-11-12
+524,Oxford United,England,UEFA,1288.5,577,0,false,2026-12-05
+525,New York Red Bulls,USA,CONCACAF,1288.2,447,0,false,2026-11-07
+526,Alianza Lima,Peru,CONMEBOL,1287.9,469,0,false,2026-11-21
+527,Houston Dynamo,USA,CONCACAF,1286.8,430,0,false,2026-11-28
+528,Maghreb Fès,Morocco,CAF,1286.6,199,0,false,2026-12-05
+529,FC Seoul,South Korea,AFC,1286.6,417,0,false,2026-12-06
+530,AEL,Cyprus,UEFA,1286.5,291,0,false,2026-12-06
+531,Fakel,Russia,UEFA,1286.2,395,0,false,2026-12-06
+532,San Jose Earthquakes,USA,CONCACAF,1285.6,410,0,false,2026-11-28
+533,Telstar,Netherlands,UEFA,1285.2,399,0,false,2026-12-04
+534,Konyaspor,Turkey,UEFA,1284.3,461,0,false,2026-12-05
+535,Club Guarani,Paraguay,CONMEBOL,1283.9,537,0,false,2026-12-04
+536,Sandefjord,Norway,UEFA,1283.8,271,0,false,2026-12-06
+537,Wisla Plock,Poland,UEFA,1283.4,222,0,false,2026-12-07
+538,Zorya Luhansk,Ukraine,UEFA,1283,383,0,false,2026-12-07
+539,Riga,Latvia,UEFA,1282.8,401,0,false,2026-12-10
 540,Al Shabab,Saudi Arabia,AFC,1282.7,331,0,false,2026-12-03
-541,Sandefjord,Norway,UEFA,1282.4,271,0,false,2026-12-06
-542,Wisla Plock,Poland,UEFA,1282.1,222,0,false,2026-12-07
-543,Torpedo Moskva,Russia,UEFA,1281.8,279,0,false,2026-12-05
-544,Benfica B,Portugal,UEFA,1281.3,355,0,false,2026-12-06
-545,Ilves,Finland,UEFA,1281.1,365,0,false,2026-10-17
-546,Huddersfield,England,UEFA,1281.1,551,0,false,2026-12-01
-547,Karlsruher SC,Germany,UEFA,1280.9,334,0,false,2026-12-05
-548,Al Wahda FC,United Arab Emirates,AFC,1280.5,311,0,false,2026-12-09
-549,Esteghlal FC,Iran,AFC,1280.3,368,0,false,2026-12-07
+541,Torpedo Moskva,Russia,UEFA,1281.8,279,0,false,2026-12-05
+542,Torreense,Portugal,UEFA,1281.7,167,0,false,2026-12-10
+543,Benfica B,Portugal,UEFA,1281.3,355,0,false,2026-12-06
+544,Ilves,Finland,UEFA,1281.1,365,0,false,2026-10-17
+545,Karlsruher SC,Germany,UEFA,1280.9,334,0,false,2026-12-05
+546,Valerenga,Norway,UEFA,1280.9,303,0,false,2026-12-05
+547,Al Wahda FC,United Arab Emirates,AFC,1280.5,311,0,false,2026-12-09
+548,Esteghlal FC,Iran,AFC,1280.3,368,0,false,2026-12-07
+549,Erzurumspor FK,Turkey,UEFA,1279.8,361,0,false,2026-12-06
 550,Ballkani,Kosovo,UEFA,1279.6,307,0,false,2026-12-06
-551,Valerenga,Norway,UEFA,1279.5,303,0,false,2026-12-05
-552,Erzurumspor FK,Turkey,UEFA,1279.4,361,0,false,2026-12-06
-553,Daejeon Citizen,South Korea,AFC,1279.1,162,0,false,2026-12-06
-554,Anorthosis,Cyprus,UEFA,1278.7,289,0,false,2026-12-07
-555,Slovan Bratislava,Slovakia,UEFA,1278.4,389,0,false,2026-12-09
-556,Charlton,England,UEFA,1278.1,576,0,false,2026-12-08
-557,Wydad AC,Morocco,CAF,1277.1,399,6,false,2026-11-07
-558,Atletico Tucuman,Argentina,CONMEBOL,1276.7,343,0,false,2026-11-07
-559,FC Isloch Minsk R.,Belarus,UEFA,1276.7,329,0,false,2026-11-28
-560,Mount Pleasant Academy,Jamaica,CONCACAF,1276.1,260,0,false,2026-11-08
-561,Zbrojovka Brno,Czech Republic,UEFA,1276,86,0,false,2026-12-05
-562,Maribor,Slovenia,UEFA,1275.3,367,0,false,2026-12-06
-563,Kocaelispor,Turkey,UEFA,1275.2,166,0,false,2026-12-06
-564,Botev Plovdiv,Bulgaria,UEFA,1274,307,0,false,2026-12-06
-565,FC Zurich,Switzerland,UEFA,1273.9,378,0,false,2026-12-05
-566,Turan,Azerbaijan,UEFA,1273.8,155,0,false,2026-12-06
-567,CFR 1907 Cluj,Romania,UEFA,1273.7,485,0,false,2026-12-05
-568,Watford,England,UEFA,1273.3,523,0,false,2026-12-08
-569,Padova,Italy,UEFA,1273.2,94,0,false,2026-12-08
-570,Dynamo Kyiv,Ukraine,UEFA,1273.1,449,0,false,2026-12-06
-571,Preston,England,UEFA,1273,574,0,false,2026-12-09
-572,Al Kuwait,Kuwait,AFC,1272.6,308,0,false,2026-12-09
-573,Sarmiento Junin,Argentina,CONMEBOL,1271.5,257,0,false,2026-11-07
-574,NAC Breda,Netherlands,UEFA,1271.2,403,0,false,2026-12-06
-575,Empoli,Italy,UEFA,1270.5,460,0,false,2026-12-09
+551,Daejeon Citizen,South Korea,AFC,1279.1,162,0,false,2026-12-06
+552,Anorthosis,Cyprus,UEFA,1278.8,289,0,false,2026-12-07
+553,Huddersfield,England,UEFA,1278.7,551,0,false,2026-12-01
+554,Charlton,England,UEFA,1278.1,576,0,false,2026-12-08
+555,Wydad AC,Morocco,CAF,1276.9,399,6,false,2026-11-07
+556,Atletico Tucuman,Argentina,CONMEBOL,1276.7,343,0,false,2026-11-07
+557,FC Isloch Minsk R.,Belarus,UEFA,1276.7,329,0,false,2026-11-28
+558,Mount Pleasant Academy,Jamaica,CONCACAF,1276.1,260,0,false,2026-11-08
+559,Maribor,Slovenia,UEFA,1275.8,367,0,false,2026-12-06
+560,Zbrojovka Brno,Czech Republic,UEFA,1275.7,86,0,false,2026-12-05
+561,Kocaelispor,Turkey,UEFA,1275.5,166,0,false,2026-12-06
+562,Mjallby AIF,Sweden,UEFA,1274.8,221,0,false,2026-12-10
+563,Botev Plovdiv,Bulgaria,UEFA,1274.5,307,0,false,2026-12-06
+564,Turan,Azerbaijan,UEFA,1273.8,155,0,false,2026-12-06
+565,CFR 1907 Cluj,Romania,UEFA,1273.7,485,0,false,2026-12-05
+566,Padova,Italy,UEFA,1273.2,94,0,false,2026-12-08
+567,Dynamo Kyiv,Ukraine,UEFA,1273.1,449,0,false,2026-12-06
+568,Preston,England,UEFA,1273,574,0,false,2026-12-09
+569,Empoli,Italy,UEFA,1272.8,460,0,false,2026-12-09
+570,FC Zurich,Switzerland,UEFA,1272.6,378,0,false,2026-12-05
+571,Al Kuwait,Kuwait,AFC,1272.6,308,0,false,2026-12-09
+572,Sarmiento Junin,Argentina,CONMEBOL,1271.5,257,0,false,2026-11-07
+573,Watford,England,UEFA,1270.9,523,0,false,2026-12-08
+574,NAC Breda,Netherlands,UEFA,1269.7,403,0,false,2026-12-06
+575,Kortrijk,Belgium,UEFA,1269.3,405,0,false,2026-11-27
 576,Wolfsberger AC,Austria,UEFA,1268.9,410,0,false,2026-12-06
 577,FC Vaduz,Switzerland,UEFA,1268.8,141,0,false,2026-12-05
-578,Kortrijk,Belgium,UEFA,1268.8,405,0,false,2026-11-27
-579,Radnicki 1923,Serbia,UEFA,1268.7,208,0,false,2026-11-30
-580,Deportivo Cali,Colombia,CONMEBOL,1268.2,493,0,false,2026-11-14
-581,Atlas,Mexico,CONCACAF,1267.3,400,6,false,2026-11-21
-582,FC Juarez,Mexico,CONCACAF,1267.1,267,0,false,2026-11-21
-583,Farense,Portugal,UEFA,1266.7,285,0,false,2026-12-06
-584,ADO Den Haag,Netherlands,UEFA,1265.8,429,0,false,2026-11-29
-585,Vizela,Portugal,UEFA,1265.7,277,0,false,2026-12-06
-586,Pardubice,Czech Republic,UEFA,1265.6,227,0,false,2026-12-04
-587,Malisheva,Kosovo,UEFA,1265.2,205,0,false,2026-12-06
-588,Central Cordoba de Santiago,Argentina,CONMEBOL,1265.2,243,0,false,2026-11-08
+578,Deportivo Cali,Colombia,CONMEBOL,1268.2,493,0,false,2026-11-14
+579,Atlas,Mexico,CONCACAF,1267.3,400,6,false,2026-11-21
+580,Egnatia Rrogozhinë,Albania,UEFA,1267.2,228,0,false,2026-12-10
+581,FC Juarez,Mexico,CONCACAF,1267.1,267,0,false,2026-11-21
+582,Farense,Portugal,UEFA,1266.2,285,0,false,2026-12-06
+583,ADO Den Haag,Netherlands,UEFA,1265.8,429,0,false,2026-11-29
+584,Pardubice,Czech Republic,UEFA,1265.3,227,0,false,2026-12-04
+585,Malisheva,Kosovo,UEFA,1265.2,205,0,false,2026-12-06
+586,Vizela,Portugal,UEFA,1265.2,277,0,false,2026-12-06
+587,Central Cordoba de Santiago,Argentina,CONMEBOL,1265.2,243,0,false,2026-11-08
+588,Radomiak Radom,Poland,UEFA,1264.8,187,0,false,2026-12-06
 589,Sepahan FC,Iran,AFC,1264.5,345,0,false,2026-12-04
-590,Radomiak Radom,Poland,UEFA,1263.6,187,0,false,2026-12-06
-591,Colorado Rapids,USA,CONCACAF,1263.2,418,0,false,2026-11-08
-592,Club Africain,Tunisia,CAF,1263,336,0,false,2026-12-09
-593,Arda Kardzhali,Bulgaria,UEFA,1262.9,265,0,false,2026-12-06
-594,Maniema Union,Congo DR,CAF,1262.8,229,0,false,2026-12-05
-595,Persepolis FC,Iran,AFC,1262.4,379,0,false,2026-12-04
-596,Motherwell,Scotland,UEFA,1262.4,500,0,false,2026-12-05
-597,Universitario,Peru,CONMEBOL,1262.2,451,0,false,2026-11-22
-598,Maccabi Petah Tikva,Israel,UEFA,1261.8,254,0,false,2026-12-07
-599,Falkirk,Scotland,UEFA,1261.4,456,0,false,2026-12-05
-600,Al-Ettifaq,Saudi Arabia,AFC,1261.3,318,0,false,2026-12-03
-601,Akron,Russia,UEFA,1261.2,257,0,false,2026-12-05
-602,Kolos Kovalivka,Ukraine,UEFA,1261,216,0,false,2026-12-09
-603,Kyoto Sanga,Japan,AFC,1260.8,187,0,false,2026-12-05
-604,NK Osijek,Croatia,UEFA,1260.2,405,0,false,2026-12-06
-605,Sarpsborg 08 FF,Norway,UEFA,1259.9,343,0,false,2026-12-06
-606,FCSB,Romania,UEFA,1259.6,503,0,false,2026-12-04
-607,Sporting CP B,Portugal,UEFA,1258.5,127,0,false,2026-12-06
-608,Sportivo Trinidense,Paraguay,CONMEBOL,1258.5,231,0,false,2026-12-04
-609,Azam,Tanzania,CAF,1258.3,357,0,false,2026-12-09
-610,Penafiel,Portugal,UEFA,1258.2,366,0,false,2026-12-05
-611,The Strongest,Bolivia,CONMEBOL,1258.2,402,0,false,2026-12-07
-612,Alanyaspor,Turkey,UEFA,1258,446,0,false,2026-12-05
-613,Dender,Belgium,UEFA,1257.7,159,0,false,2026-12-06
-614,Randers FC,Denmark,UEFA,1257.6,398,0,false,2026-12-05
-615,KFUM Oslo,Norway,UEFA,1256.7,89,0,false,2026-12-06
-616,CS Herediano,Costa Rica,CONCACAF,1255.6,585,0,false,2026-11-28
-617,Al-Rayyan SC,Qatar,AFC,1255.4,311,0,false,2026-12-09
-618,FK Zalgiris Vilnius,Lithuania,UEFA,1255.4,462,0,false,2026-11-08
-619,Slask Wroclaw,Poland,UEFA,1254.9,271,0,false,2026-12-07
-620,Gyori ETO FC,Hungary,UEFA,1254.5,94,0,false,2026-12-06
-621,Zrinjski,Bosnia,UEFA,1254.1,404,0,false,2026-12-06
-622,Al-Duhail SC,Qatar,AFC,1254,345,1,false,2026-12-04
-623,FC Sochi,Russia,UEFA,1253.9,343,0,false,2026-12-05
+590,Arda Kardzhali,Bulgaria,UEFA,1263.5,265,0,false,2026-12-06
+591,Randers FC,Denmark,UEFA,1263.3,398,0,false,2026-12-05
+592,Colorado Rapids,USA,CONCACAF,1263.2,418,0,false,2026-11-08
+593,Club Africain,Tunisia,CAF,1262.9,336,0,false,2026-12-09
+594,Persepolis FC,Iran,AFC,1262.4,379,0,false,2026-12-04
+595,Motherwell,Scotland,UEFA,1262.4,500,0,false,2026-12-05
+596,Universitario,Peru,CONMEBOL,1262.2,451,0,false,2026-11-22
+597,Falkirk,Scotland,UEFA,1261.4,456,0,false,2026-12-05
+598,Sarpsborg 08 FF,Norway,UEFA,1261.4,343,0,false,2026-12-06
+599,Al-Ettifaq,Saudi Arabia,AFC,1261.3,318,0,false,2026-12-03
+600,Akron,Russia,UEFA,1261.2,257,0,false,2026-12-05
+601,Kolos Kovalivka,Ukraine,UEFA,1260.9,216,0,false,2026-12-09
+602,Kyoto Sanga,Japan,AFC,1260.8,187,0,false,2026-12-05
+603,Maccabi Petah Tikva,Israel,UEFA,1260.8,254,0,false,2026-12-07
+604,FCSB,Romania,UEFA,1259.6,503,0,false,2026-12-04
+605,Slovan Bratislava,Slovakia,UEFA,1258.8,389,0,false,2026-12-09
+606,Radnicki 1923,Serbia,UEFA,1258.8,209,0,false,2026-12-10
+607,Maniema Union,Congo DR,CAF,1258.7,230,0,false,2026-12-10
+608,Sporting CP B,Portugal,UEFA,1258.5,127,0,false,2026-12-06
+609,Sportivo Trinidense,Paraguay,CONMEBOL,1258.5,231,0,false,2026-12-04
+610,Alanyaspor,Turkey,UEFA,1258.3,446,0,false,2026-12-05
+611,Dender,Belgium,UEFA,1258.3,159,0,false,2026-12-06
+612,Penafiel,Portugal,UEFA,1258.2,366,0,false,2026-12-05
+613,KFUM Oslo,Norway,UEFA,1258.2,89,0,false,2026-12-06
+614,The Strongest,Bolivia,CONMEBOL,1258.2,402,0,false,2026-12-07
+615,Azam,Tanzania,CAF,1258.1,357,0,false,2026-12-09
+616,Slask Wroclaw,Poland,UEFA,1256.2,271,0,false,2026-12-07
+617,CS Herediano,Costa Rica,CONCACAF,1255.6,585,0,false,2026-11-28
+618,Al-Rayyan SC,Qatar,AFC,1255.4,311,0,false,2026-12-09
+619,FK Zalgiris Vilnius,Lithuania,UEFA,1255.4,462,0,false,2026-11-08
+620,NK Osijek,Croatia,UEFA,1255.2,405,0,false,2026-12-06
+621,Gyori ETO FC,Hungary,UEFA,1254.5,94,0,false,2026-12-06
+622,Zrinjski,Bosnia,UEFA,1254.1,404,0,false,2026-12-06
+623,Al-Duhail SC,Qatar,AFC,1254,345,1,false,2026-12-04
 624,Atletico San Luis,Mexico,CONCACAF,1253.9,275,0,false,2026-11-21
-625,JS Kabylie,Algeria,CAF,1253.4,403,0,false,2026-12-06
-626,Puskas Academy,Hungary,UEFA,1253.4,361,0,false,2026-12-06
+625,FC Sochi,Russia,UEFA,1253.9,343,0,false,2026-12-05
+626,Bursaspor,Turkey,UEFA,1253.5,279,0,false,2026-12-06
 627,Austin,USA,CONCACAF,1253.3,220,0,false,2026-11-08
-628,Bursaspor,Turkey,UEFA,1253.2,279,0,false,2026-12-06
-629,Urawa,Japan,AFC,1253,495,7,false,2026-12-05
-630,Liverpool Montevideo,Uruguay,CONMEBOL,1252.8,420,0,false,2026-11-27
-631,Real Espana,Honduras,CONCACAF,1252.8,491,0,false,2026-11-29
-632,Çorum FK,Turkey,UEFA,1251.9,136,0,false,2026-12-06
-633,Yelimay Semey,Kazakhstan,UEFA,1251.8,82,0,false,2026-10-31
-634,Rodez,France,UEFA,1250.9,272,0,false,2026-12-07
-635,Levadiakos,Greece,UEFA,1250.8,234,0,false,2026-12-06
-636,União de Leiria,Portugal,UEFA,1250,122,0,false,2026-12-07
-637,Almere City FC,Netherlands,UEFA,1249.9,407,0,false,2026-12-07
-638,Neftchi Baku,Azerbaijan,UEFA,1249.6,385,0,false,2026-12-07
-639,Bodrum FK,Turkey,UEFA,1249.1,184,0,false,2026-12-06
-640,CS Sfaxien,Tunisia,CAF,1248.3,356,0,false,2026-12-06
-641,SpVgg Greuther Fürth,Germany,UEFA,1248.1,400,0,false,2026-12-05
-642,Kryvbas KR,Ukraine,UEFA,1247.5,138,0,false,2026-12-09
-643,Eintracht Braunschweig,Germany,UEFA,1247.3,301,0,false,2026-12-06
-644,Borac Banja Luka,Bosnia,UEFA,1246.9,313,0,false,2026-12-06
-645,Egnatia Rrogozhinë,Albania,UEFA,1246.7,227,0,false,2026-12-06
-646,Libertad Asuncion,Paraguay,CONMEBOL,1246.2,580,0,false,2026-12-05
-647,Banfield,Argentina,CONMEBOL,1246.2,363,0,false,2026-11-07
-648,Silkeborg,Denmark,UEFA,1245.7,292,0,false,2026-12-06
-649,Cherno More Varna,Bulgaria,UEFA,1245.5,296,0,false,2026-12-07
-650,Gençlerbirliği S.K.,Turkey,UEFA,1245.5,423,0,false,2026-12-06
-651,Ham-Kam,Norway,UEFA,1244.4,149,0,false,2026-12-06
-652,Kayserispor,Turkey,UEFA,1244.1,439,0,false,2026-12-06
-653,FK Košice,Slovakia,UEFA,1244,116,0,false,2026-12-06
+628,JS Kabylie,Algeria,CAF,1253.3,403,0,false,2026-12-06
+629,CS Sfaxien,Tunisia,CAF,1253.1,357,0,false,2026-12-10
+630,Urawa,Japan,AFC,1253,495,7,false,2026-12-05
+631,Liverpool Montevideo,Uruguay,CONMEBOL,1252.8,420,0,false,2026-11-27
+632,Real Espana,Honduras,CONCACAF,1252.8,491,0,false,2026-11-29
+633,Çorum FK,Turkey,UEFA,1252.2,136,0,false,2026-12-06
+634,Puskas Academy,Hungary,UEFA,1251.9,361,0,false,2026-12-06
+635,Yelimay Semey,Kazakhstan,UEFA,1251.8,82,0,false,2026-10-31
+636,Silkeborg,Denmark,UEFA,1251.5,292,0,false,2026-12-06
+637,SpVgg Greuther Fürth,Germany,UEFA,1251.3,400,0,false,2026-12-05
+638,Rodez,France,UEFA,1250.9,272,0,false,2026-12-07
+639,União de Leiria,Portugal,UEFA,1250,122,0,false,2026-12-07
+640,Neftchi Baku,Azerbaijan,UEFA,1249.6,385,0,false,2026-12-07
+641,Bodrum FK,Turkey,UEFA,1249.4,184,0,false,2026-12-06
+642,Levadiakos,Greece,UEFA,1249.1,234,0,false,2026-12-06
+643,Almere City FC,Netherlands,UEFA,1248.5,407,0,false,2026-12-07
+644,Kryvbas KR,Ukraine,UEFA,1247.5,138,0,false,2026-12-09
+645,Eintracht Braunschweig,Germany,UEFA,1247.3,301,0,false,2026-12-06
+646,AC Horsens,Denmark,UEFA,1246.7,215,0,false,2026-12-06
+647,Libertad Asuncion,Paraguay,CONMEBOL,1246.2,580,0,false,2026-12-05
+648,Banfield,Argentina,CONMEBOL,1246.2,363,0,false,2026-11-07
+649,Cherno More Varna,Bulgaria,UEFA,1246.1,296,0,false,2026-12-07
+650,Ham-Kam,Norway,UEFA,1245.9,149,0,false,2026-12-06
+651,Gençlerbirliği S.K.,Turkey,UEFA,1245.8,423,0,false,2026-12-06
+652,Kayserispor,Turkey,UEFA,1244.4,439,0,false,2026-12-06
+653,FK Košice,Slovakia,UEFA,1244.1,116,0,false,2026-12-06
 654,SCR Altach,Austria,UEFA,1243.7,392,0,false,2026-12-04
 655,Reading,England,UEFA,1243.3,581,0,false,2026-12-05
 656,Bravo,Slovenia,UEFA,1243.2,274,0,false,2026-12-06
-657,Dinamo Brest,Belarus,UEFA,1242.6,367,0,false,2026-11-29
-658,Asswehly,Libya,CAF,1242.6,169,0,false,2026-12-03
-659,AVS,Portugal,UEFA,1242.4,124,0,false,2026-12-08
-660,Olimpija Ljubljana,Slovenia,UEFA,1242.3,366,0,false,2026-12-05
-661,Deportivo Tachira FC,Venezuela,CONMEBOL,1242.3,481,4,false,2026-11-21
-662,WSG Wattens,Austria,UEFA,1242.1,242,0,false,2026-12-06
-663,Lusitânia Lourosa,Portugal,UEFA,1241.8,52,0,false,2026-12-06
-664,Vasteras SK FK,Sweden,UEFA,1241.7,60,0,false,2026-11-29
-665,Stade Malien Bamako,Mali,CAF,1241.7,320,0,false,2026-11-22
-666,Gangwon FC,South Korea,AFC,1241.1,352,0,false,2026-12-06
-667,AC Horsens,Denmark,UEFA,1240.9,215,0,false,2026-12-06
-668,Partick,Scotland,UEFA,1240.6,483,0,false,2026-12-05
+657,Olimpija Ljubljana,Slovenia,UEFA,1242.8,366,0,false,2026-12-05
+658,Dinamo Brest,Belarus,UEFA,1242.6,367,0,false,2026-11-29
+659,Sonderjyske,Denmark,UEFA,1242.6,323,0,false,2026-12-07
+660,Partick,Scotland,UEFA,1242.5,483,0,false,2026-12-05
+661,Asswehly,Libya,CAF,1242.4,169,0,false,2026-12-03
+662,Deportivo Tachira FC,Venezuela,CONMEBOL,1242.3,481,4,false,2026-11-21
+663,WSG Wattens,Austria,UEFA,1242.1,242,0,false,2026-12-06
+664,AVS,Portugal,UEFA,1241.9,124,0,false,2026-12-08
+665,Lusitânia Lourosa,Portugal,UEFA,1241.8,52,0,false,2026-12-06
+666,Stade Malien Bamako,Mali,CAF,1241.5,320,0,false,2026-11-22
+667,Gangwon FC,South Korea,AFC,1241.1,352,0,false,2026-12-06
+668,Vasteras SK FK,Sweden,UEFA,1240.9,60,0,false,2026-11-29
 669,Vicenza Virtus,Italy,UEFA,1240.1,140,0,false,2026-12-08
 670,Gimcheon Sangmu FC,South Korea,AFC,1240,300,0,false,2026-12-05
 671,Drita,Kosovo,UEFA,1239.7,309,0,false,2026-12-07
 672,Annecy,France,UEFA,1239.6,162,0,false,2026-12-04
-673,NK Lokomotiva Zagreb,Croatia,UEFA,1239.6,390,0,false,2026-12-07
-674,Baník Ostrava,Czech Republic,UEFA,1239.6,309,0,false,2026-12-06
-675,Cerezo Osaka,Japan,AFC,1239.2,369,0,false,2026-12-05
-676,Atromitos,Greece,UEFA,1238.9,367,0,false,2026-12-07
-677,Fagiano Okayama,Japan,AFC,1237.9,76,0,false,2026-12-06
-678,Waalwijk,Netherlands,UEFA,1237.6,388,0,false,2026-12-08
-679,Bradford,England,UEFA,1237.2,566,0,false,2026-12-01
-680,Dundee Utd,Scotland,UEFA,1237.2,475,0,false,2026-12-05
-681,Sonderjyske,Denmark,UEFA,1236.9,323,0,false,2026-12-07
-682,NEOM,Saudi Arabia,AFC,1236.5,48,0,false,2026-12-04
-683,Academica,Portugal,UEFA,1236.3,268,0,false,2026-12-05
-684,NK Slaven Belupo,Croatia,UEFA,1235.5,375,0,false,2026-11-28
-685,Montego Bay United,Jamaica,CONCACAF,1235.5,315,0,false,2026-11-15
-686,Nagoya Grampus,Japan,AFC,1235.5,398,0,false,2026-12-05
-687,Sheriff Tiraspol,Moldova,UEFA,1234.9,391,0,false,2026-12-05
-688,Patro Eisden,Belgium,UEFA,1234.6,118,0,false,2026-11-28
-689,Auda,Latvia,UEFA,1234.1,194,0,false,2026-11-08
-690,Grazer AK,Austria,UEFA,1233.9,79,0,false,2026-12-05
-691,Inter Turku,Finland,UEFA,1233.8,371,0,false,2026-11-08
-692,ML Vitebsk,Belarus,UEFA,1233.7,68,0,false,2026-11-28
-693,AIK Stockholm,Sweden,UEFA,1233.6,370,0,false,2026-11-29
-694,Virtus Entella,Italy,UEFA,1233.6,223,0,false,2026-12-09
-695,Independiente de La Chorrera,Panama,CONCACAF,1232.8,356,0,false,2026-11-14
-696,Carabobo FC,Venezuela,CONMEBOL,1232.6,439,0,false,2026-11-21
-697,Portmore United,Jamaica,CONCACAF,1232.6,355,0,false,2026-11-15
-698,Libertad,Ecuador,CONMEBOL,1232.5,137,0,false,2026-11-07
-699,Incheon United,South Korea,AFC,1231.8,343,0,false,2026-12-06
-700,ATK Mohun Bagan,India,AFC,1231.5,163,0,false,2026-12-09
+673,Baník Ostrava,Czech Republic,UEFA,1239.3,309,0,false,2026-12-06
+674,Cerezo Osaka,Japan,AFC,1239.2,369,0,false,2026-12-05
+675,Fagiano Okayama,Japan,AFC,1237.9,76,0,false,2026-12-06
+676,Atromitos,Greece,UEFA,1237.2,367,0,false,2026-12-07
+677,Bradford,England,UEFA,1237.2,566,0,false,2026-12-01
+678,Dundee Utd,Scotland,UEFA,1237.2,475,0,false,2026-12-05
+679,NEOM,Saudi Arabia,AFC,1236.5,48,0,false,2026-12-04
+680,Waalwijk,Netherlands,UEFA,1236.2,388,0,false,2026-12-08
+681,Academica,Portugal,UEFA,1235.7,268,0,false,2026-12-05
+682,Montego Bay United,Jamaica,CONCACAF,1235.5,315,0,false,2026-11-15
+683,Nagoya Grampus,Japan,AFC,1235.5,398,0,false,2026-12-05
+684,Patro Eisden,Belgium,UEFA,1235.1,118,0,false,2026-11-28
+685,Sheriff Tiraspol,Moldova,UEFA,1234.9,391,0,false,2026-12-05
+686,Borac Banja Luka,Bosnia,UEFA,1234.8,314,0,false,2026-12-10
+687,NK Lokomotiva Zagreb,Croatia,UEFA,1234.6,390,0,false,2026-12-07
+688,Auda,Latvia,UEFA,1234.1,194,0,false,2026-11-08
+689,Grazer AK,Austria,UEFA,1233.9,79,0,false,2026-12-05
+690,Inter Turku,Finland,UEFA,1233.8,371,0,false,2026-11-08
+691,ML Vitebsk,Belarus,UEFA,1233.7,68,0,false,2026-11-28
+692,Virtus Entella,Italy,UEFA,1233.6,223,0,false,2026-12-09
+693,Independiente de La Chorrera,Panama,CONCACAF,1232.8,356,0,false,2026-11-14
+694,AIK Stockholm,Sweden,UEFA,1232.8,370,0,false,2026-11-29
+695,Carabobo FC,Venezuela,CONMEBOL,1232.6,439,0,false,2026-11-21
+696,Portmore United,Jamaica,CONCACAF,1232.6,355,0,false,2026-11-15
+697,Libertad,Ecuador,CONMEBOL,1232.5,137,0,false,2026-11-07
+698,Incheon United,South Korea,AFC,1231.8,343,0,false,2026-12-06
+699,ATK Mohun Bagan,India,AFC,1231.5,163,0,false,2026-12-09
+700,Cukaricki,Serbia,UEFA,1231.4,410,0,false,2026-12-07
 701,Prishtina,Kosovo,UEFA,1231.2,286,0,false,2026-12-07
-702,Cukaricki,Serbia,UEFA,1230.8,410,0,false,2026-12-07
-703,Struga,Macedonia,UEFA,1230.7,249,0,false,2026-12-06
-704,FUS Rabat,Morocco,CAF,1230.6,323,0,false,2026-11-07
+702,Struga,Macedonia,UEFA,1230.7,249,0,false,2026-12-06
+703,NK Slaven Belupo,Croatia,UEFA,1230.5,375,0,false,2026-11-28
+704,FUS Rabat,Morocco,CAF,1230.4,323,0,false,2026-11-07
 705,Águilas Doradas,Colombia,CONMEBOL,1230.3,452,0,false,2026-11-14
-706,Kifisia,Greece,UEFA,1230.3,82,0,false,2026-12-06
-707,Saint Eloi Lupopo,Congo DR,CAF,1230.2,228,0,false,2026-12-08
-708,Spartak Trnava,Slovakia,UEFA,1229.9,334,0,false,2026-12-05
-709,FC Astana,Kazakhstan,UEFA,1229.1,448,0,false,2026-10-31
+706,Saint Eloi Lupopo,Congo DR,CAF,1230.1,228,0,false,2026-12-08
+707,Spartak Trnava,Slovakia,UEFA,1229.9,334,0,false,2026-12-05
+708,FC Astana,Kazakhstan,UEFA,1229.1,448,0,false,2026-10-31
+709,Kifisia,Greece,UEFA,1228.6,82,0,false,2026-12-06
 710,FK Tobol Kostanay,Kazakhstan,UEFA,1228.2,373,0,false,2026-10-31
 711,Atlante FC,Mexico,CONCACAF,1227.9,20,0,true,2026-11-21
 712,Toronto FC,USA,CONCACAF,1226.9,434,0,false,2026-11-07
@@ -716,577 +716,577 @@ rank,name,country,confederation,rating,games,xconf_games,provisional,last_match
 715,Velež,Bosnia,UEFA,1226.5,253,0,false,2026-12-06
 716,Pakhtakor,Uzbekistan,AFC,1226.1,401,0,false,2026-12-07
 717,Plymouth,England,UEFA,1225.7,569,0,false,2026-12-06
-718,Pyunik Yerevan,Armenia,UEFA,1225,404,0,false,2026-12-05
-719,Ujpest,Hungary,UEFA,1224.9,387,0,false,2026-12-05
-720,Farul Constanta,Romania,UEFA,1224.3,226,0,false,2026-12-04
+718,Farul Constanta,Romania,UEFA,1225.5,226,0,false,2026-12-04
+719,Kristiansund BK,Norway,UEFA,1225.3,271,0,false,2026-12-06
+720,Pyunik Yerevan,Armenia,UEFA,1225,404,0,false,2026-12-05
 721,Esenler Erokspor,Turkey,UEFA,1224.1,96,0,false,2026-12-07
 722,Buriram United,Thailand,AFC,1223.9,414,0,false,2026-12-06
-723,Kristiansund BK,Norway,UEFA,1223.8,271,0,false,2026-12-06
+723,Ujpest,Hungary,UEFA,1223.4,387,0,false,2026-12-05
 724,Willem II,Netherlands,UEFA,1223.4,426,0,false,2026-12-05
 725,Dunkerque,France,UEFA,1223,207,0,false,2026-12-05
 726,Rotor Volgograd,Russia,UEFA,1222.8,270,0,false,2026-12-06
 727,Club Queretaro,Mexico,CONCACAF,1222,382,0,false,2026-11-23
 728,Al Zawra'a,Iraq,AFC,1221.3,285,0,false,2026-12-04
-729,Chaves,Portugal,UEFA,1221.2,361,0,false,2026-12-07
-730,Ironi Tiberias,Israel,UEFA,1220.9,79,0,false,2026-12-05
-731,Arnett Gardens,Jamaica,CONCACAF,1220.8,357,0,false,2026-11-15
-732,Công An Nhân Dân,Vietnam,AFC,1220.6,122,0,false,2026-12-06
-733,Kairat Almaty,Kazakhstan,UEFA,1220.2,414,0,false,2026-11-26
-734,Necaxa,Mexico,CONCACAF,1220.2,379,0,false,2026-11-23
-735,Dijon,France,UEFA,1219.8,318,0,false,2026-12-04
-736,SHANGHAI SIPG,China,AFC,1219.7,393,0,false,2026-12-01
-737,Slovácko,Czech Republic,UEFA,1219.6,307,0,false,2026-12-05
-738,Koper,Slovenia,UEFA,1219.5,246,0,false,2026-12-05
-739,Jeju United FC,South Korea,AFC,1219,358,0,false,2026-12-05
-740,Sochaux,France,UEFA,1218.9,328,0,false,2026-12-04
-741,Felgueiras 1932,Portugal,UEFA,1218.7,83,0,false,2026-12-06
-742,Santos Laguna,Mexico,CONCACAF,1218.5,414,0,false,2026-11-21
-743,Ulsan Hyundai FC,South Korea,AFC,1218.2,451,4,false,2026-12-06
-744,Hapoel Haifa,Israel,UEFA,1217.9,359,0,false,2026-12-05
-745,Sporting San Miguelito,Panama,CONCACAF,1217.8,337,0,false,2026-11-14
-746,Novi Pazar,Serbia,UEFA,1217.6,282,0,false,2026-12-06
+729,Arnett Gardens,Jamaica,CONCACAF,1220.8,357,0,false,2026-11-15
+730,Chaves,Portugal,UEFA,1220.7,361,0,false,2026-12-07
+731,Công An Nhân Dân,Vietnam,AFC,1220.6,122,0,false,2026-12-06
+732,Necaxa,Mexico,CONCACAF,1220.2,379,0,false,2026-11-23
+733,Dijon,France,UEFA,1220.1,318,0,false,2026-12-04
+734,Ironi Tiberias,Israel,UEFA,1219.9,79,0,false,2026-12-05
+735,SHANGHAI SIPG,China,AFC,1219.7,393,0,false,2026-12-01
+736,Koper,Slovenia,UEFA,1219.5,246,0,false,2026-12-05
+737,Slovácko,Czech Republic,UEFA,1219.3,307,0,false,2026-12-05
+738,Jeju United FC,South Korea,AFC,1219,358,0,false,2026-12-05
+739,Sochaux,France,UEFA,1218.9,328,0,false,2026-12-04
+740,Felgueiras 1932,Portugal,UEFA,1218.7,83,0,false,2026-12-06
+741,Santos Laguna,Mexico,CONCACAF,1218.5,414,0,false,2026-11-21
+742,Ulsan Hyundai FC,South Korea,AFC,1218.2,451,4,false,2026-12-06
+743,Novi Pazar,Serbia,UEFA,1218.1,282,0,false,2026-12-06
+744,Sporting San Miguelito,Panama,CONCACAF,1217.8,337,0,false,2026-11-14
+745,Uta Arad,Romania,UEFA,1217.7,254,0,false,2026-12-06
+746,Petrolul Ploiesti,Romania,UEFA,1217.3,174,0,false,2026-12-06
 747,Mushuc Runa SC,Ecuador,CONMEBOL,1217.3,312,0,false,2026-12-05
-748,Uta Arad,Romania,UEFA,1216.5,254,0,false,2026-12-06
+748,Hapoel Haifa,Israel,UEFA,1216.8,359,0,false,2026-12-05
 749,RED Star FC 93,France,UEFA,1216.4,208,0,false,2026-12-05
 750,O'Higgins,Chile,CONMEBOL,1216.3,284,0,false,2026-12-06
-751,Petrolul Ploiesti,Romania,UEFA,1216.2,174,0,false,2026-12-06
-752,Neftchi,Uzbekistan,AFC,1215.7,269,0,false,2026-12-07
-753,Al Riffa,Bahrain,AFC,1215.5,223,0,false,2026-12-04
-754,Dinamo Minsk,Belarus,UEFA,1215.3,416,0,false,2026-11-28
-755,Al Hussein,Jordan,AFC,1215.1,258,0,false,2026-12-08
-756,Mansfield Town,England,UEFA,1215,562,0,false,2026-12-05
-757,Sporting San Jose,Costa Rica,CONCACAF,1214.6,266,0,false,2026-11-29
-758,KI Klaksvik,Faroe Islands,UEFA,1214.5,384,0,false,2026-10-31
-759,IMT Novi Beograd,Serbia,UEFA,1214.2,131,0,false,2026-12-07
+751,Neftchi,Uzbekistan,AFC,1215.7,269,0,false,2026-12-07
+752,Al Riffa,Bahrain,AFC,1215.5,223,0,false,2026-12-04
+753,Dinamo Minsk,Belarus,UEFA,1215.3,416,0,false,2026-11-28
+754,Al Hussein,Jordan,AFC,1215.1,258,0,false,2026-12-08
+755,Mansfield Town,England,UEFA,1215,562,0,false,2026-12-05
+756,IMT Novi Beograd,Serbia,UEFA,1214.7,131,0,false,2026-12-07
+757,Sporting San Jose,Costa Rica,CONCACAF,1214.7,266,0,false,2026-11-29
+758,Lyngby,Denmark,UEFA,1214.6,253,0,false,2026-12-06
+759,KI Klaksvik,Faroe Islands,UEFA,1214.5,384,0,false,2026-10-31
 760,Racing Montevideo,Uruguay,CONMEBOL,1213.6,321,0,false,2026-11-27
-761,Al Ahli Benghazi,Libya,CAF,1213.5,195,0,false,2026-12-06
+761,Al Ahli Benghazi,Libya,CAF,1213.3,195,0,false,2026-12-06
 762,FC Anyang,South Korea,AFC,1213.1,78,0,false,2026-12-05
 763,Deportivo Cuenca,Ecuador,CONMEBOL,1212.5,364,0,false,2026-12-06
 764,Xelajú,Guatemala,CONCACAF,1211.9,531,0,false,2026-11-28
 765,Firpo,El Salvador,CONCACAF,1211.4,436,0,false,2026-11-21
-766,Aktobe,Kazakhstan,UEFA,1211,335,0,false,2026-10-31
-767,Wycombe,England,UEFA,1210.8,569,0,false,2026-12-04
+766,Wycombe,England,UEFA,1210.8,569,0,false,2026-12-04
+767,Liège,Belgium,UEFA,1209.7,108,0,false,2026-12-04
 768,Waterhouse,Jamaica,CONCACAF,1209.6,356,0,false,2026-11-10
 769,Cavalier,Jamaica,CONCACAF,1209.4,336,0,false,2026-11-15
-770,Liège,Belgium,UEFA,1209.2,108,0,false,2026-12-04
-771,Emelec,Ecuador,CONMEBOL,1209.1,425,4,false,2026-11-07
-772,Lyngby,Denmark,UEFA,1208.9,253,0,false,2026-12-06
-773,Austria Lustenau,Austria,UEFA,1208.3,82,0,false,2026-12-06
-774,Vasas,Hungary,UEFA,1208.1,150,0,false,2026-12-06
-775,AS Eupen,Belgium,UEFA,1207.9,351,0,false,2026-12-06
-776,AL Masry,Egypt,CAF,1207.9,433,0,false,2026-12-09
-777,Arges Pitesti,Romania,UEFA,1207.3,178,0,false,2026-12-05
-778,Atlanta United FC,USA,CONCACAF,1207.1,366,0,false,2026-11-07
-779,Aberdeen,Scotland,UEFA,1206.7,535,0,false,2026-12-05
-780,Everton de Vina,Chile,CONMEBOL,1206.7,284,0,false,2026-12-05
-781,Guingamp,France,UEFA,1206.1,430,0,false,2026-12-04
-782,Oţelul,Romania,UEFA,1205,136,0,false,2026-12-07
-783,Tractor Sazi,Iran,AFC,1204.6,356,0,false,2026-12-07
-784,Grasshoppers,Switzerland,UEFA,1204,322,0,false,2026-12-06
-785,Leixoes,Portugal,UEFA,1203.8,367,0,false,2026-12-04
-786,Gjilani,Kosovo,UEFA,1203.5,271,0,false,2026-12-07
-787,CD Arabe Unido,Panama,CONCACAF,1203.1,327,0,false,2026-11-14
-788,Leones del Norte,Ecuador,CONMEBOL,1203.1,36,0,true,2026-11-07
-789,Bnei Sakhnin,Israel,UEFA,1202.8,319,0,false,2026-12-07
-790,Zalaegerszegi TE,Hungary,UEFA,1202.4,249,0,false,2026-12-06
-791,Nancy,France,UEFA,1202.2,314,0,false,2026-12-05
-792,FC Volendam,Netherlands,UEFA,1201.9,391,0,false,2026-12-06
-793,Lokomotiv Plovdiv,Bulgaria,UEFA,1201.6,300,0,false,2026-12-06
-794,Fatih Karagümrük,Turkey,UEFA,1201.3,296,0,false,2026-12-07
-795,Khalidiya,Bahrain,AFC,1201.1,136,0,false,2026-12-09
-796,Aluminij,Slovenia,UEFA,1200.9,238,0,false,2026-12-04
-797,San Francisco FC,Panama,CONCACAF,1200.8,335,0,false,2026-11-14
-798,Sepsi OSK Sfantu Gheorghe,Romania,UEFA,1200.8,344,0,false,2026-12-07
-799,Dukagjini,Kosovo,UEFA,1200.5,235,0,false,2026-12-07
-800,Kaizer Chiefs,South Africa,CAF,1200,344,0,false,2026-12-05
-801,Chapecoense-sc,Brazil,CONMEBOL,1199.9,296,0,false,2026-12-03
-802,Olympiakos,Cyprus,UEFA,1199.7,177,0,false,2026-12-05
-803,Keçiörengücü,Turkey,UEFA,1199.2,278,0,false,2026-12-06
-804,Al Seeb,Oman,AFC,1199.1,178,0,false,2026-12-08
-805,IF Brommapojkarna,Sweden,UEFA,1198,152,0,false,2026-11-29
-806,Ceramica Cleopatra,Egypt,CAF,1197.4,197,0,false,2026-12-08
-807,Sporting Cristal,Peru,CONMEBOL,1196.8,500,0,false,2026-11-22
+770,Emelec,Ecuador,CONMEBOL,1209.1,425,4,false,2026-11-07
+771,Aktobe,Kazakhstan,UEFA,1209.1,335,0,false,2026-10-31
+772,Arges Pitesti,Romania,UEFA,1208.5,178,0,false,2026-12-05
+773,AS Eupen,Belgium,UEFA,1208.5,351,0,false,2026-12-06
+774,Austria Lustenau,Austria,UEFA,1208.3,82,0,false,2026-12-06
+775,AL Masry,Egypt,CAF,1207.7,433,0,false,2026-12-09
+776,Atlanta United FC,USA,CONCACAF,1207.1,366,0,false,2026-11-07
+777,Aberdeen,Scotland,UEFA,1206.7,535,0,false,2026-12-05
+778,Everton de Vina,Chile,CONMEBOL,1206.7,284,0,false,2026-12-05
+779,Vasas,Hungary,UEFA,1206.6,150,0,false,2026-12-06
+780,Guingamp,France,UEFA,1206.4,430,0,false,2026-12-04
+781,Oţelul,Romania,UEFA,1206.2,136,0,false,2026-12-07
+782,Tractor Sazi,Iran,AFC,1204.6,356,0,false,2026-12-07
+783,Leixoes,Portugal,UEFA,1203.8,367,0,false,2026-12-04
+784,Gjilani,Kosovo,UEFA,1203.5,271,0,false,2026-12-07
+785,CD Arabe Unido,Panama,CONCACAF,1203.1,327,0,false,2026-11-14
+786,Leones del Norte,Ecuador,CONMEBOL,1203.1,36,0,true,2026-11-07
+787,Grasshoppers,Switzerland,UEFA,1202.7,322,0,false,2026-12-06
+788,Nancy,France,UEFA,1202.5,314,0,false,2026-12-05
+789,Lokomotiv Plovdiv,Bulgaria,UEFA,1202.2,300,0,false,2026-12-06
+790,Sepsi OSK Sfantu Gheorghe,Romania,UEFA,1201.9,344,0,false,2026-12-07
+791,Bnei Sakhnin,Israel,UEFA,1201.8,319,0,false,2026-12-07
+792,Fatih Karagümrük,Turkey,UEFA,1201.7,296,0,false,2026-12-07
+793,Khalidiya,Bahrain,AFC,1201.1,136,0,false,2026-12-09
+794,Zalaegerszegi TE,Hungary,UEFA,1200.9,249,0,false,2026-12-06
+795,Aluminij,Slovenia,UEFA,1200.9,238,0,false,2026-12-04
+796,San Francisco FC,Panama,CONCACAF,1200.8,335,0,false,2026-11-14
+797,Dukagjini,Kosovo,UEFA,1200.5,235,0,false,2026-12-07
+798,FC Volendam,Netherlands,UEFA,1200.5,391,0,false,2026-12-06
+799,Chapecoense-sc,Brazil,CONMEBOL,1199.9,296,0,false,2026-12-03
+800,Kaizer Chiefs,South Africa,CAF,1199.8,344,0,false,2026-12-05
+801,Olympiakos,Cyprus,UEFA,1199.8,177,0,false,2026-12-05
+802,Keçiörengücü,Turkey,UEFA,1199.2,278,0,false,2026-12-06
+803,Al Seeb,Oman,AFC,1199.1,178,0,false,2026-12-08
+804,Ceramica Cleopatra,Egypt,CAF,1197.3,197,0,false,2026-12-08
+805,IF Brommapojkarna,Sweden,UEFA,1197.2,152,0,false,2026-11-29
+806,Sporting Cristal,Peru,CONMEBOL,1196.8,500,0,false,2026-11-22
+807,Al-Faisaly FC,Saudi Arabia,AFC,1196.5,194,0,false,2026-12-10
 808,Vardar Skopje,Macedonia,UEFA,1196.1,306,0,false,2026-12-07
 809,Shinnik Yaroslavl,Russia,UEFA,1196.1,356,0,false,2026-12-06
-810,US Monastirienne,Tunisia,CAF,1196.1,276,0,false,2026-12-06
-811,Tauro FC,Panama,CONCACAF,1196,352,0,false,2026-11-14
+810,Tauro FC,Panama,CONCACAF,1196,352,0,false,2026-11-14
+811,US Monastirienne,Tunisia,CAF,1195.9,276,0,false,2026-12-06
 812,FC Levadia Tallinn,Estonia,UEFA,1195.5,457,0,false,2026-11-07
 813,St Patrick's Athl.,Ireland,UEFA,1195.4,296,0,false,2026-10-30
 814,VfL Osnabrück,Germany,UEFA,1195.4,125,0,false,2026-12-04
 815,Dundee,Scotland,UEFA,1195.4,475,0,false,2026-12-05
-816,Panetolikos,Greece,UEFA,1195,372,0,false,2026-12-07
-817,Roda,Netherlands,UEFA,1194.7,435,0,false,2026-12-06
-818,Zimbru,Moldova,UEFA,1194,306,0,false,2026-12-05
-819,Portimonense,Portugal,UEFA,1193.8,375,0,false,2026-12-06
-820,FK Liepaja,Latvia,UEFA,1193.6,400,0,false,2026-11-08
-821,Kauno Žalgiris,Lithuania,UEFA,1193.5,421,0,false,2026-11-26
-822,Kilmarnock,Scotland,UEFA,1192.4,494,0,false,2026-12-05
-823,Stjarnan,Iceland,UEFA,1191.9,284,0,false,2026-10-24
-824,Podbrezová,Slovakia,UEFA,1191.9,180,0,false,2026-12-06
-825,Dinamo Tirana,Albania,UEFA,1191.7,178,0,false,2026-12-07
-826,Colombe,Cameroon,CAF,1191.5,265,0,false,2026-12-06
-827,KuPS,Finland,UEFA,1191.5,411,0,false,2026-11-26
-828,Start,Norway,UEFA,1191.1,119,0,false,2026-12-06
-829,Budapest Honved,Hungary,UEFA,1190.7,292,0,false,2026-12-06
-830,A. Italiano,Chile,CONMEBOL,1190.2,294,0,false,2026-12-05
-831,Al Quwa Al Jawiya,Iraq,AFC,1189.6,303,0,false,2026-12-07
-832,Hapoel Katamon,Israel,UEFA,1189.4,181,0,false,2026-12-05
-833,Al-Ittihad,Libya,CAF,1189.4,209,0,false,2026-12-03
-834,PAU,France,UEFA,1189.2,238,0,false,2026-12-04
-835,Bengaluru,India,AFC,1189.1,207,0,false,2026-12-09
-836,Neman,Belarus,UEFA,1188.8,369,0,false,2026-11-29
-837,Leyton Orient,England,UEFA,1188.6,548,0,false,2026-12-05
-838,Feirense,Portugal,UEFA,1188.2,357,0,false,2026-12-04
-839,De Graafschap,Netherlands,UEFA,1188.1,439,0,false,2026-12-07
-840,Djoliba,Mali,CAF,1187.9,289,0,false,2026-11-21
-841,Al-Fayha,Saudi Arabia,AFC,1187.7,270,0,false,2026-12-05
-842,1º de Agosto,Angola,CAF,1187.6,379,0,false,2026-12-08
-843,Al-Karma,Iraq,AFC,1187.6,92,0,false,2026-12-04
-844,Al-Faisaly FC,Saudi Arabia,AFC,1187.5,193,0,false,2026-12-04
-845,ASEC Mimosas,Ivory Coast,CAF,1187,343,0,false,2026-11-05
-846,Singida Black Stars,Tanzania,CAF,1186.9,87,0,false,2026-12-05
-847,Nea Salamis,Cyprus,UEFA,1186.6,219,0,false,2026-12-08
-848,Slavia Sofia,Bulgaria,UEFA,1186.4,301,0,false,2026-12-04
-849,Deportivo Maldonado,Uruguay,CONMEBOL,1186.2,210,0,false,2026-11-19
-850,Olancho,Honduras,CONCACAF,1186.2,190,0,false,2026-11-29
-851,FBC Melgar,Peru,CONMEBOL,1186.2,478,0,false,2026-11-18
-852,Orense SC,Ecuador,CONMEBOL,1186.1,231,0,false,2026-12-06
-853,Milton Keynes Dons,England,UEFA,1185.6,562,0,false,2026-12-04
-854,Vikingur Reykjavik,Iceland,UEFA,1185.5,306,0,false,2026-10-24
-855,Rīgas FS,Latvia,UEFA,1185.3,403,0,false,2026-11-01
-856,Panevėžys,Lithuania,UEFA,1185,285,0,false,2026-11-08
-857,Milsami Orhei,Moldova,UEFA,1184.6,325,0,false,2026-12-05
-858,Stevenage,England,UEFA,1184,559,0,false,2026-12-05
-859,Sharjah FC,United Arab Emirates,AFC,1183.8,333,0,false,2026-12-05
-860,Shandong Luneng,China,AFC,1183.1,367,0,false,2026-11-08
-861,Asteras Tripolis,Greece,UEFA,1182.1,377,0,false,2026-12-06
-862,Antigua GFC,Guatemala,CONCACAF,1181.9,563,0,false,2026-11-28
-863,Al Khaleej Saihat,Saudi Arabia,AFC,1181.9,172,0,false,2026-12-04
-864,Nasaf,Uzbekistan,AFC,1181.8,402,0,false,2026-12-09
-865,Tokyo Verdy,Japan,AFC,1180.7,114,0,false,2026-12-05
-866,Bate Borisov,Belarus,UEFA,1180.6,422,0,false,2026-11-28
-867,FAS,El Salvador,CONCACAF,1180.6,545,0,false,2026-11-21
-868,Mixco,Guatemala,CONCACAF,1180.1,235,0,false,2026-11-28
-869,FC Porto B,Portugal,UEFA,1180.1,354,0,false,2026-12-05
-870,Kawkab Marrakech,Morocco,CAF,1179.8,127,0,false,2026-11-07
-871,Kalmar FF,Sweden,UEFA,1179.6,306,0,false,2026-11-29
-872,Al Kholood,Saudi Arabia,AFC,1179.3,82,0,false,2026-12-07
-873,Ironi Kiryat Shmona,Israel,UEFA,1179,315,0,false,2026-12-05
-874,Kisvarda FC,Hungary,UEFA,1179,251,0,false,2026-12-05
-875,Epitsentr Dunayivtsi,Ukraine,UEFA,1179,48,0,false,2026-12-05
-876,FC Gomel,Belarus,UEFA,1179,295,0,false,2026-11-29
-877,Melbourne City,Australia,AFC,1178.2,339,0,false,2026-11-27
-878,Spartak Kostroma,Russia,UEFA,1178.1,57,0,false,2026-12-04
-879,Gaziantep FK,Turkey,UEFA,1177.6,427,0,false,2026-12-05
-880,Guayaquil City FC,Ecuador,CONMEBOL,1177.5,276,0,false,2026-11-07
-881,Ittihad Tanger,Morocco,CAF,1177.3,313,0,false,2026-11-08
-882,Amazulu,South Africa,CAF,1177.2,290,0,false,2026-12-09
-883,Chengdu Better City,China,AFC,1177.1,165,0,false,2026-11-08
-884,FC Iberia 1999,Georgia,UEFA,1176.7,416,0,false,2026-12-05
-885,HNK Gorica,Croatia,UEFA,1176.2,304,0,false,2026-12-06
-886,Sheffield Wednesday,England,UEFA,1174.6,593,0,false,2026-12-01
-887,Muharraq,Bahrain,AFC,1174.3,229,0,false,2026-12-09
-888,Radnik Surdulica,Serbia,UEFA,1174.1,347,0,false,2026-12-06
-889,Llaneros,Colombia,CONMEBOL,1173.6,78,0,false,2026-11-13
-890,HJK Helsinki,Finland,UEFA,1173.4,445,0,false,2026-11-08
-891,Nublense,Chile,CONMEBOL,1172.5,196,0,false,2026-12-05
-892,Europa,Gibraltar,UEFA,1172.5,157,0,false,2026-12-06
-893,Foolad FC,Iran,AFC,1172.2,327,0,false,2026-12-02
-894,Deportivo Pasto,Colombia,CONMEBOL,1172.1,448,0,false,2026-11-12
-895,Deportes Limache,Chile,CONMEBOL,1171.8,60,0,false,2026-12-05
-896,FC Botosani,Romania,UEFA,1171.4,419,0,false,2026-12-06
-897,Boulogne,France,UEFA,1171.1,51,0,false,2026-12-04
-898,Al Shamal,Qatar,AFC,1170.7,128,0,false,2026-12-07
-899,2 de Mayo,Paraguay,CONMEBOL,1170.6,137,0,false,2026-12-05
-900,Livyi Bereh,Ukraine,UEFA,1170.5,52,0,false,2026-12-07
+816,Kairat Almaty,Kazakhstan,UEFA,1194.9,415,0,false,2026-12-10
+817,Zimbru,Moldova,UEFA,1194,306,0,false,2026-12-05
+818,FK Liepaja,Latvia,UEFA,1193.6,400,0,false,2026-11-08
+819,Roda,Netherlands,UEFA,1193.3,435,0,false,2026-12-06
+820,Panetolikos,Greece,UEFA,1193.3,372,0,false,2026-12-07
+821,Portimonense,Portugal,UEFA,1193.3,375,0,false,2026-12-06
+822,Start,Norway,UEFA,1192.6,119,0,false,2026-12-06
+823,Kilmarnock,Scotland,UEFA,1192.4,494,0,false,2026-12-05
+824,Podbrezová,Slovakia,UEFA,1192,180,0,false,2026-12-06
+825,Stjarnan,Iceland,UEFA,1191.9,284,0,false,2026-10-24
+826,Dinamo Tirana,Albania,UEFA,1191.7,178,0,false,2026-12-07
+827,Colombe,Cameroon,CAF,1191.4,265,0,false,2026-12-06
+828,A. Italiano,Chile,CONMEBOL,1190.2,294,0,false,2026-12-05
+829,Al Quwa Al Jawiya,Iraq,AFC,1189.6,303,0,false,2026-12-07
+830,PAU,France,UEFA,1189.2,238,0,false,2026-12-04
+831,Budapest Honved,Hungary,UEFA,1189.2,292,0,false,2026-12-06
+832,Al-Ittihad,Libya,CAF,1189.2,209,0,false,2026-12-03
+833,Bengaluru,India,AFC,1189.1,207,0,false,2026-12-09
+834,Neman,Belarus,UEFA,1188.8,369,0,false,2026-11-29
+835,Al-Fayha,Saudi Arabia,AFC,1188.8,271,0,false,2026-12-10
+836,Leyton Orient,England,UEFA,1188.6,548,0,false,2026-12-05
+837,Hapoel Katamon,Israel,UEFA,1188.3,181,0,false,2026-12-05
+838,Djoliba,Mali,CAF,1187.8,289,0,false,2026-11-21
+839,Feirense,Portugal,UEFA,1187.7,357,0,false,2026-12-04
+840,Al-Karma,Iraq,AFC,1187.6,92,0,false,2026-12-04
+841,1º de Agosto,Angola,CAF,1187.5,379,0,false,2026-12-08
+842,Slavia Sofia,Bulgaria,UEFA,1187,301,0,false,2026-12-04
+843,ASEC Mimosas,Ivory Coast,CAF,1186.9,343,0,false,2026-11-05
+844,Singida Black Stars,Tanzania,CAF,1186.7,87,0,false,2026-12-05
+845,De Graafschap,Netherlands,UEFA,1186.7,439,0,false,2026-12-07
+846,Nea Salamis,Cyprus,UEFA,1186.7,219,0,false,2026-12-08
+847,Deportivo Maldonado,Uruguay,CONMEBOL,1186.2,210,0,false,2026-11-19
+848,Olancho,Honduras,CONCACAF,1186.2,190,0,false,2026-11-29
+849,FBC Melgar,Peru,CONMEBOL,1186.2,478,0,false,2026-11-18
+850,Orense SC,Ecuador,CONMEBOL,1186.1,231,0,false,2026-12-06
+851,Milton Keynes Dons,England,UEFA,1185.6,562,0,false,2026-12-04
+852,Vikingur Reykjavik,Iceland,UEFA,1185.5,306,0,false,2026-10-24
+853,Rīgas FS,Latvia,UEFA,1185.3,403,0,false,2026-11-01
+854,Panevėžys,Lithuania,UEFA,1185,285,0,false,2026-11-08
+855,Milsami Orhei,Moldova,UEFA,1184.6,325,0,false,2026-12-05
+856,Stevenage,England,UEFA,1184,559,0,false,2026-12-05
+857,Sharjah FC,United Arab Emirates,AFC,1183.8,333,0,false,2026-12-05
+858,Shandong Luneng,China,AFC,1183.1,367,0,false,2026-11-08
+859,Antigua GFC,Guatemala,CONCACAF,1181.9,563,0,false,2026-11-28
+860,Nasaf,Uzbekistan,AFC,1181.8,402,0,false,2026-12-09
+861,Tokyo Verdy,Japan,AFC,1180.7,114,0,false,2026-12-05
+862,Bate Borisov,Belarus,UEFA,1180.6,422,0,false,2026-11-28
+863,FAS,El Salvador,CONCACAF,1180.6,545,0,false,2026-11-21
+864,Asteras Tripolis,Greece,UEFA,1180.4,377,0,false,2026-12-06
+865,Mixco,Guatemala,CONCACAF,1180.1,235,0,false,2026-11-28
+866,FC Porto B,Portugal,UEFA,1180.1,354,0,false,2026-12-05
+867,Kawkab Marrakech,Morocco,CAF,1179.7,127,0,false,2026-11-07
+868,Al Kholood,Saudi Arabia,AFC,1179.3,82,0,false,2026-12-07
+869,FC Gomel,Belarus,UEFA,1179,295,0,false,2026-11-29
+870,Epitsentr Dunayivtsi,Ukraine,UEFA,1178.9,48,0,false,2026-12-05
+871,Kalmar FF,Sweden,UEFA,1178.7,306,0,false,2026-11-29
+872,Melbourne City,Australia,AFC,1178.2,339,0,false,2026-11-27
+873,Spartak Kostroma,Russia,UEFA,1178.1,57,0,false,2026-12-04
+874,Ironi Kiryat Shmona,Israel,UEFA,1178,315,0,false,2026-12-05
+875,Gaziantep FK,Turkey,UEFA,1177.9,427,0,false,2026-12-05
+876,Kisvarda FC,Hungary,UEFA,1177.5,251,0,false,2026-12-05
+877,Guayaquil City FC,Ecuador,CONMEBOL,1177.5,276,0,false,2026-11-07
+878,Ittihad Tanger,Morocco,CAF,1177.2,313,0,false,2026-11-08
+879,Chengdu Better City,China,AFC,1177.1,165,0,false,2026-11-08
+880,Amazulu,South Africa,CAF,1177.1,290,0,false,2026-12-09
+881,KuPS,Finland,UEFA,1176.7,412,0,false,2026-12-10
+882,Radnik Surdulica,Serbia,UEFA,1174.6,347,0,false,2026-12-06
+883,Muharraq,Bahrain,AFC,1174.3,229,0,false,2026-12-09
+884,Llaneros,Colombia,CONMEBOL,1173.6,78,0,false,2026-11-13
+885,HJK Helsinki,Finland,UEFA,1173.4,445,0,false,2026-11-08
+886,Kauno Žalgiris,Lithuania,UEFA,1173,422,0,false,2026-12-10
+887,Al Khaleej Saihat,Saudi Arabia,AFC,1172.9,173,0,false,2026-12-10
+888,FC Botosani,Romania,UEFA,1172.6,419,0,false,2026-12-06
+889,Nublense,Chile,CONMEBOL,1172.5,196,0,false,2026-12-05
+890,Foolad FC,Iran,AFC,1172.2,327,0,false,2026-12-02
+891,Deportivo Pasto,Colombia,CONMEBOL,1172.1,448,0,false,2026-11-12
+892,Deportes Limache,Chile,CONMEBOL,1171.8,60,0,false,2026-12-05
+893,Aalesund,Norway,UEFA,1171.6,181,0,false,2026-12-05
+894,HNK Gorica,Croatia,UEFA,1171.2,304,0,false,2026-12-06
+895,Boulogne,France,UEFA,1171.1,51,0,false,2026-12-04
+896,Al Shamal,Qatar,AFC,1170.7,128,0,false,2026-12-07
+897,2 de Mayo,Paraguay,CONMEBOL,1170.6,137,0,false,2026-12-05
+898,Europa,Gibraltar,UEFA,1170.6,157,0,false,2026-12-06
+899,Livyi Bereh,Ukraine,UEFA,1170.4,52,0,false,2026-12-07
+900,Clermont Foot,France,UEFA,1170.4,418,0,false,2026-12-04
 901,DC United,USA,CONCACAF,1170.3,421,0,false,2026-11-07
 902,Chelyabinsk,Russia,UEFA,1170.2,58,0,false,2026-12-05
-903,Aalesund,Norway,UEFA,1170.2,181,0,false,2026-12-05
-904,Clermont Foot,France,UEFA,1170.1,418,0,false,2026-12-04
-905,Palestino,Chile,CONMEBOL,1169.9,351,0,false,2026-12-05
-906,Enugu Rangers,Nigeria,CAF,1169.7,394,0,false,2026-12-09
-907,Bandırmaspor,Turkey,UEFA,1169.6,281,0,false,2026-12-05
-908,CODM Meknès,Morocco,CAF,1169.4,67,0,false,2026-11-07
-909,Selangor,Malaysia,AFC,1169.4,237,0,false,2026-12-05
-910,Antalyaspor,Turkey,UEFA,1169.2,445,0,false,2026-12-06
-911,Pusamania Borneo,Indonesia,AFC,1168.9,291,0,false,2026-12-05
+903,Palestino,Chile,CONMEBOL,1169.9,351,0,false,2026-12-05
+904,Bandırmaspor,Turkey,UEFA,1169.6,281,0,false,2026-12-05
+905,Enugu Rangers,Nigeria,CAF,1169.6,394,0,false,2026-12-09
+906,Antalyaspor,Turkey,UEFA,1169.5,445,0,false,2026-12-06
+907,Selangor,Malaysia,AFC,1169.4,237,0,false,2026-12-05
+908,CODM Meknès,Morocco,CAF,1169.3,67,0,false,2026-11-07
+909,Dunfermline,Scotland,UEFA,1168.9,464,0,false,2026-12-05
+910,Pusamania Borneo,Indonesia,AFC,1168.9,291,0,false,2026-12-05
+911,Sheffield Wednesday,England,UEFA,1168.5,594,0,false,2026-12-10
 912,ST Johnstone,Scotland,UEFA,1168.1,492,0,false,2026-12-05
-913,Den Bosch,Netherlands,UEFA,1167.6,406,0,false,2026-12-06
-914,Cambridge United,England,UEFA,1167.5,559,0,false,2026-12-01
-915,Al-Nasr,Libya,CAF,1167.4,194,0,false,2026-12-06
-916,Puebla,Mexico,CONCACAF,1167.3,381,0,false,2026-11-21
-917,Dunfermline,Scotland,UEFA,1167,464,0,false,2026-12-05
-918,Stade Tunisien,Tunisia,CAF,1166.9,257,0,false,2026-11-28
-919,Omonia Aradippou,Cyprus,UEFA,1166.7,79,0,false,2026-12-07
-920,MTK Budapest,Hungary,UEFA,1166.5,286,0,false,2026-12-05
-921,Bangkok United,Thailand,AFC,1166.1,386,0,false,2026-12-05
-922,Wigan,England,UEFA,1166.1,574,0,false,2026-12-05
-923,Orgryte IS,Sweden,UEFA,1165.4,32,0,true,2026-11-29
-924,Estudiantes de Rio Cuarto,Argentina,CONMEBOL,1165.2,32,0,true,2026-11-07
+913,Cambridge United,England,UEFA,1167.5,559,0,false,2026-12-01
+914,Puebla,Mexico,CONCACAF,1167.3,381,0,false,2026-11-21
+915,Al-Nasr,Libya,CAF,1167.3,194,0,false,2026-12-06
+916,FC Iberia 1999,Georgia,UEFA,1167,417,0,false,2026-12-10
+917,Omonia Aradippou,Cyprus,UEFA,1166.8,79,0,false,2026-12-07
+918,Stade Tunisien,Tunisia,CAF,1166.8,257,0,false,2026-11-28
+919,Den Bosch,Netherlands,UEFA,1166.2,406,0,false,2026-12-06
+920,Bangkok United,Thailand,AFC,1166.1,386,0,false,2026-12-05
+921,Wigan,England,UEFA,1166.1,574,0,false,2026-12-05
+922,Livingston,Scotland,UEFA,1165.4,492,0,false,2026-12-04
+923,Estudiantes de Rio Cuarto,Argentina,CONMEBOL,1165.2,32,0,true,2026-11-07
+924,MTK Budapest,Hungary,UEFA,1165.1,286,0,false,2026-12-05
 925,Sportivo Ameliano,Paraguay,CONMEBOL,1164.9,231,0,false,2026-12-05
-926,Wiliete,Angola,CAF,1164.7,219,0,false,2026-12-09
+926,Botev Vratsa,Bulgaria,UEFA,1164.8,293,0,false,2026-12-04
 927,Al Wihdat,Jordan,AFC,1164.7,289,0,false,2026-12-04
-928,Cienciano,Peru,CONMEBOL,1164.5,254,0,false,2026-11-22
-929,Botev Vratsa,Bulgaria,UEFA,1164.2,293,0,false,2026-12-04
-930,Sydney,Australia,AFC,1163.9,359,0,false,2026-12-06
-931,Varbergs BoIS FC,Sweden,UEFA,1163.8,124,0,false,2026-11-28
+928,Wiliete,Angola,CAF,1164.6,219,0,false,2026-12-09
+929,Orgryte IS,Sweden,UEFA,1164.5,32,0,true,2026-11-29
+930,Cienciano,Peru,CONMEBOL,1164.5,254,0,false,2026-11-22
+931,Sydney,Australia,AFC,1163.9,359,0,false,2026-12-06
 932,Iğdır FK,Turkey,UEFA,1163.6,97,0,false,2026-12-07
-933,Nacional Potosí,Bolivia,CONMEBOL,1163.6,353,0,false,2026-12-07
-934,Livingston,Scotland,UEFA,1163.5,492,0,false,2026-12-04
-935,Lokomotiv Sofia,Bulgaria,UEFA,1163.1,194,0,false,2026-12-05
-936,Nyiregyhaza,Hungary,UEFA,1163,82,0,false,2026-12-05
+933,Lokomotiv Sofia,Bulgaria,UEFA,1163.6,194,0,false,2026-12-05
+934,Nacional Potosí,Bolivia,CONMEBOL,1163.6,353,0,false,2026-12-07
+935,OFK Beograd,Serbia,UEFA,1163.2,92,0,false,2026-12-07
+936,Varbergs BoIS FC,Sweden,UEFA,1163,124,0,false,2026-11-28
 937,Shimizu S-pulse,Japan,AFC,1162.7,318,0,false,2026-12-05
-938,OFK Beograd,Serbia,UEFA,1162.7,92,0,false,2026-12-07
-939,Laval,France,UEFA,1162.4,243,0,false,2026-12-04
-940,Shamrock Rovers,Ireland,UEFA,1162.1,348,0,false,2026-10-30
-941,Difaa EL Jadida,Morocco,CAF,1161.7,277,0,false,2026-11-08
-942,Beijing Guoan,China,AFC,1161.7,356,0,false,2026-12-01
-943,Veles,Russia,UEFA,1161.6,142,0,false,2026-11-29
+938,Laval,France,UEFA,1162.4,243,0,false,2026-12-04
+939,Shamrock Rovers,Ireland,UEFA,1162.1,348,0,false,2026-10-30
+940,Beijing Guoan,China,AFC,1161.6,356,0,false,2026-12-01
+941,Veles,Russia,UEFA,1161.6,142,0,false,2026-11-29
+942,Difaa EL Jadida,Morocco,CAF,1161.5,277,0,false,2026-11-08
+943,Nyiregyhaza,Hungary,UEFA,1161.5,82,0,false,2026-12-05
 944,St Mirren,Scotland,UEFA,1161.2,493,0,false,2026-12-05
 945,Breidablik,Iceland,UEFA,1160.8,314,0,false,2026-10-24
 946,Tecnico Universitario,Ecuador,CONMEBOL,1160,278,0,false,2026-12-06
 947,Aldosivi,Argentina,CONMEBOL,1159.3,266,0,false,2026-11-05
-948,Lincoln Red Imps FC,Gibraltar,UEFA,1159.1,225,0,false,2026-12-04
-949,Hassania Agadir,Morocco,CAF,1158.9,322,0,false,2026-11-06
-950,JEF United Chiba,Japan,AFC,1158,38,0,true,2026-12-05
-951,Obolon'-Brovar,Ukraine,UEFA,1158,107,0,false,2026-12-09
-952,Krasava Ypsonas,Cyprus,UEFA,1157.8,46,0,false,2026-12-06
-953,Dunav Ruse,Bulgaria,UEFA,1157.5,82,0,false,2026-12-06
-954,Juventud,Uruguay,CONMEBOL,1157.3,215,0,false,2026-11-23
-955,Al-Fateh,Saudi Arabia,AFC,1157.3,325,0,false,2026-12-05
-956,Ha Noi,Vietnam,AFC,1157.3,276,0,false,2026-12-06
-957,Deportivo Recoleta,Paraguay,CONMEBOL,1156.9,97,0,false,2026-12-02
-958,MC Oran,Algeria,CAF,1156.7,344,0,false,2026-12-01
-959,Concepción,Chile,CONMEBOL,1156.6,30,0,true,2026-12-05
-960,Eyüpspor,Turkey,UEFA,1156.4,205,0,false,2026-12-06
-961,Ross County,Scotland,UEFA,1156.2,486,0,false,2026-12-05
+948,Ümraniyespor,Turkey,UEFA,1158.9,390,0,false,2026-12-10
+949,Hassania Agadir,Morocco,CAF,1158.7,322,0,false,2026-11-06
+950,Dunav Ruse,Bulgaria,UEFA,1158.1,82,0,false,2026-12-06
+951,Ross County,Scotland,UEFA,1158.1,486,0,false,2026-12-05
+952,JEF United Chiba,Japan,AFC,1158,38,0,true,2026-12-05
+953,Obolon'-Brovar,Ukraine,UEFA,1157.9,107,0,false,2026-12-09
+954,Krasava Ypsonas,Cyprus,UEFA,1157.9,46,0,false,2026-12-06
+955,Juventud,Uruguay,CONMEBOL,1157.3,215,0,false,2026-11-23
+956,Al-Fateh,Saudi Arabia,AFC,1157.3,325,0,false,2026-12-05
+957,Ha Noi,Vietnam,AFC,1157.3,276,0,false,2026-12-06
+958,Deportivo Recoleta,Paraguay,CONMEBOL,1156.9,97,0,false,2026-12-02
+959,Eyüpspor,Turkey,UEFA,1156.7,205,0,false,2026-12-06
+960,Concepción,Chile,CONMEBOL,1156.6,30,0,true,2026-12-05
+961,MC Oran,Algeria,CAF,1156.6,344,0,false,2026-12-01
 962,Erbil,Iraq,AFC,1156.1,249,0,false,2026-12-04
 963,KR Reykjavik,Iceland,UEFA,1155.8,280,0,false,2026-10-24
 964,Nam Dinh,Vietnam,AFC,1155.5,228,0,false,2026-12-04
-965,Vita Club,Congo DR,CAF,1155.5,249,0,false,2026-12-05
-966,UTS Rabat,Morocco,CAF,1155,131,0,false,2026-11-06
-967,Dinamo Tbilisi,Georgia,UEFA,1154.8,422,0,false,2026-12-05
-968,Águila,El Salvador,CONCACAF,1154.6,560,0,false,2026-11-21
-969,Ümraniyespor,Turkey,UEFA,1154.6,389,0,false,2026-12-05
-970,Navbahor,Uzbekistan,AFC,1154.3,347,0,false,2026-12-03
-971,Vitesse,Netherlands,UEFA,1154.3,450,0,false,2026-12-07
-972,Auckland,Australia,AFC,1153.5,65,0,false,2026-11-28
-973,Bohemians,Ireland,UEFA,1153,283,0,false,2026-10-30
-974,Hapoel Petah Tikva,Israel,UEFA,1153,82,0,false,2026-12-05
-975,Grenoble,France,UEFA,1152.9,313,0,false,2026-12-04
-976,Lokeren-Temse,Belgium,UEFA,1152.8,79,0,false,2026-12-04
-977,Mito Hollyhock,Japan,AFC,1152.5,38,0,true,2026-12-05
-978,Blackpool,England,UEFA,1152.4,569,0,false,2026-12-01
-979,CF Montreal,USA,CONCACAF,1152.1,426,0,false,2026-11-07
-980,Sekhukhune United,South Africa,CAF,1152,170,0,false,2026-12-05
-981,Okzhetpes,Kazakhstan,UEFA,1151.7,232,0,false,2026-10-31
-982,VVV Venlo,Netherlands,UEFA,1151.6,394,0,false,2026-12-08
-983,Llapi,Kosovo,UEFA,1151.4,275,0,false,2026-12-06
-984,CS Constantine,Algeria,CAF,1151.4,361,0,false,2026-12-04
-985,Al Arabi,Kuwait,AFC,1151.2,280,0,false,2026-12-05
-986,Enisey,Russia,UEFA,1150.9,385,0,false,2026-12-06
-987,Al Hilal,Libya,CAF,1150.9,183,0,false,2026-12-05
-988,Cucuta,Colombia,CONMEBOL,1150.7,104,0,false,2026-11-14
-989,V-varen Nagasaki,Japan,AFC,1150.5,72,0,false,2026-12-05
-990,Chornomorets,Ukraine,UEFA,1149.8,244,0,false,2026-12-06
-991,Veraguas,Panama,CONCACAF,1148.7,171,0,false,2026-11-14
-992,Zlin,Czech Republic,UEFA,1148.5,266,0,false,2026-12-06
-993,Al-Hazm,Saudi Arabia,AFC,1147.2,172,0,false,2026-12-05
-994,Fortaleza FC,Colombia,CONMEBOL,1147,162,0,false,2026-11-14
-995,JS Saoura,Algeria,CAF,1146.8,299,0,false,2026-12-01
-996,Veres Rivne,Ukraine,UEFA,1146.5,189,0,false,2026-12-07
-997,Pohang Steelers,South Korea,AFC,1145.9,421,0,false,2026-12-05
-998,Cobresal,Chile,CONMEBOL,1145.7,257,0,false,2026-12-06
-999,Ararat-Armenia,Armenia,UEFA,1144.9,302,0,false,2026-12-05
-1000,Wanderers,Uruguay,CONMEBOL,1144.6,437,0,false,2026-11-20
-1001,Gwangju FC,South Korea,AFC,1144.4,271,0,false,2026-12-05
-1002,KAMAZ,Russia,UEFA,1144.2,206,0,false,2026-12-05
-1003,D. La Serena,Chile,CONMEBOL,1143.6,156,0,false,2026-12-05
-1004,Shelbourne,Ireland,UEFA,1143.6,220,0,false,2026-10-30
-1005,Racing United,Jamaica,CONCACAF,1143,90,0,false,2026-11-15
-1006,Torpedo Kutaisi,Georgia,UEFA,1142.7,416,0,false,2026-12-05
-1007,Defensor Sporting,Uruguay,CONMEBOL,1142.6,401,0,false,2026-11-23
-1008,Olympique Akbou,Algeria,CAF,1142.2,71,0,false,2026-12-05
-1009,Al Talaba,Iraq,AFC,1142.1,249,0,false,2026-12-04
-1010,Huachipato,Chile,CONMEBOL,1140.9,295,0,false,2026-12-05
-1011,Alianza FC,Panama,CONCACAF,1140.7,325,0,false,2026-11-14
-1012,Sporting Kansas City,USA,CONCACAF,1140.7,431,0,false,2026-11-08
+965,UTS Rabat,Morocco,CAF,1154.9,131,0,false,2026-11-06
+966,Dinamo Tbilisi,Georgia,UEFA,1154.8,422,0,false,2026-12-05
+967,Águila,El Salvador,CONCACAF,1154.6,560,0,false,2026-11-21
+968,Navbahor,Uzbekistan,AFC,1154.3,347,0,false,2026-12-03
+969,Auckland,Australia,AFC,1153.5,65,0,false,2026-11-28
+970,Bohemians,Ireland,UEFA,1153,283,0,false,2026-10-30
+971,Vitesse,Netherlands,UEFA,1152.9,450,0,false,2026-12-07
+972,Grenoble,France,UEFA,1152.9,313,0,false,2026-12-04
+973,Lokeren-Temse,Belgium,UEFA,1152.8,79,0,false,2026-12-04
+974,Mito Hollyhock,Japan,AFC,1152.5,38,0,true,2026-12-05
+975,Blackpool,England,UEFA,1152.4,569,0,false,2026-12-01
+976,CF Montreal,USA,CONCACAF,1152.1,426,0,false,2026-11-07
+977,Hapoel Petah Tikva,Israel,UEFA,1151.9,82,0,false,2026-12-05
+978,Sekhukhune United,South Africa,CAF,1151.9,170,0,false,2026-12-05
+979,Llapi,Kosovo,UEFA,1151.4,275,0,false,2026-12-06
+980,CS Constantine,Algeria,CAF,1151.2,361,0,false,2026-12-04
+981,Al Arabi,Kuwait,AFC,1151.2,280,0,false,2026-12-05
+982,Enisey,Russia,UEFA,1150.9,385,0,false,2026-12-06
+983,Cucuta,Colombia,CONMEBOL,1150.7,104,0,false,2026-11-14
+984,Al Hilal,Libya,CAF,1150.7,183,0,false,2026-12-05
+985,V-varen Nagasaki,Japan,AFC,1150.5,72,0,false,2026-12-05
+986,VVV Venlo,Netherlands,UEFA,1150.2,394,0,false,2026-12-08
+987,Okzhetpes,Kazakhstan,UEFA,1149.8,232,0,false,2026-10-31
+988,Chornomorets,Ukraine,UEFA,1149.8,244,0,false,2026-12-06
+989,Veraguas,Panama,CONCACAF,1148.7,171,0,false,2026-11-14
+990,Zlin,Czech Republic,UEFA,1148.2,266,0,false,2026-12-06
+991,Vita Club,Congo DR,CAF,1147.6,250,0,false,2026-12-10
+992,Al-Hazm,Saudi Arabia,AFC,1147.2,172,0,false,2026-12-05
+993,Fortaleza FC,Colombia,CONMEBOL,1147,162,0,false,2026-11-14
+994,JS Saoura,Algeria,CAF,1146.6,299,0,false,2026-12-01
+995,Veres Rivne,Ukraine,UEFA,1146.4,189,0,false,2026-12-07
+996,Pohang Steelers,South Korea,AFC,1145.9,421,0,false,2026-12-05
+997,Cobresal,Chile,CONMEBOL,1145.7,257,0,false,2026-12-06
+998,Lincoln Red Imps FC,Gibraltar,UEFA,1145.4,226,0,false,2026-12-10
+999,Wanderers,Uruguay,CONMEBOL,1144.6,437,0,false,2026-11-20
+1000,Gwangju FC,South Korea,AFC,1144.4,271,0,false,2026-12-05
+1001,KAMAZ,Russia,UEFA,1144.2,206,0,false,2026-12-05
+1002,D. La Serena,Chile,CONMEBOL,1143.6,156,0,false,2026-12-05
+1003,Shelbourne,Ireland,UEFA,1143.6,220,0,false,2026-10-30
+1004,Racing United,Jamaica,CONCACAF,1143,90,0,false,2026-11-15
+1005,Torpedo Kutaisi,Georgia,UEFA,1142.7,416,0,false,2026-12-05
+1006,Defensor Sporting,Uruguay,CONMEBOL,1142.6,401,0,false,2026-11-23
+1007,Al Talaba,Iraq,AFC,1142.1,249,0,false,2026-12-04
+1008,Olympique Akbou,Algeria,CAF,1142,71,0,false,2026-12-05
+1009,Huachipato,Chile,CONMEBOL,1140.9,295,0,false,2026-12-05
+1010,Alianza FC,Panama,CONCACAF,1140.7,325,0,false,2026-11-14
+1011,Sporting Kansas City,USA,CONCACAF,1140.7,431,0,false,2026-11-08
+1012,FC Voluntari,Romania,UEFA,1140.6,342,0,false,2026-12-06
 1013,Alianza Valledupar,Colombia,CONMEBOL,1140.5,439,0,false,2026-11-14
-1014,Magpies,Gibraltar,UEFA,1140,153,0,false,2026-12-05
-1015,National Bank of Egypt,Egypt,CAF,1139.7,204,0,false,2026-12-08
-1016,Al Shorta,Iraq,AFC,1139.6,22,0,true,2026-12-08
-1017,Emmen,Netherlands,UEFA,1139.4,394,0,false,2026-12-06
-1018,FC Voluntari,Romania,UEFA,1139.4,342,0,false,2026-12-06
-1019,Kudrivka,Ukraine,UEFA,1139.3,48,0,false,2026-12-07
-1020,Notts County,England,UEFA,1138.8,550,0,false,2026-12-07
-1021,Avispa Fukuoka,Japan,AFC,1138.7,254,0,false,2026-12-06
-1022,Persija,Indonesia,AFC,1138.4,47,0,false,2026-12-08
-1023,Halmstad,Sweden,UEFA,1137.6,182,0,false,2026-11-29
-1024,CR Khemis Zemamra,Morocco,CAF,1137.5,157,0,false,2026-11-08
-1025,San Carlos,Costa Rica,CONCACAF,1137.4,408,0,false,2026-11-29
-1026,Ska-khabarovsk,Russia,UEFA,1136.9,384,0,false,2026-12-04
-1027,Volga Ulyanovsk,Russia,UEFA,1136.9,97,0,false,2026-11-29
+1014,National Bank of Egypt,Egypt,CAF,1139.6,204,0,false,2026-12-08
+1015,Al Shorta,Iraq,AFC,1139.6,22,0,true,2026-12-08
+1016,Kudrivka,Ukraine,UEFA,1139.3,48,0,false,2026-12-07
+1017,Notts County,England,UEFA,1138.8,550,0,false,2026-12-07
+1018,Avispa Fukuoka,Japan,AFC,1138.7,254,0,false,2026-12-06
+1019,Persija,Indonesia,AFC,1138.4,47,0,false,2026-12-08
+1020,Magpies,Gibraltar,UEFA,1138,153,0,false,2026-12-05
+1021,Emmen,Netherlands,UEFA,1138,394,0,false,2026-12-06
+1022,San Carlos,Costa Rica,CONCACAF,1137.4,408,0,false,2026-11-29
+1023,CR Khemis Zemamra,Morocco,CAF,1137.4,157,0,false,2026-11-08
+1024,Ararat-Armenia,Armenia,UEFA,1137.1,303,0,false,2026-12-10
+1025,Ska-khabarovsk,Russia,UEFA,1136.9,384,0,false,2026-12-04
+1026,Volga Ulyanovsk,Russia,UEFA,1136.9,97,0,false,2026-11-29
+1027,Halmstad,Sweden,UEFA,1136.7,182,0,false,2026-11-29
 1028,Araz,Azerbaijan,UEFA,1136.5,123,0,false,2026-12-07
 1029,Kitchee,Hong Kong,AFC,1136.2,239,0,false,2026-12-03
 1030,Barnet,England,UEFA,1136.1,535,0,false,2026-12-01
-1031,Internacional de Bogota,Colombia,CONMEBOL,1135.7,456,0,false,2026-11-14
-1032,Arsenal Tula,Russia,UEFA,1135.6,356,0,false,2026-12-05
-1033,JSK,Congo DR,CAF,1135,180,0,false,2026-12-09
-1034,Dewa United,Indonesia,AFC,1134.6,149,0,false,2026-12-09
-1035,Rivers United,Nigeria,CAF,1134.5,431,0,false,2026-12-08
-1036,Dinamo Batumi,Georgia,UEFA,1134.4,371,0,false,2026-12-05
-1037,Pendikspor,Turkey,UEFA,1134,172,0,false,2026-12-07
-1038,Karmiotissa,Cyprus,UEFA,1133.9,166,0,false,2026-12-08
-1039,Valur Reykjavik,Iceland,UEFA,1133.5,295,0,false,2026-10-24
+1031,Masr,Egypt,CAF,1136,140,0,false,2026-12-10
+1032,Internacional de Bogota,Colombia,CONMEBOL,1135.7,456,0,false,2026-11-14
+1033,Arsenal Tula,Russia,UEFA,1135.6,356,0,false,2026-12-05
+1034,JSK,Congo DR,CAF,1134.8,180,0,false,2026-12-09
+1035,Dewa United,Indonesia,AFC,1134.6,149,0,false,2026-12-09
+1036,Rivers United,Nigeria,CAF,1134.4,431,0,false,2026-12-08
+1037,Pendikspor,Turkey,UEFA,1134.3,172,0,false,2026-12-07
+1038,Karmiotissa,Cyprus,UEFA,1134,166,0,false,2026-12-08
+1039,Dinamo Batumi,Georgia,UEFA,1133.8,371,0,false,2026-12-05
 1040,UMECIT,Panama,CONCACAF,1133.5,135,0,false,2026-11-14
-1041,Sileks,Macedonia,UEFA,1132.7,320,0,false,2026-12-07
-1042,Al-Akhdar,Libya,CAF,1132.4,175,0,false,2026-12-05
-1043,Al Qadsia,Kuwait,AFC,1131.9,278,0,false,2026-12-04
-1044,Tampines Rovers,Singapore,AFC,1131.9,299,0,false,2026-12-03
-1045,Stellenbosch,South Africa,CAF,1131.3,240,0,false,2026-11-27
-1046,Spartak Varna,Bulgaria,UEFA,1131.1,125,0,false,2026-12-06
-1047,Deportivo La Guaira,Venezuela,CONMEBOL,1130.7,460,0,false,2026-11-22
-1048,Jong AZ,Netherlands,UEFA,1130.4,351,0,false,2026-12-07
-1049,Melbourne Victory,Australia,AFC,1130.4,351,0,false,2026-12-06
-1050,Al Faisaly,Jordan,AFC,1129.9,263,0,false,2026-12-09
-1051,Alianza,El Salvador,CONCACAF,1129.7,590,0,false,2026-11-21
-1052,Sivasspor,Turkey,UEFA,1129.1,464,0,false,2026-12-07
-1053,Delfin SC,Ecuador,CONMEBOL,1129,358,0,false,2026-12-06
-1054,NSI Runavik,Faroe Islands,UEFA,1129,319,0,false,2026-10-31
-1055,Mladost Lucani,Serbia,UEFA,1128.9,384,0,false,2026-12-06
-1056,FC UFA,Russia,UEFA,1128.7,326,0,false,2026-12-05
-1057,Newroz,Iraq,AFC,1127.2,81,0,false,2026-12-05
-1058,Masr,Egypt,CAF,1127,139,0,false,2026-11-24
+1041,Valur Reykjavik,Iceland,UEFA,1133.5,295,0,false,2026-10-24
+1042,Sileks,Macedonia,UEFA,1132.7,320,0,false,2026-12-07
+1043,Al-Akhdar,Libya,CAF,1132.3,175,0,false,2026-12-05
+1044,Al Qadsia,Kuwait,AFC,1131.9,278,0,false,2026-12-04
+1045,Tampines Rovers,Singapore,AFC,1131.9,299,0,false,2026-12-03
+1046,Spartak Varna,Bulgaria,UEFA,1131.6,125,0,false,2026-12-06
+1047,Stellenbosch,South Africa,CAF,1131.1,240,0,false,2026-11-27
+1048,Deportivo La Guaira,Venezuela,CONMEBOL,1130.7,460,0,false,2026-11-22
+1049,Jong AZ,Netherlands,UEFA,1130.4,351,0,false,2026-12-07
+1050,Melbourne Victory,Australia,AFC,1130.4,351,0,false,2026-12-06
+1051,Al Faisaly,Jordan,AFC,1129.9,263,0,false,2026-12-09
+1052,Alianza,El Salvador,CONCACAF,1129.7,590,0,false,2026-11-21
+1053,Sivasspor,Turkey,UEFA,1129.4,464,0,false,2026-12-07
+1054,Mladost Lucani,Serbia,UEFA,1129.4,384,0,false,2026-12-06
+1055,Delfin SC,Ecuador,CONMEBOL,1129,358,0,false,2026-12-06
+1056,NSI Runavik,Faroe Islands,UEFA,1129,319,0,false,2026-10-31
+1057,FC UFA,Russia,UEFA,1128.7,326,0,false,2026-12-05
+1058,Newroz,Iraq,AFC,1127.2,81,0,false,2026-12-05
 1059,Puntarenas FC,Costa Rica,CONCACAF,1126.7,184,0,false,2026-11-29
 1060,Slavia Mozyr,Belarus,UEFA,1126.4,325,0,false,2026-11-29
-1061,Ostersunds FK,Sweden,UEFA,1126.3,196,0,false,2026-11-28
-1062,Doncaster,England,UEFA,1126.2,565,0,false,2026-12-01
-1063,Al Riyadh,Saudi Arabia,AFC,1125.6,115,0,false,2026-12-05
+1061,Doncaster,England,UEFA,1126.2,565,0,false,2026-12-01
+1062,Al Riyadh,Saudi Arabia,AFC,1125.8,116,0,false,2026-12-10
+1063,Ostersunds FK,Sweden,UEFA,1125.4,196,0,false,2026-11-28
 1064,Şamaxı FK,Azerbaijan,UEFA,1125,260,0,false,2026-12-06
 1065,Albirex Niigata S,Singapore,AFC,1124.3,244,0,false,2026-11-29
-1066,AF Elbasani,Albania,UEFA,1123.1,92,0,false,2026-12-07
-1067,Zemplín Michalovce,Slovakia,UEFA,1123.1,272,0,false,2026-12-05
-1068,Omonia 29is Maiou,Cyprus,UEFA,1122.9,46,0,false,2026-12-07
-1069,Manisa F.K.,Turkey,UEFA,1122.9,202,0,false,2026-12-05
-1070,Volos NFC,Greece,UEFA,1122.7,249,0,false,2026-12-06
-1071,Zeljeznicar Sarajevo,Bosnia,UEFA,1121.5,358,0,false,2026-12-05
-1072,Ružomberok,Slovakia,UEFA,1121.3,293,0,false,2026-12-05
-1073,Torpedo Zhodino,Belarus,UEFA,1120.3,369,0,false,2026-11-29
-1074,Suduva Marijampole,Lithuania,UEFA,1120.2,439,0,false,2026-11-08
-1075,Boston River,Uruguay,CONMEBOL,1120,382,0,false,2026-11-19
-1076,Inverness CT,Scotland,UEFA,1120,468,0,false,2026-12-05
+1066,ES Setif,Algeria,CAF,1123.2,378,0,false,2026-12-10
+1067,Zemplín Michalovce,Slovakia,UEFA,1123.2,272,0,false,2026-12-05
+1068,AF Elbasani,Albania,UEFA,1123.1,92,0,false,2026-12-07
+1069,Omonia 29is Maiou,Cyprus,UEFA,1123,46,0,false,2026-12-07
+1070,Manisa F.K.,Turkey,UEFA,1122.9,202,0,false,2026-12-05
+1071,Inverness CT,Scotland,UEFA,1121.9,468,0,false,2026-12-05
+1072,Ružomberok,Slovakia,UEFA,1121.4,293,0,false,2026-12-05
+1073,Volos NFC,Greece,UEFA,1121,249,0,false,2026-12-06
+1074,Zeljeznicar Sarajevo,Bosnia,UEFA,1120.8,358,0,false,2026-12-05
+1075,Torpedo Zhodino,Belarus,UEFA,1120.3,369,0,false,2026-11-29
+1076,Boston River,Uruguay,CONMEBOL,1120,382,0,false,2026-11-19
 1077,Port FC,Thailand,AFC,1119.9,344,0,false,2026-12-06
 1078,Union La Calera,Chile,CONMEBOL,1119.5,302,0,false,2026-12-06
-1079,ES Setif,Algeria,CAF,1119.4,377,0,false,2026-12-04
-1080,Durban City,South Africa,CAF,1119.4,47,0,false,2026-12-08
-1081,Naft,Iraq,AFC,1119.2,250,0,false,2026-12-05
-1082,Albion FC,Uruguay,CONMEBOL,1119.1,74,0,false,2026-11-23
-1083,Drenica Skënderaj,Kosovo,UEFA,1118.9,193,0,false,2026-12-06
+1079,Durban City,South Africa,CAF,1119.2,47,0,false,2026-12-08
+1080,Naft,Iraq,AFC,1119.2,250,0,false,2026-12-05
+1081,Albion FC,Uruguay,CONMEBOL,1119.1,74,0,false,2026-11-23
+1082,Drenica Skënderaj,Kosovo,UEFA,1118.9,193,0,false,2026-12-06
+1083,Suduva Marijampole,Lithuania,UEFA,1118.9,439,0,false,2026-11-08
 1084,Burton Albion,England,UEFA,1118.8,559,0,false,2026-12-05
-1085,Dordrecht,Netherlands,UEFA,1118.7,403,0,false,2026-12-07
-1086,York,England,UEFA,1118.4,308,0,false,2026-12-05
-1087,Petrocub,Moldova,UEFA,1117.7,330,0,false,2026-12-05
-1088,K. Lierse S.K.,Belgium,UEFA,1117.6,196,0,false,2026-12-05
-1089,Cusco,Peru,CONMEBOL,1117.5,205,0,false,2026-11-16
-1090,Cerro Largo,Uruguay,CONMEBOL,1117.5,298,0,false,2026-11-19
+1085,York,England,UEFA,1118.4,308,0,false,2026-12-05
+1086,Petrocub,Moldova,UEFA,1117.7,330,0,false,2026-12-05
+1087,K. Lierse S.K.,Belgium,UEFA,1117.6,196,0,false,2026-12-05
+1088,Cusco,Peru,CONMEBOL,1117.5,205,0,false,2026-11-16
+1089,Cerro Largo,Uruguay,CONMEBOL,1117.5,298,0,false,2026-11-19
+1090,Dordrecht,Netherlands,UEFA,1117.3,403,0,false,2026-12-07
 1091,Duhok,Iraq,AFC,1117.3,170,0,false,2026-12-04
-1092,FC Urartu,Armenia,UEFA,1116.7,364,0,false,2026-12-05
+1092,Radnicki NIS,Serbia,UEFA,1116.8,394,0,false,2026-12-07
 1093,Chesterfield,England,UEFA,1116.4,547,0,false,2026-12-05
 1094,Jong PSV U21,Netherlands,UEFA,1116.3,389,0,false,2026-12-07
-1095,Radnicki NIS,Serbia,UEFA,1116.3,394,0,false,2026-12-07
-1096,Inter Club d'Escaldes,Andorra,UEFA,1116.1,274,0,false,2026-12-06
-1097,Exeter City,England,UEFA,1116,573,0,false,2026-12-05
+1095,Raith Rovers,Scotland,UEFA,1116.1,458,0,false,2026-12-04
+1096,Exeter City,England,UEFA,1116,573,0,false,2026-12-05
+1097,FC Urartu,Armenia,UEFA,1116,364,0,false,2026-12-05
 1098,KAA Gent II,Belgium,UEFA,1116,44,0,false,2026-12-04
-1099,Rustavi,Georgia,UEFA,1116,110,0,false,2026-12-05
-1100,Al Ahli Doha,Qatar,AFC,1115.8,272,0,false,2026-12-03
+1099,Al Ahli Doha,Qatar,AFC,1115.8,272,0,false,2026-12-03
+1100,Rustavi,Georgia,UEFA,1115.3,110,0,false,2026-12-05
 1101,Kuching FA,Malaysia,AFC,1115,87,0,false,2026-12-03
 1102,Francs Borains,Belgium,UEFA,1115,106,0,false,2026-12-05
 1103,Vllaznia Shkodër,Albania,UEFA,1114.9,363,0,false,2026-12-07
-1104,Don Bosco,Congo DR,CAF,1114.8,200,0,false,2026-12-04
-1105,Goa,India,AFC,1114.7,189,0,false,2026-12-09
-1106,Deportivo Pereira,Colombia,CONMEBOL,1114.7,289,0,false,2026-11-14
-1107,ES Sahel,Tunisia,CAF,1114.4,348,0,false,2026-12-09
+1104,Goa,India,AFC,1114.7,189,0,false,2026-12-09
+1105,Deportivo Pereira,Colombia,CONMEBOL,1114.7,289,0,false,2026-11-14
+1106,Don Bosco,Congo DR,CAF,1114.7,200,0,false,2026-12-04
+1107,ES Sahel,Tunisia,CAF,1114.3,348,0,false,2026-12-09
 1108,Mumbai City,India,AFC,1114.3,185,0,false,2026-12-05
 1109,Sportivo Luqueno,Paraguay,CONMEBOL,1114.3,457,0,false,2026-12-02
-1110,Raith Rovers,Scotland,UEFA,1114.2,458,0,false,2026-12-04
-1111,Cobán Imperial,Guatemala,CONCACAF,1113.5,511,0,false,2026-11-28
-1112,Barnsley,England,UEFA,1112.7,581,0,false,2026-12-05
-1113,Komárno,Slovakia,UEFA,1111.8,81,0,false,2026-12-05
-1114,FC OSS,Netherlands,UEFA,1111.8,400,0,false,2026-12-07
-1115,Deportivo Universitario,Panama,CONCACAF,1111.7,321,0,false,2026-11-14
-1116,Comunicaciones,Guatemala,CONCACAF,1111.3,576,0,false,2026-11-28
-1117,Al-Nahda,Oman,AFC,1111.2,287,0,false,2026-12-09
-1118,Al Nasr,United Arab Emirates,AFC,1111,284,0,false,2026-12-04
-1119,Hegelmann Litauen,Lithuania,UEFA,1110.8,219,0,false,2026-10-31
-1120,Bucheon FC 1995,South Korea,AFC,1110.6,40,0,false,2026-12-05
-1121,Tikveš,Macedonia,UEFA,1110.4,181,0,false,2026-12-07
-1122,Peterborough,England,UEFA,1110.3,576,0,false,2026-12-05
-1123,FK Neftekhimik,Russia,UEFA,1110,310,0,false,2026-12-06
-1124,Mons Calpe,Gibraltar,UEFA,1109.7,144,0,false,2026-12-05
-1125,Nafta,Slovenia,UEFA,1109.3,56,0,false,2026-12-05
-1126,Skalica,Slovakia,UEFA,1109.3,145,0,false,2026-12-06
-1127,AS Trencin,Slovakia,UEFA,1108.9,294,0,false,2026-12-05
-1128,Ratchaburi,Thailand,AFC,1108.4,374,0,false,2026-12-06
-1129,Zakho,Iraq,AFC,1108.2,245,0,false,2026-12-03
-1130,Deportivo Garcilaso,Peru,CONMEBOL,1108,147,0,false,2026-11-15
-1131,Csikszereda,Romania,UEFA,1107.3,59,0,false,2026-12-05
-1132,Danubio,Uruguay,CONMEBOL,1107,399,0,false,2026-11-23
-1133,Dečić,Montenegro,UEFA,1106.9,250,0,false,2026-12-06
-1134,Jaraaf,Senegal,CAF,1106.9,287,0,false,2026-11-08
-1135,Cerro,Uruguay,CONMEBOL,1106,343,0,false,2026-11-20
+1110,Cobán Imperial,Guatemala,CONCACAF,1113.5,511,0,false,2026-11-28
+1111,Barnsley,England,UEFA,1112.7,581,0,false,2026-12-05
+1112,Komárno,Slovakia,UEFA,1111.9,81,0,false,2026-12-05
+1113,FC OSS,Netherlands,UEFA,1111.8,400,0,false,2026-12-07
+1114,Deportivo Universitario,Panama,CONCACAF,1111.7,321,0,false,2026-11-14
+1115,Comunicaciones,Guatemala,CONCACAF,1111.3,576,0,false,2026-11-28
+1116,Al-Nahda,Oman,AFC,1111.2,287,0,false,2026-12-09
+1117,Al Nasr,United Arab Emirates,AFC,1111,284,0,false,2026-12-04
+1118,Hegelmann Litauen,Lithuania,UEFA,1110.8,219,0,false,2026-10-31
+1119,Bucheon FC 1995,South Korea,AFC,1110.6,40,0,false,2026-12-05
+1120,Tikveš,Macedonia,UEFA,1110.4,181,0,false,2026-12-07
+1121,Peterborough,England,UEFA,1110.3,576,0,false,2026-12-05
+1122,FK Neftekhimik,Russia,UEFA,1110,310,0,false,2026-12-06
+1123,Nafta,Slovenia,UEFA,1109.7,56,0,false,2026-12-05
+1124,Skalica,Slovakia,UEFA,1109.3,145,0,false,2026-12-06
+1125,AS Trencin,Slovakia,UEFA,1108.9,294,0,false,2026-12-05
+1126,Csikszereda,Romania,UEFA,1108.5,59,0,false,2026-12-05
+1127,Ratchaburi,Thailand,AFC,1108.4,374,0,false,2026-12-06
+1128,Zakho,Iraq,AFC,1108.2,245,0,false,2026-12-03
+1129,Deportivo Garcilaso,Peru,CONMEBOL,1108,147,0,false,2026-11-15
+1130,Mons Calpe,Gibraltar,UEFA,1107.7,144,0,false,2026-12-05
+1131,Danubio,Uruguay,CONMEBOL,1107,399,0,false,2026-11-23
+1132,Dečić,Montenegro,UEFA,1106.9,251,0,false,2026-12-10
+1133,Jaraaf,Senegal,CAF,1106.7,287,0,false,2026-11-08
+1134,Cerro,Uruguay,CONMEBOL,1106,343,0,false,2026-11-20
+1135,Inter Club d'Escaldes,Andorra,UEFA,1105.7,275,0,false,2026-12-10
 1136,Grimsby,England,UEFA,1105.4,559,0,false,2026-12-05
-1137,Cotonsport,Cameroon,CAF,1105.2,342,0,false,2026-12-06
-1138,Degerfors IF,Sweden,UEFA,1105,150,0,false,2026-11-29
-1139,Zhenys,Kazakhstan,UEFA,1104.7,80,0,false,2026-10-31
-1140,Bali United,Indonesia,AFC,1103.4,315,0,false,2026-12-08
-1141,FC Eindhoven,Netherlands,UEFA,1102.7,407,0,false,2026-12-06
-1142,Rubio NU,Paraguay,CONMEBOL,1102.5,132,0,false,2026-12-03
+1137,Cotonsport,Cameroon,CAF,1105,342,0,false,2026-12-06
+1138,Degerfors IF,Sweden,UEFA,1104.1,150,0,false,2026-11-29
+1139,Bali United,Indonesia,AFC,1103.4,315,0,false,2026-12-08
+1140,Zhenys,Kazakhstan,UEFA,1102.8,80,0,false,2026-10-31
+1141,Rubio NU,Paraguay,CONMEBOL,1102.5,132,0,false,2026-12-03
+1142,Dukla Banská Bystrica,Slovakia,UEFA,1102.2,116,0,false,2026-12-05
 1143,Salford City,England,UEFA,1102.2,413,0,false,2026-12-05
-1144,Dukla Banská Bystrica,Slovakia,UEFA,1102.2,116,0,false,2026-12-05
-1145,Java United,Indonesia,AFC,1101.8,81,0,false,2026-12-09
+1144,Java United,Indonesia,AFC,1101.7,81,0,false,2026-12-09
+1145,FC Eindhoven,Netherlands,UEFA,1101.3,407,0,false,2026-12-06
 1146,Al Ramtha,Jordan,AFC,1100.9,235,0,false,2026-12-04
-1147,Rudes,Croatia,UEFA,1100.9,123,0,false,2026-11-29
-1148,Manta FC,Ecuador,CONMEBOL,1100.9,105,0,false,2026-12-05
-1149,Réal Bamako,Mali,CAF,1100.9,287,0,false,2026-12-06
-1150,Golden Arrows,South Africa,CAF,1100.8,310,0,false,2026-12-05
-1151,Medeama,Ghana,CAF,1100.7,347,0,false,2026-12-06
-1152,Macarthur,Australia,AFC,1100,182,0,false,2026-11-27
-1153,BG Pathum United,Thailand,AFC,1099.9,356,0,false,2026-12-07
-1154,Enppi,Egypt,CAF,1099.6,367,0,false,2026-12-08
-1155,Al-Arabi SC,Qatar,AFC,1098.8,263,0,false,2026-12-03
-1156,FC Vitebsk,Belarus,UEFA,1098.7,329,0,false,2026-11-28
-1157,Future FC,Egypt,CAF,1098.7,192,0,false,2026-12-09
-1158,Gol Gohar,Iran,AFC,1098.7,223,0,false,2026-12-09
+1147,Manta FC,Ecuador,CONMEBOL,1100.9,105,0,false,2026-12-05
+1148,Réal Bamako,Mali,CAF,1100.7,287,0,false,2026-12-06
+1149,Golden Arrows,South Africa,CAF,1100.7,310,0,false,2026-12-05
+1150,Medeama,Ghana,CAF,1100.6,347,0,false,2026-12-06
+1151,Macarthur,Australia,AFC,1100,182,0,false,2026-11-27
+1152,BG Pathum United,Thailand,AFC,1099.8,356,0,false,2026-12-07
+1153,Enppi,Egypt,CAF,1099.4,367,0,false,2026-12-08
+1154,Al-Arabi SC,Qatar,AFC,1098.8,263,0,false,2026-12-03
+1155,FC Vitebsk,Belarus,UEFA,1098.7,329,0,false,2026-11-28
+1156,Septemvri Sofia,Bulgaria,UEFA,1098.7,160,0,false,2026-12-05
+1157,Gol Gohar,Iran,AFC,1098.7,223,0,false,2026-12-09
+1158,Future FC,Egypt,CAF,1098.6,192,0,false,2026-12-09
 1159,Génesis,Honduras,CONCACAF,1098.6,144,0,false,2026-11-29
 1160,Sumqayıt,Azerbaijan,UEFA,1098.5,355,0,false,2026-12-06
 1161,Aurora,Bolivia,CONMEBOL,1098.2,328,0,false,2026-12-06
-1162,Septemvri Sofia,Bulgaria,UEFA,1098.1,160,0,false,2026-12-05
-1163,Puerto Cabello,Venezuela,CONMEBOL,1098,330,0,false,2026-11-12
-1164,Alashkert,Armenia,UEFA,1097.8,397,0,false,2026-12-05
-1165,Dauphins Noirs,Congo DR,CAF,1097.5,156,0,false,2026-12-02
-1166,Sarıyer,Turkey,UEFA,1097.4,55,0,false,2026-11-27
-1167,Phu Dong,Vietnam,AFC,1097.3,36,0,true,2026-12-06
-1168,Paide,Estonia,UEFA,1097,449,0,false,2026-11-07
-1169,AFAD,Ivory Coast,CAF,1096.8,279,0,false,2026-11-05
-1170,Dila,Georgia,UEFA,1096.7,408,0,false,2026-12-04
-1171,Kyzyl-Zhar,Kazakhstan,UEFA,1096.6,216,0,false,2026-10-31
-1172,Minerva Punjab,India,AFC,1096.4,73,0,false,2026-12-04
-1173,Metropolitanos FC,Venezuela,CONMEBOL,1095.8,383,0,false,2026-11-22
-1174,Lions Gibraltar,Gibraltar,UEFA,1095.8,140,0,false,2026-12-06
-1175,Chadormalu SC,Iran,AFC,1095.7,69,0,false,2026-12-04
-1176,Hamrun Spartans,Malta,UEFA,1095.4,324,0,false,2026-12-05
-1177,Wadi Degla,Egypt,CAF,1094.8,247,0,false,2026-12-08
-1178,Guastatoya,Guatemala,CONCACAF,1094.4,535,0,false,2026-11-28
-1179,Port Vale,England,UEFA,1094,565,0,false,2026-12-05
-1180,St Joseph S Fc,Gibraltar,UEFA,1093.9,171,0,false,2026-12-05
-1181,Siroki Brijeg,Bosnia,UEFA,1093.9,349,0,false,2026-12-06
-1182,Lobos Upnfm,Honduras,CONCACAF,1093.2,353,0,false,2026-11-29
-1183,Kerala Blasters,India,AFC,1092.9,166,0,false,2026-12-06
-1184,Chico,Colombia,CONMEBOL,1092.9,281,0,false,2026-11-13
-1185,Smouha SC,Egypt,CAF,1092.9,388,0,false,2026-11-24
-1186,FC Santa Coloma,Andorra,UEFA,1092.8,321,0,false,2026-12-06
-1187,Vikingur Gota,Faroe Islands,UEFA,1092,352,0,false,2026-10-31
-1188,Excelsior Virton,Belgium,UEFA,1091.6,103,0,false,2026-12-04
-1189,San-Pédro,Ivory Coast,CAF,1091.1,299,0,false,2026-11-05
+1162,Puerto Cabello,Venezuela,CONMEBOL,1098,330,0,false,2026-11-12
+1163,Alashkert,Armenia,UEFA,1097.8,397,0,false,2026-12-05
+1164,Dauphins Noirs,Congo DR,CAF,1097.4,156,0,false,2026-12-02
+1165,Sarıyer,Turkey,UEFA,1097.4,55,0,false,2026-11-27
+1166,Phu Dong,Vietnam,AFC,1097.3,36,0,true,2026-12-06
+1167,Paide,Estonia,UEFA,1097,449,0,false,2026-11-07
+1168,Dila,Georgia,UEFA,1096.7,408,0,false,2026-12-04
+1169,AFAD,Ivory Coast,CAF,1096.6,279,0,false,2026-11-05
+1170,Minerva Punjab,India,AFC,1096.4,73,0,false,2026-12-04
+1171,Rudes,Croatia,UEFA,1095.9,123,0,false,2026-11-29
+1172,Metropolitanos FC,Venezuela,CONMEBOL,1095.8,383,0,false,2026-11-22
+1173,Chadormalu SC,Iran,AFC,1095.7,69,0,false,2026-12-04
+1174,Hamrun Spartans,Malta,UEFA,1095.4,324,0,false,2026-12-05
+1175,Kyzyl-Zhar,Kazakhstan,UEFA,1094.7,216,0,false,2026-10-31
+1176,Wadi Degla,Egypt,CAF,1094.6,247,0,false,2026-12-08
+1177,Guastatoya,Guatemala,CONCACAF,1094.4,535,0,false,2026-11-28
+1178,Port Vale,England,UEFA,1094,565,0,false,2026-12-05
+1179,St Joseph S Fc,Gibraltar,UEFA,1093.9,171,0,false,2026-12-05
+1180,Lions Gibraltar,Gibraltar,UEFA,1093.8,140,0,false,2026-12-06
+1181,Lobos Upnfm,Honduras,CONCACAF,1093.3,353,0,false,2026-11-29
+1182,Siroki Brijeg,Bosnia,UEFA,1093.1,349,0,false,2026-12-06
+1183,Chico,Colombia,CONMEBOL,1092.9,281,0,false,2026-11-13
+1184,FC Santa Coloma,Andorra,UEFA,1092.8,321,0,false,2026-12-06
+1185,Vikingur Gota,Faroe Islands,UEFA,1092,352,0,false,2026-10-31
+1186,Excelsior Virton,Belgium,UEFA,1091.6,103,0,false,2026-12-04
+1187,Kerala Blasters,India,AFC,1091.5,167,0,false,2026-12-10
+1188,Seraing United,Belgium,UEFA,1091,211,0,false,2026-12-06
+1189,San-Pédro,Ivory Coast,CAF,1090.9,299,0,false,2026-11-05
 1190,Sport Huancayo,Peru,CONMEBOL,1090.9,426,0,false,2026-11-22
-1191,Seraing United,Belgium,UEFA,1090.5,211,0,false,2026-12-06
-1192,Club Brugge II,Belgium,UEFA,1090.4,162,0,false,2026-11-28
-1193,Hangzhou Greentown,China,AFC,1090.2,200,0,false,2026-11-08
-1194,The New Saints,Wales,UEFA,1089.8,427,0,false,2026-12-05
-1195,Tivoli Gardens,Jamaica,CONCACAF,1089,346,0,false,2026-11-15
-1196,Stenhousemuir,Scotland,UEFA,1088.3,445,0,false,2026-12-05
-1197,Isidro Metapán,El Salvador,CONCACAF,1088.2,524,0,false,2026-11-21
+1191,Club Brugge II,Belgium,UEFA,1090.4,162,0,false,2026-11-28
+1192,Hangzhou Greentown,China,AFC,1090.2,200,0,false,2026-11-08
+1193,The New Saints,Wales,UEFA,1089.8,427,0,false,2026-12-05
+1194,Tivoli Gardens,Jamaica,CONCACAF,1089,346,0,false,2026-11-15
+1195,Stenhousemuir,Scotland,UEFA,1088.3,445,0,false,2026-12-05
+1196,Isidro Metapán,El Salvador,CONCACAF,1088.2,524,0,false,2026-11-21
+1197,İstanbulspor,Turkey,UEFA,1087.6,364,0,false,2026-12-05
 1198,Jong Ajax,Netherlands,UEFA,1087.6,389,0,false,2026-12-06
 1199,UCV,Venezuela,CONMEBOL,1087.3,191,0,false,2026-10-18
-1200,İstanbulspor,Turkey,UEFA,1087.3,364,0,false,2026-12-05
-1201,Čelik,Bosnia,UEFA,1086.5,136,0,false,2026-12-05
-1202,Aluminium Arak,Iran,AFC,1086.3,186,0,false,2026-12-04
-1203,Olmaliq,Uzbekistan,AFC,1086.1,355,0,false,2026-12-03
-1204,Teungueth,Senegal,CAF,1085.6,278,0,false,2026-11-08
-1205,El Mokawloon,Egypt,CAF,1085.4,284,0,false,2026-12-08
-1206,Stade d'Abidjan,Ivory Coast,CAF,1085.1,191,0,false,2026-10-25
-1207,Imisli FK,Azerbaijan,UEFA,1084.8,47,0,false,2026-12-05
-1208,Zemun,Serbia,UEFA,1084.3,92,0,false,2026-12-06
-1209,Ayr Utd,Scotland,UEFA,1084,459,0,false,2026-12-05
+1200,Aluminium Arak,Iran,AFC,1086.2,186,0,false,2026-12-04
+1201,Olmaliq,Uzbekistan,AFC,1086.1,355,0,false,2026-12-03
+1202,Ayr Utd,Scotland,UEFA,1085.9,459,0,false,2026-12-05
+1203,Čelik,Bosnia,UEFA,1085.8,136,0,false,2026-12-05
+1204,Teungueth,Senegal,CAF,1085.5,278,0,false,2026-11-08
+1205,Smouha SC,Egypt,CAF,1085.3,389,0,false,2026-12-10
+1206,El Mokawloon,Egypt,CAF,1085.2,284,0,false,2026-12-08
+1207,Stade d'Abidjan,Ivory Coast,CAF,1084.9,191,0,false,2026-10-25
+1208,Zemun,Serbia,UEFA,1084.9,92,0,false,2026-12-06
+1209,Imisli FK,Azerbaijan,UEFA,1084.8,47,0,false,2026-12-05
 1210,ZOB Ahan,Iran,AFC,1083.8,339,0,false,2026-12-03
-1211,Irtysh,Kazakhstan,UEFA,1083.1,195,0,false,2026-10-31
-1212,Abha,Saudi Arabia,AFC,1082.8,168,0,false,2026-12-07
-1213,SJK,Finland,UEFA,1082.1,364,0,false,2026-10-17
-1214,Valmiera / BSS,Latvia,UEFA,1081.8,236,0,false,2026-11-14
-1215,NorthEast United,India,AFC,1081.4,169,0,false,2026-12-06
-1216,Universidad de Concepcion,Chile,CONMEBOL,1081.1,131,0,false,2026-12-06
-1217,Central Espanol,Uruguay,CONMEBOL,1080.8,37,0,true,2026-11-20
-1218,Khenchela,Algeria,CAF,1080.4,132,0,false,2026-12-04
+1211,Abha,Saudi Arabia,AFC,1082.5,169,0,false,2026-12-10
+1212,NorthEast United,India,AFC,1081.4,169,0,false,2026-12-06
+1213,Irtysh,Kazakhstan,UEFA,1081.2,195,0,false,2026-10-31
+1214,Universidad de Concepcion,Chile,CONMEBOL,1081.1,131,0,false,2026-12-06
+1215,SJK,Finland,UEFA,1081,364,0,false,2026-10-17
+1216,Central Espanol,Uruguay,CONMEBOL,1080.8,37,0,true,2026-11-20
+1217,Valmiera / BSS,Latvia,UEFA,1080.4,236,0,false,2026-11-14
+1218,Khenchela,Algeria,CAF,1080.2,132,0,false,2026-12-04
 1219,Warriors,Hong Kong,AFC,1080.2,177,0,false,2026-11-20
-1220,Ben Aknoun,Algeria,CAF,1080,72,0,false,2026-12-06
-1221,MVV,Netherlands,UEFA,1079.5,402,0,false,2026-12-04
-1222,Qabala,Azerbaijan,UEFA,1079.2,356,0,false,2026-12-05
-1223,AFC Wimbledon,England,UEFA,1079.2,566,0,false,2026-12-01
-1224,Gorée,Senegal,CAF,1079.2,233,0,false,2026-11-07
-1225,Hearts of Oak,Ghana,CAF,1078.9,341,0,false,2026-12-06
-1226,Radnik Bijeljina,Bosnia,UEFA,1078,275,0,false,2026-12-05
-1227,HB Torshavn,Faroe Islands,UEFA,1077.4,348,0,false,2026-10-31
+1220,Ben Aknoun,Algeria,CAF,1079.8,72,0,false,2026-12-06
+1221,Qabala,Azerbaijan,UEFA,1079.2,356,0,false,2026-12-05
+1222,AFC Wimbledon,England,UEFA,1079.2,566,0,false,2026-12-01
+1223,Gorée,Senegal,CAF,1079,233,0,false,2026-11-07
+1224,Hearts of Oak,Ghana,CAF,1078.8,341,0,false,2026-12-06
+1225,MVV,Netherlands,UEFA,1078.1,402,0,false,2026-12-04
+1226,HB Torshavn,Faroe Islands,UEFA,1077.4,348,0,false,2026-10-31
+1227,Radnik Bijeljina,Bosnia,UEFA,1077.2,275,0,false,2026-12-05
 1228,Al Wakrah,Qatar,AFC,1077,225,0,false,2026-12-05
 1229,Vanspor FK,Turkey,UEFA,1076.7,56,0,false,2026-12-07
-1230,Bendel Insurance,Nigeria,CAF,1076.3,179,0,false,2026-12-06
-1231,MB Rouisset,Algeria,CAF,1076.2,42,0,false,2026-12-04
-1232,Simba,Congo DR,CAF,1075.7,196,0,false,2026-12-08
-1233,Tianjin Teda,China,AFC,1075.4,315,0,false,2026-11-08
-1234,US Ben Guerdane,Tunisia,CAF,1074.8,316,0,false,2026-12-06
-1235,Teuta Durrës,Albania,UEFA,1074.6,388,0,false,2026-12-07
+1230,Bendel Insurance,Nigeria,CAF,1076.2,179,0,false,2026-12-06
+1231,MB Rouisset,Algeria,CAF,1076,42,0,false,2026-12-04
+1232,Teuta Durrës,Albania,UEFA,1075.7,388,0,false,2026-12-07
+1233,Simba,Congo DR,CAF,1075.6,196,0,false,2026-12-08
+1234,Tianjin Teda,China,AFC,1075.4,315,0,false,2026-11-08
+1235,US Ben Guerdane,Tunisia,CAF,1074.6,316,0,false,2026-12-06
 1236,Alianza Atletico,Peru,CONMEBOL,1073.3,297,0,false,2026-11-18
 1237,Bromley,England,UEFA,1073.2,531,0,false,2026-12-01
 1238,Petrovac,Montenegro,UEFA,1072.5,306,0,false,2026-12-09
 1239,Fram Reykjavik,Iceland,UEFA,1072.2,135,0,false,2026-10-24
-1240,Wellington Phoenix,Australia,AFC,1072.2,303,0,false,2026-12-06
-1241,Siwelele,South Africa,CAF,1071.8,41,0,false,2026-12-08
-1242,Gnistan,Finland,UEFA,1071.7,95,0,false,2026-11-08
-1243,TS Galaxy,South Africa,CAF,1071.5,196,0,false,2026-12-06
-1244,Kheybar Khorramabad,Iran,AFC,1071.3,67,0,false,2026-12-05
-1245,RSC Anderlecht II,Belgium,UEFA,1071,135,0,false,2026-12-06
-1246,Leningradets,Russia,UEFA,1070.8,58,0,false,2026-12-05
-1247,Olympic Azzaweya,Libya,CAF,1070.6,158,0,false,2026-12-04
-1248,Moghreb Tetouan,Morocco,CAF,1070.6,257,0,false,2026-11-07
+1240,Wellington Phoenix,Australia,AFC,1072.1,303,0,false,2026-12-06
+1241,Siwelele,South Africa,CAF,1071.7,41,0,false,2026-12-08
+1242,TS Galaxy,South Africa,CAF,1071.4,196,0,false,2026-12-06
+1243,Kheybar Khorramabad,Iran,AFC,1071.3,67,0,false,2026-12-05
+1244,RSC Anderlecht II,Belgium,UEFA,1071,135,0,false,2026-12-06
+1245,Leningradets,Russia,UEFA,1070.8,58,0,false,2026-12-05
+1246,Gnistan,Finland,UEFA,1070.6,95,0,false,2026-11-08
+1247,Olympic Azzaweya,Libya,CAF,1070.5,158,0,false,2026-12-04
+1248,Moghreb Tetouan,Morocco,CAF,1070.5,257,0,false,2026-11-07
 1249,Western Sydney Wanderers,Australia,AFC,1070,308,0,false,2026-12-05
 1250,Persebaya Surabaya,Indonesia,AFC,1069.7,253,0,false,2026-12-09
-1251,Polokwane City,South Africa,CAF,1069.7,220,0,false,2026-12-05
+1251,Polokwane City,South Africa,CAF,1069.6,220,0,false,2026-12-05
 1252,Odisha,India,AFC,1069.6,155,0,false,2026-12-09
 1253,Sitra,Bahrain,AFC,1069.3,100,0,false,2026-12-03
 1254,FC Minsk,Belarus,UEFA,1069.1,353,0,false,2026-11-28
-1255,Génération Foot,Senegal,CAF,1068.8,273,0,false,2026-11-08
-1256,CS Manika,Congo DR,CAF,1068.7,38,0,true,2026-12-01
+1255,Génération Foot,Senegal,CAF,1068.7,273,0,false,2026-11-08
+1256,CS Manika,Congo DR,CAF,1068.6,38,0,true,2026-12-01
 1257,Kazma,Kuwait,AFC,1068.4,263,0,false,2026-12-04
-1258,Binga,Mali,CAF,1065.9,122,0,false,2026-11-22
-1259,Municipal Limeño,El Salvador,CONCACAF,1065.6,430,0,false,2026-11-21
-1260,Helmond Sport,Netherlands,UEFA,1065.4,396,0,false,2026-12-04
-1261,Dynamo de Douala,Cameroon,CAF,1065.4,88,0,false,2026-12-03
-1262,Mura,Slovenia,UEFA,1065.3,327,0,false,2026-12-04
-1263,Al-Shabab,Oman,AFC,1065.1,180,0,false,2026-12-03
-1264,Al-Gharafa,Qatar,AFC,1064.9,300,0,false,2026-12-08
-1265,SC Delhi,India,AFC,1064.7,20,0,true,2026-11-24
-1266,Club Sp. San Lorenzo,Paraguay,CONMEBOL,1064.6,121,0,false,2026-12-04
-1267,Guabirá,Bolivia,CONMEBOL,1064.3,339,0,false,2026-12-06
-1268,Military Union SC,Libya,CAF,1064.2,27,0,true,2026-12-05
-1269,Inter,El Salvador,CONCACAF,1064.1,68,0,false,2026-11-21
-1270,Al Ittihad,Egypt,CAF,1063.9,374,0,false,2026-12-08
-1271,Blessing,Congo DR,CAF,1063.8,137,0,false,2026-12-08
-1272,Céleste,Congo DR,CAF,1063.4,101,0,false,2026-12-06
-1273,Hamilton Academical,Scotland,UEFA,1063.3,479,0,false,2026-12-05
+1258,SC Delhi,India,AFC,1066.2,21,0,true,2026-12-10
+1259,Mura,Slovenia,UEFA,1065.8,327,0,false,2026-12-04
+1260,Binga,Mali,CAF,1065.7,122,0,false,2026-11-22
+1261,Municipal Limeño,El Salvador,CONCACAF,1065.6,430,0,false,2026-11-21
+1262,Helmond Sport,Netherlands,UEFA,1065.4,396,0,false,2026-12-04
+1263,Dynamo de Douala,Cameroon,CAF,1065.2,88,0,false,2026-12-03
+1264,Hamilton Academical,Scotland,UEFA,1065.2,479,0,false,2026-12-05
+1265,Al-Shabab,Oman,AFC,1065.1,180,0,false,2026-12-03
+1266,Al-Gharafa,Qatar,AFC,1064.9,300,0,false,2026-12-08
+1267,Club Sp. San Lorenzo,Paraguay,CONMEBOL,1064.6,121,0,false,2026-12-04
+1268,Guabirá,Bolivia,CONMEBOL,1064.3,339,0,false,2026-12-06
+1269,Military Union SC,Libya,CAF,1064.1,27,0,true,2026-12-05
+1270,Inter,El Salvador,CONCACAF,1064.1,68,0,false,2026-11-21
+1271,Al Ittihad,Egypt,CAF,1063.8,374,0,false,2026-12-08
+1272,Blessing,Congo DR,CAF,1063.7,137,0,false,2026-12-08
+1273,Céleste,Congo DR,CAF,1063.3,101,0,false,2026-12-06
 1274,Dalian Zhixing,China,AFC,1062.9,60,0,false,2026-11-08
-1275,Ikorodu City,Nigeria,CAF,1062.2,92,0,false,2026-12-06
+1275,Ikorodu City,Nigeria,CAF,1062.1,92,0,false,2026-12-06
 1276,Fajr Sepasi,Iran,AFC,1062.1,67,0,false,2026-12-06
-1277,Bravos do Maquis FC,Angola,CAF,1061.5,345,0,false,2026-12-09
-1278,Al Nasr,Oman,AFC,1061.4,272,0,false,2026-12-04
+1277,Al Nasr,Oman,AFC,1061.4,272,0,false,2026-12-04
+1278,Bravos do Maquis FC,Angola,CAF,1061.4,345,0,false,2026-12-09
 1279,Floriana,Malta,UEFA,1060.7,309,0,false,2026-12-05
 1280,Boreham Wood,England,UEFA,1060.7,494,0,false,2026-12-08
-1281,Progreso,Uruguay,CONMEBOL,1060.6,238,0,false,2026-11-19
-1282,Kano Pillars,Nigeria,CAF,1060.5,362,0,false,2026-12-06
+1281,Progreso,Uruguay,CONMEBOL,1060.5,238,0,false,2026-11-19
+1282,Kano Pillars,Nigeria,CAF,1060.4,362,0,false,2026-12-06
 1283,Waterford,Ireland,UEFA,1060.3,202,0,false,2026-10-30
 1284,Viettel,Vietnam,AFC,1060.2,206,0,false,2026-12-07
-1285,Jaguares,Colombia,CONMEBOL,1059.8,378,0,false,2026-11-14
+1285,Jaguares,Colombia,CONMEBOL,1059.7,378,0,false,2026-11-14
 1286,Walsall,England,UEFA,1059.6,563,0,false,2026-12-05
-1287,Al-Hilal Omdurman II,Sudan,CAF,1059.5,20,0,true,2026-12-05
-1288,Deportivo San Pedro,Guatemala,CONCACAF,1059.5,22,0,true,2026-11-28
+1287,Deportivo San Pedro,Guatemala,CONCACAF,1059.5,22,0,true,2026-11-28
+1288,Al-Hilal Omdurman II,Sudan,CAF,1059.4,20,0,true,2026-12-05
 1289,Ajman,United Arab Emirates,AFC,1059.1,232,0,false,2026-12-04
 1290,Adelaide United,Australia,AFC,1058.7,325,0,false,2026-12-06
 1291,Caracas FC,Venezuela,CONMEBOL,1058.2,480,0,false,2026-11-21
@@ -1294,436 +1294,436 @@ rank,name,country,confederation,rating,games,xconf_games,provisional,last_match
 1293,Oriente Petrolero,Bolivia,CONMEBOL,1057.3,352,0,false,2026-12-05
 1294,Buducnost Podgorica,Montenegro,UEFA,1057.2,338,0,false,2026-12-09
 1295,IA Akranes,Iceland,UEFA,1056.6,214,0,false,2026-10-24
-1296,Atyrau,Kazakhstan,UEFA,1056.5,321,0,false,2026-10-31
-1297,Petrojet,Egypt,CAF,1056.3,203,0,false,2026-11-25
-1298,Al Salmiyah,Kuwait,AFC,1055.8,269,0,false,2026-12-06
-1299,Vushtrria,Kosovo,UEFA,1055.1,51,0,false,2026-12-06
-1300,Al Karkh,Iraq,AFC,1055,244,0,false,2026-12-05
-1301,Panthère,Cameroon,CAF,1054.7,172,0,false,2026-12-06
-1302,TransINVEST Vilnius,Lithuania,UEFA,1054.2,72,0,false,2026-11-08
-1303,Kalju Nomme,Estonia,UEFA,1053.8,453,0,false,2026-11-07
-1304,Crewe,England,UEFA,1053.1,558,0,false,2026-12-06
-1305,Qatar SC,Qatar,AFC,1052.9,236,0,false,2026-12-05
-1306,ASO Chlef,Algeria,CAF,1052.6,227,0,false,2026-12-05
+1296,Al Salmiyah,Kuwait,AFC,1055.8,269,0,false,2026-12-06
+1297,Vushtrria,Kosovo,UEFA,1055.1,51,0,false,2026-12-06
+1298,Al Karkh,Iraq,AFC,1055,244,0,false,2026-12-05
+1299,Atyrau,Kazakhstan,UEFA,1054.6,321,0,false,2026-10-31
+1300,Panthère,Cameroon,CAF,1054.5,172,0,false,2026-12-06
+1301,Kalju Nomme,Estonia,UEFA,1053.8,453,0,false,2026-11-07
+1302,Crewe,England,UEFA,1053.1,558,0,false,2026-12-06
+1303,Qatar SC,Qatar,AFC,1052.9,236,0,false,2026-12-05
+1304,Petrojet,Egypt,CAF,1052.9,204,0,false,2026-12-10
+1305,TransINVEST Vilnius,Lithuania,UEFA,1052.9,72,0,false,2026-11-08
+1306,Chennaiyin,India,AFC,1052.8,176,0,false,2026-12-10
 1307,Larne,Northern Ireland,UEFA,1052.5,319,0,false,2026-12-08
-1308,Real Potosí,Bolivia,CONMEBOL,1051.6,184,0,false,2026-12-07
-1309,Samartex,Ghana,CAF,1051.1,153,0,false,2026-12-06
-1310,SOA,Ivory Coast,CAF,1049.8,269,0,false,2026-11-05
-1311,AC Oulu,Finland,UEFA,1049.3,173,0,false,2026-11-08
-1312,Bhayangkara FC,Indonesia,AFC,1049.2,254,0,false,2026-12-09
-1313,Lokomotiv,Uzbekistan,AFC,1048.9,318,0,false,2026-12-03
-1314,Feronikeli,Kosovo,UEFA,1048.8,200,0,false,2026-12-06
-1315,AJEL,Senegal,CAF,1048.7,63,0,false,2026-11-07
-1316,Al-Madina,Libya,CAF,1048.5,157,0,false,2026-12-03
-1317,Radomlje,Slovenia,UEFA,1048.2,196,0,false,2026-12-06
-1318,Shooting Stars,Nigeria,CAF,1048,263,0,false,2026-12-06
-1319,Malavan,Iran,AFC,1046.5,127,0,false,2026-12-05
-1320,Chippa United,South Africa,CAF,1046.1,311,0,false,2026-12-04
-1321,KA Akureyri,Iceland,UEFA,1045.7,249,0,false,2026-10-24
-1322,Nasarawa United,Nigeria,CAF,1045.2,332,0,false,2026-12-04
-1323,Baranovichi,Belarus,UEFA,1045.1,30,0,true,2026-11-29
-1324,Yunnan Yukun,China,AFC,1044.8,60,0,false,2026-11-08
-1325,Union Cocle,Panama,CONCACAF,1044.8,33,0,true,2026-11-14
-1326,Galway United,Ireland,UEFA,1044.7,108,0,false,2026-10-30
-1327,Canon,Cameroon,CAF,1044.6,251,0,false,2026-12-03
-1328,Hai Phong,Vietnam,AFC,1044.5,300,0,false,2026-12-06
-1329,Jong Utrecht,Netherlands,UEFA,1044.5,389,0,false,2026-12-07
-1330,Al Ahli Wad Medani,Sudan,CAF,1044.3,108,0,false,2026-12-09
-1331,Prachuap,Thailand,AFC,1044.3,254,0,false,2026-12-07
-1332,Altay,Kazakhstan,UEFA,1043.7,30,0,true,2026-10-31
-1333,Mornar,Montenegro,UEFA,1043.7,244,0,false,2026-12-06
-1334,Desportivo Huíla,Angola,CAF,1043.6,345,0,false,2026-12-05
-1335,Lahti,Finland,UEFA,1043.2,323,0,false,2026-10-17
-1336,Central Coast Mariners,Australia,AFC,1043,327,0,false,2026-11-28
-1337,Fleetwood Town,England,UEFA,1042.7,566,0,false,2026-12-01
-1338,Chennaiyin,India,AFC,1042.1,175,0,false,2026-12-06
-1339,GAP Connah S Quay FC,Wales,UEFA,1041.6,391,0,false,2026-12-04
-1340,Dreams,Ghana,CAF,1041.6,290,0,false,2026-12-05
-1341,FH hafnarfjordur,Iceland,UEFA,1041.3,284,0,false,2026-10-24
-1342,Persita,Indonesia,AFC,1041.3,185,0,false,2026-12-06
-1343,Atlético Choloma,Honduras,CONCACAF,1040.7,56,0,false,2026-11-29
-1344,Mosul,Iraq,AFC,1040.4,54,0,false,2026-12-03
+1308,ASO Chlef,Algeria,CAF,1052.4,227,0,false,2026-12-05
+1309,Persita,Indonesia,AFC,1051.9,186,0,false,2026-12-10
+1310,Real Potosí,Bolivia,CONMEBOL,1051.6,184,0,false,2026-12-07
+1311,Samartex,Ghana,CAF,1051,153,0,false,2026-12-06
+1312,SOA,Ivory Coast,CAF,1049.6,269,0,false,2026-11-05
+1313,Bhayangkara FC,Indonesia,AFC,1049.2,254,0,false,2026-12-09
+1314,Lokomotiv,Uzbekistan,AFC,1048.9,318,0,false,2026-12-03
+1315,Feronikeli,Kosovo,UEFA,1048.8,200,0,false,2026-12-06
+1316,Radomlje,Slovenia,UEFA,1048.7,196,0,false,2026-12-06
+1317,AJEL,Senegal,CAF,1048.5,63,0,false,2026-11-07
+1318,Al-Merreikh II,Sudan,CAF,1048.3,21,0,true,2026-12-10
+1319,Al-Madina,Libya,CAF,1048.3,157,0,false,2026-12-03
+1320,AC Oulu,Finland,UEFA,1048.2,173,0,false,2026-11-08
+1321,Shooting Stars,Nigeria,CAF,1047.8,263,0,false,2026-12-06
+1322,Malavan,Iran,AFC,1046.5,127,0,false,2026-12-05
+1323,Chippa United,South Africa,CAF,1045.9,311,0,false,2026-12-04
+1324,KA Akureyri,Iceland,UEFA,1045.7,249,0,false,2026-10-24
+1325,Baranovichi,Belarus,UEFA,1045.1,30,0,true,2026-11-29
+1326,Nasarawa United,Nigeria,CAF,1045,332,0,false,2026-12-04
+1327,Union Cocle,Panama,CONCACAF,1044.8,33,0,true,2026-11-14
+1328,Yunnan Yukun,China,AFC,1044.8,60,0,false,2026-11-08
+1329,Galway United,Ireland,UEFA,1044.7,108,0,false,2026-10-30
+1330,Hai Phong,Vietnam,AFC,1044.5,300,0,false,2026-12-06
+1331,Jong Utrecht,Netherlands,UEFA,1044.5,389,0,false,2026-12-07
+1332,Canon,Cameroon,CAF,1044.5,251,0,false,2026-12-03
+1333,Prachuap,Thailand,AFC,1044.3,254,0,false,2026-12-07
+1334,Al Ahli Wad Medani,Sudan,CAF,1044.2,108,0,false,2026-12-09
+1335,Mornar,Montenegro,UEFA,1043.7,245,0,false,2026-12-10
+1336,Desportivo Huíla,Angola,CAF,1043.5,345,0,false,2026-12-05
+1337,Central Coast Mariners,Australia,AFC,1043,327,0,false,2026-11-28
+1338,Fleetwood Town,England,UEFA,1042.7,566,0,false,2026-12-01
+1339,Lahti,Finland,UEFA,1042.1,323,0,false,2026-10-17
+1340,Altay,Kazakhstan,UEFA,1041.8,30,0,true,2026-10-31
+1341,GAP Connah S Quay FC,Wales,UEFA,1041.6,391,0,false,2026-12-04
+1342,Dreams,Ghana,CAF,1041.4,290,0,false,2026-12-05
+1343,FH hafnarfjordur,Iceland,UEFA,1041.3,284,0,false,2026-10-24
+1344,Atlético Choloma,Honduras,CONCACAF,1040.7,56,0,false,2026-11-29
 1345,Dunbeholden,Jamaica,CONCACAF,1040.1,239,0,false,2026-11-15
 1346,Marquense,Guatemala,CONCACAF,1039.9,242,0,false,2026-11-28
 1347,Aurora,Guatemala,CONCACAF,1039.7,70,0,false,2026-11-28
-1348,Drogheda United,Ireland,UEFA,1039,218,0,false,2026-11-07
-1349,KRC Genk II,Belgium,UEFA,1038.7,136,0,false,2026-12-05
-1350,Ulytau,Kazakhstan,UEFA,1038.5,56,0,false,2026-10-31
-1351,Rotherham,England,UEFA,1038.1,552,0,false,2026-12-05
-1352,Tirana,Albania,UEFA,1037.8,354,0,false,2026-12-06
+1348,Mosul,Iraq,AFC,1039.3,55,0,false,2026-12-10
+1349,Drogheda United,Ireland,UEFA,1039,218,0,false,2026-11-07
+1350,Tirana,Albania,UEFA,1038.9,354,0,false,2026-12-06
+1351,KRC Genk II,Belgium,UEFA,1038.7,136,0,false,2026-12-05
+1352,Rotherham,England,UEFA,1038.1,552,0,false,2026-12-05
 1353,Geylang International,Singapore,AFC,1037.7,244,0,false,2026-11-27
-1354,Kaisar,Kazakhstan,UEFA,1037.5,286,0,false,2026-10-31
-1355,Aduana Stars,Ghana,CAF,1037.4,341,0,false,2026-12-05
-1356,Asante Kotoko,Ghana,CAF,1037.3,356,0,false,2026-12-06
-1357,Sagrada Esperança,Angola,CAF,1037.3,376,0,false,2026-12-09
-1358,Al-Merreikh II,Sudan,CAF,1037.1,20,0,true,2026-12-05
-1359,Richards Bay,South Africa,CAF,1036.7,136,0,false,2026-12-06
-1360,Stella,Ivory Coast,CAF,1035.9,163,0,false,2026-11-05
+1354,Aduana Stars,Ghana,CAF,1037.3,341,0,false,2026-12-05
+1355,Asante Kotoko,Ghana,CAF,1037.2,356,0,false,2026-12-06
+1356,Unisport Bafang,Cameroon,CAF,1037.2,154,0,false,2026-12-10
+1357,Sagrada Esperança,Angola,CAF,1037.1,376,0,false,2026-12-09
+1358,Arbroath,Scotland,UEFA,1036.6,451,0,false,2026-12-05
+1359,Ulytau,Kazakhstan,UEFA,1036.6,56,0,false,2026-10-31
+1360,Richards Bay,South Africa,CAF,1036.6,136,0,false,2026-12-06
 1361,Dinamo Samarqand,Uzbekistan,AFC,1035.9,198,0,false,2026-12-03
-1362,Anges Verts,Congo DR,CAF,1035.9,74,0,false,2026-12-06
-1363,Barau FC,Nigeria,CAF,1035.6,54,0,false,2026-12-06
-1364,Flora Tallinn,Estonia,UEFA,1035.5,473,0,false,2026-11-07
-1365,Recreativo da Caála,Angola,CAF,1035.4,228,0,false,2026-12-05
-1366,Arbroath,Scotland,UEFA,1034.7,451,0,false,2026-12-05
-1367,Sutjeska,Montenegro,UEFA,1034.3,337,0,false,2026-12-09
-1368,Paykan,Iran,AFC,1034.1,277,0,false,2026-12-04
-1369,El Gouna FC,Egypt,CAF,1034,238,0,false,2026-12-08
-1370,Arema FC,Indonesia,AFC,1033.4,288,0,false,2026-12-09
-1371,Plateau United,Nigeria,CAF,1033.1,380,0,false,2026-12-06
-1372,VPS,Finland,UEFA,1032.8,314,0,false,2026-11-08
-1373,Bechem United,Ghana,CAF,1032.6,339,0,false,2026-12-05
-1374,CA Bizertin,Tunisia,CAF,1032.6,297,0,false,2026-12-06
+1362,Stella,Ivory Coast,CAF,1035.7,163,0,false,2026-11-05
+1363,Anges Verts,Congo DR,CAF,1035.7,74,0,false,2026-12-06
+1364,Kaisar,Kazakhstan,UEFA,1035.6,286,0,false,2026-10-31
+1365,Barau FC,Nigeria,CAF,1035.5,54,0,false,2026-12-06
+1366,Flora Tallinn,Estonia,UEFA,1035.5,473,0,false,2026-11-07
+1367,Recreativo da Caála,Angola,CAF,1035.3,228,0,false,2026-12-05
+1368,Sutjeska,Montenegro,UEFA,1034.3,337,0,false,2026-12-09
+1369,Paykan,Iran,AFC,1034.1,277,0,false,2026-12-04
+1370,El Gouna FC,Egypt,CAF,1033.9,238,0,false,2026-12-08
+1371,Arema FC,Indonesia,AFC,1033.4,288,0,false,2026-12-09
+1372,Plateau United,Nigeria,CAF,1032.9,380,0,false,2026-12-06
+1373,Bechem United,Ghana,CAF,1032.5,339,0,false,2026-12-05
+1374,CA Bizertin,Tunisia,CAF,1032.4,297,0,false,2026-12-06
 1375,Qingdao Youth Island,China,AFC,1032.3,90,0,false,2026-11-08
-1376,Turku PS,Finland,UEFA,1032.3,86,0,false,2026-10-17
-1377,El Geish,Egypt,CAF,1032.2,375,0,false,2026-12-08
-1378,Ashanti Gold,Ghana,CAF,1032.1,207,0,false,2026-12-06
-1379,Al Ta'awon,Libya,CAF,1032.1,135,0,false,2026-12-03
-1380,Derry City,Ireland,UEFA,1032,289,0,false,2026-10-30
-1381,Kaspiy,Kazakhstan,UEFA,1031.9,128,0,false,2026-10-31
-1382,Al-Hidd,Bahrain,AFC,1031.5,199,0,false,2026-12-04
-1383,BFC Daugavpils,Latvia,UEFA,1031,322,0,false,2026-11-08
-1384,Interclube,Angola,CAF,1030.2,350,0,false,2026-12-05
-1385,USFAS Bamako,Mali,CAF,1029.7,249,0,false,2026-11-21
-1386,Song Lam Nghe An,Vietnam,AFC,1029.6,296,0,false,2026-12-06
-1387,Malacateco,Guatemala,CONCACAF,1029.3,507,0,false,2026-11-28
-1388,Henan Jianye,China,AFC,1028.9,315,0,false,2026-11-08
-1389,Platense FC,Honduras,CONCACAF,1028.3,313,0,false,2026-11-29
-1390,Unisport Bafang,Cameroon,CAF,1028.1,153,0,false,2026-12-02
-1391,Al Shahaniya,Qatar,AFC,1027.9,128,0,false,2026-12-04
-1392,Mouna,Ivory Coast,CAF,1027.7,95,0,false,2026-10-23
-1393,Marumo Gallants,South Africa,CAF,1027.3,181,0,false,2026-12-04
-1394,Ghazl El Mehalla,Egypt,CAF,1027,203,0,false,2026-11-25
+1376,El Geish,Egypt,CAF,1032.1,375,0,false,2026-12-08
+1377,Derry City,Ireland,UEFA,1032,289,0,false,2026-10-30
+1378,Ashanti Gold,Ghana,CAF,1032,207,0,false,2026-12-06
+1379,Al Ta'awon,Libya,CAF,1031.9,135,0,false,2026-12-03
+1380,VPS,Finland,UEFA,1031.7,314,0,false,2026-11-08
+1381,Al-Hidd,Bahrain,AFC,1031.5,199,0,false,2026-12-04
+1382,Turku PS,Finland,UEFA,1031.2,86,0,false,2026-10-17
+1383,Interclube,Angola,CAF,1030,350,0,false,2026-12-05
+1384,Kaspiy,Kazakhstan,UEFA,1030,128,0,false,2026-10-31
+1385,Etoile de Kivu,Congo DR,CAF,1029.8,97,0,false,2026-12-10
+1386,BFC Daugavpils,Latvia,UEFA,1029.6,322,0,false,2026-11-08
+1387,USFAS Bamako,Mali,CAF,1029.6,249,0,false,2026-11-21
+1388,Song Lam Nghe An,Vietnam,AFC,1029.6,296,0,false,2026-12-06
+1389,Malacateco,Guatemala,CONCACAF,1029.3,507,0,false,2026-11-28
+1390,Henan Jianye,China,AFC,1028.9,315,0,false,2026-11-08
+1391,Platense FC,Honduras,CONCACAF,1028.3,313,0,false,2026-11-29
+1392,Al Shahaniya,Qatar,AFC,1027.9,128,0,false,2026-12-04
+1393,Mouna,Ivory Coast,CAF,1027.6,95,0,false,2026-10-23
+1394,Marumo Gallants,South Africa,CAF,1027.2,181,0,false,2026-12-04
 1395,Terengganu,Malaysia,AFC,1026.3,209,0,false,2026-11-28
 1396,Perez Zeledon,Costa Rica,CONCACAF,1026.2,448,0,false,2026-11-29
-1397,Etoile de Kivu,Congo DR,CAF,1025.9,96,0,false,2026-12-02
-1398,ES Zarzis,Tunisia,CAF,1025.8,178,0,false,2026-12-05
-1399,Sport Boys,Peru,CONMEBOL,1025,309,0,false,2026-11-15
-1400,Nassaji Mazandaran,Iran,AFC,1024.9,231,0,false,2026-12-04
-1401,Club Deportivo Los Chankas,Peru,CONMEBOL,1024.2,103,0,false,2026-11-16
+1397,ES Zarzis,Tunisia,CAF,1025.6,178,0,false,2026-12-05
+1398,Sport Boys,Peru,CONMEBOL,1025,309,0,false,2026-11-15
+1399,Nassaji Mazandaran,Iran,AFC,1024.9,231,0,false,2026-12-04
+1400,Club Deportivo Los Chankas,Peru,CONMEBOL,1024.2,103,0,false,2026-11-16
+1401,Ghazl El Mehalla,Egypt,CAF,1024.1,204,0,false,2026-12-10
 1402,Persepam Madura Utd,Indonesia,AFC,1024,292,0,false,2026-12-08
-1403,Alittihad Misurata,Libya,CAF,1023.9,152,0,false,2026-12-02
-1404,Al Minaa Basra,Iraq,AFC,1022.7,212,0,false,2026-12-03
-1405,Chapelton,Jamaica,CONCACAF,1022.7,114,0,false,2026-11-15
-1406,ES Metlaoui,Tunisia,CAF,1022.4,298,0,false,2026-12-06
+1403,Alittihad Misurata,Libya,CAF,1023.7,152,0,false,2026-12-02
+1404,Macva,Serbia,UEFA,1022.9,162,0,false,2026-12-06
+1405,Al Minaa Basra,Iraq,AFC,1022.7,212,0,false,2026-12-03
+1406,Chapelton,Jamaica,CONCACAF,1022.7,114,0,false,2026-11-15
 1407,Esteghlal Khuzestan,Iran,AFC,1022.4,195,0,false,2026-12-06
-1408,Macva,Serbia,UEFA,1022.3,162,0,false,2026-12-06
-1409,Kabuscorp,Angola,CAF,1022.2,270,0,false,2026-12-05
-1410,Al Ahli,Bahrain,AFC,1022,187,0,false,2026-12-03
+1408,ES Metlaoui,Tunisia,CAF,1022.3,298,0,false,2026-12-06
+1409,Al Ahli,Bahrain,AFC,1022,187,0,false,2026-12-03
+1410,Kabuscorp,Angola,CAF,1022,270,0,false,2026-12-05
 1411,Khorfakkan,United Arab Emirates,AFC,1021.7,184,0,false,2026-12-05
-1412,Al Hilal Port Sudan,Sudan,CAF,1021.6,122,0,false,2026-12-07
+1412,Al Hilal Port Sudan,Sudan,CAF,1021.5,122,0,false,2026-12-07
 1413,Otrant-Olympic,Montenegro,UEFA,1021.1,57,0,false,2026-12-08
 1414,Fanja,Oman,AFC,1020.9,112,0,false,2026-12-03
-1415,Katsina United,Nigeria,CAF,1020.4,313,0,false,2026-12-06
-1416,Portuguesa FC,Venezuela,CONMEBOL,1020.3,388,0,false,2026-11-21
-1417,Tanganyika,Congo DR,CAF,1019.9,77,0,false,2026-12-08
-1418,UNA Strassen,Luxembourg,UEFA,1019.9,324,0,false,2026-12-06
+1415,Portuguesa FC,Venezuela,CONMEBOL,1020.3,388,0,false,2026-11-21
+1416,Katsina United,Nigeria,CAF,1020.3,313,0,false,2026-12-06
+1417,UNA Strassen,Luxembourg,UEFA,1019.9,324,0,false,2026-12-06
+1418,Tanganyika,Congo DR,CAF,1019.7,77,0,false,2026-12-08
 1419,Diyala,Iraq,AFC,1019.7,92,0,false,2026-12-05
-1420,ADT,Peru,CONMEBOL,1019.3,177,0,false,2026-11-16
-1421,Al Jazeera,Jordan,AFC,1019.1,235,0,false,2026-12-03
-1422,Marsaxlokk,Malta,UEFA,1018.4,137,0,false,2026-12-06
-1423,Atletico Grau,Peru,CONMEBOL,1018.3,213,0,false,2026-11-16
-1424,Partizani,Albania,UEFA,1018.1,416,0,false,2026-12-06
+1420,ADT,Peru,CONMEBOL,1019.2,177,0,false,2026-11-16
+1421,Partizani,Albania,UEFA,1019.2,416,0,false,2026-12-06
+1422,Al Jazeera,Jordan,AFC,1019.1,235,0,false,2026-12-03
+1423,Marsaxlokk,Malta,UEFA,1018.4,137,0,false,2026-12-06
+1424,Atletico Grau,Peru,CONMEBOL,1018.3,213,0,false,2026-11-16
 1425,Newcastle Jets,Australia,AFC,1017.7,307,0,false,2026-12-01
 1426,Dundalk,Ireland,UEFA,1017.2,280,0,false,2026-10-30
 1427,Morton,Scotland,UEFA,1017.1,454,0,false,2026-12-05
-1428,Wally Daan,Senegal,CAF,1016.3,64,0,false,2026-11-07
-1429,Boluspor,Turkey,UEFA,1016.2,435,0,false,2026-12-06
-1430,Sliema Wanderers,Malta,UEFA,1016.1,264,0,false,2026-12-05
-1431,Tekstilshchik,Russia,UEFA,1015.9,137,0,false,2026-12-06
-1432,Blooming,Bolivia,CONMEBOL,1015.9,346,0,false,2026-12-07
-1433,Saint-Luc,Congo DR,CAF,1015.8,39,0,true,2026-12-08
-1434,Kuala Lumpur FA,Malaysia,AFC,1015.4,178,0,false,2026-12-06
-1435,Hồng Lĩnh Hà Tĩnh,Vietnam,AFC,1015.4,165,0,false,2026-12-05
-1436,Berekum Chelsea,Ghana,CAF,1015.2,337,0,false,2026-12-06
-1437,Banga,Lithuania,UEFA,1014.8,236,0,false,2026-11-08
-1438,Dacia-Buiucani,Moldova,UEFA,1014.8,160,0,false,2026-12-05
-1439,Sloga Doboj,Bosnia,UEFA,1014.4,152,0,false,2026-12-06
-1440,Valletta FC,Malta,UEFA,1014.3,280,0,false,2026-12-06
-1441,Thanh Hóa,Vietnam,AFC,1013.4,214,0,false,2026-12-06
-1442,Al Salt,Jordan,AFC,1013.3,173,0,false,2026-12-03
-1443,Al Kahrabaa,Iraq,AFC,1013.2,256,0,false,2026-12-05
-1444,FC Differdange 03,Luxembourg,UEFA,1012.9,343,0,false,2026-12-09
-1445,Birkirkara,Malta,UEFA,1012.4,308,0,false,2026-12-06
+1428,Wally Daan,Senegal,CAF,1016.2,64,0,false,2026-11-07
+1429,Sliema Wanderers,Malta,UEFA,1016.1,264,0,false,2026-12-05
+1430,Tekstilshchik,Russia,UEFA,1015.9,137,0,false,2026-12-06
+1431,Blooming,Bolivia,CONMEBOL,1015.9,346,0,false,2026-12-07
+1432,Saint-Luc,Congo DR,CAF,1015.6,39,0,true,2026-12-08
+1433,Kuala Lumpur FA,Malaysia,AFC,1015.4,178,0,false,2026-12-06
+1434,Hồng Lĩnh Hà Tĩnh,Vietnam,AFC,1015.4,165,0,false,2026-12-05
+1435,Berekum Chelsea,Ghana,CAF,1015.1,337,0,false,2026-12-06
+1436,Dacia-Buiucani,Moldova,UEFA,1014.8,160,0,false,2026-12-05
+1437,Valletta FC,Malta,UEFA,1014.3,280,0,false,2026-12-06
+1438,Sloga Doboj,Bosnia,UEFA,1013.7,152,0,false,2026-12-06
+1439,Banga,Lithuania,UEFA,1013.5,236,0,false,2026-11-08
+1440,Thanh Hóa,Vietnam,AFC,1013.4,214,0,false,2026-12-06
+1441,Al Salt,Jordan,AFC,1013.3,173,0,false,2026-12-03
+1442,Al Kahrabaa,Iraq,AFC,1013.2,256,0,false,2026-12-05
+1443,FC Differdange 03,Luxembourg,UEFA,1012.9,343,0,false,2026-12-09
+1444,Birkirkara,Malta,UEFA,1012.4,308,0,false,2026-12-06
+1445,Boluspor,Turkey,UEFA,1012.2,436,0,false,2026-12-10
 1446,Caernarfon Town,Wales,UEFA,1012.2,285,0,false,2026-12-05
-1447,Ouakam,Senegal,CAF,1011.9,144,0,false,2026-11-08
+1447,Ouakam,Senegal,CAF,1011.8,144,0,false,2026-11-08
 1448,Molynes United,Jamaica,CONCACAF,1011.7,201,0,false,2026-11-15
-1449,Bibiani Gold Stars,Ghana,CAF,1011.3,184,0,false,2026-12-05
-1450,Swindon Town,England,UEFA,1011.2,547,0,false,2026-12-01
+1449,Swindon Town,England,UEFA,1011.2,547,0,false,2026-12-01
+1450,Bibiani Gold Stars,Ghana,CAF,1011.1,184,0,false,2026-12-05
 1451,Naft Maysan,Iraq,AFC,1010.9,246,0,false,2026-12-05
 1452,Atletico Balboa,El Salvador,CONCACAF,1009.8,22,0,true,2026-11-21
 1453,PSM Makassar,Indonesia,AFC,1009.1,312,0,false,2026-12-08
 1454,Rochdale,England,UEFA,1009,560,0,false,2026-12-05
-1455,Casa Sport,Senegal,CAF,1008.9,265,0,false,2026-11-08
-1456,Abia Warriors,Nigeria,CAF,1008.5,372,0,false,2026-12-06
-1457,Shams Azar Qazvin,Iran,AFC,1008.4,97,0,false,2026-12-05
+1455,Casa Sport,Senegal,CAF,1008.8,265,0,false,2026-11-08
+1456,Shams Azar Qazvin,Iran,AFC,1008.4,97,0,false,2026-12-05
+1457,Abia Warriors,Nigeria,CAF,1008.3,372,0,false,2026-12-06
 1458,Sanat Naft,Iran,AFC,1008.2,255,0,false,2026-12-05
-1459,Niger Tornadoes,Nigeria,CAF,1007.9,309,0,false,2026-12-05
-1460,Sabah FA,Malaysia,AFC,1007.8,145,0,false,2026-12-05
+1459,Sabah FA,Malaysia,AFC,1007.8,145,0,false,2026-12-05
+1460,Niger Tornadoes,Nigeria,CAF,1007.8,309,0,false,2026-12-05
 1461,Baniyas SC,United Arab Emirates,AFC,1007.5,263,0,false,2026-12-05
 1462,Carlisle,England,UEFA,1007.2,566,0,false,2026-12-08
 1463,Linfield,Northern Ireland,UEFA,1007.2,408,0,false,2026-12-05
-1464,Enyimba,Nigeria,CAF,1007,443,0,false,2026-12-06
-1465,Zhetysu,Kazakhstan,UEFA,1006.4,282,0,false,2026-10-31
-1466,Glacis United,Gibraltar,UEFA,1006,132,0,false,2026-12-04
-1467,Al-Ittihad Kalba,United Arab Emirates,AFC,1005.2,236,0,false,2026-12-05
-1468,Diarra,Mali,CAF,1004.1,60,0,false,2026-11-20
-1469,Manama,Bahrain,AFC,1004,194,0,false,2026-12-05
-1470,Heart of Lions,Ghana,CAF,1003.8,145,0,false,2026-12-06
-1471,Sogdiana,Uzbekistan,AFC,1003.7,344,0,false,2026-12-03
+1464,Enyimba,Nigeria,CAF,1006.8,443,0,false,2026-12-06
+1465,Al-Ittihad Kalba,United Arab Emirates,AFC,1005.2,236,0,false,2026-12-05
+1466,Zhetysu,Kazakhstan,UEFA,1004.5,282,0,false,2026-10-31
+1467,Glacis United,Gibraltar,UEFA,1004,132,0,false,2026-12-04
+1468,Manama,Bahrain,AFC,1004,194,0,false,2026-12-05
+1469,Diarra,Mali,CAF,1003.9,60,0,false,2026-11-20
+1470,Sogdiana,Uzbekistan,AFC,1003.7,344,0,false,2026-12-03
+1471,Heart of Lions,Ghana,CAF,1003.6,145,0,false,2026-12-06
 1472,Ho Chi Minh,Vietnam,AFC,1003.1,244,0,false,2026-12-04
 1473,East Riffa,Bahrain,AFC,1003.1,193,0,false,2026-12-05
-1474,Bouaké,Ivory Coast,CAF,1001.5,234,0,false,2026-11-05
+1474,Bouaké,Ivory Coast,CAF,1001.3,234,0,false,2026-11-05
 1475,Independiente Petrolero,Bolivia,CONMEBOL,1001.3,216,0,false,2026-12-07
 1476,Comerciantes Unidos,Peru,CONMEBOL,1001,237,0,false,2026-11-15
-1477,US Tchologo,Ivory Coast,CAF,1000.2,35,0,true,2026-10-25
-1478,CD Lunda-Sul,Angola,CAF,1000,169,0,false,2026-12-08
+1477,US Tchologo,Ivory Coast,CAF,1000.1,35,0,true,2026-10-25
+1478,CD Lunda-Sul,Angola,CAF,999.9,169,0,false,2026-12-08
 1479,Brisbane Roar,Australia,AFC,999.6,317,0,false,2026-11-21
-1480,Colchester,England,UEFA,999.4,546,0,false,2026-12-05
-1481,Sanga Balende,Congo DR,CAF,999.4,172,0,false,2026-12-05
+1480,Airdrie United,Scotland,UEFA,999.5,467,0,false,2026-12-05
+1481,Colchester,England,UEFA,999.4,546,0,false,2026-12-05
 1482,Bahla,Oman,AFC,999.3,164,0,false,2026-12-05
 1483,Virtus,San Marino,UEFA,999.1,273,0,false,2026-12-06
 1484,Gharraf,Iraq,AFC,998.9,54,0,false,2026-12-04
-1485,Bakaridjan,Mali,CAF,998.9,250,0,false,2026-11-21
-1486,DPMM FC Brunei,Singapore,AFC,998.8,187,0,false,2026-12-05
+1485,DPMM FC Brunei,Singapore,AFC,998.8,187,0,false,2026-12-05
+1486,Bakaridjan,Mali,CAF,998.7,250,0,false,2026-11-21
 1487,Oldham,England,UEFA,998.7,553,0,false,2026-12-05
-1488,Monagas SC,Venezuela,CONMEBOL,998.7,395,0,false,2026-11-12
-1489,Arsenal,Belarus,UEFA,998.4,122,0,false,2026-11-28
-1490,FC Renaissance,Congo DR,CAF,998.2,36,0,true,2026-12-09
+1488,Monagas SC,Venezuela,CONMEBOL,998.6,395,0,false,2026-11-12
+1489,Skenderbeu Korce,Albania,UEFA,998.5,331,0,false,2026-12-07
+1490,Arsenal,Belarus,UEFA,998.4,122,0,false,2026-11-28
 1491,Inter Kashi,India,AFC,998.1,20,0,true,2026-12-05
-1492,Malole,Congo DR,CAF,997.9,61,0,false,2026-12-07
-1493,Tabora United,Tanzania,CAF,997.9,105,0,false,2026-12-04
-1494,US Biskra,Algeria,CAF,997.8,226,0,false,2026-12-04
-1495,Airdrie United,Scotland,UEFA,997.6,467,0,false,2026-12-05
-1496,Guédiawaye,Senegal,CAF,997.6,196,0,false,2026-11-08
-1497,Skenderbeu Korce,Albania,UEFA,997.4,331,0,false,2026-12-07
-1498,Juan Pablo II College,Peru,CONMEBOL,997.2,70,0,false,2026-11-15
-1499,Oman Club,Oman,AFC,996.5,243,0,false,2026-12-04
-1500,Balestier Khalsa,Singapore,AFC,996.2,243,0,false,2026-11-28
-1501,FF Jaro,Finland,UEFA,995.9,91,0,false,2026-10-25
-1502,Atlètic Club d'Escaldes,Andorra,UEFA,995.2,203,0,false,2026-12-06
-1503,Treasure Beach,Jamaica,CONCACAF,995.2,75,0,false,2026-11-15
-1504,JKT Tanzania,Tanzania,CAF,995.1,177,0,false,2026-12-05
-1505,Gazelle,Cameroon,CAF,995,110,0,false,2026-12-02
-1506,Jeunesse Sportive Omrane,Tunisia,CAF,994.8,69,0,false,2026-11-29
-1507,Onze Créateurs,Mali,CAF,994.2,265,0,false,2026-11-20
+1492,FC Renaissance,Congo DR,CAF,998,36,0,true,2026-12-09
+1493,Malole,Congo DR,CAF,997.8,61,0,false,2026-12-07
+1494,Tabora United,Tanzania,CAF,997.7,105,0,false,2026-12-04
+1495,US Biskra,Algeria,CAF,997.7,226,0,false,2026-12-04
+1496,Guédiawaye,Senegal,CAF,997.4,196,0,false,2026-11-08
+1497,Juan Pablo II College,Peru,CONMEBOL,997.2,70,0,false,2026-11-15
+1498,Oman Club,Oman,AFC,996.4,243,0,false,2026-12-04
+1499,Balestier Khalsa,Singapore,AFC,996.2,243,0,false,2026-11-28
+1500,Sanga Balende,Congo DR,CAF,995.7,173,0,false,2026-12-10
+1501,Atlètic Club d'Escaldes,Andorra,UEFA,995.2,203,0,false,2026-12-06
+1502,Treasure Beach,Jamaica,CONCACAF,995.2,75,0,false,2026-11-15
+1503,JKT Tanzania,Tanzania,CAF,994.9,177,0,false,2026-12-05
+1504,Gazelle,Cameroon,CAF,994.8,110,0,false,2026-12-02
+1505,FF Jaro,Finland,UEFA,994.8,91,0,false,2026-10-25
+1506,Jeunesse Sportive Omrane,Tunisia,CAF,994.7,69,0,false,2026-11-29
+1507,Onze Créateurs,Mali,CAF,994.1,265,0,false,2026-11-20
 1508,Al Musannah,Oman,AFC,993.9,71,0,false,2026-12-05
 1509,Perth Glory,Australia,AFC,993.8,308,0,false,2026-12-05
-1510,Pikine,Senegal,CAF,993.4,207,0,false,2026-11-07
-1511,Hilal El-Fasher,Sudan,CAF,992.9,184,0,false,2026-12-06
-1512,Aigle Royal,Cameroon,CAF,992.6,186,0,false,2026-11-30
-1513,Lynx,Gibraltar,UEFA,992.3,137,0,false,2026-12-05
-1514,Kun Khalifat FC,Nigeria,CAF,992.1,54,0,false,2026-12-04
-1515,Korhogo,Ivory Coast,CAF,992.1,155,0,false,2026-11-05
-1516,Cacahuatique,El Salvador,CONCACAF,991.7,118,0,false,2026-11-21
-1517,Al Najma,Bahrain,AFC,991.3,188,0,false,2026-12-03
-1518,Kwara United,Nigeria,CAF,990.9,301,0,false,2026-12-06
-1519,Rangers,Congo DR,CAF,990.9,184,0,false,2026-12-05
-1520,ES Agboville,Ivory Coast,CAF,990.8,35,0,true,2026-10-24
-1521,FC Mk de Kinshasa,Congo DR,CAF,990.6,34,0,true,2026-12-06
+1510,Pikine,Senegal,CAF,993.2,207,0,false,2026-11-07
+1511,Hilal El-Fasher,Sudan,CAF,992.7,184,0,false,2026-12-06
+1512,Aigle Royal,Cameroon,CAF,992.5,186,0,false,2026-11-30
+1513,Kun Khalifat FC,Nigeria,CAF,991.9,54,0,false,2026-12-04
+1514,Korhogo,Ivory Coast,CAF,991.9,155,0,false,2026-11-05
+1515,Cacahuatique,El Salvador,CONCACAF,991.7,118,0,false,2026-11-21
+1516,Al Najma,Bahrain,AFC,991.3,188,0,false,2026-12-03
+1517,Kwara United,Nigeria,CAF,990.8,301,0,false,2026-12-06
+1518,Rangers,Congo DR,CAF,990.7,184,0,false,2026-12-05
+1519,ES Agboville,Ivory Coast,CAF,990.6,35,0,true,2026-10-24
+1520,FC Mk de Kinshasa,Congo DR,CAF,990.4,34,0,true,2026-12-06
+1521,Lynx,Gibraltar,UEFA,990.4,137,0,false,2026-12-05
 1522,Hibernians,Malta,UEFA,990.3,314,0,false,2026-12-05
-1523,Lubumbashi Sport,Congo DR,CAF,989.8,177,0,false,2026-12-04
-1524,Laci,Albania,UEFA,989,360,0,false,2026-12-06
-1525,Džiugas Telšiai,Lithuania,UEFA,989,216,0,false,2026-11-08
-1526,Real Tomayapo,Bolivia,CONMEBOL,988.8,206,0,false,2026-12-05
-1527,Universitario de Vinto,Bolivia,CONMEBOL,988.7,177,0,false,2026-12-05
-1528,Southend,England,UEFA,988.6,537,0,false,2026-12-08
-1529,AS Marsa,Tunisia,CAF,988.4,66,0,false,2026-12-06
-1530,San Antonio Bulo Bulo,Bolivia,CONMEBOL,988.1,115,0,false,2026-12-07
-1531,Vision,Ghana,CAF,987.8,80,0,false,2026-12-06
-1532,Victoria Bardar,Moldova,UEFA,987.7,39,0,true,2026-05-06
-1533,HLM,Senegal,CAF,987.6,64,0,false,2026-11-08
-1534,SOL,Ivory Coast,CAF,987.1,183,0,false,2026-10-24
-1535,US Bougouba,Mali,CAF,986.8,120,0,false,2026-11-21
-1536,Doma United,Nigeria,CAF,986.1,72,0,false,2026-12-08
-1537,Suchitepéquez,Guatemala,CONCACAF,985.3,168,0,false,2026-11-28
-1538,Chongqing Tongliang Long,China,AFC,984.7,30,0,true,2026-11-08
-1539,Sohar,Oman,AFC,984.5,269,0,false,2026-12-04
-1540,Bristol Rovers,England,UEFA,983.8,559,0,false,2026-12-05
-1541,Samgurali,Georgia,UEFA,983.3,218,0,false,2026-12-05
-1542,Qizilqum,Uzbekistan,AFC,983.2,339,0,false,2026-12-03
-1543,A'Ali,Bahrain,AFC,982.8,59,0,false,2026-12-05
+1523,Laci,Albania,UEFA,990.1,360,0,false,2026-12-06
+1524,Lubumbashi Sport,Congo DR,CAF,989.7,177,0,false,2026-12-04
+1525,Real Tomayapo,Bolivia,CONMEBOL,988.8,206,0,false,2026-12-05
+1526,Universitario de Vinto,Bolivia,CONMEBOL,988.7,177,0,false,2026-12-05
+1527,Southend,England,UEFA,988.6,537,0,false,2026-12-08
+1528,San Antonio Bulo Bulo,Bolivia,CONMEBOL,988.1,115,0,false,2026-12-07
+1529,Victoria Bardar,Moldova,UEFA,987.7,39,0,true,2026-05-06
+1530,Džiugas Telšiai,Lithuania,UEFA,987.7,216,0,false,2026-11-08
+1531,Vision,Ghana,CAF,987.6,80,0,false,2026-12-06
+1532,HLM,Senegal,CAF,987.5,64,0,false,2026-11-08
+1533,SOL,Ivory Coast,CAF,986.9,183,0,false,2026-10-24
+1534,US Bougouba,Mali,CAF,986.7,120,0,false,2026-11-21
+1535,Doma United,Nigeria,CAF,986,72,0,false,2026-12-08
+1536,Suchitepéquez,Guatemala,CONCACAF,985.3,168,0,false,2026-11-28
+1537,Chongqing Tongliang Long,China,AFC,984.7,30,0,true,2026-11-08
+1538,Sohar,Oman,AFC,984.5,269,0,false,2026-12-04
+1539,Bristol Rovers,England,UEFA,983.8,559,0,false,2026-12-05
+1540,AS Marsa,Tunisia,CAF,983.3,67,0,false,2026-12-10
+1541,Qizilqum,Uzbekistan,AFC,983.2,339,0,false,2026-12-03
+1542,A'Ali,Bahrain,AFC,982.8,59,0,false,2026-12-05
+1543,Samgurali,Georgia,UEFA,982.7,218,0,false,2026-12-05
 1544,Tre Penne,San Marino,UEFA,982.2,299,0,false,2026-12-05
-1545,Alamal Atbara,Sudan,CAF,981.7,271,0,false,2026-12-06
-1546,Namungo,Tanzania,CAF,981.7,247,0,false,2026-12-06
-1547,Derby Academie,Mali,CAF,981.2,30,0,true,2026-11-21
-1548,Al-Magd,Libya,CAF,981.1,38,0,true,2026-12-03
-1549,Malkiya,Bahrain,AFC,981,144,0,false,2026-12-04
-1550,Swedru All Blacks,Ghana,CAF,980.9,47,0,false,2026-12-05
-1551,Jezero,Montenegro,UEFA,980.5,240,0,false,2026-12-04
-1552,Politehnica UTM,Moldova,UEFA,980.3,52,0,false,2026-12-05
-1553,Diambars,Senegal,CAF,979.7,182,0,false,2026-11-08
-1554,Stade Renard,Cameroon,CAF,979.5,266,0,false,2026-12-04
-1555,Northampton,England,UEFA,979.4,553,0,false,2026-12-01
-1556,Herrera,Panama,CONCACAF,979.3,199,0,false,2026-11-14
-1557,Darnes,Libya,CAF,978.2,103,0,false,2026-12-04
-1558,Belshina,Belarus,UEFA,978.1,176,0,false,2026-11-28
-1559,Sporting Lagos,Nigeria,CAF,977.5,54,0,false,2026-12-09
-1560,Spaeri,Georgia,UEFA,977.1,45,0,false,2026-12-08
-1561,Persik Kediri,Indonesia,AFC,977.1,186,0,false,2026-12-08
-1562,Aresimi,Macedonia,UEFA,977,50,0,false,2026-12-06
-1563,Karela,Ghana,CAF,977,246,0,false,2026-12-06
-1564,Gualberto Villarroel SJ,Bolivia,CONMEBOL,976.7,106,0,false,2026-12-06
-1565,Bashkimi Kumanovo,Macedonia,UEFA,976.6,51,0,false,2026-12-06
-1566,FC Dnepr Mogilev,Belarus,UEFA,976.5,180,0,false,2026-11-28
-1567,Gillingham,England,UEFA,976.4,561,0,false,2026-12-01
-1568,Estudiantes de Merida FC,Venezuela,CONMEBOL,976.4,407,0,false,2026-10-18
-1569,PWD Bamenda,Cameroon,CAF,975.9,204,0,false,2026-12-04
-1570,Al Nasar,Kuwait,AFC,975.9,262,0,false,2026-12-04
-1571,Da Nang,Vietnam,AFC,975.9,265,0,false,2026-12-07
-1572,PSIM Yogyakarta,Indonesia,AFC,975.3,47,0,false,2026-12-09
-1573,Zoman,Ivory Coast,CAF,974.5,95,0,false,2026-10-23
-1574,Victoria United,Cameroon,CAF,974.5,89,0,false,2026-12-03
-1575,Chiangrai United,Thailand,AFC,974.2,373,0,false,2026-12-06
-1576,Imigresen,Malaysia,AFC,973.3,33,0,true,2026-12-05
-1577,Dhofar,Oman,AFC,973,259,0,false,2026-12-03
-1578,DSC,Senegal,CAF,971.6,234,0,false,2026-11-07
-1579,Al-Tahaddi,Libya,CAF,971.3,147,0,false,2026-12-03
-1580,Vora,Albania,UEFA,971.3,51,0,false,2026-12-07
+1545,Namungo,Tanzania,CAF,981.5,247,0,false,2026-12-06
+1546,Derby Academie,Mali,CAF,981.1,30,0,true,2026-11-21
+1547,Malkiya,Bahrain,AFC,981,144,0,false,2026-12-04
+1548,Al-Magd,Libya,CAF,980.9,38,0,true,2026-12-03
+1549,Jezero,Montenegro,UEFA,980.8,241,0,false,2026-12-10
+1550,Swedru All Blacks,Ghana,CAF,980.7,47,0,false,2026-12-05
+1551,Politehnica UTM,Moldova,UEFA,980.3,52,0,false,2026-12-05
+1552,Diambars,Senegal,CAF,979.5,182,0,false,2026-11-08
+1553,Northampton,England,UEFA,979.4,553,0,false,2026-12-01
+1554,Stade Renard,Cameroon,CAF,979.3,266,0,false,2026-12-04
+1555,Herrera,Panama,CONCACAF,979.3,199,0,false,2026-11-14
+1556,Belshina,Belarus,UEFA,978.1,176,0,false,2026-11-28
+1557,Darnes,Libya,CAF,978.1,103,0,false,2026-12-04
+1558,Sporting Lagos,Nigeria,CAF,977.4,54,0,false,2026-12-09
+1559,Persik Kediri,Indonesia,AFC,977.1,186,0,false,2026-12-08
+1560,Aresimi,Macedonia,UEFA,977,50,0,false,2026-12-06
+1561,Karela,Ghana,CAF,976.8,246,0,false,2026-12-06
+1562,Gualberto Villarroel SJ,Bolivia,CONMEBOL,976.7,106,0,false,2026-12-06
+1563,Bashkimi Kumanovo,Macedonia,UEFA,976.6,51,0,false,2026-12-06
+1564,FC Dnepr Mogilev,Belarus,UEFA,976.5,180,0,false,2026-11-28
+1565,Spaeri,Georgia,UEFA,976.5,45,0,false,2026-12-08
+1566,Gillingham,England,UEFA,976.4,561,0,false,2026-12-01
+1567,Estudiantes de Merida FC,Venezuela,CONMEBOL,976.4,407,0,false,2026-10-18
+1568,Al Nasar,Kuwait,AFC,975.9,262,0,false,2026-12-04
+1569,Da Nang,Vietnam,AFC,975.9,265,0,false,2026-12-07
+1570,PWD Bamenda,Cameroon,CAF,975.8,204,0,false,2026-12-04
+1571,PSIM Yogyakarta,Indonesia,AFC,975.3,47,0,false,2026-12-09
+1572,Zoman,Ivory Coast,CAF,974.4,95,0,false,2026-10-23
+1573,Victoria United,Cameroon,CAF,974.4,89,0,false,2026-12-03
+1574,Chiangrai United,Thailand,AFC,974.2,373,0,false,2026-12-06
+1575,Imigresen,Malaysia,AFC,973.3,33,0,true,2026-12-05
+1576,Dhofar,Oman,AFC,973,259,0,false,2026-12-03
+1577,Vora,Albania,UEFA,972.4,51,0,false,2026-12-07
+1578,Alamal Atbara,Sudan,CAF,971.9,272,0,false,2026-12-10
+1579,DSC,Senegal,CAF,971.4,234,0,false,2026-11-07
+1580,Al-Tahaddi,Libya,CAF,971.2,147,0,false,2026-12-03
 1581,Glentoran,Northern Ireland,UEFA,971,373,0,false,2026-12-05
 1582,Newport County,England,UEFA,970.8,577,0,false,2026-12-05
 1583,Keflavik,Iceland,UEFA,970.7,125,0,false,2026-10-24
 1584,Sireți,Moldova,UEFA,970.6,34,0,true,2026-12-05
-1585,Mashujaa,Tanzania,CAF,970.4,104,0,false,2026-12-09
-1586,Dodoma Jiji,Tanzania,CAF,969.6,196,0,false,2026-11-27
+1585,Mashujaa,Tanzania,CAF,970.2,104,0,false,2026-12-09
+1586,Dodoma Jiji,Tanzania,CAF,969.4,196,0,false,2026-11-27
 1587,Thor Akureyri,Iceland,UEFA,969.4,27,0,true,2026-10-24
 1588,Real Oruro,Bolivia,CONMEBOL,969.3,61,0,false,2026-12-05
-1589,Stade de Mbour,Senegal,CAF,969,205,0,false,2026-11-08
-1590,Skopje,Macedonia,UEFA,968.5,118,0,false,2026-12-05
-1591,Hay Al Wadi,Sudan,CAF,968.4,240,0,false,2026-12-05
-1592,Platense,El Salvador,CONCACAF,968,191,0,false,2026-11-21
-1593,F91 Dudelange,Luxembourg,UEFA,966.9,370,0,false,2026-12-06
-1594,Queen's Park,Scotland,UEFA,966.6,451,0,false,2026-12-05
+1589,Stade de Mbour,Senegal,CAF,968.8,205,0,false,2026-11-08
+1590,Hay Al Wadi,Sudan,CAF,968.7,241,0,false,2026-12-10
+1591,Skopje,Macedonia,UEFA,968.5,118,0,false,2026-12-05
+1592,Queen's Park,Scotland,UEFA,968.5,451,0,false,2026-12-05
+1593,Platense,El Salvador,CONCACAF,968,191,0,false,2026-11-21
+1594,F91 Dudelange,Luxembourg,UEFA,966.9,370,0,false,2026-12-06
 1595,Coleraine FC,Northern Ireland,UEFA,966.2,372,0,false,2026-12-04
 1596,Bregalnica Štip,Macedonia,UEFA,966.1,149,0,false,2026-12-05
 1597,Accrington ST,England,UEFA,964.6,558,0,false,2026-12-01
-1598,Gagra,Georgia,UEFA,964.4,191,0,false,2026-12-08
-1599,Bokelj,Montenegro,UEFA,964,97,0,false,2026-12-09
-1600,Hoang Anh Gia Lai,Vietnam,AFC,963.8,298,0,false,2026-12-05
-1601,Polisi Tanzania,Tanzania,CAF,963.8,148,0,false,2026-12-04
+1598,Bokelj,Montenegro,UEFA,964,97,0,false,2026-12-09
+1599,Hoang Anh Gia Lai,Vietnam,AFC,963.8,298,0,false,2026-12-05
+1600,Gagra,Georgia,UEFA,963.7,191,0,false,2026-12-08
+1601,Polisi Tanzania,Tanzania,CAF,963.6,148,0,false,2026-12-04
 1602,Al Fahaheel,Kuwait,AFC,963.5,232,0,false,2026-12-06
 1603,Surkhon,Uzbekistan,AFC,963.2,216,0,false,2026-12-03
-1604,Assabah SC,Libya,CAF,963.1,25,0,true,2026-12-09
-1605,Humble Lions,Jamaica,CONCACAF,963.1,298,0,false,2026-11-15
-1606,Al Watan,Libya,CAF,962.6,40,0,false,2026-12-04
+1604,Humble Lions,Jamaica,CONCACAF,963.1,298,0,false,2026-11-15
+1605,Assabah SC,Libya,CAF,963,25,0,true,2026-12-09
+1606,Al Watan,Libya,CAF,962.4,40,0,false,2026-12-04
 1607,Penybont,Wales,UEFA,962,248,0,false,2026-12-05
 1608,Cheltenham,England,UEFA,961.9,558,0,false,2026-12-05
-1609,ISCA,Ivory Coast,CAF,961.4,50,0,false,2026-11-05
+1609,ISCA,Ivory Coast,CAF,961.2,50,0,false,2026-11-05
 1610,UCV Moquegua,Peru,CONMEBOL,961.1,34,0,true,2026-11-16
 1611,Andijan,Uzbekistan,AFC,960.5,257,0,false,2026-12-03
 1612,Zabbar St. Patrick,Malta,UEFA,960.3,81,0,false,2026-12-06
 1613,Tranmere,England,UEFA,960.1,547,0,false,2026-12-05
-1614,Šiauliai,Lithuania,UEFA,960,218,0,false,2026-11-21
-1615,Shenyang Urban,China,AFC,959.9,30,0,true,2026-11-08
-1616,East Kilbride,Scotland,UEFA,959.7,72,0,false,2026-12-05
-1617,B36 Torshavn,Faroe Islands,UEFA,959.4,356,0,false,2026-10-31
-1618,IBV Vestmannaeyjar,Iceland,UEFA,959.3,198,0,false,2026-10-24
-1619,Juticalpa,Honduras,CONCACAF,959.1,242,0,false,2026-11-29
+1614,Shenyang Urban,China,AFC,959.9,30,0,true,2026-11-08
+1615,East Kilbride,Scotland,UEFA,959.7,72,0,false,2026-12-05
+1616,B36 Torshavn,Faroe Islands,UEFA,959.4,356,0,false,2026-10-31
+1617,IBV Vestmannaeyjar,Iceland,UEFA,959.3,198,0,false,2026-10-24
+1618,Juticalpa,Honduras,CONCACAF,959.1,242,0,false,2026-11-29
+1619,Šiauliai,Lithuania,UEFA,958.7,218,0,false,2026-11-21
 1620,Wuhan Three Towns,China,AFC,958.2,160,0,false,2026-11-08
-1621,Warri Wolves,Nigeria,CAF,958.2,155,0,false,2026-12-06
-1622,ASKO,Mali,CAF,958,168,0,false,2026-11-20
-1623,Olympique Béja,Tunisia,CAF,957.7,186,0,false,2026-12-06
-1624,São Salvador,Angola,CAF,957.4,101,0,false,2026-12-06
-1625,Khaleej Sart,Libya,CAF,956.8,105,0,false,2026-12-05
-1626,Shabab Al Ordon,Jordan,AFC,956.7,235,0,false,2026-12-04
+1621,Warri Wolves,Nigeria,CAF,958,155,0,false,2026-12-06
+1622,ASKO,Mali,CAF,957.9,168,0,false,2026-11-20
+1623,Olympique Béja,Tunisia,CAF,957.6,186,0,false,2026-12-06
+1624,São Salvador,Angola,CAF,957.3,101,0,false,2026-12-06
+1625,Shabab Al Ordon,Jordan,AFC,956.7,235,0,false,2026-12-04
+1626,Khaleej Sart,Libya,CAF,956.6,105,0,false,2026-12-05
 1627,Bunyodkor,Uzbekistan,AFC,956.4,361,0,false,2026-12-03
 1628,US Mondorf-les-bains,Luxembourg,UEFA,956.3,318,0,false,2026-12-06
-1629,Afrique Football Élite,Mali,CAF,955.9,150,0,false,2026-11-21
-1630,Al Malaab El Libby,Libya,CAF,955.3,59,0,false,2026-12-03
-1631,Al Shorta (Sudan),Sudan,CAF,955.2,229,0,false,2026-12-05
-1632,Europa Point,Gibraltar,UEFA,955,134,0,false,2026-12-06
-1633,Buxoro,Uzbekistan,AFC,954.6,263,0,false,2026-12-03
-1634,Mbeya City,Tanzania,CAF,954.5,267,0,false,2026-12-04
-1635,Sichuan Jiuniu,China,AFC,954.1,90,0,false,2026-11-08
-1636,Al-Sailiya,Qatar,AFC,953.6,220,0,false,2026-12-04
-1637,FC Cajamarca,Peru,CONMEBOL,953.3,34,0,true,2026-11-21
-1638,ES Hammam-Sousse,Tunisia,CAF,952,54,0,false,2026-12-09
-1639,Coastal Union,Tanzania,CAF,951.9,268,0,false,2026-12-05
+1629,Afrique Football Élite,Mali,CAF,955.7,150,0,false,2026-11-21
+1630,Al Malaab El Libby,Libya,CAF,955.1,59,0,false,2026-12-03
+1631,Al Shorta (Sudan),Sudan,CAF,955.1,229,0,false,2026-12-05
+1632,Buxoro,Uzbekistan,AFC,954.6,263,0,false,2026-12-03
+1633,Mbeya City,Tanzania,CAF,954.3,267,0,false,2026-12-04
+1634,Sichuan Jiuniu,China,AFC,954.1,90,0,false,2026-11-08
+1635,Al-Sailiya,Qatar,AFC,953.6,220,0,false,2026-12-04
+1636,FC Cajamarca,Peru,CONMEBOL,953.3,34,0,true,2026-11-21
+1637,Europa Point,Gibraltar,UEFA,953,134,0,false,2026-12-06
+1638,ES Hammam-Sousse,Tunisia,CAF,951.9,54,0,false,2026-12-09
+1639,Coastal Union,Tanzania,CAF,951.7,268,0,false,2026-12-05
 1640,Racing FC Union Luxembourg,Luxembourg,UEFA,950.8,324,0,false,2026-12-06
-1641,Recreativo do Libolo,Angola,CAF,950.1,356,0,false,2026-12-06
-1642,Meshakhte,Georgia,UEFA,949.9,38,0,true,2026-12-04
-1643,ABB,Bolivia,CONMEBOL,949.3,61,0,false,2026-12-06
-1644,Al Sadaqa,Libya,CAF,947.7,133,0,false,2026-12-05
-1645,Haidob En Nahud,Sudan,CAF,946.3,52,0,false,2026-12-05
-1646,Al Zamala Umm Ruwaba,Sudan,CAF,946.1,32,0,true,2026-12-04
-1647,Basake Holy Stars,Ghana,CAF,946,80,0,false,2026-12-05
-1648,Mariehamn,Finland,UEFA,945.3,353,0,false,2026-10-17
-1649,Uthai Thani,Thailand,AFC,945.1,101,0,false,2026-12-06
-1650,APEJES Academy,Cameroon,CAF,944.9,250,0,false,2026-12-03
-1651,Umm Mughad,Sudan,CAF,944.4,27,0,true,2026-12-09
-1652,CS Hammam-Lif,Tunisia,CAF,944.2,133,0,false,2026-11-29
-1653,New Jack,Congo DR,CAF,944,55,0,false,2026-12-09
-1654,AS New Soger,Congo DR,CAF,943.6,40,0,false,2026-12-07
+1641,Recreativo do Libolo,Angola,CAF,949.9,356,0,false,2026-12-06
+1642,ABB,Bolivia,CONMEBOL,949.3,61,0,false,2026-12-06
+1643,Meshakhte,Georgia,UEFA,949.2,38,0,true,2026-12-04
+1644,Al Sadaqa,Libya,CAF,947.6,133,0,false,2026-12-05
+1645,Haidob En Nahud,Sudan,CAF,946.1,52,0,false,2026-12-05
+1646,Basake Holy Stars,Ghana,CAF,945.8,80,0,false,2026-12-05
+1647,Uthai Thani,Thailand,AFC,945.1,101,0,false,2026-12-06
+1648,APEJES Academy,Cameroon,CAF,944.7,250,0,false,2026-12-03
+1649,Al Zamala Umm Ruwaba,Sudan,CAF,944.3,33,0,true,2026-12-10
+1650,Umm Mughad,Sudan,CAF,944.2,27,0,true,2026-12-09
+1651,Mariehamn,Finland,UEFA,944.2,353,0,false,2026-10-17
+1652,CS Hammam-Lif,Tunisia,CAF,944,133,0,false,2026-11-29
+1653,New Jack,Congo DR,CAF,943.9,55,0,false,2026-12-09
+1654,AS New Soger,Congo DR,CAF,943.5,40,0,false,2026-12-07
 1655,Mladost DG,Montenegro,UEFA,943.5,92,0,false,2026-12-08
 1656,Atert Bissen,Luxembourg,UEFA,942.8,50,0,false,2026-12-09
-1657,Al Afriqi Derna SC,Libya,CAF,942.3,25,0,true,2026-12-04
-1658,Al Bashaer Club,Libya,CAF,941.1,48,0,false,2026-12-02
-1659,Sligo Rovers,Ireland,UEFA,941,278,0,false,2026-10-30
-1660,Al Shomooa SC,Libya,CAF,940.5,21,0,true,2026-12-04
-1661,La Linguère,Senegal,CAF,940.3,221,0,false,2026-11-08
+1657,Al Afriqi Derna SC,Libya,CAF,942.2,25,0,true,2026-12-04
+1658,Sligo Rovers,Ireland,UEFA,941,278,0,false,2026-10-30
+1659,Al Bashaer Club,Libya,CAF,941,48,0,false,2026-12-02
+1660,Al Shomooa SC,Libya,CAF,940.3,21,0,true,2026-12-04
+1661,La Linguère,Senegal,CAF,940.1,221,0,false,2026-11-08
 1662,PSS Sleman,Indonesia,AFC,939.4,185,0,false,2026-12-09
 1663,Crawley Town,England,UEFA,938.7,553,0,false,2026-12-05
-1664,1º de Maio,Angola,CAF,938.4,116,0,false,2026-12-05
+1664,1º de Maio,Angola,CAF,938.3,116,0,false,2026-12-05
 1665,Chonburi FC,Thailand,AFC,937.5,328,0,false,2026-12-05
 1666,Cove Rangers,Scotland,UEFA,936.9,293,0,false,2026-12-05
-1667,Van,Armenia,UEFA,936.7,206,0,false,2026-12-06
-1668,Folgore,San Marino,UEFA,936.3,286,0,false,2026-12-06
+1667,Folgore,San Marino,UEFA,936.3,286,0,false,2026-12-06
+1668,Van,Armenia,UEFA,936,206,0,false,2026-12-06
 1669,Barrow,England,UEFA,935.7,540,0,false,2026-12-09
 1670,Shrewsbury,England,UEFA,935.3,574,0,false,2026-12-05
 1671,Zamora FC,Venezuela,CONMEBOL,934.9,419,0,false,2026-10-17
-1672,Samtredia,Georgia,UEFA,934.7,253,0,false,2026-12-08
-1673,Colwyn Bay,Wales,UEFA,934.4,84,0,false,2026-12-05
+1672,Colwyn Bay,Wales,UEFA,934.4,84,0,false,2026-12-05
+1673,Samtredia,Georgia,UEFA,934,253,0,false,2026-12-08
 1674,Balzan FC,Malta,UEFA,933.8,271,0,false,2026-12-04
 1675,Barry Town,Wales,UEFA,933.7,275,0,false,2026-12-05
 1676,Lamphun Warrior,Thailand,AFC,933.5,131,0,false,2026-12-05
-1677,Al-Ahly Merowe,Sudan,CAF,932.2,191,0,false,2026-12-05
-1678,Pamba Jiji,Tanzania,CAF,931.6,74,0,false,2026-12-04
-1679,North District,Hong Kong,AFC,931.5,75,0,false,2026-11-28
+1677,Al-Ahly Merowe,Sudan,CAF,932,191,0,false,2026-12-05
+1678,Pamba Jiji,Tanzania,CAF,931.5,74,0,false,2026-12-04
+1679,North District,Hong Kong,AFC,931.4,75,0,false,2026-11-28
 1680,Cliftonville FC,Northern Ireland,UEFA,931,381,0,false,2026-12-05
 1681,Inca Aruba,El Salvador,CONCACAF,929.8,22,0,true,2026-11-22
 1682,Al-Dhafra,United Arab Emirates,AFC,929.4,233,0,false,2026-12-05
-1683,FS Jelgava,Latvia,UEFA,929.2,144,0,false,2026-11-08
-1684,Shabab Al-Ghar,Libya,CAF,929.2,35,0,true,2026-10-27
-1685,Geita Gold,Tanzania,CAF,928.1,105,0,false,2026-11-26
+1683,Shabab Al-Ghar,Libya,CAF,929,35,0,true,2026-10-27
+1684,Geita Gold,Tanzania,CAF,928,105,0,false,2026-11-26
+1685,FS Jelgava,Latvia,UEFA,927.8,144,0,false,2026-11-08
 1686,Xorazm,Uzbekistan,AFC,927.6,62,0,false,2026-12-03
 1687,FC Stăuceni,Moldova,UEFA,927.3,22,0,true,2026-05-16
 1688,Sur,Oman,AFC,926.9,159,0,false,2026-12-04
-1689,Tre Fiori,San Marino,UEFA,925.3,290,0,false,2026-12-06
-1690,Progres Niederkorn,Luxembourg,UEFA,925.1,342,0,false,2026-12-06
-1691,Naftan,Belarus,UEFA,922.4,206,0,false,2026-11-28
-1692,UTC Cajamarca,Peru,CONMEBOL,922.4,403,0,false,2026-11-16
-1693,Shirak,Armenia,UEFA,922.4,329,0,false,2026-12-06
+1689,Karbala,Iraq,AFC,926.7,132,0,false,2026-12-10
+1690,Tre Fiori,San Marino,UEFA,925.3,290,0,false,2026-12-06
+1691,Progres Niederkorn,Luxembourg,UEFA,925.1,342,0,false,2026-12-06
+1692,Naftan,Belarus,UEFA,922.4,206,0,false,2026-11-28
+1693,UTC Cajamarca,Peru,CONMEBOL,922.4,403,0,false,2026-11-16
 1694,Alloa Athletic,Scotland,UEFA,922.3,454,0,false,2026-12-05
-1695,Young Apostles,Ghana,CAF,920.9,81,0,false,2026-12-05
-1696,Ayutthaya FC,Thailand,AFC,920.5,41,0,false,2026-12-06
-1697,Wofoo Tai Po,Hong Kong,AFC,919.4,178,0,false,2026-12-03
-1698,Negeri Sembilan,Malaysia,AFC,918.5,126,0,false,2026-11-28
-1699,Rayo Zuliano,Venezuela,CONMEBOL,917.4,119,0,false,2026-10-18
-1700,Arsenal Tivat,Montenegro,UEFA,917.2,168,0,false,2026-12-05
-1701,Karbala,Iraq,AFC,917.1,131,0,false,2026-12-05
-1702,Harrogate Town,England,UEFA,915.9,402,0,false,2026-12-08
-1703,Forest Green,England,UEFA,915.8,547,0,false,2026-12-08
-1704,Al Fallah,Sudan,CAF,915.6,85,0,false,2026-12-06
-1705,Kober,Sudan,CAF,915.3,111,0,false,2026-11-29
-1706,Aigle Royal de Moungo,Cameroon,CAF,913.5,63,0,false,2026-12-03
-1707,BKMA,Armenia,UEFA,913.2,178,0,false,2026-12-04
-1708,Ranger's,Andorra,UEFA,912.8,64,0,false,2026-12-06
-1709,Al-Mergheni,Sudan,CAF,912.8,28,0,true,2026-12-06
-1710,Saham,Oman,AFC,912.3,229,0,false,2026-12-05
-1711,Montrose,Scotland,UEFA,911.8,443,0,false,2026-12-05
-1712,Persijap,Indonesia,AFC,911.5,46,0,false,2026-12-05
-1713,Cardiff MET,Wales,UEFA,911.4,345,0,false,2026-12-04
-1714,Rayong FC,Thailand,AFC,911.3,101,0,false,2026-12-04
-1715,Al Ahli Khartoum,Sudan,CAF,910.5,265,0,false,2026-12-06
-1716,Al Merreikh El Obeid,Sudan,CAF,910,30,0,true,2026-12-05
-1717,Kokand-1912,Uzbekistan,AFC,909.9,289,0,false,2026-12-03
-1718,Clyde,Scotland,UEFA,908.3,446,0,false,2026-12-05
-1719,Fuerte San Francisco,El Salvador,CONCACAF,906.9,156,0,false,2026-11-22
-1720,Penang,Malaysia,AFC,906.3,170,0,false,2026-12-05
-1721,Super Nova,Latvia,UEFA,905.2,144,0,false,2026-11-08
-1722,FC Halifax Town,England,UEFA,904.6,483,0,false,2026-12-09
-1723,Melaka,Malaysia,AFC,904.6,32,0,true,2026-12-05
-1724,Fountain Gate,Tanzania,CAF,904.4,141,0,false,2026-12-05
-1725,Al Buqa'a,Jordan,AFC,901.4,147,0,false,2026-12-02
+1695,Shirak,Armenia,UEFA,921.7,329,0,false,2026-12-06
+1696,Young Apostles,Ghana,CAF,920.8,81,0,false,2026-12-05
+1697,Ayutthaya FC,Thailand,AFC,920.5,41,0,false,2026-12-06
+1698,Wofoo Tai Po,Hong Kong,AFC,919.4,178,0,false,2026-12-03
+1699,Negeri Sembilan,Malaysia,AFC,918.5,126,0,false,2026-11-28
+1700,Rayo Zuliano,Venezuela,CONMEBOL,917.4,119,0,false,2026-10-18
+1701,Harrogate Town,England,UEFA,915.9,402,0,false,2026-12-08
+1702,Forest Green,England,UEFA,915.8,547,0,false,2026-12-08
+1703,Al Fallah,Sudan,CAF,915.4,85,0,false,2026-12-06
+1704,Kober,Sudan,CAF,914.7,112,0,false,2026-12-10
+1705,Al-Mergheni,Sudan,CAF,912.7,28,0,true,2026-12-06
+1706,BKMA,Armenia,UEFA,912.6,178,0,false,2026-12-04
+1707,Saham,Oman,AFC,912.3,229,0,false,2026-12-05
+1708,Ranger's,Andorra,UEFA,912.1,64,0,false,2026-12-06
+1709,Montrose,Scotland,UEFA,911.8,443,0,false,2026-12-05
+1710,Arsenal Tivat,Montenegro,UEFA,911.6,169,0,false,2026-12-10
+1711,Al Merreikh El Obeid,Sudan,CAF,911.5,31,0,true,2026-12-10
+1712,Cardiff MET,Wales,UEFA,911.4,345,0,false,2026-12-04
+1713,Rayong FC,Thailand,AFC,911.3,101,0,false,2026-12-04
+1714,Al Ahli Khartoum,Sudan,CAF,910.4,265,0,false,2026-12-06
+1715,Kokand-1912,Uzbekistan,AFC,909.9,289,0,false,2026-12-03
+1716,Clyde,Scotland,UEFA,908.3,446,0,false,2026-12-05
+1717,Fuerte San Francisco,El Salvador,CONCACAF,906.9,156,0,false,2026-11-22
+1718,Penang,Malaysia,AFC,906.3,170,0,false,2026-12-05
+1719,FC Halifax Town,England,UEFA,904.6,483,0,false,2026-12-09
+1720,Melaka,Malaysia,AFC,904.6,32,0,true,2026-12-05
+1721,Fountain Gate,Tanzania,CAF,904.2,141,0,false,2026-12-05
+1722,Aigle Royal de Moungo,Cameroon,CAF,904.1,64,0,false,2026-12-10
+1723,Super Nova,Latvia,UEFA,903.7,144,0,false,2026-11-08
+1724,Al Buqa'a,Jordan,AFC,901.4,147,0,false,2026-12-02
+1725,Persijap,Indonesia,AFC,900.9,47,0,false,2026-12-10
 1726,Queen of the South,Scotland,UEFA,900.3,453,0,false,2026-12-05
 1727,Sukhothai FC,Thailand,AFC,899.9,292,0,false,2026-12-04
 1728,Hougang United,Singapore,AFC,896.1,256,0,false,2026-11-28
@@ -1733,35 +1733,35 @@ rank,name,country,confederation,rating,games,xconf_games,provisional,last_match
 1732,Al Tadhamon,Kuwait,AFC,892.6,194,0,false,2026-12-06
 1733,Anzoátegui FC,Venezuela,CONMEBOL,892.6,58,0,false,2026-10-17
 1734,Southern District,Hong Kong,AFC,891.5,200,0,false,2026-11-28
-1735,Al Rabta Kosti,Sudan,CAF,891,171,0,false,2026-12-09
+1735,Al Rabta Kosti,Sudan,CAF,890.8,171,0,false,2026-12-09
 1736,UCD,Ireland,UEFA,890.4,115,0,false,2026-11-07
-1737,Académica do Lobito,Angola,CAF,889.3,354,0,false,2026-12-05
-1738,Kagera Sugar,Tanzania,CAF,889.2,296,0,false,2026-12-06
-1739,Tukums,Latvia,UEFA,887.8,209,0,false,2026-11-14
-1740,Mosta,Malta,UEFA,887.6,289,0,false,2026-12-06
-1741,Al Sahel,Kuwait,AFC,887.1,135,0,false,2026-12-05
+1737,Académica do Lobito,Angola,CAF,889.1,354,0,false,2026-12-05
+1738,Kagera Sugar,Tanzania,CAF,889,296,0,false,2026-12-06
+1739,Mosta,Malta,UEFA,887.6,289,0,false,2026-12-06
+1740,Al Sahel,Kuwait,AFC,887.1,135,0,false,2026-12-05
+1741,Tukums,Latvia,UEFA,886.4,209,0,false,2026-11-14
 1742,La Fiorita,San Marino,UEFA,885.6,314,0,false,2026-12-06
-1743,College 1975,Gibraltar,UEFA,884.3,129,0,false,2026-12-06
-1744,UN Kaerjeng 97,Luxembourg,UEFA,883.4,133,0,false,2026-12-06
-1745,Hound Dogs,Gibraltar,UEFA,883.1,33,0,true,2026-11-27
+1743,UN Kaerjeng 97,Luxembourg,UEFA,883.4,133,0,false,2026-12-06
+1744,College 1975,Gibraltar,UEFA,882.4,129,0,false,2026-12-06
+1745,Hound Dogs,Gibraltar,UEFA,881.1,33,0,true,2026-11-27
 1746,Ibri,Oman,AFC,880.3,77,0,false,2026-12-05
 1747,Stranraer,Scotland,UEFA,880.3,439,0,false,2026-12-04
 1748,Cosmos,San Marino,UEFA,880,264,0,false,2026-12-06
-1749,Al-Khmes,Libya,CAF,879.2,140,0,false,2026-12-03
+1749,Al-Khmes,Libya,CAF,879,140,0,false,2026-12-03
 1750,Hatta SC,United Arab Emirates,AFC,877.1,128,0,false,2026-12-05
 1751,Gzira United,Malta,UEFA,875.8,310,0,false,2026-12-06
 1752,Al Shabab,Kuwait,AFC,875.5,193,0,false,2026-12-05
 1753,Spartanii Selemet,Moldova,UEFA,872.9,95,0,false,2026-05-20
 1754,Woking,England,UEFA,872.8,480,0,false,2026-12-08
-1755,Ararat,Armenia,UEFA,872.7,357,0,false,2026-12-06
-1756,CSF Bălți,Moldova,UEFA,872.7,150,0,false,2026-12-05
+1755,CSF Bălți,Moldova,UEFA,872.7,150,0,false,2026-12-05
+1756,Ararat,Armenia,UEFA,872,357,0,false,2026-12-06
 1757,East Fife,Scotland,UEFA,870.8,438,0,false,2026-12-05
-1758,Grobiņa,Latvia,UEFA,869.7,110,0,false,2026-11-08
-1759,AS Jeunesse Esch,Luxembourg,UEFA,868.9,322,0,false,2026-12-06
-1760,Făleşti,Moldova,UEFA,867.3,25,0,true,2026-05-16
-1761,Merreikh Kosti,Sudan,CAF,867.1,115,0,false,2026-12-05
+1758,AS Jeunesse Esch,Luxembourg,UEFA,868.9,322,0,false,2026-12-06
+1759,Merreikh Kosti,Sudan,CAF,868.9,116,0,false,2026-12-10
+1760,Grobiņa,Latvia,UEFA,868.3,110,0,false,2026-11-08
+1761,Făleşti,Moldova,UEFA,867.3,25,0,true,2026-05-16
 1762,Haverfordwest County AFC,Wales,UEFA,866.2,254,0,false,2026-12-05
-1763,Ogre United,Latvia,UEFA,864.5,36,0,true,2026-11-08
+1763,Ogre United,Latvia,UEFA,863.1,36,0,true,2026-11-08
 1764,Altrincham,England,UEFA,859.3,349,0,false,2026-12-08
 1765,Kidderminster Harriers,England,UEFA,859.2,122,0,false,2026-12-08
 1766,Al Sulaibikhat,Kuwait,AFC,857.2,76,0,false,2026-12-04
@@ -1777,27 +1777,27 @@ rank,name,country,confederation,rating,games,xconf_games,provisional,last_match
 1776,Floreşti,Moldova,UEFA,840.9,129,0,false,2026-05-27
 1777,Spartans,Scotland,UEFA,832.9,158,0,false,2026-12-05
 1778,Trujillanos FC,Venezuela,CONMEBOL,826.5,239,0,false,2026-10-17
-1779,Sporting de Cabinda,Angola,CAF,825.6,226,0,false,2026-12-05
+1779,Sporting de Cabinda,Angola,CAF,825.4,226,0,false,2026-12-05
 1780,Tanjong Pagar,Singapore,AFC,822.6,148,0,false,2026-11-27
 1781,Briton Ferry,Wales,UEFA,821,83,0,false,2026-12-05
 1782,Ballymena United,Northern Ireland,UEFA,819.6,361,0,false,2026-12-05
 1783,Kowloon City,Hong Kong,AFC,814.3,54,0,false,2026-11-29
 1784,Kelty Hearts,Scotland,UEFA,814.2,233,0,false,2026-12-05
-1785,Gandzasar,Armenia,UEFA,810.8,227,0,false,2026-12-04
+1785,Gandzasar,Armenia,UEFA,810.2,227,0,false,2026-12-04
 1786,Flint Town United,Wales,UEFA,808,181,0,false,2026-12-05
 1787,Sutton Utd,England,UEFA,808,486,0,false,2026-12-08
 1788,Solihull Moors,England,UEFA,805.5,489,0,false,2026-12-08
-1789,FK Trakai,Lithuania,UEFA,802.6,373,0,false,2026-06-12
-1790,Tamworth,England,UEFA,802,117,0,false,2026-12-09
-1791,Mash'al,Uzbekistan,AFC,799.5,204,0,false,2026-12-02
+1789,Tamworth,England,UEFA,802,117,0,false,2026-12-09
+1790,FK Trakai,Lithuania,UEFA,801.2,373,0,false,2026-06-12
+1791,Mash'al,Uzbekistan,AFC,799.4,204,0,false,2026-12-02
 1792,BC Rangers,Hong Kong,AFC,797.3,33,0,true,2026-11-29
 1793,Aldershot Town,England,UEFA,796.2,527,0,false,2026-12-08
 1794,Crusaders FC,Northern Ireland,UEFA,795.9,386,0,false,2026-12-05
 1795,Wealdstone,England,UEFA,795.6,296,0,false,2026-12-09
 1796,Tammeka,Estonia,UEFA,792.8,420,0,false,2026-11-07
 1797,Laagri,Estonia,UEFA,792.1,108,0,false,2026-11-07
-1798,Penya Encarnada,Andorra,UEFA,792,184,0,false,2026-12-05
-1799,Llandudno,Wales,UEFA,791.9,149,0,false,2026-12-09
+1798,Llandudno,Wales,UEFA,791.9,149,0,false,2026-12-09
+1799,Penya Encarnada,Andorra,UEFA,791.3,184,0,false,2026-12-05
 1800,Eastleigh,England,UEFA,789.6,533,0,false,2026-12-08
 1801,Victoria Rosport,Luxembourg,UEFA,789,316,0,false,2026-12-06
 1802,Scunthorpe,England,UEFA,788,454,0,false,2026-12-09
@@ -1814,13 +1814,13 @@ rank,name,country,confederation,rating,games,xconf_games,provisional,last_match
 1813,Kuressaare,Estonia,UEFA,762.2,318,0,false,2026-11-28
 1814,EB / Streymur,Faroe Islands,UEFA,761.1,297,0,false,2026-10-31
 1815,Wiltz,Luxembourg,UEFA,758.8,193,0,false,2026-12-06
-1816,Ordino,Andorra,UEFA,757.4,242,0,false,2026-12-06
-1817,07 Vestur,Faroe Islands,UEFA,757,216,0,false,2026-10-31
+1816,07 Vestur,Faroe Islands,UEFA,757,216,0,false,2026-10-31
+1817,Ordino,Andorra,UEFA,756.6,242,0,false,2026-12-06
 1818,Fiorentino,San Marino,UEFA,750.9,260,0,false,2026-12-06
 1819,Forfar Athletic,Scotland,UEFA,750.5,443,0,false,2026-12-05
 1820,Portadown,Northern Ireland,UEFA,748.7,211,0,false,2026-12-05
 1821,Dumbarton,Scotland,UEFA,748.1,451,0,false,2026-12-04
-1822,Esperança d'Andorra,Andorra,UEFA,747.5,92,0,false,2026-12-06
+1822,Esperança d'Andorra,Andorra,UEFA,746.8,92,0,false,2026-12-06
 1823,Skála,Faroe Islands,UEFA,746.3,216,0,false,2026-10-31
 1824,San Giovanni,San Marino,UEFA,745.6,256,0,false,2026-12-06
 1825,Etzella Ettelbruck,Luxembourg,UEFA,745.5,174,0,false,2026-12-06
@@ -1840,5 +1840,5 @@ rank,name,country,confederation,rating,games,xconf_games,provisional,last_match
 1839,Murata,San Marino,UEFA,619,264,0,false,2026-12-06
 1840,Pennarossa,San Marino,UEFA,617.5,259,0,false,2026-12-05
 1841,Faetano,San Marino,UEFA,614.2,255,0,false,2026-12-05
-1842,Carroi,Andorra,UEFA,605.9,141,0,false,2026-12-06
+1842,Carroi,Andorra,UEFA,605.2,141,0,false,2026-12-06
 1843,San Marino Academy,San Marino,UEFA,588.3,102,0,false,2026-12-05
