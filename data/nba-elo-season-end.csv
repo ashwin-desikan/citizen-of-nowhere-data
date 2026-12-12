@@ -1816,8 +1816,8 @@ season,team,name,city,league,start_elo,end_elo,peak_elo,low_elo,regular_season_r
 2026,Utah Jazz,Jazz,Utah,NBA,1333.8,1302.7,1376.9,1291.9,22-60,,false,final
 2026,Brooklyn Nets,Nets,Brooklyn,NBA,1335.1,1284.7,1387.8,1284.7,20-62,,false,final
 2026,Washington Wizards,Wizards,Washington,NBA,1331.9,1245.9,1331.9,1245.9,17-65,,false,final
-2027,San Antonio Spurs,Spurs,San Antonio,NBA,1693.9,1707.6,1713.6,1680.9,20-5,,,live
-2027,Boston Celtics,Celtics,Boston,NBA,1585.8,1640,1640,1585.8,16-8,,,live
+2027,San Antonio Spurs,Spurs,San Antonio,NBA,1693.9,1701.8,1713.6,1680.9,20-5,,,live
+2027,Boston Celtics,Celtics,Boston,NBA,1585.8,1645.8,1645.8,1585.8,16-8,,,live
 2027,Detroit Pistons,Pistons,Detroit,NBA,1620.7,1635.4,1639.8,1620.7,15-8,,,live
 2027,Houston Rockets,Rockets,Houston,NBA,1573.8,1630.2,1630.2,1573.8,19-5,,,live
 2027,New York Knicks,Knicks,New York,NBA,1673.2,1618.9,1673.2,1613.6,13-11,,,live
