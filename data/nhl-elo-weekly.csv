@@ -352,34 +352,34 @@ season,week,date,team,elo,rank,change,record,seed
 2027,10,2026-12-06,Chicago Blackhawks,1427.7,31,-6.1,12-17-0-2,false
 2027,10,2026-12-06,Vancouver Canucks,1385.4,32,-7.9,6-24-0-2,false
 2027,11,2026-12-13,Carolina Hurricanes,1618.2,1,3.8,24-4-0-3,false
-2027,11,2026-12-13,Colorado Avalanche,1586.4,2,-2.9,20-8-0-3,false
-2027,11,2026-12-13,Minnesota Wild,1558.3,3,-11.5,21-7-0-6,false
-2027,11,2026-12-13,New Jersey Devils,1554.1,4,9.9,24-8-0-0,false
-2027,11,2026-12-13,Edmonton Oilers,1552.9,5,10.1,23-7-0-4,false
-2027,11,2026-12-13,Ottawa Senators,1551.4,6,8.1,22-9-0-3,false
-2027,11,2026-12-13,Dallas Stars,1547.3,7,3,19-9-0-2,false
-2027,11,2026-12-13,Tampa Bay Lightning,1540.3,8,-9.4,17-10-0-3,false
-2027,11,2026-12-13,Vegas Golden Knights,1539.8,9,-0.2,19-8-0-6,false
-2027,11,2026-12-13,Florida Panthers,1531.8,10,7.6,19-10-0-3,false
-2027,11,2026-12-13,Washington Capitals,1526.5,11,6.8,16-13-0-0,false
-2027,11,2026-12-13,Boston Bruins,1525.2,12,1.5,18-11-0-1,false
-2027,11,2026-12-13,Buffalo Sabres,1520.3,13,-3.9,13-13-0-5,false
-2027,11,2026-12-13,St. Louis Blues,1514.7,14,1.1,17-12-0-3,false
-2027,11,2026-12-13,Montreal Canadiens,1514.6,15,-7,15-12-0-6,false
-2027,11,2026-12-13,Nashville Predators,1503.6,16,1.2,16-9-0-7,false
-2027,11,2026-12-13,Utah Mammoth,1502.9,17,3.7,17-13-0-3,false
-2027,11,2026-12-13,Winnipeg Jets,1499.4,18,5.2,16-13-0-5,false
-2027,11,2026-12-13,Columbus Blue Jackets,1499.1,19,8.4,14-14-0-1,false
+2027,11,2026-12-13,Colorado Avalanche,1581.4,2,-7.9,20-9-0-3,false
+2027,11,2026-12-13,Minnesota Wild,1561,3,-8.7,22-7-0-6,false
+2027,11,2026-12-13,New Jersey Devils,1557.9,4,13.7,25-8-0-0,false
+2027,11,2026-12-13,Edmonton Oilers,1555.6,5,12.7,24-7-0-4,false
+2027,11,2026-12-13,Dallas Stars,1551.4,6,7.2,20-9-0-2,false
+2027,11,2026-12-13,Ottawa Senators,1548.8,7,5.4,22-9-0-4,false
+2027,11,2026-12-13,Tampa Bay Lightning,1537.2,8,-12.5,17-10-0-4,false
+2027,11,2026-12-13,Vegas Golden Knights,1537,9,-3,19-8-0-7,false
+2027,11,2026-12-13,Florida Panthers,1533.6,10,9.4,20-10-0-3,false
+2027,11,2026-12-13,Washington Capitals,1531.5,11,11.8,17-13-0-0,false
+2027,11,2026-12-13,Buffalo Sabres,1522.1,12,-2,14-13-0-5,false
+2027,11,2026-12-13,Boston Bruins,1521.4,13,-2.3,18-12-0-1,false
+2027,11,2026-12-13,Montreal Canadiens,1519.5,14,-2.1,16-12-0-6,false
+2027,11,2026-12-13,St. Louis Blues,1510.6,15,-3,17-13-0-3,false
+2027,11,2026-12-13,Utah Mammoth,1507.9,16,8.7,18-13-0-3,false
+2027,11,2026-12-13,Nashville Predators,1506,17,3.5,17-9-0-7,false
+2027,11,2026-12-13,Winnipeg Jets,1496.7,18,2.5,16-14-0-5,false
+2027,11,2026-12-13,Columbus Blue Jackets,1494.2,19,3.6,14-15-0-1,false
 2027,11,2026-12-13,New York Rangers,1489.6,20,-6.2,16-14-0-2,false
-2027,11,2026-12-13,New York Islanders,1482.6,21,-5.9,14-11-0-7,false
-2027,11,2026-12-13,Los Angeles Kings,1481.3,22,-1.9,13-14-0-2,false
-2027,11,2026-12-13,Pittsburgh Penguins,1480.3,23,-0.1,12-18-0-2,false
+2027,11,2026-12-13,Pittsburgh Penguins,1483.5,21,3.1,13-18-0-2,false
+2027,11,2026-12-13,New York Islanders,1482.6,22,-5.9,14-11-0-7,false
+2027,11,2026-12-13,Los Angeles Kings,1478.1,23,-5.1,13-15-0-2,false
 2027,11,2026-12-13,Philadelphia Flyers,1477.5,24,1.7,11-17-0-6,false
-2027,11,2026-12-13,Anaheim Ducks,1476.9,25,-0.9,15-16-0-2,false
-2027,11,2026-12-13,Seattle Kraken,1465.3,26,-6.7,14-13-0-3,false
-2027,11,2026-12-13,Detroit Red Wings,1461.9,27,-6.4,10-17-0-4,false
-2027,11,2026-12-13,Toronto Maple Leafs,1461.7,28,-3,11-16-0-5,false
+2027,11,2026-12-13,Anaheim Ducks,1475.1,25,-2.8,15-16-0-3,false
+2027,11,2026-12-13,Toronto Maple Leafs,1464.5,26,-0.2,12-16-0-5,false
+2027,11,2026-12-13,Seattle Kraken,1463,27,-9.1,14-13-0-4,false
+2027,11,2026-12-13,Detroit Red Wings,1460.1,28,-8.2,10-17-0-5,false
 2027,11,2026-12-13,Calgary Flames,1451.4,29,1.8,14-18-0-2,false
 2027,11,2026-12-13,San Jose Sharks,1440.5,30,4.4,15-18-0-3,false
-2027,11,2026-12-13,Chicago Blackhawks,1421.7,31,-6,12-19-0-2,false
-2027,11,2026-12-13,Vancouver Canucks,1379,32,-6.3,6-26-0-2,false
+2027,11,2026-12-13,Chicago Blackhawks,1416.7,31,-11,12-20-0-2,false
+2027,11,2026-12-13,Vancouver Canucks,1382.2,32,-3.1,7-26-0-2,false

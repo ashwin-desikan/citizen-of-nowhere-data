@@ -3,7 +3,7 @@ rank,program,slug,elo,z,adj_z,season
 2,Indiana,indiana-cfb,1991.8,2.25,2.26,2026
 3,Notre Dame,notre-dame-cfb,1959.4,2.1,2.12,2026
 4,Utah,utah-cfb,1949.2,2.06,2.07,2026
-5,Miami (FL),miami-fl-cfb,1907.2,1.86,1.88,2026
+5,Miami (FL),miami-fl-cfb,1907.2,1.86,1.87,2026
 6,Texas,texas-cfb,1895.1,1.81,1.82,2026
 7,Wake Forest,wake-forest-cfb,1882.4,1.75,1.76,2026
 8,Iowa,iowa-cfb,1878,1.73,1.74,2026
@@ -58,22 +58,22 @@ rank,program,slug,elo,z,adj_z,season
 57,UNLV,unlv-cfb,1540,0.18,0.18,2026
 58,Iowa State,iowa-state-cfb,1536.8,0.17,0.17,2026
 59,Texas A&M,texas-a-m-cfb,1530.8,0.14,0.14,2026
-60,Arkansas,arkansas-cfb,1520.7,0.09,0.1,2026
-61,Western Michigan,western-michigan-cfb,1519.8,0.09,0.09,2026
-62,Cincinnati,cincinnati-cfb,1517.8,0.08,0.08,2026
-63,Miami (OH),miami-oh-cfb,1514.8,0.07,0.07,2026
-64,Oregon State,oregon-state-cfb,1514.8,0.07,0.07,2026
-65,Tulsa,tulsa-cfb,1511.3,0.05,0.05,2026
-66,LA-Lafayette,la-lafayette-cfb,1510.4,0.05,0.05,2026
-67,Jacksonville State,jacksonville-state-cfb,1510.3,0.05,0.05,2026
-68,Louisiana Tech,louisiana-tech-cfb,1510.2,0.05,0.05,2026
-69,Navy,navy-cfb,1509.5,0.04,0.04,2026
+60,Army,army-cfb,1523.4,0.11,0.11,2026
+61,Arkansas,arkansas-cfb,1520.7,0.09,0.1,2026
+62,Western Michigan,western-michigan-cfb,1519.8,0.09,0.09,2026
+63,Cincinnati,cincinnati-cfb,1517.8,0.08,0.08,2026
+64,Miami (OH),miami-oh-cfb,1514.8,0.07,0.07,2026
+65,Oregon State,oregon-state-cfb,1514.8,0.07,0.07,2026
+66,Tulsa,tulsa-cfb,1511.3,0.05,0.05,2026
+67,LA-Lafayette,la-lafayette-cfb,1510.4,0.05,0.05,2026
+68,Jacksonville State,jacksonville-state-cfb,1510.3,0.05,0.05,2026
+69,Louisiana Tech,louisiana-tech-cfb,1510.2,0.05,0.05,2026
 70,Buffalo,buffalo-cfb,1503.5,0.02,0.02,2026
 71,Vanderbilt,vanderbilt-cfb,1503.3,0.02,0.02,2026
 72,Minnesota,minnesota-cfb,1499.3,0,0,2026
-73,Army,army-cfb,1497.4,-0.01,-0.01,2026
-74,South Florida,south-florida-cfb,1494.3,-0.03,-0.03,2026
-75,Air Force,air-force-cfb,1487.8,-0.06,-0.06,2026
+73,South Florida,south-florida-cfb,1494.3,-0.03,-0.03,2026
+74,Air Force,air-force-cfb,1487.8,-0.06,-0.06,2026
+75,Navy,navy-cfb,1483.5,-0.08,-0.08,2026
 76,North Carolina State,north-carolina-state-cfb,1478.2,-0.1,-0.1,2026
 77,Kansas,kansas-cfb,1476.9,-0.11,-0.11,2026
 78,Ohio,ohio-cfb,1473.2,-0.12,-0.12,2026

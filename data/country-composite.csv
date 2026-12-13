@@ -90,8 +90,8 @@ scoreRank,slug,name,parent,continent,scoreTotal,metroAreas,teams,pop,metroPop,me
 89,northern-ireland,Northern Ireland,United Kingdom,Europe,12.740009,11,15,1927900,1179848,0.611986,13562,152,Belfast,Belfast,Belfast
 90,sudan,Sudan,,Africa,12.672758,16,25,53282719,10867269,0.210353,1886068,29,Khartoum,Khartoum,Khartoum
 91,myanmar,Myanmar,,Asia,11.98304,9,12,51375327,14389796,0.280092,676578,30,Naypyidaw,Yangon,Yangon
-92,lithuania,Lithuania,,Europe,11.959778,15,20,2886179,2443335,0.847098,65300,143,Vilnius,Vilnius,Vilnius
-93,uruguay,Uruguay,,South America,11.743967,9,20,3485931,2884700,0.827526,181034,136,Montevideo,Montevideo,Montevideo
+92,uruguay,Uruguay,,South America,11.743967,9,20,3485931,2884700,0.827526,181034,136,Montevideo,Montevideo,Montevideo
+93,lithuania,Lithuania,,Europe,11.315478,15,20,2886179,2443335,0.847098,65300,143,Vilnius,Vilnius,Vilnius
 94,puerto-rico,Puerto Rico,United States,North America,11.201886,7,6,3184835,3557158,1.117129,8870,140,San Juan,San Juan,San Juan
 95,ghana,Ghana,,Africa,10.80658,10,0,34378768,12619739,0.374003,238533,45,Accra,Accra,Accra
 96,costa-rica,Costa Rica,,North America,10.493579,6,10,5191824,3256114,0.627162,51100,128,San José,San José,San José
