@@ -18525,7 +18525,8 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2025-26,Football,Algerian Ligue Professionnelle 1,algerian-ligue-professionnelle-1,Algerian Championnat National,MC Alger,MC Alger,Algiers,algiers,2026-05-12,Algeria,Domestic,4,true
 2026,2026,Football,Allsvenskan,football-allsvenskan-sweden,,Sirius IK,Sirius IK,Uppsala,uppsala,2026-11-29,Sweden,Domestic,,true
 2026,2026,Football,Argentina Primera División,argentina-primera-division,Argentine Apertura,Belgrano de Córdoba,Belgrano de Córdoba,Cordoba,cordoba,2026-05-24,Argentina,Domestic,3,false
-2026,2026,Football,Argentina Primera División,argentina-primera-division,Campeón de Liga,Boca Juniors,Boca Juniors,Buenos Aires,buenos-aires,2026-11-08,Argentina,Domestic,3,true
+2026,2026,Football,Argentina Primera División,argentina-primera-division,Campeón de Liga,Boca Juniors,Boca Juniors,Buenos Aires,buenos-aires,2026-11-08,Argentina,Domestic,3,false
+2026,2026,Football,Argentina Primera División,argentina-primera-division,Argentine Clausura,River Plate,River Plate,Buenos Aires,buenos-aires,2026-12-12,Argentina,Domestic,3,true
 2026,2026,Football,Bahraini Premier League,bahraini-premier-league,Bahraini Premier League,Muharraq,Muharraq,,,2026-05-16,Bahrain,Domestic,4,true
 2026,2025-26,Football,Bangladesh Football League,bangladesh-football-league,Bangladesh Premier League,Bashundhara Kings,Bashundhara Kings,Dhaka,dhaka,2026-05-15,Bangladesh,Domestic,4,true
 2026,2026,Football,Belarusian Premier,football-belarusian-premier-belarus,,FK Maxline Vitebsk,FK Maxline Vitebsk,Vitebsk,vitebsk,2026-11-28,Belarus,Domestic,,true
@@ -18577,6 +18578,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2026,Football,Ivorian Ligue 1,ivorian-ligue-1,Ivorian Championnat National,ASEC,ASEC Mimosas,Abidjan,abidjan,2026-05-04,Côte d'Ivoire,Domestic,4,true
 2026,2026,Football,J1 League,100-year-vision-league,100 Year Vision League,Vissel Kobe,Vissel Kobe,Osaka-Kyoto-Kobe,osaka-kyoto-kobe,2026-06-06,Japan,Domestic,4,true
 2026,2025-26,Football,Jordanian Pro League,jordanian-pro-league,Jordanian League,Al-Hussein,Hussein Irbid,Irbid,irbid,2026-05-08,Jordan,Domestic,4,true
+2026,2026,Football,K League 1,football-k-league-1-south-korea,,FC Seoul,FC Seoul,Seoul,seoul,2026-12-06,South Korea,Domestic,,true
 2026,2026,Football,Kazakhstan Premier League,football-kazakhstan-premier-league-kazakhstan,,FC Ordabasy,FC Ordabasy,Shymkent,shymkent,2026-10-31,Kazakhstan,Domestic,,true
 2026,2026,Football,Kenyan Premier League,kenyan-premier-league,Kenyan Premier League,GOR Mahia,GOR Mahia,Nairobi,nairobi,2026-05-31,Kenya,Domestic,4,true
 2026,2026,Football,Kyrgyz Premier League,kyrgyz-premier-league,Kyrgyzstan League,FC Bars Karakol,FC Bars Karakol,,,2026-11-09,Kyrgyzstan,Domestic,4,true
@@ -18628,6 +18630,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2025-26,Football,V.League 1,v-league-1,V.League 1,Công an (Hà Nội),Công an (Hà Nội),Hanoi,hanoi,2026-05-17,Vietnam,Domestic,4,true
 2026,2026,Football,VFF Champions League,vff-champions-league,VFF Champions League,Galaxy FC,Galaxy FC,Port Vila,port-vila,2026-07-08,Vanuatu,Domestic,4,true
 2026,2026,Football,Veikkausliiga,football-veikkausliiga-finland,,FC Inter Turku,FC Inter Turku,Turku,turku,2026-11-08,Finland,Domestic,,true
+2026,2026,Football,Virsliga,football-virsliga-latvia,,FK Rīgas Futbola skola,FK Rīgas Futbola skola,Riga,riga,2026-11-08,Latvia,Domestic,,true
 2026,2026,Football,Zambia Super League,zambia-super-league,Zambia Super League,Power Dynamos,Power Dynamos,Kitwe,kitwe,2026-05-02,Zambia,Domestic,4,true
 2026,2026,Football,Zanzibar Premier League,zanzibar-premier-league,Zanzibar Premier League,KVZ FC,KVZ FC,Zanzibar City,zanzibar-city,2026-06-12,Zanzibar,Domestic,4,true
 2026,2026,Football,Úrvalsdeild,football-urvalsdeild-iceland,,Vikingur,Vikingur,Reykjavík,reykjavik,2026-10-24,Iceland,Domestic,,true

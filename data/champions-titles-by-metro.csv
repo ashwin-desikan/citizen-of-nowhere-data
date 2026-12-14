@@ -1,5 +1,5 @@
 rank,metro,metro_slug,titles,international_titles,continental_titles,domestic_titles,competitions,sports,first_title_year,last_title_year
-1,Buenos Aires,buenos-aires,219,0,41,178,4,1,1891,2026
+1,Buenos Aires,buenos-aires,220,0,41,179,4,1,1891,2026
 2,New York,new-york,194,0,0,194,13,7,1869,2026
 3,London,london,184,6,19,159,17,5,1872,2026
 4,Tokorozawa,tokyo,158,0,6,152,6,2,1937,2025
@@ -99,11 +99,11 @@ rank,metro,metro_slug,titles,international_titles,continental_titles,domestic_ti
 98,Maseru,maseru,29,0,0,29,1,1,1974,2022
 99,Monrovia,monrovia,29,0,0,29,1,1,1967,2023
 100,Osaka-Kyoto-Kobe,osaka-kyoto-kobe,29,0,1,28,6,2,1944,2026
-101,Hanoi,hanoi,28,0,0,28,1,1,1955,2026
-102,Kansas City,kansas-city,28,0,0,28,7,5,1922,2026
-103,Ottawa,ottawa,28,0,0,28,6,4,1903,2026
-104,Rio de Janeiro,rio-de-janeiro,28,0,8,20,3,1,1968,2026
-105,Seoul,seoul,28,0,4,24,3,2,1982,2025
+101,Seoul,seoul,29,0,4,25,4,2,1982,2026
+102,Hanoi,hanoi,28,0,0,28,1,1,1955,2026
+103,Kansas City,kansas-city,28,0,0,28,7,5,1922,2026
+104,Ottawa,ottawa,28,0,0,28,6,4,1903,2026
+105,Rio de Janeiro,rio-de-janeiro,28,0,8,20,3,1,1968,2026
 106,Banjul,banjul,27,0,0,27,1,1,1972,2026
 107,Colombo,colombo,27,0,0,27,1,1,1985,2022
 108,Guadalajara,guadalajara,27,0,3,24,5,2,1951,2026
@@ -479,64 +479,64 @@ rank,metro,metro_slug,titles,international_titles,continental_titles,domestic_ti
 478,Praslin,praslin,4,0,0,4,1,1,2013,2025
 479,Preston,preston,4,0,0,4,2,1,1889,1938
 480,Puerto La Cruz,puerto-la-cruz,4,0,0,4,1,1,2010,2020
-481,Savannah,savannah,4,0,0,4,1,1,1993,2013
-482,St. Catharines-Niagara,st-catharines-niagara,4,0,0,4,1,1,1954,1968
-483,State College,state-college,4,0,0,4,1,1,1911,1986
-484,Suva,suva,4,0,0,4,1,1,1996,2020
-485,Tampico,tampico,4,0,0,4,2,2,1945,1975
-486,Toledo,toledo,4,0,0,4,2,2,1967,2006
-487,Twin Falls,twin-falls,4,0,0,4,1,1,1939,1955
-488,Vaxjo,vaxjo,4,0,0,4,1,1,2015,2023
-489,Victoria,victoria,4,0,0,4,3,3,1925,2021
-490,Walvis Bay,walvis-bay,4,0,0,4,1,1,1988,2004
-491,Williamsport,williamsport,4,0,0,4,1,1,1923,1960
-492,Wollongong,wollongong,4,0,1,3,3,2,2000,2010
-493,Augusta,augusta,3,0,0,3,2,2,1989,1999
-494,Augusta,augusta-ga,3,0,0,3,1,1,1995,2008
-495,Beaumont,beaumont,3,0,0,3,1,1,1932,1983
-496,Belgrade,belgrade,3,0,3,0,3,2,1991,1992
-497,Brighton & Hove,brighton-hove,3,0,0,3,1,1,2003,2007
-498,Brno,brno,3,0,0,3,1,1,2017,2025
-499,Brussels,brussels,3,2,1,0,2,1,1976,1983
-500,Chattanooga,chattanooga,3,0,0,3,1,1,1988,2017
-501,Ciego de Ávila,ciego-de-avila,3,0,0,3,1,1,2011,2015
-502,College Station,college-station,3,0,0,3,2,2,1919,2011
-503,Columbia (MO),columbia-mo,3,0,0,3,2,2,1921,1954
-504,Córdoba,cordoba,3,0,0,3,2,2,1939,2026
-505,Cornwall (ON),cornwall-on,3,0,0,3,1,1,1972,1981
-506,Da Nang,da-nang,3,0,0,3,1,1,1992,2012
-507,Decatur,decatur,3,0,0,3,1,1,1952,1957
-508,Duluth,duluth,3,0,0,3,1,1,2011,2019
-509,East London,east-london,3,0,0,3,1,1,2023,2026
-510,Esfahan,esfahan,3,0,0,3,1,1,1987,2003
-511,Exeter,exeter,3,0,1,2,2,1,2017,2020
-512,Flensburg,flensburg,3,0,0,3,1,1,2004,2019
-513,Fort Myers,fort-myers,3,0,0,3,1,1,1985,2018
-514,Graz,graz,3,0,0,3,1,1,1975,2026
-515,Winston-Salem,greensboro-winston-salem,3,0,0,3,2,1,1955,2026
-516,Hickory,hickory,3,0,0,3,1,1,2002,2015
-517,Houghton (MI),houghton-mi,3,0,0,3,1,1,1962,1975
-518,Ipswich,ipswich,3,0,1,2,3,1,1962,1981
-519,Islamabad,islamabad,3,0,0,3,1,1,2016,2024
-520,Jyvaskyla,jyvaskyla,3,0,1,2,2,1,2009,2018
-521,Kamloops,kamloops,3,0,0,3,1,1,1992,1995
-522,Kingston (ON),kingston-on,3,0,0,3,1,1,1922,1924
-523,Kitchener-Waterloo,kitchener-waterloo,3,0,0,3,1,1,1982,2026
-524,La Romana,la-romana,3,0,0,3,2,1,2010,2020
-525,Lahore,lahore,3,0,0,3,1,1,2022,2025
-526,Las Tunas,las-tunas,3,0,0,3,1,1,2018,2024
-527,Le Havre,le-havre,3,0,0,3,1,1,1899,1919
-528,Lethbridge,lethbridge,3,0,0,3,1,1,1977,1980
-529,Lewiston,lewiston,3,0,0,3,1,1,1961,1972
-530,London (ON),london-on,3,0,0,3,1,1,2005,2025
-531,Luleå,lulea,3,0,1,2,2,1,1996,2025
-532,Medicine Hat,medicine-hat,3,0,0,3,2,2,1982,1988
-533,New Orleans,new-orleans,3,0,0,3,2,2,1998,2009
-534,Norfolk,norfolk,3,0,0,3,3,2,1985,2023
-535,Parma,parma,3,1,2,0,2,1,1993,1999
-536,Pau,pau,3,0,0,3,1,1,1928,1964
-537,Pittsfield,pittsfield,3,0,0,3,2,2,1907,1965
-538,Riga,riga,3,0,3,0,1,1,1958,1960
+481,Riga,riga,4,0,3,1,2,2,1958,2026
+482,Savannah,savannah,4,0,0,4,1,1,1993,2013
+483,St. Catharines-Niagara,st-catharines-niagara,4,0,0,4,1,1,1954,1968
+484,State College,state-college,4,0,0,4,1,1,1911,1986
+485,Suva,suva,4,0,0,4,1,1,1996,2020
+486,Tampico,tampico,4,0,0,4,2,2,1945,1975
+487,Toledo,toledo,4,0,0,4,2,2,1967,2006
+488,Twin Falls,twin-falls,4,0,0,4,1,1,1939,1955
+489,Vaxjo,vaxjo,4,0,0,4,1,1,2015,2023
+490,Victoria,victoria,4,0,0,4,3,3,1925,2021
+491,Walvis Bay,walvis-bay,4,0,0,4,1,1,1988,2004
+492,Williamsport,williamsport,4,0,0,4,1,1,1923,1960
+493,Wollongong,wollongong,4,0,1,3,3,2,2000,2010
+494,Augusta,augusta,3,0,0,3,2,2,1989,1999
+495,Augusta,augusta-ga,3,0,0,3,1,1,1995,2008
+496,Beaumont,beaumont,3,0,0,3,1,1,1932,1983
+497,Belgrade,belgrade,3,0,3,0,3,2,1991,1992
+498,Brighton & Hove,brighton-hove,3,0,0,3,1,1,2003,2007
+499,Brno,brno,3,0,0,3,1,1,2017,2025
+500,Brussels,brussels,3,2,1,0,2,1,1976,1983
+501,Chattanooga,chattanooga,3,0,0,3,1,1,1988,2017
+502,Ciego de Ávila,ciego-de-avila,3,0,0,3,1,1,2011,2015
+503,College Station,college-station,3,0,0,3,2,2,1919,2011
+504,Columbia (MO),columbia-mo,3,0,0,3,2,2,1921,1954
+505,Córdoba,cordoba,3,0,0,3,2,2,1939,2026
+506,Cornwall (ON),cornwall-on,3,0,0,3,1,1,1972,1981
+507,Da Nang,da-nang,3,0,0,3,1,1,1992,2012
+508,Decatur,decatur,3,0,0,3,1,1,1952,1957
+509,Duluth,duluth,3,0,0,3,1,1,2011,2019
+510,East London,east-london,3,0,0,3,1,1,2023,2026
+511,Esfahan,esfahan,3,0,0,3,1,1,1987,2003
+512,Exeter,exeter,3,0,1,2,2,1,2017,2020
+513,Flensburg,flensburg,3,0,0,3,1,1,2004,2019
+514,Fort Myers,fort-myers,3,0,0,3,1,1,1985,2018
+515,Graz,graz,3,0,0,3,1,1,1975,2026
+516,Winston-Salem,greensboro-winston-salem,3,0,0,3,2,1,1955,2026
+517,Hickory,hickory,3,0,0,3,1,1,2002,2015
+518,Houghton (MI),houghton-mi,3,0,0,3,1,1,1962,1975
+519,Ipswich,ipswich,3,0,1,2,3,1,1962,1981
+520,Islamabad,islamabad,3,0,0,3,1,1,2016,2024
+521,Jyvaskyla,jyvaskyla,3,0,1,2,2,1,2009,2018
+522,Kamloops,kamloops,3,0,0,3,1,1,1992,1995
+523,Kingston (ON),kingston-on,3,0,0,3,1,1,1922,1924
+524,Kitchener-Waterloo,kitchener-waterloo,3,0,0,3,1,1,1982,2026
+525,La Romana,la-romana,3,0,0,3,2,1,2010,2020
+526,Lahore,lahore,3,0,0,3,1,1,2022,2025
+527,Las Tunas,las-tunas,3,0,0,3,1,1,2018,2024
+528,Le Havre,le-havre,3,0,0,3,1,1,1899,1919
+529,Lethbridge,lethbridge,3,0,0,3,1,1,1977,1980
+530,Lewiston,lewiston,3,0,0,3,1,1,1961,1972
+531,London (ON),london-on,3,0,0,3,1,1,2005,2025
+532,Luleå,lulea,3,0,1,2,2,1,1996,2025
+533,Medicine Hat,medicine-hat,3,0,0,3,2,2,1982,1988
+534,New Orleans,new-orleans,3,0,0,3,2,2,1998,2009
+535,Norfolk,norfolk,3,0,0,3,3,2,1985,2023
+536,Parma,parma,3,1,2,0,2,1,1993,1999
+537,Pau,pau,3,0,0,3,1,1,1928,1964
+538,Pittsfield,pittsfield,3,0,0,3,2,2,1907,1965
 539,Saltillo,saltillo,3,0,0,3,1,1,1980,2010
 540,Santa Barbara,santa-barbara,3,0,0,3,1,1,1941,1951
 541,Bradenton,sarasota,3,0,0,3,1,1,1963,2021
