@@ -1816,33 +1816,33 @@ season,team,name,city,league,start_elo,end_elo,peak_elo,low_elo,regular_season_r
 2026,Utah Jazz,Jazz,Utah,NBA,1333.8,1302.7,1376.9,1291.9,22-60,,false,final
 2026,Brooklyn Nets,Nets,Brooklyn,NBA,1335.1,1284.7,1387.8,1284.7,20-62,,false,final
 2026,Washington Wizards,Wizards,Washington,NBA,1331.9,1245.9,1331.9,1245.9,17-65,,false,final
-2027,San Antonio Spurs,Spurs,San Antonio,NBA,1693.9,1705,1713.6,1680.9,22-5,,,live
-2027,Boston Celtics,Celtics,Boston,NBA,1585.8,1650.3,1650.3,1585.8,18-8,,,live
-2027,New York Knicks,Knicks,New York,NBA,1673.2,1621,1673.2,1613.6,14-12,,,live
-2027,Detroit Pistons,Pistons,Detroit,NBA,1620.7,1616.5,1639.8,1616.5,15-10,,,live
-2027,Houston Rockets,Rockets,Houston,NBA,1573.8,1615.5,1624.5,1573.8,19-7,,,live
-2027,Oklahoma City Thunder,Thunder,Oklahoma City,NBA,1662.9,1607.2,1678.2,1595.7,13-12,,,live
-2027,Minnesota Timberwolves,Timberwolves,Minnesota,NBA,1534.4,1598,1598,1534.4,20-7,,,live
-2027,Los Angeles Lakers,Lakers,Los Angeles,NBA,1555.7,1592.5,1600.7,1555.7,19-6,,,live
+2027,San Antonio Spurs,Spurs,San Antonio,NBA,1693.9,1709.9,1713.6,1680.9,23-5,,,live
+2027,Boston Celtics,Celtics,Boston,NBA,1585.8,1650.9,1650.9,1585.8,19-8,,,live
+2027,New York Knicks,Knicks,New York,NBA,1673.2,1622.3,1673.2,1613.6,15-12,,,live
+2027,Houston Rockets,Rockets,Houston,NBA,1573.8,1616.7,1624.5,1573.8,20-7,,,live
+2027,Oklahoma City Thunder,Thunder,Oklahoma City,NBA,1662.9,1608.2,1678.2,1595.7,14-12,,,live
+2027,Detroit Pistons,Pistons,Detroit,NBA,1620.7,1603.5,1639.8,1603.5,15-11,,,live
+2027,Los Angeles Lakers,Lakers,Los Angeles,NBA,1555.7,1597.1,1600.7,1555.7,20-6,,,live
+2027,Minnesota Timberwolves,Timberwolves,Minnesota,NBA,1534.4,1593.3,1595.9,1534.4,20-8,,,live
+2027,Denver Nuggets,Nuggets,Denver,NBA,1589.2,1557.6,1589.2,1550.2,14-10,,,live
 2027,Atlanta Hawks,Hawks,Atlanta,NBA,1533.3,1555.8,1577.6,1533.3,15-10,,,live
-2027,Miami Heat,Heat,Miami,NBA,1517.6,1554.2,1554.2,1492.7,17-8,,,live
-2027,Denver Nuggets,Nuggets,Denver,NBA,1589.2,1550.2,1589.2,1550.2,13-10,,,live
-2027,Orlando Magic,Magic,Orlando,NBA,1537.3,1547.1,1547.1,1498.9,13-11,,,live
-2027,Portland Trail Blazers,Trail Blazers,Portland,NBA,1504.6,1530.4,1570.7,1504.6,15-10,,,live
+2027,Miami Heat,Heat,Miami,NBA,1517.6,1549.7,1550.7,1492.7,17-9,,,live
+2027,Orlando Magic,Magic,Orlando,NBA,1537.3,1532.8,1537.6,1498.9,13-12,,,live
 2027,Philadelphia 76ers,76ers,Philadelphia,NBA,1533.1,1526.5,1564.9,1526.5,18-9,,,live
-2027,Toronto Raptors,Raptors,Toronto,NBA,1543.8,1512.6,1549.6,1512.5,10-15,,,live
-2027,Golden State Warriors,Warriors,Golden State,NBA,1477,1498.5,1516.7,1462.8,14-11,,,live
-2027,Cleveland Cavaliers,Cavaliers,Cleveland,NBA,1563.7,1495.9,1569.6,1495.9,10-16,,,live
-2027,Memphis Grizzlies,Grizzlies,Memphis,NBA,1379.7,1495.9,1495.9,1379.7,18-9,,,live
-2027,Phoenix Suns,Suns,Phoenix,NBA,1520.2,1492.5,1522.8,1483.6,11-14,,,live
-2027,Dallas Mavericks,Mavericks,Dallas,NBA,1414.8,1474.2,1474.6,1414.8,14-10,,,live
-2027,Charlotte Hornets,Hornets,Charlotte,NBA,1572.8,1472.2,1572.8,1466.5,7-17,,,live
-2027,Los Angeles Clippers,Clippers,Los Angeles,NBA,1526.2,1452.1,1526.2,1452.1,5-19,,,live
-2027,Indiana Pacers,Pacers,Indiana,NBA,1385,1424.3,1424.3,1369.7,10-15,,,live
-2027,Chicago Bulls,Bulls,Chicago,NBA,1402.9,1412.1,1419.5,1380.5,10-15,,,live
-2027,New Orleans Pelicans,Pelicans,New Orleans,NBA,1428.1,1384.1,1429.4,1373.2,8-19,,,live
-2027,Brooklyn Nets,Nets,Brooklyn,NBA,1339.8,1373.6,1373.6,1321.9,9-16,,,live
-2027,Utah Jazz,Jazz,Utah,NBA,1353.3,1361.8,1363.9,1313.4,7-20,,,live
-2027,Milwaukee Bucks,Bucks,Milwaukee,NBA,1411.9,1357.1,1411.9,1349.9,5-22,,,live
-2027,Washington Wizards,Wizards,Washington,NBA,1310.7,1333.8,1344.6,1310.7,9-17,,,live
-2027,Sacramento Kings,Kings,Sacramento,NBA,1381.5,1315.9,1381.5,1315.9,3-21,,,live
+2027,Portland Trail Blazers,Trail Blazers,Portland,NBA,1504.6,1522.9,1570.7,1504.6,15-11,,,live
+2027,Cleveland Cavaliers,Cavaliers,Cleveland,NBA,1563.7,1510.2,1569.6,1498.2,11-16,,,live
+2027,Toronto Raptors,Raptors,Toronto,NBA,1543.8,1507.8,1549.6,1507.8,10-16,,,live
+2027,Phoenix Suns,Suns,Phoenix,NBA,1520.2,1505.5,1522.8,1483.6,12-14,,,live
+2027,Memphis Grizzlies,Grizzlies,Memphis,NBA,1379.7,1500.3,1500.3,1379.7,19-9,,,live
+2027,Golden State Warriors,Warriors,Golden State,NBA,1477,1488.2,1516.7,1462.8,14-12,,,live
+2027,Charlotte Hornets,Hornets,Charlotte,NBA,1572.8,1479.1,1572.8,1466.5,8-17,,,live
+2027,Dallas Mavericks,Mavericks,Dallas,NBA,1414.8,1478.7,1478.7,1414.8,15-10,,,live
+2027,Los Angeles Clippers,Clippers,Los Angeles,NBA,1526.2,1445.2,1526.2,1445.2,5-20,,,live
+2027,Indiana Pacers,Pacers,Indiana,NBA,1385,1434.6,1434.6,1369.7,11-15,,,live
+2027,Chicago Bulls,Bulls,Chicago,NBA,1402.9,1420.3,1420.3,1380.5,11-15,,,live
+2027,New Orleans Pelicans,Pelicans,New Orleans,NBA,1428.1,1382.8,1429.4,1373.2,8-20,,,live
+2027,Brooklyn Nets,Nets,Brooklyn,NBA,1339.8,1369.1,1369.1,1321.9,9-17,,,live
+2027,Milwaukee Bucks,Bucks,Milwaukee,NBA,1411.9,1355.9,1411.9,1349.9,5-23,,,live
+2027,Utah Jazz,Jazz,Utah,NBA,1353.3,1353.6,1363.9,1313.4,7-21,,,live
+2027,Washington Wizards,Wizards,Washington,NBA,1310.7,1333.3,1344.6,1310.7,9-18,,,live
+2027,Sacramento Kings,Kings,Sacramento,NBA,1381.5,1314.9,1381.5,1314.9,3-22,,,live

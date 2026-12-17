@@ -18348,7 +18348,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2025,2024-25,Football,Malaysia Super League,malaysia-super-league,Malaysia Super League,Darul Ta'zim FC,Johor Darul Ta'zim,Johor Bahru,johor-bahru,2025-12-31,Malaysia,Domestic,4,false
 2025,2024-25,Football,Malian Première Division,malian-premiere-division,Championnat National,Stade Malien,Stade Malien,Bamako,bamako,2025-12-31,Mali,Domestic,4,false
 2025,2025,Football,Marianas Soccer League,marianas-soccer-league,Marianas Soccer League Fall,Kanoa,Kanoa,Saipan,saipan,2025-12-31,Northern Mariana Islands,Domestic,4,false
-2025,2025,Football,Marianas Soccer League,marianas-soccer-league,Marianas Soccer League Spring,Kanoa,Kanoa,Saipan,saipan,2025-12-31,Northern Mariana Islands,Domestic,4,true
+2025,2025,Football,Marianas Soccer League,marianas-soccer-league,Marianas Soccer League Spring,Kanoa,Kanoa,Saipan,saipan,2025-12-31,Northern Mariana Islands,Domestic,4,false
 2025,2024-25,Football,Mauritian Premier League,mauritian-premier-league,Mauritian League,Cercle de Joachim,Cercle de Joachim,Curepipe,curepipe,2025-12-31,Mauritius,Domestic,4,true
 2025,2024-25,Football,Mongolian Premier League,mongolian-premier-league,National Premier League,SP Falcons,SP Falcons,,,2025-12-31,Mongolia,Domestic,4,false
 2025,2025,Football,Moçambola,mocambola,Moçambola,União Desportiva de Songo,União Desportiva de Songo,,,2025-12-31,Mozambique,Domestic,4,false
@@ -18573,7 +18573,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2025-26,Football,Guinée Championnat National,guinee-championnat-national,Guinée Championnat National,Horoya AC,Horoya AC,Conakry,conakry,2026-04-17,Guinea,Domestic,4,true
 2026,2025-26,Football,Hong Kong Premier League,hong-kong-premier-league,Hong Kong Premier League,Kitchee,Kitchee,Hong Kong,hong-kong,2026-05-17,Hong Kong,Domestic,4,true
 2026,2025-26,Football,Indonesian Super League,indonesian-super-league,Liga 1,Persib,Persib,Bandung,bandung,2026-05-23,Indonesia,Domestic,4,true
-2026,2025-26,Football,Intercontinental Cup,intercontinental-cup,Intercontinental Cup,Paris Saint-Germain,Paris Saint-Germain,Paris,paris,2025-12-17,World,Continental,3,true
+2026,2025-26,Football,Intercontinental Cup,intercontinental-cup,Intercontinental Cup,Paris Saint-Germain,Paris Saint-Germain,Paris,paris,2025-12-17,World,Continental,3,false
 2026,2025-26,Football,Iraq Stars League,iraq-stars-league,Iraq Stars League,Al-Quwa Al-Jawiya,Al-Quwa Al-Jawiya,Baghdad,baghdad,2026-05-28,Iraq,Domestic,4,true
 2026,2026,Football,Ivorian Ligue 1,ivorian-ligue-1,Ivorian Championnat National,ASEC,ASEC Mimosas,Abidjan,abidjan,2026-05-04,Côte d'Ivoire,Domestic,4,true
 2026,2026,Football,J1 League,100-year-vision-league,100 Year Vision League,Vissel Kobe,Vissel Kobe,Osaka-Kyoto-Kobe,osaka-kyoto-kobe,2026-06-06,Japan,Domestic,4,true
@@ -18597,6 +18597,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2025-26,Football,Malagasy Pro League,malagasy-pro-league,Championnat National,CFFA,CFFA,Antananarivo,antananarivo,2026-06-28,Madagascar,Domestic,4,true
 2026,2025-26,Football,Malaysia Super League,malaysia-super-league,Malaysia Super League,Darul Ta'zim FC,Johor Darul Ta'zim,Johor Bahru,johor-bahru,2026-05-10,Malaysia,Domestic,4,true
 2026,2025-26,Football,Malian Première Division,malian-premiere-division,Championnat National,Djoliba AC,Djoliba,Bamako,bamako,2026-06-02,Mali,Domestic,4,true
+2026,2026,Football,Marianas Soccer League,marianas-soccer-league,Marianas Soccer League,Kanoa,Kanoa,Saipan,saipan,2026-12-13,Northern Mariana Islands,Domestic,4,true
 2026,2026,Football,Meistriliiga,football-meistriliiga-estonia,,Levadia Tallinn,Levadia Tallinn,Talinn,talinn,2026-10-11,Estonia,Domestic,,true
 2026,2025-26,Football,Mongolian Premier League,mongolian-premier-league,National Premier League,FC Ulaanbaatar,FC Ulaanbaatar,,,2026-07-06,Mongolia,Domestic,4,true
 2026,2026,Football,Moçambola,mocambola,Moçambola,Associação Black Bulls (Maputo),Associação Black Bulls (Maputo),Maputo,maputo,2026-11-29,Mozambique,Domestic,4,true
@@ -18696,3 +18697,4 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2026,W Football,NWSL,nwsl,NWSL,Kansas City Current,Kansas City Current,Kansas City,kansas-city,2026-11-21,United States,Domestic,4,true
 2026,2026,W Football,UEFA Women's Champions League,uefa-womens-champions-league,UEFA Women's Champions League,FC Barcelona Femení,FC Barcelona Femení,Barcelona,barcelona,2026-05-23,Europe,Continental,3,true
 2026,2026,W Football,WSL,wsl,WSL,Manchester City Women,Manchester City Women,Manchester,manchester,2026-05-06,England,Domestic,4,true
+2027,2026-27,Football,Intercontinental Cup,intercontinental-cup,Intercontinental Cup,Paris Saint-Germain,Paris Saint-Germain,Paris,paris,2026-12-16,World,Continental,3,true
