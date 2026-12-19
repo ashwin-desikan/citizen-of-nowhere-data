@@ -4205,6 +4205,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1958,1958,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,500cc,John Surtees,John Surtees,,,,World,International,1,false
 1958,1958,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Lee Petty,Lee Petty,,,1958-10-26,United States,Domestic,4,false
 1958,1958,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Barry Briggs,Barry Briggs,,,,World,International,1,false
+1958,1958,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Vanwall,Vanwall,,,,World,International,1,false
 1958,1958,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Mike Hawthorn,Mike Hawthorn,,,1958-10-19,World,International,1,false
 1958,1958,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Ferrari,Ferrari,,,,World,International,1,false
 1958,1958,Rugby League,NRL,nrl,NSWRL,St George,St George,Sydney,sydney,1958-09-13,Australia,Domestic,3,false
@@ -4328,6 +4329,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1959,1959,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,500cc,John Surtees,John Surtees,,,,World,International,1,false
 1959,1959,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Lee Petty,Lee Petty,,,1959-10-25,United States,Domestic,4,false
 1959,1959,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Ronnie Moore,Ronnie Moore,,,,World,International,1,false
+1959,1959,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Cooper-Climax,Cooper,,,,World,International,1,false
 1959,1959,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Jack Brabham,Jack Brabham,,,1959-12-12,World,International,1,false
 1959,1959,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Aston Martin,Aston Martin,,,,World,International,1,false
 1959,1959,Rugby League,NRL,nrl,NSWRL,St George,St George,Sydney,sydney,1959-08-15,Australia,Domestic,3,false
@@ -4466,6 +4468,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1960,1960,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,500cc,John Surtees,John Surtees,,,,World,International,1,false
 1960,1960,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Rex White,Rex White,,,1960-10-30,United States,Domestic,4,false
 1960,1960,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Ove Fundin,Ove Fundin,,,,World,International,1,false
+1960,1960,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Cooper-Climax,Cooper,,,,World,International,1,false
 1960,1960,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Jack Brabham,Jack Brabham,,,1960-11-20,World,International,1,false
 1960,1960,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Ferrari,Ferrari,,,,World,International,1,false
 1960,1960,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,Soviet Union,Russia,,,1960-09-11,World,International,0,false
@@ -4605,6 +4608,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1961,1961,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,500cc,Gary Hocking,Gary Hocking,,,,World,International,1,false
 1961,1961,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Ned Jarrett,Ned Jarrett,,,1961-10-29,United States,Domestic,4,false
 1961,1961,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Ove Fundin,Ove Fundin,,,,World,International,1,false
+1961,1961,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Ferrari,Ferrari,,,,World,International,1,false
 1961,1961,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Phil Hill,Phil Hill,,,1961-10-08,World,International,1,false
 1961,1961,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Ferrari,Ferrari,,,,World,International,1,false
 1961,1961,Rugby League,NRL,nrl,NSWRL,St George,St George,Sydney,sydney,1961-09-16,Australia,Domestic,3,false
@@ -4743,6 +4747,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1962,1962,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,500cc,Mike Hailwood,Mike Hailwood,,,,World,International,1,false
 1962,1962,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Joe Weatherly,Joe Weatherly,,,1962-10-28,United States,Domestic,4,false
 1962,1962,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Peter Craven,Peter Craven,,,,World,International,1,false
+1962,1962,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,BRM,BRM,,,,World,International,1,false
 1962,1962,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Graham Hill,Graham Hill,,,1962-12-29,World,International,1,false
 1962,1962,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Ferrari,Ferrari,,,,World,International,1,false
 1962,1962,Rugby League,NRL,nrl,NSWRL,St George,St George,Sydney,sydney,1962-09-15,Australia,Domestic,3,false
@@ -4882,6 +4887,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1963,1963,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,500cc,Mike Hailwood,Mike Hailwood,,,,World,International,1,false
 1963,1963,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Joe Weatherly,Joe Weatherly,,,1963-11-03,United States,Domestic,4,false
 1963,1963,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Ove Fundin,Ove Fundin,,,,World,International,1,false
+1963,1963,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Lotus-Climax,Lotus,,,,World,International,1,false
 1963,1963,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Jim Clark,Jim Clark,,,1963-12-28,World,International,1,false
 1963,1963,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Ferrari,Ferrari,,,,World,International,1,false
 1963,1963,Rugby League,NRL,nrl,NSWRL,St George,St George,Sydney,sydney,1963-08-24,Australia,Domestic,3,false
@@ -5043,6 +5049,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1964,1964,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,500cc,Mike Hailwood,Mike Hailwood,,,,World,International,1,false
 1964,1964,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Richard Petty,Richard Petty,,,1964-11-08,United States,Domestic,4,false
 1964,1964,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Barry Briggs,Barry Briggs,,,,World,International,1,false
+1964,1964,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Ferrari,Ferrari,,,,World,International,1,false
 1964,1964,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,John Surtees,John Surtees,,,1964-10-25,World,International,1,false
 1964,1964,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Porsche,Porsche,,,,World,International,1,false
 1964,1964,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,United States,United States,,,1964-10-24,World,International,0,false
@@ -5193,6 +5200,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1965,1965,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,500cc,Mike Hailwood,Mike Hailwood,,,,World,International,1,false
 1965,1965,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Ned Jarrett,Ned Jarrett,,,1965-11-07,United States,Domestic,4,false
 1965,1965,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Björn Knutson,Björn Knutson,,,,World,International,1,false
+1965,1965,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Lotus-Climax,Lotus,,,,World,International,1,false
 1965,1965,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Jim Clark,Jim Clark,,,1965-10-24,World,International,1,false
 1965,1965,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Ferrari,Ferrari,,,,World,International,1,false
 1965,1965,Rugby League,NRL,nrl,NSWRL,St George,St George,Sydney,sydney,1965-09-18,Australia,Domestic,3,false
@@ -5339,6 +5347,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1966,1966,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,500cc,Giacomo Agostini,Giacomo Agostini,,,,World,International,1,false
 1966,1966,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,David Pearson,David Pearson,,,1966-10-30,United States,Domestic,4,false
 1966,1966,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Barry Briggs,Barry Briggs,,,,World,International,1,false
+1966,1966,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Brabham-Repco,Brabham,,,,World,International,1,false
 1966,1966,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Jack Brabham,Jack Brabham,,,1966-10-23,World,International,1,false
 1966,1966,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Ford,Ford,,,,World,International,1,false
 1966,1966,Rugby League,NRL,nrl,NSWRL,St George,St George,Sydney,sydney,1966-09-17,Australia,Domestic,3,false
@@ -5493,6 +5502,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1967,1967,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,500cc,Giacomo Agostini,Giacomo Agostini,,,,World,International,1,false
 1967,1967,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Richard Petty,Richard Petty,,,1967-11-05,United States,Domestic,4,false
 1967,1967,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Ove Fundin,Ove Fundin,,,,World,International,1,false
+1967,1967,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Brabham-Repco,Brabham,,,,World,International,1,false
 1967,1967,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Denny Hulme,Denny Hulme,,,1967-10-22,World,International,1,false
 1967,1967,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Ferrari,Ferrari,,,,World,International,1,false
 1967,1967,Rugby League,NRL,nrl,NSWRL,South Sydney,South Sydney,Sydney,sydney,1967-09-16,Australia,Domestic,3,false
@@ -5663,6 +5673,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1968,1968,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,500cc,Giacomo Agostini,Giacomo Agostini,,,,World,International,1,false
 1968,1968,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,David Pearson,David Pearson,,,1968-11-03,United States,Domestic,4,false
 1968,1968,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Ivan Mauger,Ivan Mauger,,,,World,International,1,false
+1968,1968,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Lotus-Ford,Lotus,,,,World,International,1,false
 1968,1968,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Graham Hill,Graham Hill,,,1968-11-03,World,International,1,false
 1968,1968,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Ford,Ford,,,,World,International,1,false
 1968,1968,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,United States,United States,,,1968-10-27,World,International,0,false
@@ -5822,6 +5833,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1969,1969,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,500cc,Giacomo Agostini,Giacomo Agostini,,,,World,International,1,false
 1969,1969,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,David Pearson,David Pearson,,,1969-12-07,United States,Domestic,4,false
 1969,1969,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Ivan Mauger,Ivan Mauger,,,,World,International,1,false
+1969,1969,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Matra-Ford,Matra,,,,World,International,1,false
 1969,1969,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Jackie Stewart,Jackie Stewart,,,1969-10-19,World,International,1,false
 1969,1969,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Porsche,Porsche,,,,World,International,1,false
 1969,1969,Rugby League,NRL,nrl,NSWRL,Balmain,Balmain,Sydney,sydney,1969-09-20,Australia,Domestic,3,false
@@ -5985,6 +5997,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1970,1970,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,500cc,Giacomo Agostini,Giacomo Agostini,,,,World,International,1,false
 1970,1970,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Bobby Isaac,Bobby Isaac,,,1970-11-22,United States,Domestic,4,false
 1970,1970,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Ivan Mauger,Ivan Mauger,,,,World,International,1,false
+1970,1970,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Team Lotus,Lotus,,,,World,International,1,false
 1970,1970,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Jochen Rindt,Jochen Rindt,,,1970-10-25,World,International,1,false
 1970,1970,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Porsche,Porsche,,,,World,International,1,false
 1970,1970,Rugby League,NRL,nrl,NSWRL,South Sydney,South Sydney,Sydney,sydney,1970-09-19,Australia,Domestic,3,false
@@ -6155,6 +6168,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1971,1971,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,500cc,Giacomo Agostini,Giacomo Agostini,,,,World,International,1,false
 1971,1971,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Richard Petty,Richard Petty,,,1971-12-12,United States,Domestic,4,false
 1971,1971,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Ole Olsen,Ole Olsen,,,,World,International,1,false
+1971,1971,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Tyrrell,Tyrrell,,,,World,International,1,false
 1971,1971,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Jackie Stewart,Jackie Stewart,,,1971-10-03,World,International,1,false
 1971,1971,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Porsche,Porsche,,,,World,International,1,false
 1971,1971,Rugby League,NRL,nrl,NSWRL,South Sydney,South Sydney,Sydney,sydney,1971-09-18,Australia,Domestic,3,false
@@ -6332,6 +6346,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1972,1972,Motorsport,MotoGP Riders' Championship,motogp-riders-championship,500cc,Giacomo Agostini,Giacomo Agostini,,,,World,International,1,false
 1972,1972,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Richard Petty,Richard Petty,,,1972-11-12,United States,Domestic,3,false
 1972,1972,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Ivan Mauger,Ivan Mauger,,,,World,International,1,false
+1972,1972,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Team Lotus,Lotus,,,,World,International,1,false
 1972,1972,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Emerson Fittipaldi,Emerson Fittipaldi,,,1972-10-08,World,International,1,false
 1972,1972,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Ferrari,Ferrari,,,,World,International,1,false
 1972,1972,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,Soviet Union,Russia,,,1972-09-11,World,International,0,false
@@ -6505,6 +6520,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1973,1973,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Benny Parsons,Benny Parsons,,,1973-10-21,United States,Domestic,3,false
 1973,1973,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Jerzy Szczakiel,Jerzy Szczakiel,,,,World,International,1,false
 1973,1973,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Alpine-Renault,Alpine-Renault,,,,World,International,1,false
+1973,1973,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Team Lotus,Lotus,,,,World,International,1,false
 1973,1973,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Jackie Stewart,Jackie Stewart,,,1973-10-07,World,International,1,false
 1973,1973,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Matra,Matra,,,,World,International,1,false
 1973,1973,Rugby League,NRL,nrl,NSWRL,Manly Warringah,Manly Warringah,Sydney,sydney,1973-09-15,Australia,Domestic,3,false
@@ -6681,6 +6697,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1974,1974,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Richard Petty,Richard Petty,,,1974-11-24,United States,Domestic,3,false
 1974,1974,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Anders Michanek,Anders Michanek,,,,World,International,1,false
 1974,1974,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Lancia,Lancia,,,,World,International,1,false
+1974,1974,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,McLaren,McLaren,,,,World,International,1,false
 1974,1974,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Emerson Fittipaldi,Emerson Fittipaldi,,,1974-10-06,World,International,1,false
 1974,1974,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Matra,Matra,,,,World,International,1,false
 1974,1974,Rugby League,NRL,nrl,NSWRL,Eastern Suburbs,Sydney Roosters,Sydney,sydney,1974-09-21,Australia,Domestic,3,false
@@ -6847,6 +6864,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1975,1975,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Richard Petty,Richard Petty,,,1975-11-23,United States,Domestic,3,false
 1975,1975,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Ole Olsen,Ole Olsen,,,,World,International,1,false
 1975,1975,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Lancia,Lancia,,,,World,International,1,false
+1975,1975,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Ferrari,Ferrari,,,,World,International,1,false
 1975,1975,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Niki Lauda,Niki Lauda,,,1975-10-05,World,International,1,false
 1975,1975,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Alfa Romeo,Alfa Romeo,,,,World,International,1,false
 1975,1975,Rugby League,NRL,nrl,NSWRL,Eastern Suburbs,Sydney Roosters,Sydney,sydney,1975-09-20,Australia,Domestic,3,false
@@ -7034,6 +7052,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1976,1976,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Cale Yarborough,Cale Yarborough,,,1976-11-21,United States,Domestic,3,false
 1976,1976,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Peter Collins,Peter Collins,,,,World,International,1,false
 1976,1976,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Lancia,Lancia,,,,World,International,1,false
+1976,1976,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Ferrari,Ferrari,,,,World,International,1,false
 1976,1976,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,James Hunt,James Hunt,,,1976-10-24,World,International,1,false
 1976,1976,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Porsche,Porsche,,,,World,International,1,false
 1976,1976,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,Soviet Union,Russia,,,1976-08-01,World,International,0,false
@@ -7211,6 +7230,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1977,1977,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Cale Yarborough,Cale Yarborough,,,1977-11-20,United States,Domestic,3,false
 1977,1977,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Ivan Mauger,Ivan Mauger,,,,World,International,1,false
 1977,1977,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Fiat,Fiat,,,,World,International,1,false
+1977,1977,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Ferrari,Ferrari,,,,World,International,1,false
 1977,1977,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Niki Lauda,Niki Lauda,,,1977-10-23,World,International,1,false
 1977,1977,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Porsche,Porsche,,,,World,International,1,false
 1977,1977,Rugby League,NRL,nrl,NSWRL,St George,St George,Sydney,sydney,1977-09-24,Australia,Domestic,3,false
@@ -7398,6 +7418,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1978,1978,Motorsport,NASCAR Cup Series,nascar-cup-series,NASCAR Cup Series,Cale Yarborough,Cale Yarborough,,,1978-11-19,United States,Domestic,3,false
 1978,1978,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Ole Olsen,Ole Olsen,,,,World,International,1,false
 1978,1978,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Fiat,Fiat,,,,World,International,1,false
+1978,1978,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Team Lotus,Lotus,,,,World,International,1,false
 1978,1978,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Mario Andretti,Mario Andretti,,,1978-10-08,World,International,1,false
 1978,1978,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Porsche,Porsche,,,,World,International,1,false
 1978,1978,Rugby League,NRL,nrl,NSWRL,Manly Warringah,Manly Warringah,Sydney,sydney,1978-09-19,Australia,Domestic,3,false
@@ -7580,6 +7601,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1979,1979,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Ivan Mauger,Ivan Mauger,,,,World,International,1,false
 1979,1979,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Björn Waldegård,Björn Waldegård,,,,World,International,1,false
 1979,1979,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Ford,Ford,,,,World,International,1,false
+1979,1979,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Ferrari,Ferrari,,,,World,International,1,false
 1979,1979,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Jody Scheckter,Jody Scheckter,,,1979-10-07,World,International,1,false
 1979,1979,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Porsche,Porsche,,,,World,International,1,false
 1979,1979,Rugby League,NRL,nrl,NSWRL,St George,St George,Sydney,sydney,1979-09-22,Australia,Domestic,3,false
@@ -7785,6 +7807,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1980,1980,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Michael Lee,Michael Lee,,,,World,International,1,false
 1980,1980,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Walter Röhrl,Walter Röhrl,,,,World,International,1,false
 1980,1980,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Fiat,Fiat,,,,World,International,1,false
+1980,1980,Motorsport,World Constructors' Championship,world-constructors-championship,International Cup for F1 Manufacturers,Williams,Williams,,,,World,International,1,false
 1980,1980,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Alan Jones,Alan Jones,,,1980-10-05,World,International,1,false
 1980,1980,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Lancia,Lancia,,,,World,International,1,false
 1980,1980,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,Soviet Union,Russia,,,1980-08-03,World,International,0,false
@@ -7978,6 +8001,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1981,1981,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Bruce Penhall,Bruce Penhall,,,,World,International,1,false
 1981,1981,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Ari Vatanen,Ari Vatanen,,,,World,International,1,false
 1981,1981,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Talbot,Talbot,,,,World,International,1,false
+1981,1981,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Williams,Williams,,,,World,International,1,false
 1981,1981,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Nelson Piquet,Nelson Piquet,,,1981-10-17,World,International,1,false
 1981,1981,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Lancia,Lancia,,,,World,International,1,false
 1981,1981,Rugby League,NRL,nrl,NSWRL,Parramatta,Parramatta,Sydney,sydney,1981-09-27,Australia,Domestic,3,false
@@ -8173,6 +8197,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1982,1982,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Bruce Penhall,Bruce Penhall,,,,World,International,1,false
 1982,1982,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Walter Röhrl,Walter Röhrl,,,,World,International,1,false
 1982,1982,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Audi,Audi,,,,World,International,1,false
+1982,1982,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Ferrari,Ferrari,,,,World,International,1,false
 1982,1982,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Keke Rosberg,Keke Rosberg,,,1982-09-25,World,International,1,false
 1982,1982,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Porsche,Porsche,,,,World,International,1,false
 1982,1982,Rugby League,NRL,nrl,NSWRL,Parramatta,Parramatta,Sydney,sydney,1982-09-26,Australia,Domestic,3,false
@@ -8376,6 +8401,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1983,1983,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Egon Müller,Egon Müller,,,,World,International,1,false
 1983,1983,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Hannu Mikkola,Hannu Mikkola,,,,World,International,1,false
 1983,1983,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Lancia,Lancia,,,,World,International,1,false
+1983,1983,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Ferrari,Ferrari,,,,World,International,1,false
 1983,1983,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Nelson Piquet,Nelson Piquet,,,1983-10-15,World,International,1,false
 1983,1983,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Porsche,Porsche,,,,World,International,1,false
 1983,1983,Rugby League,NRL,nrl,NSWRL,Parramatta,Parramatta,Sydney,sydney,1983-09-25,Australia,Domestic,3,false
@@ -8600,6 +8626,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1984,1984,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Erik Gundersen,Erik Gundersen,,,,World,International,1,false
 1984,1984,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Stig Blomqvist,Stig Blomqvist,,,,World,International,1,false
 1984,1984,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Audi,Audi,,,,World,International,1,false
+1984,1984,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,McLaren,McLaren,,,,World,International,1,false
 1984,1984,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Niki Lauda,Niki Lauda,,,1984-10-21,World,International,1,false
 1984,1984,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Porsche,Porsche,,,,World,International,1,false
 1984,1984,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,United States,United States,,,1984-08-12,World,International,0,false
@@ -8808,6 +8835,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1985,1985,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Erik Gundersen,Erik Gundersen,,,,World,International,1,false
 1985,1985,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Timo Salonen,Timo Salonen,,,,World,International,1,false
 1985,1985,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Peugeot,Peugeot,,,,World,International,1,false
+1985,1985,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,McLaren,McLaren,,,,World,International,1,false
 1985,1985,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Alain Prost,Alain Prost,,,1985-11-03,World,International,1,false
 1985,1985,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Rothmans Porsche,Rothmans Porsche,,,,World,International,1,false
 1985,1985,Rugby League,NRL,nrl,NSWRL,Canterbury-Bankstown,Canterbury-Bankstown,Sydney,sydney,1985-09-29,Australia,Domestic,3,false
@@ -9015,6 +9043,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1986,1986,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Hans Nielsen,Hans Nielsen,,,,World,International,1,false
 1986,1986,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Juha Kankkunen,Juha Kankkunen,,,,World,International,1,false
 1986,1986,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Peugeot,Peugeot,,,,World,International,1,false
+1986,1986,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Williams,Williams,,,,World,International,1,false
 1986,1986,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Alain Prost,Alain Prost,,,1986-10-26,World,International,1,false
 1986,1986,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Brun Motorsport,Brun Motorsport,,,,World,International,1,false
 1986,1986,Rugby League,NRL,nrl,NSWRL,Parramatta,Parramatta,Sydney,sydney,1986-09-28,Australia,Domestic,3,false
@@ -9223,6 +9252,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1987,1987,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Hans Nielsen,Hans Nielsen,,,,World,International,1,false
 1987,1987,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Juha Kankkunen,Juha Kankkunen,,,,World,International,1,false
 1987,1987,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Lancia,Lancia,,,,World,International,1,false
+1987,1987,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Williams,Williams,,,,World,International,1,false
 1987,1987,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Nelson Piquet,Nelson Piquet,,,1987-11-15,World,International,1,false
 1987,1987,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Silk Cut Jaguar,Silk Cut Jaguar,,,,World,International,1,false
 1987,1987,Rugby League,NRL,nrl,NSWRL,Manly Warringah,Manly Warringah,Sydney,sydney,1987-09-27,Australia,Domestic,3,false
@@ -9448,6 +9478,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1988,1988,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Erik Gundersen,Erik Gundersen,,,,World,International,1,false
 1988,1988,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Miki Biasion,Miki Biasion,,,,World,International,1,false
 1988,1988,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Lancia,Lancia,,,,World,International,1,false
+1988,1988,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,McLaren,McLaren,,,,World,International,1,false
 1988,1988,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Ayrton Senna,Ayrton Senna,,,1988-11-13,World,International,1,false
 1988,1988,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Silk Cut Jaguar,Silk Cut Jaguar,,,,World,International,1,false
 1988,1988,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,Soviet Union,Russia,,,1988-10-02,World,International,0,false
@@ -9664,6 +9695,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1989,1989,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Hans Nielsen,Hans Nielsen,,,,World,International,1,false
 1989,1989,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Miki Biasion,Miki Biasion,,,,World,International,1,false
 1989,1989,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Lancia,Lancia,,,,World,International,1,false
+1989,1989,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,McLaren,McLaren,,,,World,International,1,false
 1989,1989,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Alain Prost,Alain Prost,,,1989-11-05,World,International,1,false
 1989,1989,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Team Sauber Mercedes,Team Sauber Mercedes,,,,World,International,1,false
 1989,1989,Rugby League,NRL,nrl,NSWRL,Canberra Raiders,Canberra Raiders,Canberra,canberra,1989-09-24,Australia,Domestic,3,false
@@ -9883,6 +9915,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1990,1990,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Per Jonsson,Per Jonsson,,,,World,International,1,false
 1990,1990,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Carlos Sainz,Carlos Sainz,,,,World,International,1,false
 1990,1990,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Lancia,Lancia,,,,World,International,1,false
+1990,1990,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,McLaren,McLaren,,,,World,International,1,false
 1990,1990,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Ayrton Senna,Ayrton Senna,,,1990-11-04,World,International,1,false
 1990,1990,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Team Sauber Mercedes,Team Sauber Mercedes,,,,World,International,1,false
 1990,1990,Rugby League,NRL,nrl,NSWRL,Canberra Raiders,Canberra Raiders,Canberra,canberra,1990-09-23,Australia,Domestic,3,false
@@ -10087,6 +10120,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1991,1991,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Jan O. Pedersen,Jan O. Pedersen,,,,World,International,1,false
 1991,1991,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Juha Kankkunen,Juha Kankkunen,,,,World,International,1,false
 1991,1991,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Lancia,Lancia,,,,World,International,1,false
+1991,1991,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,McLaren,McLaren,,,,World,International,1,false
 1991,1991,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Ayrton Senna,Ayrton Senna,,,1991-11-03,World,International,1,false
 1991,1991,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Silk Cut Jaguar,Silk Cut Jaguar,,,,World,International,1,false
 1991,1991,Rugby League,NRL,nrl,NSWRL,Penrith,Penrith,Sydney,sydney,1991-09-22,Australia,Domestic,3,false
@@ -10324,6 +10358,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1992,1992,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Gary Havelock,Gary Havelock,,,,World,International,1,false
 1992,1992,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Carlos Sainz,Carlos Sainz,,,,World,International,1,false
 1992,1992,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Lancia,Lancia,,,,World,International,1,false
+1992,1992,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Williams,Williams,,,,World,International,1,false
 1992,1992,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Nigel Mansell,Nigel Mansell,,,1992-11-08,World,International,1,false
 1992,1992,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,World Sportscar Championship,Peugeot Talbot Sport,Peugeot Talbot Sport,,,,World,International,1,false
 1992,1992,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,Unified Team,Russia,,,1992-08-09,World,International,0,false
@@ -10546,6 +10581,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1993,1993,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Sam Ermolenko,Sam Ermolenko,,,,World,International,1,false
 1993,1993,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Juha Kankkunen,Juha Kankkunen,,,,World,International,1,false
 1993,1993,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Toyota,Toyota,,,,World,International,1,false
+1993,1993,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Williams,Williams,,,,World,International,1,false
 1993,1993,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Alain Prost,Alain Prost,,,1993-11-07,World,International,1,false
 1993,1993,Rugby League,NRL,nrl,NSWRL,Brisbane Broncos,Brisbane Broncos,Brisbane,brisbane,1993-09-26,Australia,Domestic,3,false
 1993,1992-93,Rugby League,Super League,super-league,RFL Championship,Wigan,Wigan Warriors,Manchester,manchester,1993-04-18,England,Domestic,4,false
@@ -10767,6 +10803,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1994,1994,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Tony Rickardsson,Tony Rickardsson,,,,World,International,1,false
 1994,1994,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Didier Auriol,Didier Auriol,,,,World,International,1,false
 1994,1994,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Toyota,Toyota,,,,World,International,1,false
+1994,1994,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Williams,Williams,,,,World,International,1,false
 1994,1994,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Michael Schumacher,Michael Schumacher,,,1994-11-13,World,International,1,false
 1994,1994,Olympics,Winter Olympics Top Medalist,winter-olympics-top-medalist,Winter Olympics Top Medalist,Russia,Russia,,,1994-02-27,World,International,1,false
 1994,1994,Rugby League,NRL,nrl,NSWRL,Canberra Raiders,Canberra Raiders,Canberra,canberra,1994-09-25,Australia,Domestic,3,false
@@ -10992,6 +11029,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1995,1995,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Hans Nielsen,Hans Nielsen,,,,World,International,1,false
 1995,1995,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Colin McRae,Colin McRae,,,,World,International,1,false
 1995,1995,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Subaru,Subaru,,,,World,International,1,false
+1995,1995,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Benetton,Benetton,,,,World,International,1,false
 1995,1995,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Michael Schumacher,Michael Schumacher,,,1995-11-12,World,International,1,false
 1995,1995,Rugby League,NRL,nrl,ARL,Sydney Bulldogs,Canterbury-Bankstown,Sydney,sydney,1995-09-24,Australia,Domestic,3,false
 1995,1995,Rugby League,Rugby League World Cup,rugby-league-world-cup,Rugby League World Cup,Australia,Australia,,,1995-10-28,World,International,4,false
@@ -11237,6 +11275,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1996,1996,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Billy Hamill,Billy Hamill,,,,World,International,1,false
 1996,1996,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Tommi Mäkinen,Tommi Mäkinen,,,,World,International,1,false
 1996,1996,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Subaru,Subaru,,,,World,International,1,false
+1996,1996,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Williams,Williams,,,,World,International,1,false
 1996,1996,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Damon Hill,Damon Hill,,,1996-10-13,World,International,1,false
 1996,1996,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,United States,United States,,,1996-08-04,World,International,0,false
 1996,1996,Rugby League,NRL,nrl,ARL,Manly Warringah,Manly Warringah,Sydney,sydney,1996-09-29,Australia,Domestic,3,false
@@ -11475,6 +11514,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1997,1997,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Greg Hancock,Greg Hancock,,,,World,International,1,false
 1997,1997,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Tommi Mäkinen,Tommi Mäkinen,,,,World,International,1,false
 1997,1997,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Subaru,Subaru,,,,World,International,1,false
+1997,1997,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Williams,Williams,,,,World,International,1,false
 1997,1997,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Jacques Villeneuve,Jacques Villeneuve,,,1997-10-26,World,International,1,false
 1997,1997,Rugby League,NRL,nrl,ARL,Newcastle Knights,Newcastle Knights,Newcastle-Maitland,newcastle-maitland,1997-09-28,Australia,Domestic,3,false
 1997,1997,Rugby League,Super League,super-league,Super League,Bradford,Bradford Bulls,Leeds-Bradford,leeds-bradford,1997-08-31,England,Domestic,4,false
@@ -11707,6 +11747,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1998,1998,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Tony Rickardsson,Tony Rickardsson,,,,World,International,1,false
 1998,1998,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Tommi Mäkinen,Tommi Mäkinen,,,,World,International,1,false
 1998,1998,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Mitsubishi,Mitsubishi,,,,World,International,1,false
+1998,1998,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,McLaren,McLaren,,,,World,International,1,false
 1998,1998,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Mika Häkkinen,Mika Häkkinen,,,1998-11-01,World,International,1,false
 1998,1998,Olympics,Winter Olympics Top Medalist,winter-olympics-top-medalist,Winter Olympics Top Medalist,Germany,Germany,,,1998-02-22,World,International,1,false
 1998,1998,Rugby League,NRL,nrl,NRL,Brisbane Broncos,Brisbane Broncos,Brisbane,brisbane,1998-09-27,Australia,Domestic,3,false
@@ -11947,6 +11988,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1999,1999,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Tony Rickardsson,Tony Rickardsson,,,,World,International,1,false
 1999,1999,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Tommi Mäkinen,Tommi Mäkinen,,,,World,International,1,false
 1999,1999,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Toyota,Toyota,,,,World,International,1,false
+1999,1999,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Ferrari,Ferrari,,,,World,International,1,false
 1999,1999,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Mika Häkkinen,Mika Häkkinen,,,1999-10-31,World,International,1,false
 1999,1999,Rugby League,NRL,nrl,NRL,Melbourne Storm,Melbourne Storm,Melbourne,melbourne,1999-09-26,Australia,Domestic,3,false
 1999,1999,Rugby League,Super League,super-league,Super League,St. Helens,St Helens,Liverpool,liverpool,1999-10-09,England,Domestic,4,false
@@ -12193,6 +12235,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2000,2000,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Mark Loram,Mark Loram,,,,World,International,1,false
 2000,2000,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Marcus Grönholm,Marcus Grönholm,,,,World,International,1,false
 2000,2000,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Peugeot,Peugeot,,,,World,International,1,false
+2000,2000,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Ferrari,Ferrari,,,,World,International,1,false
 2000,2000,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Michael Schumacher,Michael Schumacher,,,2000-10-22,World,International,1,false
 2000,2000,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,United States,United States,,,2000-10-01,World,International,0,false
 2000,2000,Rugby League,NRL,nrl,NRL,Brisbane Broncos,Brisbane Broncos,Brisbane,brisbane,2000-08-27,Australia,Domestic,3,false
@@ -12441,6 +12484,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2001,2001,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Tony Rickardsson,Tony Rickardsson,,,,World,International,1,false
 2001,2001,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Richard Burns,Richard Burns,,,,World,International,1,false
 2001,2001,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Peugeot,Peugeot,,,,World,International,1,false
+2001,2001,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Ferrari,Ferrari,,,,World,International,1,false
 2001,2001,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Michael Schumacher,Michael Schumacher,,,2001-10-14,World,International,1,false
 2001,2001,Rugby League,NRL,nrl,NRL,Newcastle Knights,Newcastle Knights,Newcastle-Maitland,newcastle-maitland,2001-09-30,Australia,Domestic,3,false
 2001,2001,Rugby League,Super League,super-league,Super League,Bradford,Bradford Bulls,Leeds-Bradford,leeds-bradford,2001-10-13,England,Domestic,4,false
@@ -12683,6 +12727,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2002,2002,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Tony Rickardsson,Tony Rickardsson,,,,World,International,1,false
 2002,2002,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Marcus Grönholm,Marcus Grönholm,,,,World,International,1,false
 2002,2002,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Peugeot,Peugeot,,,,World,International,1,false
+2002,2002,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Ferrari,Ferrari,,,,World,International,1,false
 2002,2002,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Michael Schumacher,Michael Schumacher,,,2002-10-13,World,International,1,false
 2002,2002,Olympics,Winter Olympics Top Medalist,winter-olympics-top-medalist,Winter Olympics Top Medalist,Norway,Norway,,,2002-02-24,World,International,1,false
 2002,2002,Rugby League,NRL,nrl,NRL,Sydney Roosters,Sydney Roosters,Sydney,sydney,2002-10-06,Australia,Domestic,3,false
@@ -12925,6 +12970,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2003,2003,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Nicki Pedersen,Nicki Pedersen,,,,World,International,1,false
 2003,2003,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Petter Solberg,Petter Solberg,,,,World,International,1,false
 2003,2003,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Citroën,Citroën,,,,World,International,1,false
+2003,2003,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Ferrari,Ferrari,,,,World,International,1,false
 2003,2003,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Michael Schumacher,Michael Schumacher,,,2003-10-12,World,International,1,false
 2003,2003,Rugby League,NRL,nrl,NRL,Penrith,Penrith,Sydney,sydney,2003-10-05,Australia,Domestic,3,false
 2003,2003,Rugby League,Super League,super-league,Super League,Bradford,Bradford Bulls,Leeds-Bradford,leeds-bradford,2003-10-18,England,Domestic,4,false
@@ -13179,6 +13225,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2004,2004,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Jason Crump,Jason Crump,,,,World,International,1,false
 2004,2004,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Loeb,Sébastien Loeb,,,,World,International,1,false
 2004,2004,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Citroën,Citroën,,,,World,International,1,false
+2004,2004,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Ferrari,Ferrari,,,,World,International,1,false
 2004,2004,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Michael Schumacher,Michael Schumacher,,,2004-10-24,World,International,1,false
 2004,2004,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,United States,United States,,,2004-08-29,World,International,0,false
 2004,2004,Rugby League,NRL,nrl,NRL,Bulldogs,Canterbury-Bankstown,Sydney,sydney,2004-10-03,Australia,Domestic,3,false
@@ -13424,6 +13471,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2005,2005,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Tony Rickardsson,Tony Rickardsson,,,,World,International,1,false
 2005,2005,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Loeb,Sébastien Loeb,,,,World,International,1,false
 2005,2005,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Citroën,Citroën,,,,World,International,1,false
+2005,2005,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Renault,Renault,,,,World,International,1,false
 2005,2005,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Fernando Alonso,Fernando Alonso,,,2005-10-16,World,International,1,false
 2005,2005,Rugby League,NRL,nrl,NRL,Wests Tigers,Wests Tigers,Sydney,sydney,2005-10-02,Australia,Domestic,3,false
 2005,2005,Rugby League,Super League,super-league,Super League,Bradford,Bradford Bulls,Leeds-Bradford,leeds-bradford,2005-10-15,England,Domestic,4,false
@@ -13675,6 +13723,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2006,2006,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Jason Crump,Jason Crump,,,,World,International,1,false
 2006,2006,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Loeb,Sébastien Loeb,,,,World,International,1,false
 2006,2006,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Ford,Ford,,,,World,International,1,false
+2006,2006,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Renault,Renault,,,,World,International,1,false
 2006,2006,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Fernando Alonso,Fernando Alonso,,,2006-10-22,World,International,1,false
 2006,2006,Olympics,Winter Olympics Top Medalist,winter-olympics-top-medalist,Winter Olympics Top Medalist,Germany,Germany,,,2006-02-26,World,International,1,false
 2006,2006,Rugby League,NRL,nrl,NRL,Brisbane Broncos,Brisbane Broncos,Brisbane,brisbane,2006-10-01,Australia,Domestic,3,false
@@ -13917,6 +13966,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2007,2007,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Nicki Pedersen,Nicki Pedersen,,,,World,International,1,false
 2007,2007,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Loeb,Sébastien Loeb,,,,World,International,1,false
 2007,2007,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Ford,Ford,,,,World,International,1,false
+2007,2007,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Ferrari,Ferrari,,,,World,International,1,false
 2007,2007,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Kimi Räikkönen,Kimi Räikkönen,,,2007-10-21,World,International,1,false
 2007,2007,Rugby League,NRL,nrl,NRL,Melbourne Storm,Melbourne Storm,Melbourne,melbourne,2007-09-30,Australia,Domestic,3,false
 2007,2007,Rugby League,Super League,super-league,Super League,Leeds,Leeds Rhinos,Leeds-Bradford,leeds-bradford,2007-10-13,England,Domestic,4,false
@@ -14165,6 +14215,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2008,2008,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Nicki Pedersen,Nicki Pedersen,,,,World,International,1,false
 2008,2008,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Loeb,Sébastien Loeb,,,,World,International,1,false
 2008,2008,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Citroën,Citroën,,,,World,International,1,false
+2008,2008,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Ferrari,Ferrari,,,,World,International,1,false
 2008,2008,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Lewis Hamilton,Lewis Hamilton,,,2008-11-02,World,International,1,false
 2008,2008,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,China,China,,,2008-08-24,World,International,0,false
 2008,2008,Rugby League,NRL,nrl,NRL,Manly Warringah,Manly Warringah,Sydney,sydney,2008-10-05,Australia,Domestic,3,false
@@ -14410,6 +14461,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2009,2009,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Jason Crump,Jason Crump,,,,World,International,1,false
 2009,2009,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Loeb,Sébastien Loeb,,,,World,International,1,false
 2009,2009,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Citroën,Citroën,,,,World,International,1,false
+2009,2009,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Brawn,Brawn,,,,World,International,1,false
 2009,2009,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Jenson Button,Jenson Button,,,2009-11-01,World,International,1,false
 2009,2009,Rugby League,NRL,nrl,NRL,Melbourne Storm,Melbourne Storm,Melbourne,melbourne,2009-10-04,Australia,Domestic,3,false
 2009,2009,Rugby League,Super League,super-league,Super League,Leeds,Leeds Rhinos,Leeds-Bradford,leeds-bradford,2009-10-10,England,Domestic,4,false
@@ -14656,6 +14708,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2010,2010,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Tomasz Gollob,Tomasz Gollob,,,,World,International,1,false
 2010,2010,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Loeb,Sébastien Loeb,,,,World,International,1,false
 2010,2010,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Citroën,Citroën,,,,World,International,1,false
+2010,2010,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Red Bull,Red Bull,,,,World,International,1,false
 2010,2010,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Sebastian Vettel,Sebastian Vettel,,,2010-11-14,World,International,1,false
 2010,2010,Olympics,Winter Olympics Top Medalist,winter-olympics-top-medalist,Winter Olympics Top Medalist,Canada,Canada,,,2010-02-28,World,International,1,false
 2010,2010,Rugby League,NRL,nrl,NRL,St George Illawarra,St George Illawarra,Wollongong,wollongong,2010-10-03,Australia,Domestic,3,false
@@ -14898,6 +14951,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2011,2011,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Greg Hancock,Greg Hancock,,,,World,International,1,false
 2011,2011,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Loeb,Sébastien Loeb,,,,World,International,1,false
 2011,2011,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Citroën,Citroën,,,,World,International,1,false
+2011,2011,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Red Bull,Red Bull,,,,World,International,1,false
 2011,2011,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Sebastian Vettel,Sebastian Vettel,,,2011-11-27,World,International,1,false
 2011,2011,Rugby League,NRL,nrl,NRL,Manly Warringah,Manly Warringah,Sydney,sydney,2011-10-02,Australia,Domestic,3,false
 2011,2011,Rugby League,Super League,super-league,Super League,Leeds,Leeds Rhinos,Leeds-Bradford,leeds-bradford,2011-10-08,England,Domestic,4,false
@@ -15152,6 +15206,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2012,2012,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Chris Holder,Chris Holder,,,,World,International,1,false
 2012,2012,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Loeb,Sébastien Loeb,,,,World,International,1,false
 2012,2012,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Citroën,Citroën,,,,World,International,1,false
+2012,2012,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Red Bull,Red Bull,,,,World,International,1,false
 2012,2012,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Sebastian Vettel,Sebastian Vettel,,,2012-11-25,World,International,1,false
 2012,2012,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,FIA WEC,Audi,Audi,,,,World,International,1,false
 2012,2012,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,United States,United States,,,2012-08-12,World,International,0,false
@@ -15411,6 +15466,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2013,2013,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Tai Woffinden,Tai Woffinden,,,,World,International,1,false
 2013,2013,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Ogier,Sébastien Ogier,,,,World,International,1,false
 2013,2013,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Volkswagen,Volkswagen,,,,World,International,1,false
+2013,2013,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Red Bull,Red Bull,,,,World,International,1,false
 2013,2013,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Sebastian Vettel,Sebastian Vettel,,,2013-11-24,World,International,1,false
 2013,2013,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,FIA WEC,Audi,Audi,,,,World,International,1,false
 2013,2013,Rugby League,NRL,nrl,NRL,Sydney Roosters,Sydney Roosters,Sydney,sydney,2013-10-06,Australia,Domestic,3,false
@@ -15670,6 +15726,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2014,2014,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Greg Hancock,Greg Hancock,,,,World,International,1,false
 2014,2014,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Ogier,Sébastien Ogier,,,,World,International,1,false
 2014,2014,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Volkswagen,Volkswagen,,,,World,International,1,false
+2014,2014,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Mercedes,Mercedes,,,,World,International,1,false
 2014,2014,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Lewis Hamilton,Lewis Hamilton,,,2014-11-23,World,International,1,false
 2014,2014,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,FIA WEC,Toyota,Toyota,,,,World,International,1,false
 2014,2014,Olympics,Winter Olympics Top Medalist,winter-olympics-top-medalist,Winter Olympics Top Medalist,Norway,Norway,,,2014-02-23,World,International,1,false
@@ -15924,6 +15981,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2015,2015,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Tai Woffinden,Tai Woffinden,,,,World,International,1,false
 2015,2015,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Ogier,Sébastien Ogier,,,,World,International,1,false
 2015,2015,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Volkswagen,Volkswagen,,,,World,International,1,false
+2015,2015,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Mercedes,Mercedes,,,,World,International,1,false
 2015,2015,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Lewis Hamilton,Lewis Hamilton,,,2015-11-29,World,International,1,false
 2015,2015,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,FIA WEC,Porsche,Porsche,,,,World,International,1,false
 2015,2015,Rugby League,NRL,nrl,NRL,North Queensland,North Queensland,Townsville,townsville,2015-10-04,Australia,Domestic,3,false
@@ -16189,6 +16247,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2016,2016,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Greg Hancock,Greg Hancock,,,,World,International,1,false
 2016,2016,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Ogier,Sébastien Ogier,,,,World,International,1,false
 2016,2016,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Volkswagen,Volkswagen,,,,World,International,1,false
+2016,2016,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Mercedes,Mercedes,,,,World,International,1,false
 2016,2016,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Nico Rosberg,Nico Rosberg,,,2016-11-27,World,International,1,false
 2016,2016,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,FIA WEC,Porsche,Porsche,,,,World,International,1,false
 2016,2016,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,United States,United States,,,2016-08-21,World,International,0,false
@@ -16449,6 +16508,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2017,2017,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Jason Doyle,Jason Doyle,,,,World,International,1,false
 2017,2017,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Ogier,Sébastien Ogier,,,,World,International,1,false
 2017,2017,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,M-Sport,M-Sport,,,,World,International,1,false
+2017,2017,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Mercedes,Mercedes,,,,World,International,1,false
 2017,2017,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Lewis Hamilton,Lewis Hamilton,,,2017-11-26,World,International,1,false
 2017,2017,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,FIA WEC,Porsche,Porsche,,,,World,International,1,false
 2017,2017,Rugby League,NRL,nrl,NRL,Melbourne Storm,Melbourne Storm,Melbourne,melbourne,2017-10-01,Australia,Domestic,3,false
@@ -16707,6 +16767,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2018,2018,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Tai Woffinden,Tai Woffinden,,,,World,International,1,false
 2018,2018,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Ogier,Sébastien Ogier,,,,World,International,1,false
 2018,2018,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Toyota,Toyota,,,,World,International,1,false
+2018,2018,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Mercedes,Mercedes,,,,World,International,1,false
 2018,2018,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Lewis Hamilton,Lewis Hamilton,,,2018-11-25,World,International,1,false
 2018,2018,Olympics,Winter Olympics Top Medalist,winter-olympics-top-medalist,Winter Olympics Top Medalist,Norway,Norway,,,2018-02-25,World,International,1,false
 2018,2018,Rugby League,NRL,nrl,NRL,Sydney Roosters,Sydney Roosters,Sydney,sydney,2018-09-30,Australia,Domestic,3,false
@@ -16967,6 +17028,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2019,2019,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Bartosz Zmarzlik,Bartosz Zmarzlik,,,,World,International,1,false
 2019,2019,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Ott Tänak,Ott Tänak,,,,World,International,1,false
 2019,2019,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Hyundai,Hyundai,,,,World,International,1,false
+2019,2019,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Mercedes,Mercedes,,,,World,International,1,false
 2019,2019,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Lewis Hamilton,Lewis Hamilton,,,2019-12-01,World,International,1,false
 2019,2019,Rugby League,NRL,nrl,NRL,Sydney Roosters,Sydney Roosters,Sydney,sydney,2019-10-06,Australia,Domestic,3,false
 2019,2019,Rugby League,Super League,super-league,Super League,St. Helens,St Helens,Liverpool,liverpool,2019-10-12,England,Domestic,4,false
@@ -17151,6 +17213,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2020,2020,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Bartosz Zmarzlik,Bartosz Zmarzlik,,,,World,International,1,false
 2020,2020,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Ogier,Sébastien Ogier,,,,World,International,1,false
 2020,2020,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Hyundai,Hyundai,,,,World,International,1,false
+2020,2020,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Mercedes,Mercedes,,,,World,International,1,false
 2020,2020,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Lewis Hamilton,Lewis Hamilton,,,2020-12-13,World,International,1,false
 2020,2020,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,United States,United States,,,2021-08-08,World,International,0,false
 2020,2020,Rugby League,NRL,nrl,NRL,Melbourne Storm,Melbourne Storm,Melbourne,melbourne,2020-10-25,Australia,Domestic,3,false
@@ -17382,6 +17445,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2021,2021,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Artem Laguta,Artem Laguta,,,,World,International,1,false
 2021,2021,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Ogier,Sébastien Ogier,,,,World,International,1,false
 2021,2021,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Toyota,Toyota,,,,World,International,1,false
+2021,2021,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Mercedes,Mercedes,,,,World,International,1,false
 2021,2021,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Max Verstappen,Max Verstappen,,,2021-12-12,World,International,1,false
 2021,2021,Rugby League,NRL,nrl,NRL,Penrith,Penrith,Sydney,sydney,2021-10-03,Australia,Domestic,3,false
 2021,2021,Rugby League,Rugby League World Cup,rugby-league-world-cup,Rugby League World Cup,Australia,Australia,,,2022-11-19,World,International,4,false
@@ -17634,6 +17698,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2022,2022,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Bartosz Zmarzlik,Bartosz Zmarzlik,,,,World,International,1,false
 2022,2022,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Kalle Rovanperä,Kalle Rovanperä,,,,World,International,1,false
 2022,2022,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Toyota,Toyota,,,,World,International,1,false
+2022,2022,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Red Bull,Red Bull,,,,World,International,1,false
 2022,2022,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Max Verstappen,Max Verstappen,,,2022-11-20,World,International,1,false
 2022,2022,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,FIA WEC,Toyota,Toyota,,,,World,International,1,false
 2022,2022,Olympics,Winter Olympics Top Medalist,winter-olympics-top-medalist,Winter Olympics Top Medalist,Norway,Norway,,,2022-02-20,World,International,1,false
@@ -17899,6 +17964,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2023,2023,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Bartosz Zmarzlik,Bartosz Zmarzlik,,,,World,International,1,false
 2023,2023,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Kalle Rovanperä,Kalle Rovanperä,,,,World,International,1,false
 2023,2023,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Toyota,Toyota,,,,World,International,1,false
+2023,2023,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Red Bull,Red Bull,,,,World,International,1,false
 2023,2023,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Max Verstappen,Max Verstappen,,,2023-11-26,World,International,1,false
 2023,2023,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,FIA WEC,Toyota,Toyota,,,,World,International,1,false
 2023,2023,Rugby League,NRL,nrl,NRL,Penrith,Penrith,Sydney,sydney,2023-10-01,Australia,Domestic,3,false
@@ -18167,6 +18233,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2024,2024,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Bartosz Zmarzlik,Bartosz Zmarzlik,,,,World,International,1,false
 2024,2024,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Thierry Neuville,Thierry Neuville,,,,World,International,1,false
 2024,2024,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Toyota,Toyota,,,,World,International,1,false
+2024,2024,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,McLaren,McLaren,,,,World,International,1,false
 2024,2024,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Max Verstappen,Max Verstappen,,,2024-12-08,World,International,1,false
 2024,2024,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,FIA WEC,Toyota,Toyota,,,,World,International,1,false
 2024,2024,Olympics,Summer Olympics Top Medalist,summer-olympics-top-medalist,Summer Olympics Top Medalist,United States,United States,,,2024-08-11,World,International,0,true
@@ -18436,6 +18503,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2025,2025,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Bartosz Zmarzlik,Bartosz Zmarzlik,,,,World,International,1,false
 2025,2025,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Sébastien Ogier,Sébastien Ogier,,,,World,International,1,false
 2025,2025,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Toyota,Toyota,,,,World,International,1,false
+2025,2025,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,McLaren,McLaren,,,,World,International,1,false
 2025,2025,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Lando Norris,Lando Norris,,,2025-12-07,World,International,1,false
 2025,2025,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,FIA WEC,Ferrari,Ferrari,,,2025-11-08,World,International,1,false
 2025,2025,Rugby League,NRL,nrl,NRL,Brisbane Broncos,Brisbane Broncos,Brisbane,brisbane,2025-10-05,Australia,Domestic,3,false
@@ -18671,6 +18739,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2026,Motorsport,Speedway World Championship,speedway-world-championship,Speedway World Championship,Robert Lambert,Robert Lambert,,,2026-09-26,World,International,1,true
 2026,2026,Motorsport,WRC Drivers' Championship,wrc-drivers-championship,WRC Drivers' Championship,Elfyn Evans,Elfyn Evans,,,2026-10-04,World,International,1,true
 2026,2026,Motorsport,WRC Manufacturers' Championship,wrc-manufacturers-championship,WRC Manufacturers' Championship,Toyota,Toyota,,,2026-09-13,World,International,1,true
+2026,2026,Motorsport,World Constructors' Championship,world-constructors-championship,World Constructors' Championship,Mercedes,Mercedes,,,,World,International,1,true
 2026,2026,Motorsport,World Drivers' Championship,world-drivers-championship,World Drivers' Championship,Kimi Antonelli,Kimi Antonelli,,,2026-11-01,World,International,1,true
 2026,2026,Motorsport,World Endurance Manufacturers' Championship,wec-manufacturers-championship,FIA WEC,Toyota,Toyota,,,2026-10-18,World,International,1,true
 2026,2026,Olympics,Winter Olympics Top Medalist,winter-olympics-top-medalist,Winter Olympics Top Medalist,Norway,Norway,,,2026-02-22,World,International,1,true
