@@ -152,7 +152,7 @@ ba,Bosnia and Herzegovina,presidential,pres-2018,2018,7 October 2018,2018,Milora
 ba,Bosnia and Herzegovina,legislative,2022,2022,2 October 2022,2022,Party of Democratic Action,51.45,42,21.43,partial,https://rankings.citizenofnowhere.org/elections/ba/2022
 ba,Bosnia and Herzegovina,presidential,pres-2022,2022,2 October 2022,2022,Denis Bećirović,51.45,,57.37,partial,https://rankings.citizenofnowhere.org/elections/ba/pres-2022
 ba,Bosnia and Herzegovina,legislative,2026,2026,4 October 2026,2026,Party of Democratic Action,40.2,42,21.43,partial,https://rankings.citizenofnowhere.org/elections/ba/2026
-ba,Bosnia and Herzegovina,presidential,pres-2026,2026,4 October 2026,2026,Željka Cvijanović,42.45,,55.59,partial,https://rankings.citizenofnowhere.org/elections/ba/pres-2026
+ba,Bosnia and Herzegovina,presidential,pres-2026,2026,4 October 2026,2026,Željka Cvijanović,42.45,,55.57,partial,https://rankings.citizenofnowhere.org/elections/ba/pres-2026
 bd,Bangladesh,legislative,1973,1973,7 March 1973,1973,Awami League,54.91,315,97.78,partial,https://rankings.citizenofnowhere.org/elections/bd/1973
 bd,Bangladesh,legislative,1979,1979,18 February 1979,1979,Bangladesh Nationalist Party,51.29,330,71.82,partial,https://rankings.citizenofnowhere.org/elections/bd/1979
 bd,Bangladesh,legislative,1986,1986,7 May 1986,1986,Jatiya Party,61.1,330,55.45,partial,https://rankings.citizenofnowhere.org/elections/bd/1986
@@ -297,7 +297,7 @@ br,Brazil,presidential,pres-2018,2018,7 October and 28 October 2018,2018,Jair Bo
 br,Brazil,legislative,2022,2022,2 October 2022,2022,Liberal Party,79.2,513,19.30,free,https://rankings.citizenofnowhere.org/elections/br/2022
 br,Brazil,presidential,pres-2022,2022,2 October and 30 October 2022,2022,Luiz Inácio Lula da Silva,79.05,,50.90,free,https://rankings.citizenofnowhere.org/elections/br/pres-2022
 br,Brazil,legislative,2026,2026,4 October 2026,2026,Liberal Party,79.14,513,23.59,partial,https://rankings.citizenofnowhere.org/elections/br/2026
-br,Brazil,presidential,pres-2026,2026,4 October 2026,2026,Flávio Bolsonaro,78.92,,47.03,partial,https://rankings.citizenofnowhere.org/elections/br/pres-2026
+br,Brazil,presidential,pres-2026,2026,4 October 2026,2026,Luiz Inácio Lula da Silva,78.92,,51.79,partial,https://rankings.citizenofnowhere.org/elections/br/pres-2026
 ca,Canada,legislative,1867,1867,"August 7 – September 20, 1867",1867,Conservative,74.3,180,55.56,free,https://rankings.citizenofnowhere.org/elections/ca/1867
 ca,Canada,legislative,1872,1872,"July 20–October 12, 1872",1872,Conservative,70.3,200,50.00,free,https://rankings.citizenofnowhere.org/elections/ca/1872
 ca,Canada,legislative,1874,1874,"January 22, 1874",1874,Liberal,69.6,206,62.62,free,https://rankings.citizenofnowhere.org/elections/ca/1874
@@ -817,6 +817,23 @@ dk,Denmark,legislative,2015,2015,18 June 2015,2015,Social Democrats,85.89,179,26
 dk,Denmark,legislative,2019,2019,5 June 2019,2019,Social Democrats,84.6,179,26.82,free,https://rankings.citizenofnowhere.org/elections/dk/2019
 dk,Denmark,legislative,2022,2022,1 November 2022,2022,Social Democrats,84.16,179,27.93,free,https://rankings.citizenofnowhere.org/elections/dk/2022
 dk,Denmark,legislative,2026,2026,24 March 2026,2026,Social Democrats,83.99,179,21.23,free,https://rankings.citizenofnowhere.org/elections/dk/2026
+ee,Estonia,legislative,1919,1919,7 April 1919,1919,Estonian Social Democratic Workers' Party,,120,34.17,free,https://rankings.citizenofnowhere.org/elections/ee/1919
+ee,Estonia,legislative,1920,1920,27 and 29 November 1920,1920,Estonian Labour Party,,100,22.00,free,https://rankings.citizenofnowhere.org/elections/ee/1920
+ee,Estonia,legislative,1923,1923,7 May 1923,1923,Farmers' Assemblies,,100,23.00,free,https://rankings.citizenofnowhere.org/elections/ee/1923
+ee,Estonia,legislative,1926,1926,17 May 1926,1926,Estonian Socialist Workers' Party,,100,24.00,free,https://rankings.citizenofnowhere.org/elections/ee/1926
+ee,Estonia,legislative,1929,1929,13 May 1929,1929,Estonian Socialist Workers' Party,,100,25.00,free,https://rankings.citizenofnowhere.org/elections/ee/1929
+ee,Estonia,legislative,1932,1932,23 May 1932,1932,Union of Settlers and Smallholders,,100,42.00,free,https://rankings.citizenofnowhere.org/elections/ee/1932
+ee,Estonia,legislative,1938,1938,24-25 February 1938,1938,National Front for the Implementation of the Constitution,,80,80.00,partial,https://rankings.citizenofnowhere.org/elections/ee/1938
+ee,Estonia,legislative,1940,1940,14 and 15 July 1940,1940,Estonian Working People's Union,,80,100.00,unfree,https://rankings.citizenofnowhere.org/elections/ee/1940
+ee,Estonia,legislative,1992,1992,20 September 1992,1992,Fatherland Bloc,,101,28.71,free,https://rankings.citizenofnowhere.org/elections/ee/1992
+ee,Estonia,legislative,1995,1995,5 March 1995,1995,Coalition Party and Country Union,,101,40.59,free,https://rankings.citizenofnowhere.org/elections/ee/1995
+ee,Estonia,legislative,1999,1999,7 March 1999,1999,Estonian Centre Party,,101,27.72,free,https://rankings.citizenofnowhere.org/elections/ee/1999
+ee,Estonia,legislative,2003,2003,2 March 2003,2003,Estonian Centre Party,,101,27.72,free,https://rankings.citizenofnowhere.org/elections/ee/2003
+ee,Estonia,legislative,2007,2007,4 March 2007,2007,Estonian Reform Party,,101,30.69,free,https://rankings.citizenofnowhere.org/elections/ee/2007
+ee,Estonia,legislative,2011,2011,6 March 2011,2011,Estonian Reform Party,63.53,101,32.67,free,https://rankings.citizenofnowhere.org/elections/ee/2011
+ee,Estonia,legislative,2015,2015,1 March 2015,2015,Estonian Reform Party,64.23,101,29.70,free,https://rankings.citizenofnowhere.org/elections/ee/2015
+ee,Estonia,legislative,2019,2019,3 March 2019,2019,Estonian Reform Party,63.67,101,33.66,free,https://rankings.citizenofnowhere.org/elections/ee/2019
+ee,Estonia,legislative,2023,2023,5 March 2023,2023,Estonian Reform Party,63.53,101,36.63,free,https://rankings.citizenofnowhere.org/elections/ee/2023
 eg,Egypt,legislative,1923,1923,"February 4, 2026",1923,Wafd Party,96.86,211,84.83,partial,https://rankings.citizenofnowhere.org/elections/eg/1923
 eg,Egypt,legislative,1925,1925,23 March 1925,1925,Wafd Party,95.47,211,53.55,partial,https://rankings.citizenofnowhere.org/elections/eg/1925
 eg,Egypt,legislative,1926,1926,22 May 1926,1926,Wafd Party,63.35,211,81.04,partial,https://rankings.citizenofnowhere.org/elections/eg/1926
@@ -897,6 +914,7 @@ es,Spain,legislative,2016,2016,26 June 2016,2016,PP,66.5,350,39.14,free,https://
 es,Spain,legislative,2019-apr,2019,28 April 2019,April 2019,PSOE,71.8,350,35.14,free,https://rankings.citizenofnowhere.org/elections/es/2019-apr
 es,Spain,legislative,2019-nov,2019,10 November 2019,November 2019,PSOE,66.2,350,34.29,free,https://rankings.citizenofnowhere.org/elections/es/2019-nov
 es,Spain,legislative,2023,2023,23 July 2023,2023,PP,66.6,350,39.14,free,https://rankings.citizenofnowhere.org/elections/es/2023
+es,Spain,legislative,2026,2026,29 November 2026,2026,PP,79.5,350,38.29,partial,https://rankings.citizenofnowhere.org/elections/es/2026
 et,Ethiopia,legislative,1957,1957,1 and 30 September 1957,1957,Independents,,210,100.00,partial,https://rankings.citizenofnowhere.org/elections/et/1957
 et,Ethiopia,legislative,1961,1961,1961,1961,,,,,partial,https://rankings.citizenofnowhere.org/elections/et/1961
 et,Ethiopia,legislative,1965,1965,1965,1965,,,,,partial,https://rankings.citizenofnowhere.org/elections/et/1965
@@ -1289,6 +1307,7 @@ il,Israel,legislative,2019-sep,2019,17 September 2019,September 2019,Blue and Wh
 il,Israel,legislative,2020,2020,2 March 2020,2020,Likud,71.52,120,30.00,free,https://rankings.citizenofnowhere.org/elections/il/2020
 il,Israel,legislative,2021,2021,23 March 2021,2021,Likud,67.44,120,25.00,free,https://rankings.citizenofnowhere.org/elections/il/2021
 il,Israel,legislative,2022,2022,1 November 2022,2022,Likud,70.63,120,26.67,free,https://rankings.citizenofnowhere.org/elections/il/2022
+il,Israel,legislative,2026,2026,27 October 2026,2026,Likud,77.97,120,22.50,partial,https://rankings.citizenofnowhere.org/elections/il/2026
 in,India,legislative,1920,1920,1920,1920,DP,,104,46.15,free,https://rankings.citizenofnowhere.org/elections/in/1920
 in,India,legislative,1923,1923,1923,1923,SP,,105,36.19,free,https://rankings.citizenofnowhere.org/elections/in/1923
 in,India,legislative,1926,1926,1926,1926,SP,,105,36.19,free,https://rankings.citizenofnowhere.org/elections/in/1926
@@ -1579,6 +1598,47 @@ kr,South Korea,legislative,2020,2020,15 April 2020,2020,Democratic,66.19,300,60.
 kr,South Korea,presidential,pres-2022,2022,9 March 2022,2022,Yoon Suk Yeol,77.08,,48.56,free,https://rankings.citizenofnowhere.org/elections/kr/pres-2022
 kr,South Korea,legislative,2024,2024,10 April 2024,2024,Democratic,66.97,300,57.67,free,https://rankings.citizenofnowhere.org/elections/kr/2024
 kr,South Korea,presidential,pres-2025,2025,3 June 2025,2025,Lee Jae Myung,79.38,,49.42,free,https://rankings.citizenofnowhere.org/elections/kr/pres-2025
+lt,Lithuania,legislative,1920,1920,14 and 16 April 1920,1920,Lithuanian Christian Democratic Party,,112,41.07,free,https://rankings.citizenofnowhere.org/elections/lt/1920
+lt,Lithuania,legislative,1922,1922,10–11 October 1922,1922,Lithuanian Christian Democratic Party,,78,19.23,free,https://rankings.citizenofnowhere.org/elections/lt/1922
+lt,Lithuania,legislative,1923,1923,12–13 May 1923,1923,Lithuanian Popular Peasants' Union,,78,20.51,free,https://rankings.citizenofnowhere.org/elections/lt/1923
+lt,Lithuania,legislative,1926,1926,8–10 May 1926,1926,Lithuanian Popular Peasants' Union,86.43,85,25.88,free,https://rankings.citizenofnowhere.org/elections/lt/1926
+lt,Lithuania,legislative,1936,1936,10 June 1936,1936,Lithuanian Nationalist Union,,49,85.71,unfree,https://rankings.citizenofnowhere.org/elections/lt/1936
+lt,Lithuania,legislative,1940,1940,14–15 July 1940,1940,Union of the Working People of Lithuania,95.51,79,100.00,unfree,https://rankings.citizenofnowhere.org/elections/lt/1940
+lt,Lithuania,legislative,1990,1990,24 February 1990 (first round) 4–10 March 1990 (second round),1990,Independents,71.72,141,45.39,free,https://rankings.citizenofnowhere.org/elections/lt/1990
+lt,Lithuania,legislative,1992,1992,25 October 1992 (first round) 15 November 1992 (second round),1992,Democratic Labour Party of Lithuania,75.24,141,51.77,free,https://rankings.citizenofnowhere.org/elections/lt/1992
+lt,Lithuania,presidential,pres-1993,1993,14 February 1993,1993,Algirdas Brazauskas,78.62,,61.06,free,https://rankings.citizenofnowhere.org/elections/lt/pres-1993
+lt,Lithuania,legislative,1996,1996,20 October 1996 (first round) 10 November 1996 (second round),1996,Homeland Union – Lithuanian Conservatives,52.92,141,49.65,free,https://rankings.citizenofnowhere.org/elections/lt/1996
+lt,Lithuania,presidential,pres-1997,1997,21 December 1997 (first round) 4 January 1998 (second round),1997,Valdas Adamkus,71.45,,50.37,free,https://rankings.citizenofnowhere.org/elections/lt/pres-1997
+lt,Lithuania,legislative,2000,2000,8 October 2000,2000,Social-Democratic Coalition of Algirdas Brazauskas,58.63,141,36.17,free,https://rankings.citizenofnowhere.org/elections/lt/2000
+lt,Lithuania,presidential,pres-2002,2002,22 December 2002 (first round) 5 January 2003 (second round),2002,Rolandas Paksas,53.92,,54.71,free,https://rankings.citizenofnowhere.org/elections/lt/pres-2002
+lt,Lithuania,legislative,2004,2004,10 October 2004 (first round) 24 October 2004 (second round),2004,Labour Party,46.08,141,27.66,free,https://rankings.citizenofnowhere.org/elections/lt/2004
+lt,Lithuania,presidential,pres-2004,2004,13 June 2004 (first round) 27 June 2004 (second round),2004,Valdas Adamkus,48.4,,52.65,free,https://rankings.citizenofnowhere.org/elections/lt/pres-2004
+lt,Lithuania,legislative,2008,2008,12 October 2008 (first round) 26 October 2008 (second round),2008,Homeland Union,48.59,141,31.91,free,https://rankings.citizenofnowhere.org/elections/lt/2008
+lt,Lithuania,presidential,pres-2009,2009,17 May 2009,2009,Dalia Grybauskaitė,51.76,,69.09,free,https://rankings.citizenofnowhere.org/elections/lt/pres-2009
+lt,Lithuania,legislative,2012,2012,14 October 2012 (first round) 28 October 2012 (second round),2012,Social Democratic Party of Lithuania,52.93,141,26.95,free,https://rankings.citizenofnowhere.org/elections/lt/2012
+lt,Lithuania,presidential,pres-2014,2014,11 May 2014 (first round) 25 May 2014 (second round),2014,Dalia Grybauskaitė,52.23,,59.08,free,https://rankings.citizenofnowhere.org/elections/lt/pres-2014
+lt,Lithuania,legislative,2016,2016,9 October 2016 (first round) 23 October 2016 (second round),2016,Lithuanian Farmers and Greens Union,50.61,141,38.30,free,https://rankings.citizenofnowhere.org/elections/lt/2016
+lt,Lithuania,presidential,pres-2019,2019,12 May 2019 (first round) 26 May 2019 (second round),2019,Gitanas Nausėda,57.37,,66.53,free,https://rankings.citizenofnowhere.org/elections/lt/pres-2019
+lt,Lithuania,legislative,2020,2020,11 October 2020 (first round) 25 October 2020 (second round),2020,Homeland Union,47.81,141,35.46,free,https://rankings.citizenofnowhere.org/elections/lt/2020
+lt,Lithuania,legislative,2024,2024,13 October 2024 (first round) 27 October 2024 (second round),2024,Social Democratic Party of Lithuania,52.2,141,36.88,free,https://rankings.citizenofnowhere.org/elections/lt/2024
+lt,Lithuania,presidential,pres-2024,2024,12 May 2024 (first round) 26 May 2024 (second round),2024,Gitanas Nausėda,59.95,,75.29,free,https://rankings.citizenofnowhere.org/elections/lt/pres-2024
+lv,Latvia,legislative,1920,1920,17 and 18 April 1920,1920,Latvian Social Democratic Workers' Party,89.13,150,38.00,free,https://rankings.citizenofnowhere.org/elections/lv/1920
+lv,Latvia,legislative,1922,1922,7–8 October 1922,1922,Latvian Social Democratic Workers' Party,83.14,100,30.00,free,https://rankings.citizenofnowhere.org/elections/lv/1922
+lv,Latvia,legislative,1925,1925,3–4 October 1925,1925,Latvian Social Democratic Workers' Party,74.88,100,32.00,free,https://rankings.citizenofnowhere.org/elections/lv/1925
+lv,Latvia,legislative,1928,1928,6–7 October 1928,1928,Latvian Social Democratic Workers' Party,79.26,100,25.00,free,https://rankings.citizenofnowhere.org/elections/lv/1928
+lv,Latvia,legislative,1931,1931,3–4 October 1931,1931,Latvian Social Democratic Workers' Party,79.98,100,21.00,free,https://rankings.citizenofnowhere.org/elections/lv/1931
+lv,Latvia,legislative,1940,1940,14 and 15 July 1940,1940,Latvian Working People's Bloc,,100,100.00,unfree,https://rankings.citizenofnowhere.org/elections/lv/1940
+lv,Latvia,legislative,1993,1993,5–6 June 1993,1993,Latvian Way,91.18,100,36.00,free,https://rankings.citizenofnowhere.org/elections/lv/1993
+lv,Latvia,legislative,1995,1995,30 September – 1 October 1995,1995,"Democratic Party ""Saimnieks""",72.65,100,18.00,free,https://rankings.citizenofnowhere.org/elections/lv/1995
+lv,Latvia,legislative,1998,1998,3 October 1998,1998,People's Party,71.0,100,24.00,free,https://rankings.citizenofnowhere.org/elections/lv/1998
+lv,Latvia,legislative,2002,2002,5 October 2002,2002,New Era Party,77.03,100,26.00,free,https://rankings.citizenofnowhere.org/elections/lv/2002
+lv,Latvia,legislative,2006,2006,7 October 2006,2006,People's Party,60.98,100,23.00,free,https://rankings.citizenofnowhere.org/elections/lv/2006
+lv,Latvia,legislative,2010,2010,2 October 2010,2010,Unity,63.01,100,33.00,free,https://rankings.citizenofnowhere.org/elections/lv/2010
+lv,Latvia,legislative,2011,2011,17 September 2011,2011,Harmony Centre,59.41,100,31.00,free,https://rankings.citizenofnowhere.org/elections/lv/2011
+lv,Latvia,legislative,2014,2014,4 October 2014,2014,"Social Democratic Party ""Harmony""",58.85,100,24.00,free,https://rankings.citizenofnowhere.org/elections/lv/2014
+lv,Latvia,legislative,2018,2018,6 October 2018,2018,"Social Democratic Party ""Harmony""",54.58,100,23.00,free,https://rankings.citizenofnowhere.org/elections/lv/2018
+lv,Latvia,legislative,2022,2022,1 October 2022,2022,New Unity,59.41,100,26.00,free,https://rankings.citizenofnowhere.org/elections/lv/2022
+lv,Latvia,legislative,2026,2026,3 October 2026,2026,United List,51.79,100,41.00,free,https://rankings.citizenofnowhere.org/elections/lv/2026
 ma,Morocco,legislative,1963,1963,17 May 1963,1963,Front for the Defence of Constitutional Institutions,71.79,144,47.92,partial,https://rankings.citizenofnowhere.org/elections/ma/1963
 ma,Morocco,legislative,1970,1970,21 August 1970,1970,Independents,,240,66.25,partial,https://rankings.citizenofnowhere.org/elections/ma/1970
 ma,Morocco,legislative,1977,1977,3 June 1977,1977,Independents,82.36,264,53.41,partial,https://rankings.citizenofnowhere.org/elections/ma/1977
@@ -1849,6 +1909,7 @@ nz,New Zealand,legislative,2014,2014,20 September 2014,2014,National,77.9,121,49
 nz,New Zealand,legislative,2017,2017,23 September 2017,2017,National,79.8,120,46.67,free,https://rankings.citizenofnowhere.org/elections/nz/2017
 nz,New Zealand,legislative,2020,2020,17 October 2020,2020,Labour,82.24,120,54.17,free,https://rankings.citizenofnowhere.org/elections/nz/2020
 nz,New Zealand,legislative,2023,2023,14 October 2023,2023,National,78.2,123,39.02,free,https://rankings.citizenofnowhere.org/elections/nz/2023
+nz,New Zealand,legislative,2026,2026,7 November 2026,2026,National,,130,30.77,partial,https://rankings.citizenofnowhere.org/elections/nz/2026
 pe,Peru,legislative,1866,1866,1866,1866,,,,,partial,https://rankings.citizenofnowhere.org/elections/pe/1866
 pe,Peru,presidential,pres-1866,1866,1866,1866,Mariano Ignacio Prado,,,97.43,partial,https://rankings.citizenofnowhere.org/elections/pe/pres-1866
 pe,Peru,legislative,1868,1868,1868,1868,,,,,partial,https://rankings.citizenofnowhere.org/elections/pe/1868
@@ -2177,6 +2238,7 @@ rs,Serbia,legislative,2020,2020,21 June 2020,2020,For Our Children (SNS–SDPS�
 rs,Serbia,legislative,2022,2022,3 April 2022,2022,Together We Can Do Everything,58.53,250,48.00,partial,https://rankings.citizenofnowhere.org/elections/rs/2022
 rs,Serbia,presidential,pres-2022,2022,3 April 2022,2022,Aleksandar Vučić,58.63,,60.01,partial,https://rankings.citizenofnowhere.org/elections/rs/pres-2022
 rs,Serbia,legislative,2023,2023,17 December 2023,2023,Serbia Must Not Stop,58.77,250,51.60,partial,https://rankings.citizenofnowhere.org/elections/rs/2023
+rs,Serbia,legislative,2026,2026,25 October 2026,2026,Student List,68.89,250,56.00,free,https://rankings.citizenofnowhere.org/elections/rs/2026
 ru,Russia,legislative,1906,1906,March 1906,1906,Kadets,,477,38.57,partial,https://rankings.citizenofnowhere.org/elections/ru/1906
 ru,Russia,legislative,1907-jan,1907,January 1907,January 1907,Trudoviks,,518,20.08,partial,https://rankings.citizenofnowhere.org/elections/ru/1907-jan
 ru,Russia,legislative,1907-oct,1907,October 1907,October 1907,Octobrist,,442,34.84,unfree,https://rankings.citizenofnowhere.org/elections/ru/1907-oct

@@ -18410,7 +18410,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2025,2025,Football,Ligue Haïtienne,ligue-haitienne,Championnat National Championnat Spécial,Juventus des Cayes,Juventus des Cayes,,,2025-12-31,Haiti,Domestic,4,false
 2025,2025,Football,Ligue Haïtienne,ligue-haitienne,Championnat National Ouverture,Violette AC,Violette AC,Port-au-Prince,port-au-prince,2025-12-31,Haiti,Domestic,4,true
 2025,2025,Football,Linafoot,linafoot,Linafoot,Les Aigles du Congo,FC Les Aigles du Congo,Kinshasa,kinshasa,2025-12-31,Congo DR,Domestic,4,false
-2025,2025,Football,Major League Soccer,major-league-soccer,MLS Cup,Inter Miami CF,Inter Miami CF,Miami,miami,2025-12-06,United States,Domestic,4,true
+2025,2025,Football,Major League Soccer,major-league-soccer,MLS Cup,Inter Miami CF,Inter Miami CF,Miami,miami,2025-12-06,United States,Domestic,4,false
 2025,2024-25,Football,Malagasy Pro League,malagasy-pro-league,Championnat National,ASSM Elgeco Plus,ASSM Elgeco Plus,,,2025-12-31,Madagascar,Domestic,4,false
 2025,2024-25,Football,Malaysia Super League,malaysia-super-league,Malaysia Super League,Darul Ta'zim FC,Johor Darul Ta'zim,Johor Bahru,johor-bahru,2025-12-31,Malaysia,Domestic,4,false
 2025,2024-25,Football,Malian Première Division,malian-premiere-division,Championnat National,Stade Malien,Stade Malien,Bamako,bamako,2025-12-31,Mali,Domestic,4,false
@@ -18662,6 +18662,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2026,Football,Liga de Elite,liga-de-elite,Macau championship,Shao Jiang,Shao Jiang,Macau,macau,2026-07-26,Macau,Domestic,4,true
 2026,2025-26,Football,Ligue 1,ligue-1,Ligue 1,Paris Saint-Germain,Paris Saint-Germain,Paris,paris,2026-05-13,France,Domestic,3,true
 2026,2026,Football,Linafoot,linafoot,Linafoot,TP Mazembe,TP Mazembe,Lubumbashi,lubumbashi,2026-06-20,Congo DR,Domestic,4,true
+2026,2026,Football,Major League Soccer,major-league-soccer,MLS Cup,Vancouver Whitecaps FC,Vancouver Whitecaps FC,Vancouver,vancouver,2026-12-18,United States,Domestic,4,true
 2026,2025-26,Football,Malagasy Pro League,malagasy-pro-league,Championnat National,CFFA,CFFA,Antananarivo,antananarivo,2026-06-28,Madagascar,Domestic,4,true
 2026,2025-26,Football,Malaysia Super League,malaysia-super-league,Malaysia Super League,Darul Ta'zim FC,Johor Darul Ta'zim,Johor Bahru,johor-bahru,2026-05-10,Malaysia,Domestic,4,true
 2026,2025-26,Football,Malian Première Division,malian-premiere-division,Championnat National,Djoliba AC,Djoliba,Bamako,bamako,2026-06-02,Mali,Domestic,4,true

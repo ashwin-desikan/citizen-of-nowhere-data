@@ -139,15 +139,15 @@ rank,metro,metro_slug,titles,international_titles,continental_titles,domestic_ti
 138,León,leon,20,0,1,19,4,2,1948,2025
 139,Malabo,malabo,20,0,0,20,1,1,1984,2016
 140,Tashkent,tashkent,20,0,0,20,1,1,1998,2023
-141,Zanzibar City,zanzibar-city,20,0,0,20,2,1,1984,2026
-142,Culiacán,culiacan,19,0,0,19,2,1,1948,2020
-143,Freetown,freetown,19,0,0,19,1,1,1980,2025
-144,Hamilton,hamilton,19,0,0,19,3,3,1913,2023
-145,Hartford,hartford,19,0,0,19,3,3,1973,2025
-146,Havana,havana,19,0,0,19,3,1,1949,2009
-147,Lyon,lyon,19,0,8,11,3,3,1910,2022
-148,Dunedin,tampa,19,0,0,19,4,3,1920,2026
-149,Vancouver,vancouver,19,0,0,19,5,3,1915,2026
+141,Vancouver,vancouver,20,0,0,20,6,4,1915,2026
+142,Zanzibar City,zanzibar-city,20,0,0,20,2,1,1984,2026
+143,Culiacán,culiacan,19,0,0,19,2,1,1948,2020
+144,Freetown,freetown,19,0,0,19,1,1,1980,2025
+145,Hamilton,hamilton,19,0,0,19,3,3,1913,2023
+146,Hartford,hartford,19,0,0,19,3,3,1973,2025
+147,Havana,havana,19,0,0,19,3,1,1949,2009
+148,Lyon,lyon,19,0,8,11,3,3,1910,2022
+149,Dunedin,tampa,19,0,0,19,4,3,1920,2026
 150,Garoua,garoua,18,0,0,18,1,1,1997,2023
 151,Leicester,leicester,18,0,2,16,5,3,1975,2022
 152,Perth,perth,18,0,0,18,5,4,1990,2026
