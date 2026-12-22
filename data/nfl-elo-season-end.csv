@@ -2423,8 +2423,8 @@ season,team,name,city,league,start_elo,end_elo,peak_elo,low_elo,regular_season_r
 2026,Denver Broncos,Broncos,Denver,NFL,1607.9,1632,1654.2,1571.6,11-3-0,,,live
 2026,Minnesota Vikings,Vikings,Minnesota,NFL,1552.2,1608.9,1636,1552.2,10-4-0,,,live
 2026,Los Angeles Rams,Rams,Los Angeles,NFL,1612.5,1604.9,1640,1560.1,8-6-0,,,live
-2026,Kansas City Chiefs,Chiefs,Kansas City,NFL,1491.7,1599,1622,1491.7,9-4-0,,,live
-2026,New England Patriots,Patriots,New England,NFL,1598.8,1566,1616.8,1536.1,7-6-0,,,live
+2026,New England Patriots,Patriots,New England,NFL,1598.8,1584.5,1616.8,1536.1,8-6-0,,,live
+2026,Kansas City Chiefs,Chiefs,Kansas City,NFL,1491.7,1580.5,1622,1491.7,9-5-0,,,live
 2026,Pittsburgh Steelers,Steelers,Pittsburgh,NFL,1512.1,1556.6,1580.7,1506.8,8-5-1,,,live
 2026,Cincinnati  Bengals,Bengals,Cincinnati ,NFL,1483,1555.6,1615.2,1483,9-5-0,,,live
 2026,Green Bay Packers,Packers,Green Bay,NFL,1529.3,1547.8,1580.5,1471.1,8-6-0,,,live
