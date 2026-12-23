@@ -5,8 +5,8 @@
   "description": "Free, daily-refreshed Elo ratings and rankings computed by Citizen of Nowhere (rankings.citizenofnowhere.org): NFL, college football, NBA, NHL, MLB, WNBA, AFL, NRL, IPL and world football Elo, the Universal Index, the Global Metro Power Rankings and other site-own rankings.",
   "homepage": "https://rankings.citizenofnowhere.org",
   "repository": "https://github.com/ashwin-desikan/citizen-of-nowhere-data",
-  "version": "2026-12-22",
-  "last_updated": "2026-12-22",
+  "version": "2026-12-23",
+  "last_updated": "2026-12-23",
   "licenses": [
     {
       "name": "CC-BY-NC-4.0",
@@ -325,15 +325,15 @@
       "name": "cfb-elo",
       "path": "data/cfb-elo.csv",
       "title": "College football Elo: current season",
-      "description": "College football Elo ratings is the site's own Elo rating for every college football program, 1869 to today, with K 36, home advantage 60 and 15% regression to 1500 between seasons. As of 2026-12-21. Page: https://rankings.citizenofnowhere.org/teams/cfb",
+      "description": "College football Elo ratings is the site's own Elo rating for every college football program, 1869 to today, with K 36, home advantage 60 and 15% regression to 1500 between seasons. As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/teams/cfb",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 7212,
-      "hash": "sha256:427b539d6916781bc9924cf438955c290aeac4fd5a722e281ae21faa39ba02a6",
+      "bytes": 7210,
+      "hash": "sha256:33272c1e514efd27d2f800851e7da4d7cc327ce86c80588bbab37a3381297a90",
       "homepage": "https://rankings.citizenofnowhere.org/teams/cfb",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-22",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -391,15 +391,15 @@
       "name": "cfb-elo-season-end",
       "path": "data/cfb-elo-season-end.csv",
       "title": "College football Elo: every program, every season",
-      "description": "College football Elo ratings is the site's own Elo rating for every college football program, 1869 to today, with K 36, home advantage 60 and 15% regression to 1500 between seasons. As of 2026-12-21. Page: https://rankings.citizenofnowhere.org/teams/cfb",
+      "description": "College football Elo ratings is the site's own Elo rating for every college football program, 1869 to today, with K 36, home advantage 60 and 15% regression to 1500 between seasons. As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/teams/cfb",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 727231,
-      "hash": "sha256:c215f71a2f62687714d68bbb0d5c4fb54f69771afd737db460b116d93ba4b17b",
+      "bytes": 727229,
+      "hash": "sha256:d6c4c6d76a1127a26ffeee7e0ede7a5867284e543e88a23b3d67b232dbed55fd",
       "homepage": "https://rankings.citizenofnowhere.org/teams/cfb",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-22",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -457,15 +457,15 @@
       "name": "nba-elo",
       "path": "data/nba-elo.csv",
       "title": "NBA Elo ratings: current ratings",
-      "description": "NBA Elo ratings is Citizen of Nowhere Elo rating of every NBA (and ABA) team since 1947, with this season updated week by week from results (method at https://rankings.citizenofnowhere.org/methodology/elo; historical series from Neil Paine's published game logs). As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/teams/nba",
+      "description": "NBA Elo ratings is Citizen of Nowhere Elo rating of every NBA (and ABA) team since 1947, with this season updated week by week from results (method at https://rankings.citizenofnowhere.org/methodology/elo; historical series from Neil Paine's published game logs). As of 2026-12-23. Page: https://rankings.citizenofnowhere.org/teams/nba",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 3378,
-      "hash": "sha256:dd1dad006b38963675d077975ca6e0883d44389691d72ea1abb1e7ab70249c99",
+      "bytes": 3376,
+      "hash": "sha256:5a7506aeaad88aec708f1ca8953742bb3c370698644759d008ba29369d644511",
       "homepage": "https://rankings.citizenofnowhere.org/teams/nba",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -563,15 +563,15 @@
       "name": "nba-elo-weekly",
       "path": "data/nba-elo-weekly.csv",
       "title": "NBA Elo ratings: this season week by week",
-      "description": "NBA Elo ratings is Citizen of Nowhere Elo rating of every NBA (and ABA) team since 1947, with this season updated week by week from results (method at https://rankings.citizenofnowhere.org/methodology/elo; historical series from Neil Paine's published game logs). As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/teams/nba",
+      "description": "NBA Elo ratings is Citizen of Nowhere Elo rating of every NBA (and ABA) team since 1947, with this season updated week by week from results (method at https://rankings.citizenofnowhere.org/methodology/elo; historical series from Neil Paine's published game logs). As of 2026-12-23. Page: https://rankings.citizenofnowhere.org/teams/nba",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 19789,
-      "hash": "sha256:3ea958ab1b6fe66c44d317b6547d7b5155e91f30cc11028fc8c0564179516e73",
+      "bytes": 19802,
+      "hash": "sha256:23f2eb0e66a50768595049d7031616f6a40071c476247741293cf5fabd0ece30",
       "homepage": "https://rankings.citizenofnowhere.org/teams/nba",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -639,15 +639,15 @@
       "name": "nba-elo-season-end",
       "path": "data/nba-elo-season-end.csv",
       "title": "NBA Elo ratings: every team, every season",
-      "description": "NBA Elo ratings is Citizen of Nowhere Elo rating of every NBA (and ABA) team since 1947, with this season updated week by week from results (method at https://rankings.citizenofnowhere.org/methodology/elo; historical series from Neil Paine's published game logs). As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/teams/nba",
+      "description": "NBA Elo ratings is Citizen of Nowhere Elo rating of every NBA (and ABA) team since 1947, with this season updated week by week from results (method at https://rankings.citizenofnowhere.org/methodology/elo; historical series from Neil Paine's published game logs). As of 2026-12-23. Page: https://rankings.citizenofnowhere.org/teams/nba",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 167857,
-      "hash": "sha256:a9459703ef5a3f1310c54886792db1aa9cfbf14991b85cb6c280f527d4d2cb37",
+      "bytes": 167855,
+      "hash": "sha256:0310692ca9dee0c73b765b7ea7628e7739f064f463a9fa95ecd9cfb901dd701c",
       "homepage": "https://rankings.citizenofnowhere.org/teams/nba",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -735,15 +735,15 @@
       "name": "nhl-elo",
       "path": "data/nhl-elo.csv",
       "title": "NHL Elo ratings: current ratings",
-      "description": "NHL Elo ratings is Citizen of Nowhere Elo rating of every NHL (and WHA) team since 1917, with this season updated week by week from results (method at https://rankings.citizenofnowhere.org/methodology/elo; historical series from Neil Paine's published game logs). As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/teams/nhl",
+      "description": "NHL Elo ratings is Citizen of Nowhere Elo rating of every NHL (and WHA) team since 1917, with this season updated week by week from results (method at https://rankings.citizenofnowhere.org/methodology/elo; historical series from Neil Paine's published game logs). As of 2026-12-23. Page: https://rankings.citizenofnowhere.org/teams/nhl",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 3473,
-      "hash": "sha256:b1367443685a1cd0ffa544ea7216f0cce6e2467ce11bf028efb9f0b4285997c4",
+      "bytes": 3483,
+      "hash": "sha256:1e7d484745c3e44fd64623621bcad2e80384d352050b56937d34f6c1e81c9214",
       "homepage": "https://rankings.citizenofnowhere.org/teams/nhl",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -841,15 +841,15 @@
       "name": "nhl-elo-weekly",
       "path": "data/nhl-elo-weekly.csv",
       "title": "NHL Elo ratings: this season week by week",
-      "description": "NHL Elo ratings is Citizen of Nowhere Elo rating of every NHL (and WHA) team since 1917, with this season updated week by week from results (method at https://rankings.citizenofnowhere.org/methodology/elo; historical series from Neil Paine's published game logs). As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/teams/nhl",
+      "description": "NHL Elo ratings is Citizen of Nowhere Elo rating of every NHL (and WHA) team since 1917, with this season updated week by week from results (method at https://rankings.citizenofnowhere.org/methodology/elo; historical series from Neil Paine's published game logs). As of 2026-12-23. Page: https://rankings.citizenofnowhere.org/teams/nhl",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 28697,
-      "hash": "sha256:0e592b5349e575f40ebf43de8a1c1f385a253764e72962968d32a50f92e7cf65",
+      "bytes": 28754,
+      "hash": "sha256:1e2b4f899727e2c4dffb81c8b9d17504e84edf3c076741280929781138de525a",
       "homepage": "https://rankings.citizenofnowhere.org/teams/nhl",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -917,15 +917,15 @@
       "name": "nhl-elo-season-end",
       "path": "data/nhl-elo-season-end.csv",
       "title": "NHL Elo ratings: every team, every season",
-      "description": "NHL Elo ratings is Citizen of Nowhere Elo rating of every NHL (and WHA) team since 1917, with this season updated week by week from results (method at https://rankings.citizenofnowhere.org/methodology/elo; historical series from Neil Paine's published game logs). As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/teams/nhl",
+      "description": "NHL Elo ratings is Citizen of Nowhere Elo rating of every NHL (and WHA) team since 1917, with this season updated week by week from results (method at https://rankings.citizenofnowhere.org/methodology/elo; historical series from Neil Paine's published game logs). As of 2026-12-23. Page: https://rankings.citizenofnowhere.org/teams/nhl",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 181153,
-      "hash": "sha256:1423c9a97d36182be3cd74bdc0527e6e45c5c80556e2a9ab16d52cdb5df6721a",
+      "bytes": 181165,
+      "hash": "sha256:7e33a2f459210089c00e01080d26440d0b3c945ef12ba5a69122fe23a3a5ef74",
       "homepage": "https://rankings.citizenofnowhere.org/teams/nhl",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -1291,15 +1291,15 @@
       "name": "wnba-elo",
       "path": "data/wnba-elo.csv",
       "title": "WNBA Elo ratings",
-      "description": "WNBA Elo ratings is the site's own Elo rating of every WNBA team, as carried on the Women's Universal Index. As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/teams/wnba",
+      "description": "WNBA Elo ratings is the site's own Elo rating of every WNBA team, as carried on the Women's Universal Index. As of 2026-12-23. Page: https://rankings.citizenofnowhere.org/teams/wnba",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
       "bytes": 638,
-      "hash": "sha256:b7c90f0bb372e11a19859ee60129797271f6501835a8055d02e785dcd7426302",
+      "hash": "sha256:a2dec12c2168bdaaa73caaa635fe7ba2356df0e286b865ad21251a6eac7df9e2",
       "homepage": "https://rankings.citizenofnowhere.org/teams/wnba",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -1677,15 +1677,15 @@
       "name": "world-club-elo",
       "path": "data/world-club-elo.csv",
       "title": "World Club Elo",
-      "description": "World Club Elo is the site's own Elo rating of every ranked men's football club in the world on one scale across all six confederations, with each confederation's level fitted from cross-confederation games and England's and Scotland's lower divisions and Europe's main second tiers on the same scale. As of 2026-12-21. Page: https://rankings.citizenofnowhere.org/football/world-club-elo",
+      "description": "World Club Elo is the site's own Elo rating of every ranked men's football club in the world on one scale across all six confederations, with each confederation's level fitted from cross-confederation games and England's and Scotland's lower divisions and Europe's main second tiers on the same scale. As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/football/world-club-elo",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 110472,
-      "hash": "sha256:82410eae8b48ce4f3bf9dead4e83fd2360218b8d4461aa780a59fdafe6880a27",
+      "bytes": 110473,
+      "hash": "sha256:3364a2c4ec559b3852e3a64331236abe04b39219124777dbe6970d3cee51c8fa",
       "homepage": "https://rankings.citizenofnowhere.org/football/world-club-elo",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-22",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -1753,15 +1753,15 @@
       "name": "gbi-club-elo",
       "path": "data/gbi-club-elo.csv",
       "title": "British and Irish club Elo",
-      "description": "British and Irish club football Elo is the site's own Elo ranking of every men's league club in England, Scotland, Wales, Northern Ireland and Ireland on one list, from the World Club Elo. As of 2026-12-21. Page: https://rankings.citizenofnowhere.org/sports/great-britain-ireland",
+      "description": "British and Irish club football Elo is the site's own Elo ranking of every men's league club in England, Scotland, Wales, Northern Ireland and Ireland on one list, from the World Club Elo. As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/sports/great-britain-ireland",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 9815,
-      "hash": "sha256:6cc6ff8460683d14cb518b3b943456a8b8efcde17752d88907c4d40644e47950",
+      "bytes": 9813,
+      "hash": "sha256:f20d3cfb791d80b666f3129328dc81ba2217d6083b710d4acd41f03874464be9",
       "homepage": "https://rankings.citizenofnowhere.org/sports/great-britain-ireland",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-22",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -1819,15 +1819,15 @@
       "name": "football-elo-men",
       "path": "data/football-elo-men.csv",
       "title": "Football Elo ratings: men's national teams",
-      "description": "Football Elo ratings: men's national teams is the site's own Elo rating of every men's national football team, computed from every international result since 1872 and updated each morning; the international hubs show it in place of the FIFA ranking. As of 2026-12-21. Page: https://rankings.citizenofnowhere.org/football/international",
+      "description": "Football Elo ratings: men's national teams is the site's own Elo rating of every men's national football team, computed from every international result since 1872 and updated each morning; the international hubs show it in place of the FIFA ranking. As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/football/international",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
       "bytes": 10722,
-      "hash": "sha256:de54881780eac81d5e510d81077b06a3c35c38d28413aec6864372521eb58baa",
+      "hash": "sha256:a98f4d3255caf37d85bb110b0a51656247090116412c8222cd094713016178c3",
       "homepage": "https://rankings.citizenofnowhere.org/football/international",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-22",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -1880,15 +1880,15 @@
       "name": "football-elo-women",
       "path": "data/football-elo-women.csv",
       "title": "Football Elo ratings: women's national teams",
-      "description": "Football Elo ratings: women's national teams is the site's own Elo rating of every women's national football team, computed from international results and updated each morning. As of 2026-12-21. Page: https://rankings.citizenofnowhere.org/football/women/international",
+      "description": "Football Elo ratings: women's national teams is the site's own Elo rating of every women's national football team, computed from international results and updated each morning. As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/football/women/international",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
       "bytes": 9323,
-      "hash": "sha256:98878b6386219f8778543ce58b4983b8ccc203aacf0d6bae7e2f8f1f79eece84",
+      "hash": "sha256:3b8053d364ca76d593be47b2b9549064f0b14465839e9015d316d9bf25173b5e",
       "homepage": "https://rankings.citizenofnowhere.org/football/women/international",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-22",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -1941,15 +1941,15 @@
       "name": "universal-index",
       "path": "data/universal-index.csv",
       "title": "The Universal Index",
-      "description": "The Universal Index is a cross-sport, day-by-day leaderboard of the strongest teams in the NFL, college football, MLB, NBA, NHL, IPL and men's club football, each team's Elo placed on one common scale so a Bundesliga club and an NBA side can be compared. As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/sports/universal",
+      "description": "The Universal Index is a cross-sport, day-by-day leaderboard of the strongest teams in the NFL, college football, MLB, NBA, NHL, IPL and men's club football, each team's Elo placed on one common scale so a Bundesliga club and an NBA side can be compared. As of 2026-12-23. Page: https://rankings.citizenofnowhere.org/sports/universal",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 43240,
-      "hash": "sha256:c53c4503a5266af8a0a57a49a5b9448ff9f80948dd1af164eb63016eee699069",
+      "bytes": 43281,
+      "hash": "sha256:86cb3e6e4dd53c31d824d304ee6b9b533b607977339c172244e250030d912993",
       "homepage": "https://rankings.citizenofnowhere.org/sports/universal",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -2027,15 +2027,15 @@
       "name": "universal-nations",
       "path": "data/universal-nations.csv",
       "title": "Universal Index: Nations",
-      "description": "The Universal Index: Nations is a cross-sport leaderboard of national teams that puts every nation's Elo in 17 sports (football, basketball, rugby, cricket, ice hockey, handball, volleyball, baseball and Olympic codes, men's and women's) on one comparable scale. As of 2026-12-21. Page: https://rankings.citizenofnowhere.org/sports/universal/nations",
+      "description": "The Universal Index: Nations is a cross-sport leaderboard of national teams that puts every nation's Elo in 17 sports (football, basketball, rugby, cricket, ice hockey, handball, volleyball, baseball and Olympic codes, men's and women's) on one comparable scale. As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/sports/universal/nations",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 149763,
-      "hash": "sha256:d0ffb753330f367641f93b4442bbf900a80d797ba4020a1465512078b550eae7",
+      "bytes": 149765,
+      "hash": "sha256:1e4c39e28d1966912ee546bd9036d74fe0b714abb8277bf22d81ed309cbee17d",
       "homepage": "https://rankings.citizenofnowhere.org/sports/universal/nations",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-22",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -2118,15 +2118,15 @@
       "name": "womens-universal-index",
       "path": "data/womens-universal-index.csv",
       "title": "The Women's Universal Index",
-      "description": "The Women's Universal Index is a cross-sport leaderboard of the strongest women's teams (club football, the NWSL, WNBA, PWHL, LOVB, the Hundred and the WPL) with each team's Elo placed on one common scale. As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/sports/women/universal",
+      "description": "The Women's Universal Index is a cross-sport leaderboard of the strongest women's teams (club football, the NWSL, WNBA, PWHL, LOVB, the Hundred and the WPL) with each team's Elo placed on one common scale. As of 2026-12-23. Page: https://rankings.citizenofnowhere.org/sports/women/universal",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 10082,
-      "hash": "sha256:109f73dd54e320c7863e5f978c1583f5e278c19b7e5a50daf86055372a166dff",
+      "bytes": 10255,
+      "hash": "sha256:d11cfbe35de64f66bf00322b96567d143db3114ca040a1db9d1df26cf314aa86",
       "homepage": "https://rankings.citizenofnowhere.org/sports/women/universal",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -2209,15 +2209,15 @@
       "name": "global-metro-power-rankings",
       "path": "data/global-metro-power-rankings.csv",
       "title": "Global Metro Power Rankings",
-      "description": "Global Metro Power Rankings is a composite ranking of every metropolitan area on Earth by what it has built, the sum of sixteen weighted dimensions from population and listed companies to universities, transit, skyscrapers, sport and culture. As of 2026-12-20. Page: https://rankings.citizenofnowhere.org/rankings",
+      "description": "Global Metro Power Rankings is a composite ranking of every metropolitan area on Earth by what it has built, the sum of sixteen weighted dimensions from population and listed companies to universities, transit, skyscrapers, sport and culture. As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/rankings",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 685587,
-      "hash": "sha256:3dc6f7320d3497a4295bdd5911f271bfa54cc7c83bf561f29e9d64dbe3238af5",
+      "bytes": 685589,
+      "hash": "sha256:5b1c9a5a6758197d8b91b875aedb5eddb0a4cc6fb67a41b32688741b4cc2e62e",
       "homepage": "https://rankings.citizenofnowhere.org/rankings",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-22",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -2234,34 +2234,9 @@
       "schema": {
         "fields": [
           {
-            "name": "rank",
+            "name": "companies",
             "type": "integer",
-            "description": "world rank"
-          },
-          {
-            "name": "slug",
-            "type": "string",
-            "description": "site slug, profile at /rankings/<slug>"
-          },
-          {
-            "name": "name",
-            "type": "string",
-            "description": "metro"
-          },
-          {
-            "name": "country",
-            "type": "string",
-            "description": "country"
-          },
-          {
-            "name": "region",
-            "type": "string",
-            "description": "world region"
-          },
-          {
-            "name": "timezone",
-            "type": "string",
-            "description": "IANA time zone"
+            "description": "listed companies headquartered"
           },
           {
             "name": "continent",
@@ -2269,14 +2244,19 @@
             "description": "continent"
           },
           {
-            "name": "pop",
-            "type": "integer",
-            "description": "metro population"
+            "name": "country",
+            "type": "string",
+            "description": "country"
           },
           {
-            "name": "score",
+            "name": "countrySlug",
+            "type": "string",
+            "description": "country slug"
+          },
+          {
+            "name": "gdp",
             "type": "number",
-            "description": "composite score (sum of sixteen weighted dimensions)"
+            "description": "metro GDP, US$ billions"
           },
           {
             "name": "lat",
@@ -2289,24 +2269,9 @@
             "description": "longitude"
           },
           {
-            "name": "primaryCity",
-            "type": "string",
-            "description": "principal city"
-          },
-          {
-            "name": "gdp",
-            "type": "number",
-            "description": "metro GDP, US$ billions"
-          },
-          {
             "name": "majorTeams",
             "type": "integer",
             "description": "major-league teams"
-          },
-          {
-            "name": "companies",
-            "type": "integer",
-            "description": "listed companies headquartered"
           },
           {
             "name": "marketCap",
@@ -2314,24 +2279,24 @@
             "description": "combined market capitalisation of those companies, US$"
           },
           {
-            "name": "skyscrapers",
-            "type": "integer",
-            "description": "skyscrapers"
-          },
-          {
             "name": "metroStations",
             "type": "integer",
             "description": "metro (subway) stations"
           },
           {
-            "name": "universities",
-            "type": "integer",
-            "description": "ranked universities"
+            "name": "name",
+            "type": "string",
+            "description": "metro"
           },
           {
-            "name": "countrySlug",
+            "name": "pop",
+            "type": "integer",
+            "description": "metro population"
+          },
+          {
+            "name": "primaryCity",
             "type": "string",
-            "description": "country slug"
+            "description": "principal city"
           },
           {
             "name": "primaryState",
@@ -2339,19 +2304,34 @@
             "description": "principal state or province"
           },
           {
+            "name": "rank",
+            "type": "integer",
+            "description": "world rank"
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "world region"
+          },
+          {
+            "name": "score",
+            "type": "number",
+            "description": "composite score (sum of sixteen weighted dimensions)"
+          },
+          {
+            "name": "skyscrapers",
+            "type": "integer",
+            "description": "skyscrapers"
+          },
+          {
+            "name": "slug",
+            "type": "string",
+            "description": "site slug, profile at /rankings/<slug>"
+          },
+          {
             "name": "state2",
             "type": "string",
             "description": "second state"
-          },
-          {
-            "name": "state3",
-            "type": "string",
-            "description": "third state"
-          },
-          {
-            "name": "stateSlug",
-            "type": "string",
-            "description": "state slug"
           },
           {
             "name": "state2Slug",
@@ -2359,9 +2339,34 @@
             "description": "second state slug"
           },
           {
+            "name": "state3",
+            "type": "string",
+            "description": "third state"
+          },
+          {
             "name": "state3Slug",
             "type": "string",
             "description": "third state slug"
+          },
+          {
+            "name": "stateSlug",
+            "type": "string",
+            "description": "state slug"
+          },
+          {
+            "name": "timezone",
+            "type": "string",
+            "description": "IANA time zone"
+          },
+          {
+            "name": "universities",
+            "type": "integer",
+            "description": "ranked universities"
+          },
+          {
+            "name": "additionalStates",
+            "type": "string",
+            "description": "additionalStates"
           },
           {
             "name": "sovereignSlug",
@@ -2372,11 +2377,6 @@
             "name": "subCountry",
             "type": "string",
             "description": "subCountry"
-          },
-          {
-            "name": "additionalStates",
-            "type": "string",
-            "description": "additionalStates"
           }
         ]
       }
@@ -2385,15 +2385,15 @@
       "name": "country-composite",
       "path": "data/country-composite.csv",
       "title": "Country composite ranking",
-      "description": "Country composite ranking is every sovereign state, constituent country, territory and disputed region ranked by the combined Global Metro Power score of its metros, with its population and metro count. As of 2026-12-20. Page: https://rankings.citizenofnowhere.org/countries",
+      "description": "Country composite ranking is every sovereign state, constituent country, territory and disputed region ranked by the combined Global Metro Power score of its metros, with its population and metro count. As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/countries",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 27570,
-      "hash": "sha256:45737ce3a4e5db45653b890d129237a77cd95db78d422d39d296c59023b0ed85",
+      "bytes": 27571,
+      "hash": "sha256:051c9fe2da8c13be1cd82b3225c69048fc4e19541bd877e2e3e9f6e2e95a80b6",
       "homepage": "https://rankings.citizenofnowhere.org/countries",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-22",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",
@@ -2739,8 +2739,8 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 2972145,
-      "hash": "sha256:106b8d559ce68f1472cfca955e312f710a47d0062949badf484f8912d83ccb1b",
+      "bytes": 2983593,
+      "hash": "sha256:760ddf13bc88b8de037919afc219eec2d7817d87577fdd1ba888bee4fd60bb8d",
       "homepage": "https://rankings.citizenofnowhere.org/datasets/champions-ledger",
       "last_updated": "2026-12-18",
       "licenses": [
@@ -2845,8 +2845,8 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 38883,
-      "hash": "sha256:013da497197e4b346872282b4ceda002830ab0c08a382153b73bf2a159f420f2",
+      "bytes": 40021,
+      "hash": "sha256:9fa18f73b956904674d771652660b19c2a0debe929c091eaac5295d200c39199",
       "homepage": "https://rankings.citizenofnowhere.org/datasets/champions-ledger",
       "last_updated": "2026-12-18",
       "licenses": [
@@ -2926,15 +2926,15 @@
       "name": "elections",
       "path": "data/elections.csv",
       "title": "Elections of the world",
-      "description": "Elections of the world is every general election the site covers in dozens of democracies and the European Union: date, winner or largest party, turnout, seats and the winner's share. As of 2026-12-19. Page: https://rankings.citizenofnowhere.org/elections",
+      "description": "Elections of the world is every general election the site covers in dozens of democracies and the European Union: date, winner or largest party, turnout, seats and the winner's share. As of 2026-12-22. Page: https://rankings.citizenofnowhere.org/elections",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "profile": "tabular-data-resource",
-      "bytes": 427303,
-      "hash": "sha256:ec82d4461714eabb0e4e2653c16c707f9dbc20b075710c6ceac93c613cc37780",
+      "bytes": 460598,
+      "hash": "sha256:a204ee0406b0a06b40d27b33594c095d24401d4e725bb28aa3ee0a3a4636e8cc",
       "homepage": "https://rankings.citizenofnowhere.org/elections",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-22",
       "licenses": [
         {
           "name": "CC-BY-NC-4.0",

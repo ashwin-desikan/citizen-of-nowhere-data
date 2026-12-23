@@ -3,11 +3,11 @@ rank,club,country,division,tier,rating,world_rank
 2,Manchester City,England,Premier League,1,1805,7
 3,Liverpool,England,Premier League,1,1764.6,11
 4,Brighton,England,Premier League,1,1714.2,17
-5,Chelsea,England,Premier League,1,1705.4,19
-6,Newcastle,England,Premier League,1,1705,20
-7,Bournemouth,England,Premier League,1,1703.3,21
+5,Newcastle,England,Premier League,1,1705,19
+6,Bournemouth,England,Premier League,1,1703.3,20
+7,Chelsea,England,Premier League,1,1692.6,23
 8,Brentford,England,Premier League,1,1680.3,25
-9,Aston Villa,England,Premier League,1,1667.4,27
+9,Aston Villa,England,Premier League,1,1680,26
 10,Leeds,England,Premier League,1,1637,37
 11,Nottingham Forest,England,Premier League,1,1630.6,40
 12,Everton,England,Premier League,1,1622.4,45
@@ -40,9 +40,9 @@ rank,club,country,division,tier,rating,world_rank
 39,Portsmouth,England,Championship,2,1337.2,392
 40,Lincoln,England,Championship,2,1336.9,393
 41,Blackburn,England,Championship,2,1333.8,401
-42,Leicester,England,League One,3,1316.8,451
-43,Derby,England,Championship,2,1315.3,455
-44,Luton,England,League One,3,1315.1,456
+42,Leicester,England,League One,3,1316.8,450
+43,Derby,England,Championship,2,1315.3,454
+44,Luton,England,League One,3,1315.1,455
 45,Stockport County,England,League One,3,1313.5,459
 46,Bolton,England,Championship,2,1305.1,484
 47,Hibernian,Scotland,Premiership,1,1294.5,511
@@ -60,54 +60,54 @@ rank,club,country,division,tier,rating,world_rank
 59,Dundee Utd,Scotland,Premiership,1,1232.9,686
 60,Plymouth,England,League One,3,1217.3,747
 61,Wycombe,England,League One,3,1209.6,773
-62,Mansfield Town,England,League One,3,1208.1,777
+62,Mansfield Town,England,League One,3,1206.7,781
 63,Aberdeen,Scotland,Premiership,1,1205.2,783
 64,Kilmarnock,Scotland,Premiership,1,1199.6,799
 65,Dunfermline,Scotland,Championship,2,1197.1,806
 66,St Patrick's Athl.,Ireland,Premier Division,1,1195.4,815
 67,Milton Keynes Dons,England,League One,3,1188.7,835
-68,Dundee,Scotland,Premiership,1,1182.8,860
+68,Dundee,Scotland,Premiership,1,1182.8,859
 69,Wigan,England,League One,3,1179.2,871
 70,St Mirren,Scotland,Premiership,1,1179,872
 71,Stevenage,England,League One,3,1178.4,876
-72,Leyton Orient,England,League One,3,1175.5,885
+72,Leyton Orient,England,League One,3,1176.9,883
 73,ST Johnstone,Scotland,Premiership,1,1174.8,890
 74,Ross County,Scotland,League One,3,1172.5,895
 75,Sheffield Wednesday,England,League One,3,1169.7,909
 76,Notts County,England,League One,3,1167.4,919
 77,Cambridge United,England,League One,3,1163.8,936
 78,Shamrock Rovers,Ireland,Premier Division,1,1162.1,939
-79,Bohemians,Ireland,Premier Division,1,1153,971
+79,Bohemians,Ireland,Premier Division,1,1153,972
 80,Livingston,Scotland,Championship,2,1145.4,996
 81,Shelbourne,Ireland,Premier Division,1,1143.6,1002
 82,Doncaster,England,League One,3,1142.1,1008
 83,Barnet,England,League Two,4,1140.5,1014
-84,Blackpool,England,League One,3,1137.6,1022
+84,Blackpool,England,League One,3,1137.6,1021
 85,Inverness CT,Scotland,Championship,2,1124.4,1062
-86,Exeter City,England,League Two,4,1119.5,1075
-87,Burton Albion,England,League One,3,1116.6,1090
-88,York,England,League Two,4,1112.7,1104
-89,Chesterfield,England,League Two,4,1110,1115
-90,Barnsley,England,League One,3,1108.4,1121
-91,Raith Rovers,Scotland,Championship,2,1107.9,1123
-92,Salford City,England,League Two,4,1106.9,1128
+86,Exeter City,England,League Two,4,1119.5,1076
+87,Burton Albion,England,League One,3,1116.6,1091
+88,York,England,League Two,4,1112.7,1106
+89,Chesterfield,England,League Two,4,1110,1117
+90,Barnsley,England,League One,3,1108.4,1123
+91,Raith Rovers,Scotland,Championship,2,1107.9,1125
+92,Salford City,England,League Two,4,1106.9,1130
 93,Port Vale,England,League Two,4,1099.8,1151
-94,Grimsby,England,League Two,4,1099.1,1154
-95,Peterborough,England,League One,3,1098.5,1158
-96,Ayr Utd,Scotland,Championship,2,1094.8,1176
+94,Grimsby,England,League Two,4,1099.1,1156
+95,Peterborough,England,League One,3,1098.5,1160
+96,Ayr Utd,Scotland,Championship,2,1094.8,1175
 97,The New Saints,Wales,Premier League,1,1089.8,1192
-98,Stenhousemuir,Scotland,Championship,2,1084.5,1203
+98,Stenhousemuir,Scotland,Championship,2,1084.5,1202
 99,Hamilton Academical,Scotland,League One,3,1072.4,1245
 100,AFC Wimbledon,England,League One,3,1070.3,1250
 101,Bromley,England,League One,3,1069.3,1254
 102,Walsall,England,League Two,4,1061.2,1277
 103,Waterford,Ireland,Premier Division,1,1060.3,1284
-104,Fleetwood Town,England,League Two,4,1056,1299
-105,Larne,Northern Ireland,Premiership,1,1052.5,1307
-106,Boreham Wood,England,National League,5,1051.6,1311
-107,Galway United,Ireland,Premier Division,1,1044.7,1330
-108,Crewe,England,League Two,4,1042,1337
-109,GAP Connah S Quay FC,Wales,Premier League,1,1041.6,1340
+104,Fleetwood Town,England,League Two,4,1056,1297
+105,Larne,Northern Ireland,Premiership,1,1052.5,1305
+106,Boreham Wood,England,National League,5,1051.6,1309
+107,Galway United,Ireland,Premier Division,1,1044.7,1329
+108,Crewe,England,League Two,4,1042,1336
+109,GAP Connah S Quay FC,Wales,Premier League,1,1041.6,1339
 110,Drogheda United,Ireland,Premier Division,1,1039,1357
 111,Arbroath,Scotland,Championship,2,1037.7,1361
 112,Derry City,Ireland,Premier Division,1,1032,1380
@@ -121,27 +121,27 @@ rank,club,country,division,tier,rating,world_rank
 120,Linfield,Northern Ireland,Premiership,1,1007.2,1464
 121,Airdrie United,Scotland,League One,3,1002.7,1475
 122,Swindon Town,England,League Two,4,1001.4,1480
-123,Colchester,England,League Two,4,995.2,1504
+123,Colchester,England,League Two,4,995.2,1505
 124,East Kilbride,Scotland,League One,3,990.1,1524
-125,Accrington ST,England,League Two,4,989.2,1527
+125,Accrington ST,England,League Two,4,989.2,1528
 126,Southend,England,National League,5,980.4,1555
-127,Northampton,England,League Two,4,976.5,1563
-128,Tranmere,England,League Two,4,974,1567
-129,Gillingham,England,League Two,4,973.9,1568
-130,Glentoran,Northern Ireland,Premiership,1,971,1579
-131,Newport County,England,League Two,4,970.9,1580
-132,Cheltenham,England,League Two,4,966.9,1592
-133,Coleraine FC,Northern Ireland,Premiership,1,966.2,1595
-134,Bristol Rovers,England,League Two,4,965.9,1596
-135,Queen's Park,Scotland,Championship,2,964.5,1599
-136,Penybont,Wales,Premier League,1,962,1606
+127,Northampton,England,League Two,4,976.5,1562
+128,Tranmere,England,League Two,4,974,1568
+129,Gillingham,England,League Two,4,973.9,1569
+130,Glentoran,Northern Ireland,Premiership,1,971,1580
+131,Newport County,England,League Two,4,970.9,1581
+132,Cheltenham,England,League Two,4,966.9,1594
+133,Coleraine FC,Northern Ireland,Premiership,1,966.2,1597
+134,Bristol Rovers,England,League Two,4,965.9,1598
+135,Queen's Park,Scotland,Championship,2,964.5,1601
+136,Penybont,Wales,Premier League,1,962,1607
 137,Barry Town,Wales,Premier League,1,941.4,1661
 138,Cove Rangers,Scotland,League One,3,941.1,1662
 139,Sligo Rovers,Ireland,Premier Division,1,941,1663
 140,Shrewsbury,England,League Two,4,939.5,1664
 141,Barrow,England,National League,5,934.5,1674
 142,Crawley Town,England,League Two,4,931.4,1678
-143,Colwyn Bay,Wales,Premier League,1,926,1691
+143,Colwyn Bay,Wales,Premier League,1,926,1693
 144,Clyde,Scotland,League Two,4,918.9,1703
 145,Cliftonville FC,Northern Ireland,Premiership,1,915.7,1708
 146,Harrogate Town,England,National League,5,914.8,1709
@@ -153,9 +153,9 @@ rank,club,country,division,tier,rating,world_rank
 152,Montrose,Scotland,League One,3,890.8,1736
 153,UCD,Ireland,Premier Division,1,890.4,1738
 154,Queen of the South,Scotland,League One,3,886.9,1744
-155,Woking,England,National League,5,880.2,1748
+155,Woking,England,National League,5,880.2,1747
 156,Peterhead,Scotland,League One,3,873.3,1756
-157,Haverfordwest County AFC,Wales,Premier League,1,869.7,1761
+157,Haverfordwest County AFC,Wales,Premier League,1,872.7,1759
 158,Altrincham,England,National League,5,868.3,1763
 159,Kidderminster Harriers,England,National League,5,866.3,1768
 160,Dungannon Swifts,Northern Ireland,Premiership,1,862.3,1770

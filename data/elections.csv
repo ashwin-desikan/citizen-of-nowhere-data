@@ -151,8 +151,8 @@ ba,Bosnia and Herzegovina,legislative,2018,2018,7 October 2018,2018,Party of Dem
 ba,Bosnia and Herzegovina,presidential,pres-2018,2018,7 October 2018,2018,Milorad Dodik,54.02,,53.88,partial,https://rankings.citizenofnowhere.org/elections/ba/pres-2018
 ba,Bosnia and Herzegovina,legislative,2022,2022,2 October 2022,2022,Party of Democratic Action,51.45,42,21.43,partial,https://rankings.citizenofnowhere.org/elections/ba/2022
 ba,Bosnia and Herzegovina,presidential,pres-2022,2022,2 October 2022,2022,Denis Bećirović,51.45,,57.37,partial,https://rankings.citizenofnowhere.org/elections/ba/pres-2022
-ba,Bosnia and Herzegovina,legislative,2026,2026,4 October 2026,2026,Party of Democratic Action,40.2,42,21.43,partial,https://rankings.citizenofnowhere.org/elections/ba/2026
-ba,Bosnia and Herzegovina,presidential,pres-2026,2026,4 October 2026,2026,Željka Cvijanović,42.45,,55.57,partial,https://rankings.citizenofnowhere.org/elections/ba/pres-2026
+ba,Bosnia and Herzegovina,legislative,2026,2026,4 October 2026,2026,Party of Democratic Action,40.2,42,21.43,free,https://rankings.citizenofnowhere.org/elections/ba/2026
+ba,Bosnia and Herzegovina,presidential,pres-2026,2026,4 October 2026,2026,Željka Cvijanović,42.45,,55.57,free,https://rankings.citizenofnowhere.org/elections/ba/pres-2026
 bd,Bangladesh,legislative,1973,1973,7 March 1973,1973,Awami League,54.91,315,97.78,partial,https://rankings.citizenofnowhere.org/elections/bd/1973
 bd,Bangladesh,legislative,1979,1979,18 February 1979,1979,Bangladesh Nationalist Party,51.29,330,71.82,partial,https://rankings.citizenofnowhere.org/elections/bd/1979
 bd,Bangladesh,legislative,1986,1986,7 May 1986,1986,Jatiya Party,61.1,330,55.45,partial,https://rankings.citizenofnowhere.org/elections/bd/1986
@@ -242,6 +242,20 @@ be,Belgium,legislative,2010,2010,13 June 2010,2010,N-VA,89.22,150,18.00,free,htt
 be,Belgium,legislative,2014,2014,25 May 2014,2014,N-VA,89.37,150,22.00,free,https://rankings.citizenofnowhere.org/elections/be/2014
 be,Belgium,legislative,2019,2019,26 May 2019,2019,New Flemish Alliance,88.38,150,16.67,free,https://rankings.citizenofnowhere.org/elections/be/2019
 be,Belgium,legislative,2024,2024,9 June 2024,2024,N-VA,88.45,150,16.00,free,https://rankings.citizenofnowhere.org/elections/be/2024
+bi,Burundi,legislative,1961,1961,18 September 1961,1961,Union for National Progress,75.39,64,90.62,free,https://rankings.citizenofnowhere.org/elections/bi/1961
+bi,Burundi,legislative,1965,1965,10 May 1965,1965,Union for National Progress,,33,63.64,free,https://rankings.citizenofnowhere.org/elections/bi/1965
+bi,Burundi,legislative,1982,1982,22 October 1982,1982,Union for National Progress,95.0,65,80.00,unfree,https://rankings.citizenofnowhere.org/elections/bi/1982
+bi,Burundi,presidential,pres-1984,1984,31 August 1984,1984,Jean-Baptiste Bagaza,98.34,,99.60,unfree,https://rankings.citizenofnowhere.org/elections/bi/pres-1984
+bi,Burundi,legislative,1993,1993,29 June 1993,1993,Front for Democracy in Burundi,91.38,81,80.25,free,https://rankings.citizenofnowhere.org/elections/bi/1993
+bi,Burundi,presidential,pres-1993,1993,1 June 1993,1993,Melchior Ndadaye,97.31,,65.68,free,https://rankings.citizenofnowhere.org/elections/bi/pres-1993
+bi,Burundi,legislative,2005,2005,4 July 2005,2005,CNDD–FDD,77.23,118,54.24,free,https://rankings.citizenofnowhere.org/elections/bi/2005
+bi,Burundi,legislative,2010,2010,23 July 2010,2010,CNDD–FDD,66.68,106,76.42,partial,https://rankings.citizenofnowhere.org/elections/bi/2010
+bi,Burundi,presidential,pres-2010,2010,28 June 2010,2010,Pierre Nkurunziza,76.99,,91.62,partial,https://rankings.citizenofnowhere.org/elections/bi/pres-2010
+bi,Burundi,legislative,2015,2015,29 June 2015,2015,CNDD–FDD,74.32,121,71.07,partial,https://rankings.citizenofnowhere.org/elections/bi/2015
+bi,Burundi,presidential,pres-2015,2015,21 July 2015,2015,Pierre Nkurunziza,73.44,,73.91,partial,https://rankings.citizenofnowhere.org/elections/bi/pres-2015
+bi,Burundi,legislative,2020,2020,20 May 2020,2020,CNDD–FDD,87.31,123,69.92,free,https://rankings.citizenofnowhere.org/elections/bi/2020
+bi,Burundi,presidential,pres-2020,2020,20 May 2020,2020,Évariste Ndayishimiye,87.71,,71.45,free,https://rankings.citizenofnowhere.org/elections/bi/pres-2020
+bi,Burundi,legislative,2025,2025,5 June 2025,2025,CNDD–FDD,98.88,111,97.30,partial,https://rankings.citizenofnowhere.org/elections/bi/2025
 br,Brazil,presidential,pres-1891,1891,February 1891,1891,Deodoro da Fonseca,,,55.60,partial,https://rankings.citizenofnowhere.org/elections/br/pres-1891
 br,Brazil,presidential,pres-1894,1894,1894,1894,Prudente de Morais,,,80.15,partial,https://rankings.citizenofnowhere.org/elections/br/pres-1894
 br,Brazil,presidential,pres-1898,1898,1 March 1898,1898,Campos Sales,,,90.90,partial,https://rankings.citizenofnowhere.org/elections/br/pres-1898
@@ -296,8 +310,8 @@ br,Brazil,legislative,2018,2018,7 October 2018,2018,Workers' Party,79.8,513,10.9
 br,Brazil,presidential,pres-2018,2018,7 October and 28 October 2018,2018,Jair Bolsonaro,79.67,,55.13,free,https://rankings.citizenofnowhere.org/elections/br/pres-2018
 br,Brazil,legislative,2022,2022,2 October 2022,2022,Liberal Party,79.2,513,19.30,free,https://rankings.citizenofnowhere.org/elections/br/2022
 br,Brazil,presidential,pres-2022,2022,2 October and 30 October 2022,2022,Luiz Inácio Lula da Silva,79.05,,50.90,free,https://rankings.citizenofnowhere.org/elections/br/pres-2022
-br,Brazil,legislative,2026,2026,4 October 2026,2026,Liberal Party,79.14,513,23.59,partial,https://rankings.citizenofnowhere.org/elections/br/2026
-br,Brazil,presidential,pres-2026,2026,4 October 2026,2026,Luiz Inácio Lula da Silva,78.92,,51.79,partial,https://rankings.citizenofnowhere.org/elections/br/pres-2026
+br,Brazil,legislative,2026,2026,4 October 2026,2026,Liberal Party,79.14,513,23.59,free,https://rankings.citizenofnowhere.org/elections/br/2026
+br,Brazil,presidential,pres-2026,2026,4 October 2026,2026,Luiz Inácio Lula da Silva,78.92,,51.79,free,https://rankings.citizenofnowhere.org/elections/br/pres-2026
 ca,Canada,legislative,1867,1867,"August 7 – September 20, 1867",1867,Conservative,74.3,180,55.56,free,https://rankings.citizenofnowhere.org/elections/ca/1867
 ca,Canada,legislative,1872,1872,"July 20–October 12, 1872",1872,Conservative,70.3,200,50.00,free,https://rankings.citizenofnowhere.org/elections/ca/1872
 ca,Canada,legislative,1874,1874,"January 22, 1874",1874,Liberal,69.6,206,62.62,free,https://rankings.citizenofnowhere.org/elections/ca/1874
@@ -485,6 +499,31 @@ cl,Chile,legislative,2021,2021,21 November 2021,2021,National Renewal,47.33,155,
 cl,Chile,presidential,pres-2021,2021,21 November 2021,2021,Gabriel Boric,47.33,,55.87,free,https://rankings.citizenofnowhere.org/elections/cl/pres-2021
 cl,Chile,legislative,2025,2025,16 November 2025,2025,Republican Party,85.42,155,20.00,free,https://rankings.citizenofnowhere.org/elections/cl/2025
 cl,Chile,presidential,pres-2025,2025,16 November 2025,2025,José Antonio Kast,85.42,,58.17,free,https://rankings.citizenofnowhere.org/elections/cl/pres-2025
+cm,Cameroon,legislative,1960,1960,10 April 1960,1960,Cameroonian Union,69.56,100,51.00,free,https://rankings.citizenofnowhere.org/elections/cm/1960
+cm,Cameroon,legislative,1964,1964,24 April 1964,1964,Cameroonian Union,,50,80.00,free,https://rankings.citizenofnowhere.org/elections/cm/1964
+cm,Cameroon,presidential,pres-1965,1965,23 March 1965,1965,Ahmadou Ahidjo,95.06,,100.00,unfree,https://rankings.citizenofnowhere.org/elections/cm/pres-1965
+cm,Cameroon,legislative,1970,1970,7 June 1970,1970,Cameroonian National Union,94.83,50,100.00,unfree,https://rankings.citizenofnowhere.org/elections/cm/1970
+cm,Cameroon,presidential,pres-1970,1970,28 March 1970,1970,Ahmadou Ahidjo,99.37,,100.00,unfree,https://rankings.citizenofnowhere.org/elections/cm/pres-1970
+cm,Cameroon,legislative,1973,1973,18 May 1973,1973,Cameroonian National Union,98.39,120,100.00,unfree,https://rankings.citizenofnowhere.org/elections/cm/1973
+cm,Cameroon,presidential,pres-1975,1975,5 April 1975,1975,Ahmadou Ahidjo,99.45,,100.00,unfree,https://rankings.citizenofnowhere.org/elections/cm/pres-1975
+cm,Cameroon,legislative,1978,1978,28 May 1978,1978,Cameroonian National Union,98.69,120,100.00,unfree,https://rankings.citizenofnowhere.org/elections/cm/1978
+cm,Cameroon,presidential,pres-1980,1980,5 April 1980,1980,Ahmadou Ahidjo,99.04,,100.00,unfree,https://rankings.citizenofnowhere.org/elections/cm/pres-1980
+cm,Cameroon,legislative,1983,1983,29 May 1983,1983,Cameroonian National Union,99.2,120,100.00,unfree,https://rankings.citizenofnowhere.org/elections/cm/1983
+cm,Cameroon,presidential,pres-1984,1984,14 January 1984,1984,Paul Biya,97.73,,100.00,unfree,https://rankings.citizenofnowhere.org/elections/cm/pres-1984
+cm,Cameroon,legislative,1988,1988,24 April 1988,1988,Cameroon People's Democratic Movement,90.32,180,100.00,unfree,https://rankings.citizenofnowhere.org/elections/cm/1988
+cm,Cameroon,presidential,pres-1988,1988,24 April 1988,1988,Paul Biya,,,100.00,unfree,https://rankings.citizenofnowhere.org/elections/cm/pres-1988
+cm,Cameroon,legislative,1992,1992,1 March 1992,1992,Cameroon People's Democratic Movement,60.73,180,48.89,partial,https://rankings.citizenofnowhere.org/elections/cm/1992
+cm,Cameroon,presidential,pres-1992,1992,11 October 1992,1992,Paul Biya,71.87,,39.98,partial,https://rankings.citizenofnowhere.org/elections/cm/pres-1992
+cm,Cameroon,legislative,1997,1997,17 May 1997,1997,Cameroon People's Democratic Movement,,180,60.56,partial,https://rankings.citizenofnowhere.org/elections/cm/1997
+cm,Cameroon,presidential,pres-1997,1997,12 October 1997,1997,Paul Biya,,,92.57,partial,https://rankings.citizenofnowhere.org/elections/cm/pres-1997
+cm,Cameroon,legislative,2002,2002,30 June 2002,2002,Cameroon People's Democratic Movement,65.66,180,82.78,partial,https://rankings.citizenofnowhere.org/elections/cm/2002
+cm,Cameroon,presidential,pres-2004,2004,11 October 2004,2004,Paul Biya,,,70.92,partial,https://rankings.citizenofnowhere.org/elections/cm/pres-2004
+cm,Cameroon,legislative,2007,2007,22 July 2007,2007,Cameroon People's Democratic Movement,,180,85.00,partial,https://rankings.citizenofnowhere.org/elections/cm/2007
+cm,Cameroon,presidential,pres-2011,2011,9 October 2011,2011,Paul Biya,68.28,,77.99,partial,https://rankings.citizenofnowhere.org/elections/cm/pres-2011
+cm,Cameroon,legislative,2013,2013,30 September 2013,2013,Cameroon People's Democratic Movement,76.79,180,82.22,free,https://rankings.citizenofnowhere.org/elections/cm/2013
+cm,Cameroon,presidential,pres-2018,2018,7 October 2018,2018,Paul Biya,53.85,,71.28,free,https://rankings.citizenofnowhere.org/elections/cm/pres-2018
+cm,Cameroon,legislative,2020,2020,9 February 2020,2020,Cameroon People's Democratic Movement,43.79,180,77.22,free,https://rankings.citizenofnowhere.org/elections/cm/2020
+cm,Cameroon,presidential,pres-2025,2025,12 October 2025,2025,Paul Biya,57.76,,53.66,partial,https://rankings.citizenofnowhere.org/elections/cm/pres-2025
 cn,China,legislative,1949,1949,convened 21 September 1949,1st CPPCC,,,662,,unfree,https://rankings.citizenofnowhere.org/elections/cn/1949
 cn,China,legislative,1954,1954,convened 15 September 1954,1st NPC,Chinese Communist Party,,1226,85.48,unfree,https://rankings.citizenofnowhere.org/elections/cn/1954
 cn,China,legislative,1959,1959,convened 18 April 1959,2nd NPC,Chinese Communist Party,,1235,84.78,unfree,https://rankings.citizenofnowhere.org/elections/cn/1959
@@ -819,17 +858,17 @@ dk,Denmark,legislative,2022,2022,1 November 2022,2022,Social Democrats,84.16,179
 dk,Denmark,legislative,2026,2026,24 March 2026,2026,Social Democrats,83.99,179,21.23,free,https://rankings.citizenofnowhere.org/elections/dk/2026
 ee,Estonia,legislative,1919,1919,7 April 1919,1919,Estonian Social Democratic Workers' Party,,120,34.17,free,https://rankings.citizenofnowhere.org/elections/ee/1919
 ee,Estonia,legislative,1920,1920,27 and 29 November 1920,1920,Estonian Labour Party,,100,22.00,free,https://rankings.citizenofnowhere.org/elections/ee/1920
-ee,Estonia,legislative,1923,1923,7 May 1923,1923,Farmers' Assemblies,,100,23.00,free,https://rankings.citizenofnowhere.org/elections/ee/1923
-ee,Estonia,legislative,1926,1926,17 May 1926,1926,Estonian Socialist Workers' Party,,100,24.00,free,https://rankings.citizenofnowhere.org/elections/ee/1926
-ee,Estonia,legislative,1929,1929,13 May 1929,1929,Estonian Socialist Workers' Party,,100,25.00,free,https://rankings.citizenofnowhere.org/elections/ee/1929
-ee,Estonia,legislative,1932,1932,23 May 1932,1932,Union of Settlers and Smallholders,,100,42.00,free,https://rankings.citizenofnowhere.org/elections/ee/1932
+ee,Estonia,legislative,1923,1923,7 May 1923,1923,Farmers' Assemblies,67.94,100,23.00,free,https://rankings.citizenofnowhere.org/elections/ee/1923
+ee,Estonia,legislative,1926,1926,17 May 1926,1926,Estonian Socialist Workers' Party,73.61,100,24.00,free,https://rankings.citizenofnowhere.org/elections/ee/1926
+ee,Estonia,legislative,1929,1929,13 May 1929,1929,Estonian Socialist Workers' Party,69.3,100,25.00,free,https://rankings.citizenofnowhere.org/elections/ee/1929
+ee,Estonia,legislative,1932,1932,23 May 1932,1932,Union of Settlers and Smallholders,67.41,100,42.00,free,https://rankings.citizenofnowhere.org/elections/ee/1932
 ee,Estonia,legislative,1938,1938,24-25 February 1938,1938,National Front for the Implementation of the Constitution,,80,80.00,partial,https://rankings.citizenofnowhere.org/elections/ee/1938
 ee,Estonia,legislative,1940,1940,14 and 15 July 1940,1940,Estonian Working People's Union,,80,100.00,unfree,https://rankings.citizenofnowhere.org/elections/ee/1940
-ee,Estonia,legislative,1992,1992,20 September 1992,1992,Fatherland Bloc,,101,28.71,free,https://rankings.citizenofnowhere.org/elections/ee/1992
-ee,Estonia,legislative,1995,1995,5 March 1995,1995,Coalition Party and Country Union,,101,40.59,free,https://rankings.citizenofnowhere.org/elections/ee/1995
-ee,Estonia,legislative,1999,1999,7 March 1999,1999,Estonian Centre Party,,101,27.72,free,https://rankings.citizenofnowhere.org/elections/ee/1999
-ee,Estonia,legislative,2003,2003,2 March 2003,2003,Estonian Centre Party,,101,27.72,free,https://rankings.citizenofnowhere.org/elections/ee/2003
-ee,Estonia,legislative,2007,2007,4 March 2007,2007,Estonian Reform Party,,101,30.69,free,https://rankings.citizenofnowhere.org/elections/ee/2007
+ee,Estonia,legislative,1992,1992,20 September 1992,1992,Fatherland Bloc,67.84,101,28.71,free,https://rankings.citizenofnowhere.org/elections/ee/1992
+ee,Estonia,legislative,1995,1995,5 March 1995,1995,Coalition Party and Country Union,68.92,101,40.59,free,https://rankings.citizenofnowhere.org/elections/ee/1995
+ee,Estonia,legislative,1999,1999,7 March 1999,1999,Estonian Centre Party,57.43,101,27.72,free,https://rankings.citizenofnowhere.org/elections/ee/1999
+ee,Estonia,legislative,2003,2003,2 March 2003,2003,Estonian Centre Party,58.24,101,27.72,free,https://rankings.citizenofnowhere.org/elections/ee/2003
+ee,Estonia,legislative,2007,2007,4 March 2007,2007,Estonian Reform Party,61.91,101,30.69,free,https://rankings.citizenofnowhere.org/elections/ee/2007
 ee,Estonia,legislative,2011,2011,6 March 2011,2011,Estonian Reform Party,63.53,101,32.67,free,https://rankings.citizenofnowhere.org/elections/ee/2011
 ee,Estonia,legislative,2015,2015,1 March 2015,2015,Estonian Reform Party,64.23,101,29.70,free,https://rankings.citizenofnowhere.org/elections/ee/2015
 ee,Estonia,legislative,2019,2019,3 March 2019,2019,Estonian Reform Party,63.67,101,33.66,free,https://rankings.citizenofnowhere.org/elections/ee/2019
@@ -914,7 +953,7 @@ es,Spain,legislative,2016,2016,26 June 2016,2016,PP,66.5,350,39.14,free,https://
 es,Spain,legislative,2019-apr,2019,28 April 2019,April 2019,PSOE,71.8,350,35.14,free,https://rankings.citizenofnowhere.org/elections/es/2019-apr
 es,Spain,legislative,2019-nov,2019,10 November 2019,November 2019,PSOE,66.2,350,34.29,free,https://rankings.citizenofnowhere.org/elections/es/2019-nov
 es,Spain,legislative,2023,2023,23 July 2023,2023,PP,66.6,350,39.14,free,https://rankings.citizenofnowhere.org/elections/es/2023
-es,Spain,legislative,2026,2026,29 November 2026,2026,PP,79.5,350,38.29,partial,https://rankings.citizenofnowhere.org/elections/es/2026
+es,Spain,legislative,2026,2026,29 November 2026,2026,PP,79.5,350,38.29,free,https://rankings.citizenofnowhere.org/elections/es/2026
 et,Ethiopia,legislative,1957,1957,1 and 30 September 1957,1957,Independents,,210,100.00,partial,https://rankings.citizenofnowhere.org/elections/et/1957
 et,Ethiopia,legislative,1961,1961,1961,1961,,,,,partial,https://rankings.citizenofnowhere.org/elections/et/1961
 et,Ethiopia,legislative,1965,1965,1965,1965,,,,,partial,https://rankings.citizenofnowhere.org/elections/et/1965
@@ -999,6 +1038,21 @@ fi,Finland,presidential,pres-2018,2018,28 January 2018,2018,Sauli Niinistö,66.7
 fi,Finland,legislative,2019,2019,14 April 2019,2019,Social Democratic Party,72.8,200,20.00,free,https://rankings.citizenofnowhere.org/elections/fi/2019
 fi,Finland,legislative,2023,2023,2 April 2023,2023,National Coalition Party,72.6,200,24.00,free,https://rankings.citizenofnowhere.org/elections/fi/2023
 fi,Finland,presidential,pres-2024,2024,28 January 2024 (first round) 11 February 2024 (second round),2024,Alexander Stubb,71.55,,51.62,free,https://rankings.citizenofnowhere.org/elections/fi/pres-2024
+fj,Fiji,legislative,1963,1963,17 April and 4 May 1963,1963,,,,,partial,https://rankings.citizenofnowhere.org/elections/fj/1963
+fj,Fiji,legislative,1966,1966,26 September–8 October 1966,1966,Alliance Party,,36,63.89,free,https://rankings.citizenofnowhere.org/elections/fj/1966
+fj,Fiji,legislative,1972,1972,15–29 April 1972,1972,Alliance Party,82.25,52,63.46,free,https://rankings.citizenofnowhere.org/elections/fj/1972
+fj,Fiji,legislative,1977-march,1977,19 March–2 April 1977,March 1977,National Federation Party,67.77,52,50.00,free,https://rankings.citizenofnowhere.org/elections/fj/1977-march
+fj,Fiji,legislative,1977-september,1977,17–24 September 1977,September 1977,Alliance Party,70.1,52,69.23,free,https://rankings.citizenofnowhere.org/elections/fj/1977-september
+fj,Fiji,legislative,1982,1982,10–17 July 1982,1982,Alliance Party,83.02,52,53.85,free,https://rankings.citizenofnowhere.org/elections/fj/1982
+fj,Fiji,legislative,1987,1987,4–11 April 1987,1987,FLP–NFP,70.96,52,53.85,partial,https://rankings.citizenofnowhere.org/elections/fj/1987
+fj,Fiji,legislative,1992,1992,23–30 May 1992,1992,Soqosoqo ni Vakavulewa ni Taukei,,70,42.86,partial,https://rankings.citizenofnowhere.org/elections/fj/1992
+fj,Fiji,legislative,1994,1994,18–25 February 1994,1994,Soqosoqo ni Vakavulewa ni Taukei,,70,44.29,partial,https://rankings.citizenofnowhere.org/elections/fj/1994
+fj,Fiji,legislative,1999,1999,8–15 May 1999,1999,Fiji Labour Party,,71,52.11,free,https://rankings.citizenofnowhere.org/elections/fj/1999
+fj,Fiji,legislative,2001,2001,August and September 2001,2001,Soqosoqo Duavata ni Lewenivanua,,71,45.07,free,https://rankings.citizenofnowhere.org/elections/fj/2001
+fj,Fiji,legislative,2006,2006,15 May 2006,2006,Soqosoqo Duavata ni Lewenivanua,,71,50.70,free,https://rankings.citizenofnowhere.org/elections/fj/2006
+fj,Fiji,legislative,2014,2014,17 September 2014,2014,FijiFirst,84.6,50,64.00,free,https://rankings.citizenofnowhere.org/elections/fj/2014
+fj,Fiji,legislative,2018,2018,14 November 2018,2018,FijiFirst,71.92,51,52.94,free,https://rankings.citizenofnowhere.org/elections/fj/2018
+fj,Fiji,legislative,2022,2022,14 December 2022,2022,FijiFirst,68.3,55,47.27,free,https://rankings.citizenofnowhere.org/elections/fj/2022
 fr,France,legislative,1791,1791,29 August–5 September 1791,1791,,,745,,free,https://rankings.citizenofnowhere.org/elections/fr/1791
 fr,France,legislative,1792,1792,September 1792 (electoral colleges),1792,,,749,,free,https://rankings.citizenofnowhere.org/elections/fr/1792
 fr,France,legislative,1795,1795,12–21 October 1795,1795,Thermidorians,,,,free,https://rankings.citizenofnowhere.org/elections/fr/1795
@@ -1076,6 +1130,30 @@ fr,France,presidential,pres-2017,2017,23 April 2017 and 7 May 2017,2017,Emmanuel
 fr,France,legislative,2022,2022,12 and 19 June 2022,2022,LREM,47.5,577,42.46,free,https://rankings.citizenofnowhere.org/elections/fr/2022
 fr,France,presidential,pres-2022,2022,10 and 24 April 2022,2022,Emmanuel Macron,73.69,,58.55,free,https://rankings.citizenofnowhere.org/elections/fr/pres-2022
 fr,France,legislative,2024,2024,30 June 2024 and 7 July 2024,2024,NFP,66.71,577,31.20,free,https://rankings.citizenofnowhere.org/elections/fr/2024
+gm,The Gambia,legislative,1960,1960,1960,1960,People's Progressive Party,,27,33.33,free,https://rankings.citizenofnowhere.org/elections/gm/1960
+gm,The Gambia,legislative,1962,1962,22 and 31 May 1962,1962,People's Progressive Party,,40,45.00,free,https://rankings.citizenofnowhere.org/elections/gm/1962
+gm,The Gambia,legislative,1966,1966,26 May 1966,1966,People's Progressive Party,71.1,32,75.00,free,https://rankings.citizenofnowhere.org/elections/gm/1966
+gm,The Gambia,legislative,1972,1972,28 and 29 March 1972,1972,People's Progressive Party,76.07,40,70.00,free,https://rankings.citizenofnowhere.org/elections/gm/1972
+gm,The Gambia,legislative,1977,1977,4 and 5 April 1977,1977,People's Progressive Party,81.94,44,65.91,free,https://rankings.citizenofnowhere.org/elections/gm/1977
+gm,The Gambia,legislative,1982,1982,4 and 5 May 1982,1982,People's Progressive Party,,49,55.10,free,https://rankings.citizenofnowhere.org/elections/gm/1982
+gm,The Gambia,presidential,pres-1982,1982,4 and 5 May 1982,1982,Sir Dawda Jawara,,,72.44,free,https://rankings.citizenofnowhere.org/elections/gm/pres-1982
+gm,The Gambia,legislative,1987,1987,11 March 1987,1987,People's Progressive Party,,50,62.00,free,https://rankings.citizenofnowhere.org/elections/gm/1987
+gm,The Gambia,presidential,pres-1987,1987,11 March 1987,1987,Dawda Jawara,,,59.18,free,https://rankings.citizenofnowhere.org/elections/gm/pres-1987
+gm,The Gambia,legislative,1992,1992,29 April 1992,1992,People's Progressive Party,,50,50.00,free,https://rankings.citizenofnowhere.org/elections/gm/1992
+gm,The Gambia,presidential,pres-1992,1992,29 April 1992,1992,Dawda Jawara,,,58.48,free,https://rankings.citizenofnowhere.org/elections/gm/pres-1992
+gm,The Gambia,presidential,pres-1996,1996,29 September 1996,1996,Yahya Jammeh,,,55.77,partial,https://rankings.citizenofnowhere.org/elections/gm/pres-1996
+gm,The Gambia,legislative,1997,1997,2 January 1997,1997,Alliance for Patriotic Reorientation and Construction,73.21,49,67.35,partial,https://rankings.citizenofnowhere.org/elections/gm/1997
+gm,The Gambia,presidential,pres-2001,2001,18 October 2001,2001,Yahya Jammeh,89.83,,52.84,partial,https://rankings.citizenofnowhere.org/elections/gm/pres-2001
+gm,The Gambia,legislative,2002,2002,17 January 2002,2002,Alliance for Patriotic Reorientation and Construction,56.38,53,84.91,partial,https://rankings.citizenofnowhere.org/elections/gm/2002
+gm,The Gambia,presidential,pres-2006,2006,22 September 2006,2006,Yahya Jammeh,58.6,,67.33,partial,https://rankings.citizenofnowhere.org/elections/gm/pres-2006
+gm,The Gambia,legislative,2007,2007,25 January 2007,2007,Alliance for Patriotic Reorientation and Construction,41.71,53,79.25,free,https://rankings.citizenofnowhere.org/elections/gm/2007
+gm,The Gambia,presidential,pres-2011,2011,24 November 2011,2011,Yahya Jammeh,82.55,,71.54,free,https://rankings.citizenofnowhere.org/elections/gm/pres-2011
+gm,The Gambia,legislative,2012,2012,29 March 2012,2012,Alliance for Patriotic Reorientation and Construction,19.44,48,89.58,partial,https://rankings.citizenofnowhere.org/elections/gm/2012
+gm,The Gambia,presidential,pres-2016,2016,1 December 2016,2016,Adama Barrow,59.34,,43.29,free,https://rankings.citizenofnowhere.org/elections/gm/pres-2016
+gm,The Gambia,legislative,2017,2017,6 April 2017,2017,United Democratic Party,42.78,58,53.45,free,https://rankings.citizenofnowhere.org/elections/gm/2017
+gm,The Gambia,presidential,pres-2021,2021,4 December 2021,2021,Adama Barrow,89.34,,53.23,free,https://rankings.citizenofnowhere.org/elections/gm/pres-2021
+gm,The Gambia,legislative,2022,2022,9 April 2022,2022,National People's Party,51.21,58,31.03,free,https://rankings.citizenofnowhere.org/elections/gm/2022
+gm,The Gambia,presidential,pres-2026,2026,5 December 2026,2026,Adama Barrow,68.84,,39.25,free,https://rankings.citizenofnowhere.org/elections/gm/pres-2026
 gr,Greece,legislative,1862,1862,24–27 November 1862,1862,,,,,partial,https://rankings.citizenofnowhere.org/elections/gr/1862
 gr,Greece,legislative,1865,1865,14 May 1865,1865,Russian Party,,170,55.88,partial,https://rankings.citizenofnowhere.org/elections/gr/1865
 gr,Greece,legislative,1868,1868,21 March 1868,1868,Koumoundouros and Voulgaris supporters,,184,61.96,partial,https://rankings.citizenofnowhere.org/elections/gr/1868
@@ -1137,6 +1215,53 @@ gr,Greece,legislative,2015-september,2015,20 September 2015,September 2015,Syriz
 gr,Greece,legislative,2019,2019,7 July 2019,2019,New Democracy,57.78,300,52.67,free,https://rankings.citizenofnowhere.org/elections/gr/2019
 gr,Greece,legislative,2023-june,2023,25 June 2023,June 2023,New Democracy,53.74,300,52.67,free,https://rankings.citizenofnowhere.org/elections/gr/2023-june
 gr,Greece,legislative,2023-may,2023,21 May 2023,May 2023,New Democracy,61.76,300,48.67,free,https://rankings.citizenofnowhere.org/elections/gr/2023-may
+gt,Guatemala,legislative,1944,1944,3–5 November 1944,1944,United Front of Political Parties and Civic Associations,,76,100.00,free,https://rankings.citizenofnowhere.org/elections/gt/1944
+gt,Guatemala,presidential,pres-1944,1944,17–19 December 1944,1944,Juan José Arévalo,97.57,,86.25,free,https://rankings.citizenofnowhere.org/elections/gt/pres-1944
+gt,Guatemala,legislative,1947,1947,24–26 January 1947,1947,Revolutionary Action Party,,34,85.29,free,https://rankings.citizenofnowhere.org/elections/gt/1947
+gt,Guatemala,legislative,1948,1948,26–28 November 1948,1948,Popular Liberation Front,,68,39.71,free,https://rankings.citizenofnowhere.org/elections/gt/1948
+gt,Guatemala,legislative,1950,1950,16 December 1950,1950,Revolutionary Action Party,71.49,58,25.86,free,https://rankings.citizenofnowhere.org/elections/gt/1950
+gt,Guatemala,presidential,pres-1950,1950,10–12 November 1950,1950,Jacobo Árbenz,71.59,,65.44,free,https://rankings.citizenofnowhere.org/elections/gt/pres-1950
+gt,Guatemala,legislative,1953,1953,16–18 January 1953,1953,Revolutionary Action Party,,58,37.93,free,https://rankings.citizenofnowhere.org/elections/gt/1953
+gt,Guatemala,legislative,1954,1954,10 October 1954,1954,National Anti-Communist Front,69.46,65,87.69,partial,https://rankings.citizenofnowhere.org/elections/gt/1954
+gt,Guatemala,legislative,1955,1955,18 December 1955,1955,National Democratic Movement,,66,87.88,free,https://rankings.citizenofnowhere.org/elections/gt/1955
+gt,Guatemala,presidential,pres-1957,1957,20 October 1957,1957,Miguel Ortiz Passarelli,,,51.64,partial,https://rankings.citizenofnowhere.org/elections/gt/pres-1957
+gt,Guatemala,legislative,1958,1958,19 January 1958,1958,National Democratic Reconciliation Party,66.85,66,60.61,free,https://rankings.citizenofnowhere.org/elections/gt/1958
+gt,Guatemala,presidential,pres-1958,1958,19 January 1958,1958,Miguel Ydígoras Fuentes,66.85,,40.80,free,https://rankings.citizenofnowhere.org/elections/gt/pres-1958
+gt,Guatemala,legislative,1959,1959,16 December 1959,1959,National Democratic Reconciliation Party,,66,53.03,free,https://rankings.citizenofnowhere.org/elections/gt/1959
+gt,Guatemala,legislative,1961,1961,3 December 1961,1961,PRDN–MDN–PUD,44.48,66,75.76,free,https://rankings.citizenofnowhere.org/elections/gt/1961
+gt,Guatemala,legislative,1964,1964,24 May 1964,1964,National Liberation Movement,,80,12.50,partial,https://rankings.citizenofnowhere.org/elections/gt/1964
+gt,Guatemala,legislative,1966,1966,6 March 1966,1966,Revolutionary Party,55.01,55,52.73,free,https://rankings.citizenofnowhere.org/elections/gt/1966
+gt,Guatemala,presidential,pres-1966,1966,6 March 1966,1966,Julio César Méndez Montenegro,56.27,,44.78,free,https://rankings.citizenofnowhere.org/elections/gt/pres-1966
+gt,Guatemala,legislative,1970,1970,1 March 1970,1970,MLN–PID,53.26,50,62.00,free,https://rankings.citizenofnowhere.org/elections/gt/1970
+gt,Guatemala,presidential,pres-1970,1970,1 March 1970,1970,Carlos Manuel Arana Osorio,53.82,,43.35,free,https://rankings.citizenofnowhere.org/elections/gt/pres-1970
+gt,Guatemala,legislative,1974,1974,3 March 1974,1974,National Liberation Movement,46.35,60,26.67,free,https://rankings.citizenofnowhere.org/elections/gt/1974
+gt,Guatemala,presidential,pres-1974,1974,3 March 1974,1974,Kjell Eugenio Laugerud García,46.41,,44.61,partial,https://rankings.citizenofnowhere.org/elections/gt/pres-1974
+gt,Guatemala,legislative,1978,1978,5 March 1978,1978,National Liberation Movement,40.0,61,32.79,free,https://rankings.citizenofnowhere.org/elections/gt/1978
+gt,Guatemala,presidential,pres-1978,1978,5 March 1978,1978,Fernando Romeo Lucas García,,,40.33,free,https://rankings.citizenofnowhere.org/elections/gt/pres-1978
+gt,Guatemala,legislative,1982,1982,7 March 1982,1982,Popular Democratic Front,45.59,66,50.00,partial,https://rankings.citizenofnowhere.org/elections/gt/1982
+gt,Guatemala,presidential,pres-1982,1982,7 March 1982,1982,Ángel Aníbal Guevara,45.83,,38.86,partial,https://rankings.citizenofnowhere.org/elections/gt/pres-1982
+gt,Guatemala,legislative,1984,1984,1 July 1984,1984,MLN–CAN,78.11,88,26.14,free,https://rankings.citizenofnowhere.org/elections/gt/1984
+gt,Guatemala,legislative,1985,1985,3 November 1985,1985,Guatemalan Christian Democracy,69.28,100,51.00,free,https://rankings.citizenofnowhere.org/elections/gt/1985
+gt,Guatemala,presidential,pres-1985,1985,3 November 1985 (first round) 8 December 1985 (second round),1985,Vinicio Cerezo,69.28,,68.37,free,https://rankings.citizenofnowhere.org/elections/gt/pres-1985
+gt,Guatemala,legislative,1990,1990,11 November 1990,1990,National Centre Union,56.44,116,35.34,free,https://rankings.citizenofnowhere.org/elections/gt/1990
+gt,Guatemala,presidential,pres-1990,1990,11 November 1990 (first round) 6 January 1991 (second round),1990,Jorge Serrano Elías,56.44,,68.08,free,https://rankings.citizenofnowhere.org/elections/gt/pres-1990
+gt,Guatemala,legislative,1994,1994,14 August 1994,1994,Guatemalan Republican Front,21.01,80,41.25,free,https://rankings.citizenofnowhere.org/elections/gt/1994
+gt,Guatemala,legislative,1995,1995,12 November 1995,1995,National Advancement Party,46.8,80,53.75,free,https://rankings.citizenofnowhere.org/elections/gt/1995
+gt,Guatemala,presidential,pres-1995,1995,12 November 1995 (first round) 7 January 1996 (second round),1995,Álvaro Arzú,46.8,,51.22,free,https://rankings.citizenofnowhere.org/elections/gt/pres-1995
+gt,Guatemala,legislative,1999,1999,7 November 1999,1999,Guatemalan Republican Front,,113,55.75,free,https://rankings.citizenofnowhere.org/elections/gt/1999
+gt,Guatemala,presidential,pres-1999,1999,7 November 1999 (first round) 26 December 1999 (second round),1999,Alfonso Portillo,53.76,,68.32,free,https://rankings.citizenofnowhere.org/elections/gt/pres-1999
+gt,Guatemala,legislative,2003,2003,9 November 2003,2003,Guatemalan Republican Front,,158,27.22,free,https://rankings.citizenofnowhere.org/elections/gt/2003
+gt,Guatemala,presidential,pres-2003,2003,9 November 2003 (first round) 28 December 2003 (second round),2003,Óscar Berger,57.89,,54.13,free,https://rankings.citizenofnowhere.org/elections/gt/pres-2003
+gt,Guatemala,legislative,2007,2007,9 September 2007,2007,National Unity of Hope,,158,32.91,free,https://rankings.citizenofnowhere.org/elections/gt/2007
+gt,Guatemala,presidential,pres-2007,2007,9 September 2007 (first round) 4 November 2007 (second round),2007,Álvaro Colom,60.36,,52.81,free,https://rankings.citizenofnowhere.org/elections/gt/pres-2007
+gt,Guatemala,legislative,2011,2011,11 September 2011,2011,Patriotic Party,,158,36.08,free,https://rankings.citizenofnowhere.org/elections/gt/2011
+gt,Guatemala,presidential,pres-2011,2011,11 September 2011 (first round) 6 November 2011 (second round),2011,Otto Pérez Molina,68.86,,53.74,free,https://rankings.citizenofnowhere.org/elections/gt/pres-2011
+gt,Guatemala,legislative,2015,2015,6 September 2015,2015,Renewed Democratic Liberty,,158,28.48,free,https://rankings.citizenofnowhere.org/elections/gt/2015
+gt,Guatemala,presidential,pres-2015,2015,6 September 2015 (first round) 25 October 2015 (second round),2015,Jimmy Morales,69.74,,67.44,free,https://rankings.citizenofnowhere.org/elections/gt/pres-2015
+gt,Guatemala,legislative,2019,2019,16 June 2019,2019,National Unity of Hope,,160,33.75,free,https://rankings.citizenofnowhere.org/elections/gt/2019
+gt,Guatemala,presidential,pres-2019,2019,16 June 2019 (first round) 11 August 2019 (second round),2019,Alejandro Giammattei,,,57.95,free,https://rankings.citizenofnowhere.org/elections/gt/pres-2019
+gt,Guatemala,legislative,2023,2023,25 June 2023,2023,Vamos,,160,24.38,free,https://rankings.citizenofnowhere.org/elections/gt/2023
+gt,Guatemala,presidential,pres-2023,2023,25 June 2023 (first round) 20 August 2023 (second round),2023,Bernardo Arévalo,,,60.91,free,https://rankings.citizenofnowhere.org/elections/gt/pres-2023
 hr,Croatia,legislative,1990,1990,22 and 23 April 1990,1990,Croatian Democratic Union,,351,58.40,partial,https://rankings.citizenofnowhere.org/elections/hr/1990
 hr,Croatia,legislative,1992,1992,2 August 1992,1992,Croatian Democratic Union,75.61,138,61.59,partial,https://rankings.citizenofnowhere.org/elections/hr/1992
 hr,Croatia,presidential,pres-1992,1992,2 August 1992,1992,Franjo Tuđman,74.9,,57.83,partial,https://rankings.citizenofnowhere.org/elections/hr/pres-1992
@@ -1307,7 +1432,7 @@ il,Israel,legislative,2019-sep,2019,17 September 2019,September 2019,Blue and Wh
 il,Israel,legislative,2020,2020,2 March 2020,2020,Likud,71.52,120,30.00,free,https://rankings.citizenofnowhere.org/elections/il/2020
 il,Israel,legislative,2021,2021,23 March 2021,2021,Likud,67.44,120,25.00,free,https://rankings.citizenofnowhere.org/elections/il/2021
 il,Israel,legislative,2022,2022,1 November 2022,2022,Likud,70.63,120,26.67,free,https://rankings.citizenofnowhere.org/elections/il/2022
-il,Israel,legislative,2026,2026,27 October 2026,2026,Likud,77.97,120,22.50,partial,https://rankings.citizenofnowhere.org/elections/il/2026
+il,Israel,legislative,2026,2026,27 October 2026,2026,Likud,77.97,120,22.50,free,https://rankings.citizenofnowhere.org/elections/il/2026
 in,India,legislative,1920,1920,1920,1920,DP,,104,46.15,free,https://rankings.citizenofnowhere.org/elections/in/1920
 in,India,legislative,1923,1923,1923,1923,SP,,105,36.19,free,https://rankings.citizenofnowhere.org/elections/in/1923
 in,India,legislative,1926,1926,1926,1926,SP,,105,36.19,free,https://rankings.citizenofnowhere.org/elections/in/1926
@@ -1553,6 +1678,24 @@ ke,Kenya,presidential,pres-2017-august,2017,8 August 2017 to elect the President
 ke,Kenya,presidential,pres-2017-october,2017,26 October 2017,October 2017,Uhuru Kenyatta,39.03,,98.26,partial,https://rankings.citizenofnowhere.org/elections/ke/pres-2017-october
 ke,Kenya,legislative,2022,2022,9 August 2022,2022,UDA,64.77,349,40.97,free,https://rankings.citizenofnowhere.org/elections/ke/2022
 ke,Kenya,presidential,pres-2022,2022,9 August 2022,2022,William Ruto,64.77,,50.49,free,https://rankings.citizenofnowhere.org/elections/ke/pres-2022
+kg,Kyrgyzstan,legislative,1990,1990,"25 February 1990 (first round), 7 April 1990 (second round)",1990,,,,,partial,https://rankings.citizenofnowhere.org/elections/kg/1990
+kg,Kyrgyzstan,presidential,pres-1991,1991,13 October 1991,1991,Askar Akayev,89.02,,95.39,partial,https://rankings.citizenofnowhere.org/elections/kg/pres-1991
+kg,Kyrgyzstan,legislative,1995,1995,"5 February 1995 (first round), 19 February 1995 (second round)",1995,Independents,,105,63.81,free,https://rankings.citizenofnowhere.org/elections/kg/1995
+kg,Kyrgyzstan,presidential,pres-1995,1995,24 December 1995,1995,Askar Akayev,86.19,,72.45,free,https://rankings.citizenofnowhere.org/elections/kg/pres-1995
+kg,Kyrgyzstan,legislative,2000,2000,"20 February 2000 (first round), 12 March 2000 (second round)",2000,Independents,64.41,105,69.52,partial,https://rankings.citizenofnowhere.org/elections/kg/2000
+kg,Kyrgyzstan,presidential,pres-2000,2000,29 October 2000,2000,Askar Akayev,,,76.36,partial,https://rankings.citizenofnowhere.org/elections/kg/pres-2000
+kg,Kyrgyzstan,legislative,2005,2005,"27 February 2005 (first round), 13 March 2005 (second round)",2005,Independents,,75,62.67,partial,https://rankings.citizenofnowhere.org/elections/kg/2005
+kg,Kyrgyzstan,presidential,pres-2005,2005,10 July 2005,2005,Kurmanbek Bakiev,,,,partial,https://rankings.citizenofnowhere.org/elections/kg/pres-2005
+kg,Kyrgyzstan,legislative,2007,2007,16 December 2007,2007,Ak Jol,,90,78.89,partial,https://rankings.citizenofnowhere.org/elections/kg/2007
+kg,Kyrgyzstan,presidential,pres-2009,2009,23 July 2009,2009,Kurmanbek Bakiyev,79.2,,77.44,partial,https://rankings.citizenofnowhere.org/elections/kg/pres-2009
+kg,Kyrgyzstan,legislative,2010,2010,10 October 2010,2010,Ata-Zhurt,,120,23.33,free,https://rankings.citizenofnowhere.org/elections/kg/2010
+kg,Kyrgyzstan,presidential,pres-2011,2011,30 October 2011,2011,Almazbek Atambayev,61.29,,63.83,free,https://rankings.citizenofnowhere.org/elections/kg/pres-2011
+kg,Kyrgyzstan,legislative,2015,2015,4 October 2015,2015,Social Democratic Party,,120,31.67,free,https://rankings.citizenofnowhere.org/elections/kg/2015
+kg,Kyrgyzstan,presidential,pres-2017,2017,15 October 2017,2017,Sooronbay Jeenbekov,56.32,,54.67,free,https://rankings.citizenofnowhere.org/elections/kg/pres-2017
+kg,Kyrgyzstan,legislative,2020,2020,4 October 2020,2020,Unity,,120,38.33,partial,https://rankings.citizenofnowhere.org/elections/kg/2020
+kg,Kyrgyzstan,legislative,2021,2021,28 November 2021,2021,Independents,,90,36.67,free,https://rankings.citizenofnowhere.org/elections/kg/2021
+kg,Kyrgyzstan,presidential,pres-2021,2021,10 January 2021,2021,Sadyr Japarov,39.16,,79.83,free,https://rankings.citizenofnowhere.org/elections/kg/pres-2021
+kg,Kyrgyzstan,legislative,2025,2025,30 November 2025,2025,Independents,,90,93.33,partial,https://rankings.citizenofnowhere.org/elections/kg/2025
 kr,South Korea,legislative,1946,1946,1946,1946,,,,,partial,https://rankings.citizenofnowhere.org/elections/kr/1946
 kr,South Korea,legislative,1948,1948,10 May 1948,1948,Independents,95.5,200,42.50,free,https://rankings.citizenofnowhere.org/elections/kr/1948
 kr,South Korea,presidential,pres-1948,1948,20 July 1948,1948,Syngman Rhee,,,92.31,partial,https://rankings.citizenofnowhere.org/elections/kr/pres-1948
@@ -1651,6 +1794,24 @@ ma,Morocco,legislative,2011,2011,25 November 2011,2011,Justice and Development P
 ma,Morocco,legislative,2016,2016,7 October 2016,2016,Justice and Development Party,43.0,395,31.65,free,https://rankings.citizenofnowhere.org/elections/ma/2016
 ma,Morocco,legislative,2021,2021,8 September 2021,2021,National Rally of Independents,50.35,395,25.82,free,https://rankings.citizenofnowhere.org/elections/ma/2021
 ma,Morocco,legislative,2026,2026,23 September 2026,2026,Authenticity and Modernity Party,38.02,395,24.56,partial,https://rankings.citizenofnowhere.org/elections/ma/2026
+mn,Mongolia,legislative,1990,1990,29 July 1990,1990,Mongolian People's Revolutionary Party,97.89,430,83.02,free,https://rankings.citizenofnowhere.org/elections/mn/1990
+mn,Mongolia,legislative,1992,1992,28 June 1992,1992,Mongolian People's Revolutionary Party,95.6,76,92.11,free,https://rankings.citizenofnowhere.org/elections/mn/1992
+mn,Mongolia,presidential,pres-1993,1993,6 June 1993,1993,Punsalmaagiin Ochirbat,92.73,,57.78,free,https://rankings.citizenofnowhere.org/elections/mn/pres-1993
+mn,Mongolia,legislative,1996,1996,30 June 1996,1996,Democratic Union Coalition,,76,65.79,free,https://rankings.citizenofnowhere.org/elections/mn/1996
+mn,Mongolia,presidential,pres-1997,1997,18 May 1997,1997,Natsagiin Bagabandi,85.06,,62.53,free,https://rankings.citizenofnowhere.org/elections/mn/pres-1997
+mn,Mongolia,legislative,2000,2000,2 July 2000,2000,Mongolian People's Revolutionary Party,82.44,76,94.74,free,https://rankings.citizenofnowhere.org/elections/mn/2000
+mn,Mongolia,presidential,pres-2001,2001,20 May 2001,2001,Natsagiin Bagabandi,82.94,,59.16,free,https://rankings.citizenofnowhere.org/elections/mn/pres-2001
+mn,Mongolia,legislative,2004,2004,27 June 2004,2004,Mongolian People's Revolutionary Party,81.84,76,48.68,free,https://rankings.citizenofnowhere.org/elections/mn/2004
+mn,Mongolia,presidential,pres-2005,2005,22 May 2005,2005,Nambaryn Enkhbayar,74.98,,54.14,free,https://rankings.citizenofnowhere.org/elections/mn/pres-2005
+mn,Mongolia,legislative,2008,2008,29 June 2008,2008,Mongolian People's Revolutionary Party,,76,59.21,partial,https://rankings.citizenofnowhere.org/elections/mn/2008
+mn,Mongolia,presidential,pres-2009,2009,24 May 2009,2009,Tsakhiagiin Elbegdorj,73.59,,51.85,free,https://rankings.citizenofnowhere.org/elections/mn/pres-2009
+mn,Mongolia,legislative,2012,2012,28 June 2012,2012,Democratic Party,,76,44.74,free,https://rankings.citizenofnowhere.org/elections/mn/2012
+mn,Mongolia,presidential,pres-2013,2013,26 June 2013,2013,Tsakhiagiin Elbegdorj,,,50.33,free,https://rankings.citizenofnowhere.org/elections/mn/pres-2013
+mn,Mongolia,legislative,2016,2016,29 June 2016,2016,Mongolian People's Party,,76,85.53,free,https://rankings.citizenofnowhere.org/elections/mn/2016
+mn,Mongolia,presidential,pres-2017,2017,26 June 2017 (first round) 7 July 2017 (second round),2017,Khaltmaagiin Battulga,68.27,,50.61,free,https://rankings.citizenofnowhere.org/elections/mn/pres-2017
+mn,Mongolia,legislative,2020,2020,24 June 2020,2020,Mongolian People's Party,73.64,76,81.58,free,https://rankings.citizenofnowhere.org/elections/mn/2020
+mn,Mongolia,presidential,pres-2021,2021,9 June 2021,2021,Ukhnaagiin Khürelsükh,59.29,,67.76,partial,https://rankings.citizenofnowhere.org/elections/mn/pres-2021
+mn,Mongolia,legislative,2024,2024,28 June 2024,2024,Mongolian People's Party,69.84,126,53.97,free,https://rankings.citizenofnowhere.org/elections/mn/2024
 mx,Mexico,presidential,pres-1853,1853,April 1853,1853,Antonio López de Santa Anna,,,,partial,https://rankings.citizenofnowhere.org/elections/mx/pres-1853
 mx,Mexico,presidential,pres-1857,1857,1857,1857,Ignacio Comonfort,,,92.67,partial,https://rankings.citizenofnowhere.org/elections/mx/pres-1857
 mx,Mexico,presidential,pres-1861,1861,1861,1861,Benito Juárez,,,53.41,partial,https://rankings.citizenofnowhere.org/elections/mx/pres-1861
@@ -1909,7 +2070,7 @@ nz,New Zealand,legislative,2014,2014,20 September 2014,2014,National,77.9,121,49
 nz,New Zealand,legislative,2017,2017,23 September 2017,2017,National,79.8,120,46.67,free,https://rankings.citizenofnowhere.org/elections/nz/2017
 nz,New Zealand,legislative,2020,2020,17 October 2020,2020,Labour,82.24,120,54.17,free,https://rankings.citizenofnowhere.org/elections/nz/2020
 nz,New Zealand,legislative,2023,2023,14 October 2023,2023,National,78.2,123,39.02,free,https://rankings.citizenofnowhere.org/elections/nz/2023
-nz,New Zealand,legislative,2026,2026,7 November 2026,2026,National,,130,30.77,partial,https://rankings.citizenofnowhere.org/elections/nz/2026
+nz,New Zealand,legislative,2026,2026,7 November 2026,2026,National,,130,30.77,free,https://rankings.citizenofnowhere.org/elections/nz/2026
 pe,Peru,legislative,1866,1866,1866,1866,,,,,partial,https://rankings.citizenofnowhere.org/elections/pe/1866
 pe,Peru,presidential,pres-1866,1866,1866,1866,Mariano Ignacio Prado,,,97.43,partial,https://rankings.citizenofnowhere.org/elections/pe/pres-1866
 pe,Peru,legislative,1868,1868,1868,1868,,,,,partial,https://rankings.citizenofnowhere.org/elections/pe/1868
@@ -2403,6 +2564,51 @@ sk,Slovakia,presidential,pres-2019,2019,16 March 2019 (first round) 30 March 201
 sk,Slovakia,legislative,2020,2020,29 February 2020,2020,OĽANO–NOVA–KÚ–ZZ,65.75,150,35.33,free,https://rankings.citizenofnowhere.org/elections/sk/2020
 sk,Slovakia,legislative,2023,2023,30 September 2023,2023,Direction – Social Democracy,68.5,150,28.00,free,https://rankings.citizenofnowhere.org/elections/sk/2023
 sk,Slovakia,presidential,pres-2024,2024,23 March 2024 (first round) 6 April 2024 (second round),2024,Peter Pellegrini,51.9,,53.12,free,https://rankings.citizenofnowhere.org/elections/sk/pres-2024
+sv,El Salvador,legislative,1950,1950,26–29 March 1950,1950,Revolutionary Party of Democratic Unification,,52,73.08,partial,https://rankings.citizenofnowhere.org/elections/sv/1950
+sv,El Salvador,presidential,pres-1950,1950,26–29 March 1950,1950,Óscar Osorio,,,56.45,partial,https://rankings.citizenofnowhere.org/elections/sv/pres-1950
+sv,El Salvador,legislative,1952,1952,March 1952,1952,Revolutionary Party of Democratic Unification,,54,100.00,unfree,https://rankings.citizenofnowhere.org/elections/sv/1952
+sv,El Salvador,legislative,1954,1954,March 1954,1954,Revolutionary Party of Democratic Unification,,54,100.00,unfree,https://rankings.citizenofnowhere.org/elections/sv/1954
+sv,El Salvador,legislative,1956,1956,15 May 1956,1956,Revolutionary Party of Democratic Unification,,54,100.00,partial,https://rankings.citizenofnowhere.org/elections/sv/1956
+sv,El Salvador,presidential,pres-1956,1956,4 March 1956,1956,José María Lemus,,,95.20,partial,https://rankings.citizenofnowhere.org/elections/sv/pres-1956
+sv,El Salvador,legislative,1958,1958,23 March 1958,1958,Revolutionary Party of Democratic Unification,,54,100.00,unfree,https://rankings.citizenofnowhere.org/elections/sv/1958
+sv,El Salvador,legislative,1960,1960,24 April 1960,1960,Revolutionary Party of Democratic Unification,,54,100.00,partial,https://rankings.citizenofnowhere.org/elections/sv/1960
+sv,El Salvador,legislative,1961,1961,17 December 1961,1961,National Conciliation Party,,54,100.00,partial,https://rankings.citizenofnowhere.org/elections/sv/1961
+sv,El Salvador,presidential,pres-1962,1962,30 April 1962,1962,Julio Adalberto Rivera Carballo,,,100.00,unfree,https://rankings.citizenofnowhere.org/elections/sv/pres-1962
+sv,El Salvador,legislative,1964,1964,8 March 1964,1964,National Conciliation Party,27.59,52,61.54,partial,https://rankings.citizenofnowhere.org/elections/sv/1964
+sv,El Salvador,legislative,1966,1966,13 March 1966,1966,National Conciliation Party,32.38,52,59.62,partial,https://rankings.citizenofnowhere.org/elections/sv/1966
+sv,El Salvador,presidential,pres-1967,1967,5 March 1967,1967,Fidel Sánchez Hernández,38.84,,54.37,partial,https://rankings.citizenofnowhere.org/elections/sv/pres-1967
+sv,El Salvador,legislative,1968,1968,10 March 1968,1968,National Conciliation Party,36.64,52,51.92,partial,https://rankings.citizenofnowhere.org/elections/sv/1968
+sv,El Salvador,legislative,1970,1970,8 March 1970,1970,National Conciliation Party,41.65,52,65.38,partial,https://rankings.citizenofnowhere.org/elections/sv/1970
+sv,El Salvador,legislative,1972,1972,12 March 1972,1972,National Conciliation Party,56.68,52,75.00,partial,https://rankings.citizenofnowhere.org/elections/sv/1972
+sv,El Salvador,presidential,pres-1972,1972,20 February 1972,1972,Arturo Armando Molina,72.02,,43.42,partial,https://rankings.citizenofnowhere.org/elections/sv/pres-1972
+sv,El Salvador,legislative,1974,1974,10 March 1974,1974,National Conciliation Party,,52,69.23,partial,https://rankings.citizenofnowhere.org/elections/sv/1974
+sv,El Salvador,legislative,1976,1976,14 March 1976,1976,National Conciliation Party,,52,100.00,unfree,https://rankings.citizenofnowhere.org/elections/sv/1976
+sv,El Salvador,presidential,pres-1977,1977,20 February 1977,1977,Carlos Humberto Romero,,,67.30,partial,https://rankings.citizenofnowhere.org/elections/sv/pres-1977
+sv,El Salvador,legislative,1978,1978,12 March 1978,1978,National Conciliation Party,47.18,54,92.59,partial,https://rankings.citizenofnowhere.org/elections/sv/1978
+sv,El Salvador,legislative,1982,1982,28 March 1982,1982,Christian Democratic Party,68.05,60,40.00,free,https://rankings.citizenofnowhere.org/elections/sv/1982
+sv,El Salvador,presidential,pres-1984,1984,25 March 1984 (first round) 6 May 1984 (second round),1984,José Napoleón Duarte,,,53.59,partial,https://rankings.citizenofnowhere.org/elections/sv/pres-1984
+sv,El Salvador,legislative,1985,1985,31 March 1985,1985,Christian Democratic Party,42.0,60,55.00,free,https://rankings.citizenofnowhere.org/elections/sv/1985
+sv,El Salvador,legislative,1988,1988,20 March 1988,1988,Nationalist Republican Alliance,,60,51.67,free,https://rankings.citizenofnowhere.org/elections/sv/1988
+sv,El Salvador,presidential,pres-1989,1989,19 March 1989,1989,Alfredo Cristiani,54.7,,53.82,free,https://rankings.citizenofnowhere.org/elections/sv/pres-1989
+sv,El Salvador,legislative,1991,1991,10 March 1991,1991,Nationalist Republican Alliance,,84,46.43,free,https://rankings.citizenofnowhere.org/elections/sv/1991
+sv,El Salvador,legislative,1994,1994,20 March 1994,1994,Nationalist Republican Alliance,53.08,84,46.43,free,https://rankings.citizenofnowhere.org/elections/sv/1994
+sv,El Salvador,presidential,pres-1994,1994,20 March 1994 (first round) 24 April 1994 (second round),1994,Armando Calderón Sol,52.27,,68.35,free,https://rankings.citizenofnowhere.org/elections/sv/pres-1994
+sv,El Salvador,legislative,1997,1997,16 March 1997,1997,Nationalist Republican Alliance,39.18,84,33.33,free,https://rankings.citizenofnowhere.org/elections/sv/1997
+sv,El Salvador,presidential,pres-1999,1999,7 March 1999,1999,Francisco Flores Pérez,38.57,,51.96,free,https://rankings.citizenofnowhere.org/elections/sv/pres-1999
+sv,El Salvador,legislative,2000,2000,12 March 2000,2000,Farabundo Martí National Liberation Front,,84,36.90,free,https://rankings.citizenofnowhere.org/elections/sv/2000
+sv,El Salvador,legislative,2003,2003,16 March 2003,2003,Farabundo Martí National Liberation Front,41.03,84,36.90,free,https://rankings.citizenofnowhere.org/elections/sv/2003
+sv,El Salvador,presidential,pres-2004,2004,21 March 2004,2004,Antonio Saca,,,57.71,free,https://rankings.citizenofnowhere.org/elections/sv/pres-2004
+sv,El Salvador,legislative,2006,2006,12 March 2006,2006,Nationalist Republican Alliance,54.22,84,40.48,free,https://rankings.citizenofnowhere.org/elections/sv/2006
+sv,El Salvador,legislative,2009,2009,18 January 2009,2009,Farabundo Martí National Liberation Front,53.58,84,41.67,free,https://rankings.citizenofnowhere.org/elections/sv/2009
+sv,El Salvador,presidential,pres-2009,2009,15 March 2009,2009,Mauricio Funes,,,51.32,free,https://rankings.citizenofnowhere.org/elections/sv/pres-2009
+sv,El Salvador,legislative,2012,2012,11 March 2012,2012,Nationalist Republican Alliance,51.91,84,39.29,free,https://rankings.citizenofnowhere.org/elections/sv/2012
+sv,El Salvador,presidential,pres-2014,2014,2 February 2014 (first round) 9 March 2014 (second round),2014,Salvador Sánchez Cerén,55.32,,50.11,free,https://rankings.citizenofnowhere.org/elections/sv/pres-2014
+sv,El Salvador,legislative,2015,2015,1 March 2015,2015,Nationalist Republican Alliance,48.23,84,38.10,free,https://rankings.citizenofnowhere.org/elections/sv/2015
+sv,El Salvador,legislative,2018,2018,4 March 2018,2018,Nationalist Republican Alliance,45.73,84,41.67,free,https://rankings.citizenofnowhere.org/elections/sv/2018
+sv,El Salvador,presidential,pres-2019,2019,3 February 2019,2019,Nayib Bukele,51.88,,53.10,free,https://rankings.citizenofnowhere.org/elections/sv/pres-2019
+sv,El Salvador,legislative,2021,2021,28 February 2021,2021,Nuevas Ideas,50.25,84,54.76,free,https://rankings.citizenofnowhere.org/elections/sv/2021
+sv,El Salvador,legislative,2024,2024,4 February 2024,2024,Nuevas Ideas,52.02,60,90.00,free,https://rankings.citizenofnowhere.org/elections/sv/2024
+sv,El Salvador,presidential,pres-2024,2024,4 February 2024,2024,Nayib Bukele,52.6,,84.65,partial,https://rankings.citizenofnowhere.org/elections/sv/pres-2024
 th,Thailand,legislative,1933,1933,15 November 1933,1933,Independents,41.45,156,50.00,partial,https://rankings.citizenofnowhere.org/elections/th/1933
 th,Thailand,legislative,1937,1937,7 November 1937,1937,Independents,40.22,182,50.00,partial,https://rankings.citizenofnowhere.org/elections/th/1937
 th,Thailand,legislative,1938,1938,12 November 1938,1938,Independents,35.03,182,50.00,partial,https://rankings.citizenofnowhere.org/elections/th/1938
