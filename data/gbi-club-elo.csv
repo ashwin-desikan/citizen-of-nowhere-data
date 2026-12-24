@@ -1,198 +1,198 @@
 rank,club,country,division,tier,rating,world_rank
-1,Arsenal,England,Premier League,1,1861,4
-2,Manchester City,England,Premier League,1,1805,7
-3,Liverpool,England,Premier League,1,1764.6,11
-4,Brighton,England,Premier League,1,1714.2,17
-5,Newcastle,England,Premier League,1,1705,19
-6,Bournemouth,England,Premier League,1,1703.3,20
-7,Chelsea,England,Premier League,1,1692.6,23
-8,Brentford,England,Premier League,1,1680.3,25
-9,Aston Villa,England,Premier League,1,1680,26
-10,Leeds,England,Premier League,1,1637,37
-11,Nottingham Forest,England,Premier League,1,1630.6,40
-12,Everton,England,Premier League,1,1622.4,45
-13,Manchester United,England,Premier League,1,1601.3,49
-14,Tottenham,England,Premier League,1,1590.9,52
-15,Fulham,England,Premier League,1,1579.7,58
-16,Hull City,England,Premier League,1,1577.4,60
-17,Crystal Palace,England,Premier League,1,1569.3,65
-18,West Ham,England,Championship,2,1521.8,92
-19,Rangers,Scotland,Premiership,1,1512.4,102
-20,Sunderland,England,Premier League,1,1509.6,105
-21,Southampton,England,Championship,2,1504.8,111
-22,Coventry,England,Premier League,1,1502.8,114
-23,Wolves,England,Championship,2,1495,121
-24,Middlesbrough,England,Championship,2,1493.7,122
-25,Celtic,Scotland,Premiership,1,1487.1,129
-26,Ipswich,England,Premier League,1,1443.3,180
-27,West Brom,England,Championship,2,1438.9,191
-28,Norwich,England,Championship,2,1438.7,192
-29,Sheffield Utd,England,Championship,2,1420.2,215
-30,Birmingham,England,Championship,2,1416.2,220
-31,Swansea,England,Championship,2,1404.4,241
-32,Wrexham,England,Championship,2,1402.6,246
-33,Heart Of Midlothian,Scotland,Premiership,1,1385.1,273
-34,Stoke City,England,Championship,2,1384.7,274
-35,Millwall,England,Championship,2,1379.2,285
-36,Burnley,England,Championship,2,1362.5,328
-37,Cardiff,England,Championship,2,1361.6,329
-38,QPR,England,Championship,2,1353.4,345
-39,Portsmouth,England,Championship,2,1337.2,392
-40,Lincoln,England,Championship,2,1336.9,393
-41,Blackburn,England,Championship,2,1333.8,401
-42,Leicester,England,League One,3,1316.8,450
-43,Derby,England,Championship,2,1315.3,454
-44,Luton,England,League One,3,1315.1,455
-45,Stockport County,England,League One,3,1313.5,459
-46,Bolton,England,Championship,2,1305.1,484
-47,Hibernian,Scotland,Premiership,1,1294.5,511
-48,Oxford United,England,League One,3,1291.2,520
-49,Huddersfield,England,League One,3,1288.8,527
-50,Charlton,England,Championship,2,1281.4,544
-51,Bristol City,England,Championship,2,1279.5,550
-52,Watford,England,Championship,2,1272.6,567
-53,Preston,England,Championship,2,1268.4,575
-54,Motherwell,Scotland,Premiership,1,1265.5,582
-55,Falkirk,Scotland,Premiership,1,1263.1,593
-56,Reading,England,League One,3,1261.1,597
-57,Partick,Scotland,Championship,2,1257.5,608
-58,Bradford,England,League One,3,1244.7,654
-59,Dundee Utd,Scotland,Premiership,1,1232.9,686
-60,Plymouth,England,League One,3,1217.3,747
-61,Wycombe,England,League One,3,1209.6,773
-62,Mansfield Town,England,League One,3,1206.7,781
-63,Aberdeen,Scotland,Premiership,1,1205.2,783
-64,Kilmarnock,Scotland,Premiership,1,1199.6,799
-65,Dunfermline,Scotland,Championship,2,1197.1,806
-66,St Patrick's Athl.,Ireland,Premier Division,1,1195.4,815
-67,Milton Keynes Dons,England,League One,3,1188.7,835
-68,Dundee,Scotland,Premiership,1,1182.8,859
-69,Wigan,England,League One,3,1179.2,871
-70,St Mirren,Scotland,Premiership,1,1179,872
-71,Stevenage,England,League One,3,1178.4,876
-72,Leyton Orient,England,League One,3,1176.9,883
-73,ST Johnstone,Scotland,Premiership,1,1174.8,890
-74,Ross County,Scotland,League One,3,1172.5,895
-75,Sheffield Wednesday,England,League One,3,1169.7,909
-76,Notts County,England,League One,3,1167.4,919
-77,Cambridge United,England,League One,3,1163.8,936
-78,Shamrock Rovers,Ireland,Premier Division,1,1162.1,939
-79,Bohemians,Ireland,Premier Division,1,1153,972
-80,Livingston,Scotland,Championship,2,1145.4,996
-81,Shelbourne,Ireland,Premier Division,1,1143.6,1002
-82,Doncaster,England,League One,3,1142.1,1008
-83,Barnet,England,League Two,4,1140.5,1014
-84,Blackpool,England,League One,3,1137.6,1021
-85,Inverness CT,Scotland,Championship,2,1124.4,1062
-86,Exeter City,England,League Two,4,1119.5,1076
-87,Burton Albion,England,League One,3,1116.6,1091
-88,York,England,League Two,4,1112.7,1106
-89,Chesterfield,England,League Two,4,1110,1117
-90,Barnsley,England,League One,3,1108.4,1123
-91,Raith Rovers,Scotland,Championship,2,1107.9,1125
-92,Salford City,England,League Two,4,1106.9,1130
-93,Port Vale,England,League Two,4,1099.8,1151
-94,Grimsby,England,League Two,4,1099.1,1156
-95,Peterborough,England,League One,3,1098.5,1160
-96,Ayr Utd,Scotland,Championship,2,1094.8,1175
-97,The New Saints,Wales,Premier League,1,1089.8,1192
-98,Stenhousemuir,Scotland,Championship,2,1084.5,1202
-99,Hamilton Academical,Scotland,League One,3,1072.4,1245
-100,AFC Wimbledon,England,League One,3,1070.3,1250
-101,Bromley,England,League One,3,1069.3,1254
-102,Walsall,England,League Two,4,1061.2,1277
-103,Waterford,Ireland,Premier Division,1,1060.3,1284
-104,Fleetwood Town,England,League Two,4,1056,1297
-105,Larne,Northern Ireland,Premiership,1,1052.5,1305
-106,Boreham Wood,England,National League,5,1051.6,1309
-107,Galway United,Ireland,Premier Division,1,1044.7,1329
-108,Crewe,England,League Two,4,1042,1336
-109,GAP Connah S Quay FC,Wales,Premier League,1,1041.6,1339
-110,Drogheda United,Ireland,Premier Division,1,1039,1357
-111,Arbroath,Scotland,Championship,2,1037.7,1361
-112,Derry City,Ireland,Premier Division,1,1032,1380
-113,Rotherham,England,League Two,4,1018.9,1425
-114,Dundalk,Ireland,Premier Division,1,1017.2,1430
-115,Morton,Scotland,Championship,2,1014.4,1438
-116,Caernarfon Town,Wales,Premier League,1,1012.2,1448
-117,Carlisle,England,National League,5,1010.7,1452
-118,Rochdale,England,League Two,4,1010,1455
-119,Oldham,England,League Two,4,1007.8,1460
-120,Linfield,Northern Ireland,Premiership,1,1007.2,1464
-121,Airdrie United,Scotland,League One,3,1002.7,1475
-122,Swindon Town,England,League Two,4,1001.4,1480
-123,Colchester,England,League Two,4,995.2,1505
-124,East Kilbride,Scotland,League One,3,990.1,1524
-125,Accrington ST,England,League Two,4,989.2,1528
-126,Southend,England,National League,5,980.4,1555
-127,Northampton,England,League Two,4,976.5,1562
-128,Tranmere,England,League Two,4,974,1568
-129,Gillingham,England,League Two,4,973.9,1569
-130,Glentoran,Northern Ireland,Premiership,1,971,1580
-131,Newport County,England,League Two,4,970.9,1581
-132,Cheltenham,England,League Two,4,966.9,1594
-133,Coleraine FC,Northern Ireland,Premiership,1,966.2,1597
-134,Bristol Rovers,England,League Two,4,965.9,1598
-135,Queen's Park,Scotland,Championship,2,964.5,1601
-136,Penybont,Wales,Premier League,1,962,1607
-137,Barry Town,Wales,Premier League,1,941.4,1661
-138,Cove Rangers,Scotland,League One,3,941.1,1662
-139,Sligo Rovers,Ireland,Premier Division,1,941,1663
-140,Shrewsbury,England,League Two,4,939.5,1664
-141,Barrow,England,National League,5,934.5,1674
-142,Crawley Town,England,League Two,4,931.4,1678
-143,Colwyn Bay,Wales,Premier League,1,926,1693
-144,Clyde,Scotland,League Two,4,918.9,1703
-145,Cliftonville FC,Northern Ireland,Premiership,1,915.7,1708
-146,Harrogate Town,England,National League,5,914.8,1709
-147,Forest Green,England,National League,5,913.2,1710
-148,FC Halifax Town,England,National League,5,909.4,1715
-149,Alloa Athletic,Scotland,League One,3,908.3,1718
-150,Cardiff MET,Wales,Premier League,1,906.3,1722
-151,Stranraer,Scotland,League Two,4,891.7,1734
-152,Montrose,Scotland,League One,3,890.8,1736
-153,UCD,Ireland,Premier Division,1,890.4,1738
-154,Queen of the South,Scotland,League One,3,886.9,1744
-155,Woking,England,National League,5,880.2,1747
-156,Peterhead,Scotland,League One,3,873.3,1756
-157,Haverfordwest County AFC,Wales,Premier League,1,872.7,1759
-158,Altrincham,England,National League,5,868.3,1763
-159,Kidderminster Harriers,England,National League,5,866.3,1768
-160,Dungannon Swifts,Northern Ireland,Premiership,1,862.3,1770
-161,Yeovil Town,England,National League,5,854.2,1773
-162,AFC Fylde,England,National League,5,853.3,1774
-163,East Fife,Scotland,League One,3,849.3,1775
-164,Worthing,England,National League,5,846.8,1777
-165,Spartans,Scotland,League Two,4,846,1778
-166,Cambrian & Clydach,Wales,Premier League,1,844.4,1780
-167,Hartlepool,England,National League,5,843.9,1781
-168,Carrick Rangers,Northern Ireland,Premiership,1,831.3,1783
-169,Briton Ferry,Wales,Premier League,1,830.3,1784
-170,Flint Town United,Wales,Premier League,1,815.7,1788
-171,Ballymena United,Northern Ireland,Premiership,1,812.8,1790
-172,Crusaders FC,Northern Ireland,Premiership,1,804.7,1793
-173,Tamworth,England,National League,5,801.7,1794
-174,Kelty Hearts,Scotland,League Two,4,801,1795
-175,Sutton Utd,England,National League,5,800.8,1796
-176,Solihull Moors,England,National League,5,800.7,1797
-177,Wealdstone,England,National League,5,796.8,1800
-178,Aldershot Town,England,National League,5,792.8,1802
-179,Scunthorpe,England,National League,5,790.7,1804
-180,Limavady United,Northern Ireland,Premiership,1,790.4,1805
-181,Eastleigh,England,National League,5,782.2,1809
-182,Llandudno,Wales,Premier League,1,781.5,1810
-183,Elgin City,Scotland,League Two,4,779.2,1812
-184,AFC Hornchurch,England,National League,5,777.9,1813
-185,Boston United,England,National League,5,775.3,1814
-186,Edinburgh City,Scotland,League Two,4,770.2,1817
-187,Bangor,Northern Ireland,Premiership,1,762.3,1819
-188,Airbus UK,Wales,Premier League,1,755.8,1825
-189,Dumbarton,Scotland,League Two,4,755.4,1826
-190,Portadown,Northern Ireland,Premiership,1,754.5,1827
-191,Ammanford AFC,Wales,Premier League,1,749.8,1829
-192,Forfar Athletic,Scotland,League Two,4,738.5,1835
-193,Annan Athletic,Scotland,League Two,4,730.7,1838
-194,Trefelin,Wales,Premier League,1,729,1841
-195,Gateshead,England,National League,5,722.4,1842
-196,Stirling Albion,Scotland,League Two,4,722.2,1843
-197,Holywell,Wales,Premier League,1,708.4,1845
+1,Arsenal,England,Premier League,1,1970.9,4
+2,Manchester City,England,Premier League,1,1851.1,6
+3,Liverpool,England,Premier League,1,1828.4,8
+4,Aston Villa,England,Premier League,1,1826.8,9
+5,Brighton,England,Premier League,1,1772.6,14
+6,Bournemouth,England,Premier League,1,1757.1,19
+7,Newcastle,England,Premier League,1,1745.3,22
+8,Brentford,England,Premier League,1,1735.8,25
+9,Chelsea,England,Premier League,1,1728.6,26
+10,Tottenham,England,Premier League,1,1698.1,30
+11,Leeds,England,Premier League,1,1685.5,34
+12,Manchester United,England,Premier League,1,1683,35
+13,Nottingham Forest,England,Premier League,1,1682.2,37
+14,Everton,England,Premier League,1,1676.4,39
+15,Crystal Palace,England,Premier League,1,1644.9,47
+16,Fulham,England,Premier League,1,1636.7,48
+17,Hull City,England,Premier League,1,1618.2,56
+18,West Ham,England,Championship,2,1565.9,84
+19,Sunderland,England,Premier League,1,1562.7,87
+20,Coventry,England,Premier League,1,1547.8,99
+21,Wolves,England,Championship,2,1527.9,119
+22,Southampton,England,Championship,2,1515.5,125
+23,Celtic,Scotland,Premiership,1,1506.3,138
+24,Middlesbrough,England,Championship,2,1498.3,142
+25,Rangers,Scotland,Premiership,1,1496.5,144
+26,Ipswich,England,Premier League,1,1491.5,150
+27,Norwich,England,Championship,2,1442.2,217
+28,West Brom,England,Championship,2,1441.6,219
+29,Sheffield Utd,England,Championship,2,1424.7,248
+30,Birmingham,England,Championship,2,1424,250
+31,Wrexham,England,Championship,2,1410.3,275
+32,Swansea,England,Championship,2,1407.3,278
+33,Heart Of Midlothian,Scotland,Premiership,1,1392.4,305
+34,Burnley,England,Championship,2,1392.4,307
+35,Stoke City,England,Championship,2,1387.8,319
+36,Millwall,England,Championship,2,1386.2,322
+37,Cardiff,England,Championship,2,1363.1,380
+38,QPR,England,Championship,2,1360.3,391
+39,Portsmouth,England,Championship,2,1344,432
+40,Lincoln,England,Championship,2,1342.8,435
+41,Blackburn,England,Championship,2,1340.1,442
+42,Leicester,England,League One,3,1324.6,485
+43,Derby,England,Championship,2,1322.2,495
+44,Luton,England,League One,3,1314.9,505
+45,Stockport County,England,League One,3,1314.8,506
+46,Bolton,England,Championship,2,1308.9,517
+47,Oxford United,England,League One,3,1295,550
+48,Charlton,England,Championship,2,1288.5,567
+49,Bristol City,England,Championship,2,1286.2,573
+50,Huddersfield,England,League One,3,1286.1,576
+51,Preston,England,Championship,2,1275.6,603
+52,Watford,England,Championship,2,1275.1,606
+53,Hibernian,Scotland,Premiership,1,1269.4,617
+54,Motherwell,Scotland,Premiership,1,1265.2,630
+55,Reading,England,League One,3,1262.6,641
+56,Partick,Scotland,Championship,2,1259.4,654
+57,Falkirk,Scotland,Premiership,1,1258.4,656
+58,Bradford,England,League One,3,1246.5,700
+59,Dundee Utd,Scotland,Premiership,1,1235.1,729
+60,Plymouth,England,League One,3,1219.3,775
+61,Dunfermline,Scotland,Championship,2,1213.5,795
+62,Wycombe,England,League One,3,1211,806
+63,Mansfield Town,England,League One,3,1208.2,817
+64,Kilmarnock,Scotland,Premiership,1,1194.1,868
+65,Aberdeen,Scotland,Premiership,1,1192.5,877
+66,Milton Keynes Dons,England,League One,3,1189.6,886
+67,St Patrick's Athl.,Ireland,Premier Division,1,1181.4,916
+68,Wigan,England,League One,3,1180.4,921
+69,Stevenage,England,League One,3,1179.6,929
+70,Ross County,Scotland,League One,3,1179,931
+71,Leyton Orient,England,League One,3,1178.1,937
+72,Dundee,Scotland,Premiership,1,1176.4,945
+73,St Mirren,Scotland,Premiership,1,1174.4,951
+74,Sheffield Wednesday,England,League One,3,1173.8,952
+75,ST Johnstone,Scotland,Premiership,1,1170.1,969
+76,Notts County,England,League One,3,1168.5,975
+77,Cambridge United,England,League One,3,1164.8,986
+78,Livingston,Scotland,Championship,2,1147.2,1038
+79,Shamrock Rovers,Ireland,Premier Division,1,1146.6,1040
+80,Inverness CT,Scotland,Championship,2,1145.5,1043
+81,Doncaster,England,League One,3,1143.8,1050
+82,Barnet,England,League Two,4,1140.8,1062
+83,Bohemians,Ireland,Premier Division,1,1140.5,1063
+84,Blackpool,England,League One,3,1138.8,1064
+85,Shelbourne,Ireland,Premier Division,1,1126.8,1101
+86,Raith Rovers,Scotland,Championship,2,1125.9,1104
+87,Exeter City,England,League Two,4,1120.3,1123
+88,Ayr Utd,Scotland,Championship,2,1118.2,1130
+89,Burton Albion,England,League One,3,1117.9,1131
+90,York,England,League Two,4,1113,1153
+91,Chesterfield,England,League Two,4,1110.3,1163
+92,Barnsley,England,League One,3,1110,1165
+93,Salford City,England,League Two,4,1107.3,1178
+94,Port Vale,England,League Two,4,1101,1198
+95,Grimsby,England,League Two,4,1099.9,1204
+96,Peterborough,England,League One,3,1099.7,1207
+97,Stenhousemuir,Scotland,Championship,2,1090.4,1241
+98,Hamilton Academical,Scotland,League One,3,1084.4,1251
+99,Derry City,Ireland,Premier Division,1,1076.2,1282
+100,AFC Wimbledon,England,League One,3,1071.6,1304
+101,Bromley,England,League One,3,1070.3,1313
+102,Walsall,England,League Two,4,1061.5,1350
+103,Waterford,Ireland,Premier Division,1,1057.7,1364
+104,Fleetwood Town,England,League Two,4,1056.9,1366
+105,Boreham Wood,England,National League,5,1051.7,1384
+106,Arbroath,Scotland,Championship,2,1048.7,1393
+107,Crewe,England,League Two,4,1042.3,1412
+108,Galway United,Ireland,Premier Division,1,1040.6,1417
+109,Drogheda United,Ireland,Premier Division,1,1035.7,1431
+110,Dundalk,Ireland,Premier Division,1,1025.6,1476
+111,Rotherham,England,League Two,4,1019.6,1494
+112,Morton,Scotland,Championship,2,1019.3,1496
+113,Airdrie United,Scotland,League One,3,1017.6,1503
+114,Carlisle,England,National League,5,1010.8,1517
+115,Rochdale,England,League Two,4,1010.2,1519
+116,Oldham,England,League Two,4,1008.2,1524
+117,Swindon Town,England,League Two,4,1001.7,1540
+118,Colchester,England,League Two,4,995.5,1557
+119,East Kilbride,Scotland,League One,3,992.9,1565
+120,Accrington ST,England,League Two,4,989.5,1574
+121,Queen's Park,Scotland,Championship,2,981.9,1592
+122,Southend,England,National League,5,980.4,1597
+123,Linfield,Northern Ireland,Premiership,1,978.6,1601
+124,Northampton,England,League Two,4,977.2,1606
+125,Tranmere,England,League Two,4,974.3,1614
+126,Gillingham,England,League Two,4,974.3,1615
+127,Larne,Northern Ireland,Premiership,1,973.1,1617
+128,Newport County,England,League Two,4,971.1,1622
+129,Cheltenham,England,League Two,4,967.3,1631
+130,Bristol Rovers,England,League Two,4,966.2,1635
+131,The New Saints,Wales,Premier League,1,962.9,1640
+132,GAP Connah S Quay FC,Wales,Premier League,1,947,1671
+133,Cove Rangers,Scotland,League One,3,945.6,1675
+134,Glentoran,Northern Ireland,Premiership,1,943.5,1679
+135,Coleraine FC,Northern Ireland,Premiership,1,941,1686
+136,Shrewsbury,England,League Two,4,939.9,1690
+137,Sligo Rovers,Ireland,Premier Division,1,937.7,1692
+138,Barrow,England,National League,5,934.7,1694
+139,Crawley Town,England,League Two,4,931.8,1701
+140,Clyde,Scotland,League Two,4,919.9,1717
+141,Harrogate Town,England,National League,5,914.9,1723
+142,Forest Green,England,National League,5,913.3,1728
+143,Barry Town,Wales,Premier League,1,909.6,1730
+144,FC Halifax Town,England,National League,5,909.4,1731
+145,Alloa Athletic,Scotland,League One,3,904.3,1733
+146,Montrose,Scotland,League One,3,899.6,1736
+147,Penybont,Wales,Premier League,1,896.5,1740
+148,Colwyn Bay,Wales,Premier League,1,896.2,1741
+149,Caernarfon Town,Wales,Premier League,1,894.6,1743
+150,Queen of the South,Scotland,League One,3,891.8,1745
+151,UCD,Ireland,Premier Division,1,889.7,1747
+152,Woking,England,National League,5,880.3,1750
+153,Stranraer,Scotland,League Two,4,877.4,1752
+154,Peterhead,Scotland,League One,3,877.3,1753
+155,Cliftonville FC,Northern Ireland,Premiership,1,876.7,1755
+156,Cardiff MET,Wales,Premier League,1,875.6,1757
+157,Dungannon Swifts,Northern Ireland,Premiership,1,869,1759
+158,Altrincham,England,National League,5,868.4,1760
+159,Kidderminster Harriers,England,National League,5,866.4,1762
+160,East Fife,Scotland,League One,3,862.2,1764
+161,Yeovil Town,England,National League,5,854.2,1770
+162,AFC Fylde,England,National League,5,853.4,1771
+163,Spartans,Scotland,League Two,4,847.3,1776
+164,Worthing,England,National League,5,846.9,1777
+165,Haverfordwest County AFC,Wales,Premier League,1,846.3,1778
+166,Hartlepool,England,National League,5,844,1779
+167,Carrick Rangers,Northern Ireland,Premiership,1,815.2,1786
+168,Cambrian & Clydach,Wales,Premier League,1,813.6,1788
+169,Kelty Hearts,Scotland,League Two,4,803.2,1791
+170,Tamworth,England,National League,5,801.8,1793
+171,Briton Ferry,Wales,Premier League,1,801,1794
+172,Sutton Utd,England,National League,5,800.9,1795
+173,Solihull Moors,England,National League,5,800.8,1796
+174,Wealdstone,England,National League,5,796.9,1799
+175,Ballymena United,Northern Ireland,Premiership,1,796.6,1800
+176,Aldershot Town,England,National League,5,792.8,1802
+177,Scunthorpe,England,National League,5,790.8,1803
+178,Crusaders FC,Northern Ireland,Premiership,1,790.5,1804
+179,Flint Town United,Wales,Premier League,1,785.6,1806
+180,Eastleigh,England,National League,5,782.3,1807
+181,AFC Hornchurch,England,National League,5,778,1809
+182,Boston United,England,National League,5,775.4,1810
+183,Limavady United,Northern Ireland,Premiership,1,773.8,1811
+184,Edinburgh City,Scotland,League Two,4,771,1812
+185,Llandudno,Wales,Premier League,1,769,1814
+186,Elgin City,Scotland,League Two,4,764.2,1817
+187,Dumbarton,Scotland,League Two,4,756.4,1821
+188,Forfar Athletic,Scotland,League Two,4,755.2,1822
+189,Bangor,Northern Ireland,Premiership,1,747.1,1825
+190,Annan Athletic,Scotland,League Two,4,747,1826
+191,Airbus UK,Wales,Premier League,1,744.5,1827
+192,Portadown,Northern Ireland,Premiership,1,738,1832
+193,Stirling Albion,Scotland,League Two,4,723,1836
+194,Gateshead,England,National League,5,722.5,1837
+195,Ammanford AFC,Wales,Premier League,1,719,1840
+196,Trefelin,Wales,Premier League,1,698.3,1845
+197,Holywell,Wales,Premier League,1,677.8,1846

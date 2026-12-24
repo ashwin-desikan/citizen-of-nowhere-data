@@ -1,5 +1,5 @@
 scoreRank,slug,name,parent,continent,scoreTotal,metroAreas,teams,pop,metroPop,metroPct,areaSqKm,popRank,capital,biggestMetro,mostImportantMetro
-1,united-states,United States,,North America,2509.666223,597,1456,341784857,322710003,0.94419,9372610,3,Washington-Baltimore,New York,New York
+1,united-states,United States,,North America,2607.933,597,1456,341784857,322710003,0.94419,9372610,3,Washington-Baltimore,New York,New York
 2,china,China,,Asia,1609.184786,172,80,1404890000,1030510978,0.733517,9706961,2,Beijing,Guangzhou,Beijing
 3,united-kingdom,United Kingdom,,Europe,563.339998,181,534,69281482,58805520,0.848791,242553,21,London,London,London
 4,england,England,United Kingdom,Europe,458.502957,115,450,58619682,51613539,0.880481,130279,26,London,London,London
@@ -7,12 +7,12 @@ scoreRank,slug,name,parent,continent,scoreTotal,metroAreas,teams,pop,metroPop,me
 6,france,France,,Europe,417.230984,116,182,69081996,52493421,0.759871,551695,22,Paris,Paris,Paris
 7,japan,Japan,,Asia,369.273467,59,156,122930000,112981283,0.91907,377930,11,Tokyo,Tokyo,Tokyo
 8,italy,Italy,,Europe,352.108852,84,168,58940756,55972739,0.949644,301336,25,Rome,Milan,Milan
-9,india,India,,Asia,318.280426,88,63,1429404000,342436482,0.239566,3287590,1,Delhi,Delhi,Mumbai
+9,india,India,,Asia,318.2263,88,63,1429404000,342436482,0.239566,3287590,1,Delhi,Delhi,Mumbai
 10,spain,Spain,,Europe,309.294056,104,201,49687120,41216917,0.829529,505992,32,Madrid,Madrid,Madrid
 11,canada,Canada,,North America,282.633392,91,121,41417056,36661420,0.885177,9984670,38,Ottawa,Toronto,Toronto
 12,brazil,Brazil,,South America,273.579793,221,205,213421037,137436462,0.643969,8515767,7,Brasilia,Sao Paulo,Sao Paulo
 13,australia,Australia,,Asia,261.428153,34,110,27801023,22854656,0.82208,7692024,55,Canberra,Sydney,Sydney
-14,south-korea,South Korea,,Asia,226.00574,18,36,51097986,50041542,0.979325,100210,31,Daejeon,Seoul,Seoul
+14,south-korea,South Korea,,Asia,225.8908,18,36,51097986,50041542,0.979325,100210,31,Daejeon,Seoul,Seoul
 15,russia,Russia,,Europe,205.124428,271,110,146028325,97355804,0.666691,17098242,9,Moscow,Moscow,Moscow
 16,mexico,Mexico,,North America,200.392599,93,91,131150866,87686489,0.668593,1964375,10,Mexico City,Mexico City,Mexico City
 17,turkey,Turkey,,Europe,152.580412,57,86,86092168,68814845,0.799316,783562,18,Ankara,Istanbul,Istanbul
@@ -29,7 +29,7 @@ scoreRank,slug,name,parent,continent,scoreTotal,metroAreas,teams,pop,metroPop,me
 28,austria,Austria,,Europe,90.968554,27,50,9220882,7451921,0.808157,83871,99,Vienna,Vienna,Vienna
 29,malaysia,Malaysia,,Asia,88.331464,15,14,34374300,21648313,0.629782,330803,46,Kuala Lumpur,Kuala Lumpur,Kuala Lumpur
 30,portugal,Portugal,,Europe,85.96902,31,75,11424031,8851821,0.774842,92090,85,Lisbon,Lisbon,Lisbon
-31,taiwan,Taiwan,,Asia,85.588709,6,12,23243565,19785735,0.851235,36193,60,Taipei,Taipei,Taipei
+31,taiwan,Taiwan,,Asia,85.4511,6,12,23243565,19785735,0.851235,36193,60,Taipei,Taipei,Taipei
 32,colombia,Colombia,,South America,81.229831,32,28,53399171,32703915,0.612442,1141748,27,Bogota,Bogota,Bogota
 33,thailand,Thailand,,Asia,80.258779,22,18,65706765,39857614,0.606598,513120,23,Bangkok,Bangkok,Bangkok
 34,egypt,Egypt,,Africa,78.090414,28,22,108613296,50245701,0.462611,1002450,15,Cairo,Cairo,Cairo
@@ -60,8 +60,8 @@ scoreRank,slug,name,parent,continent,scoreTotal,metroAreas,teams,pop,metroPop,me
 59,kenya,Kenya,,Africa,29.245811,9,19,53330978,17781074,0.33341,580367,28,Nairobi,Nairobi,Nairobi
 60,romania,Romania,,Europe,29.128867,52,41,19036031,8428708,0.442777,238391,70,Bucharest,Bucharest,Bucharest
 61,macau,Macau,China,Asia,24.873026,1,1,688100,681293,0.990108,33,173,Macau,Macau,Macau
-62,wales,Wales,United Kingdom,Europe,23.433304,24,33,3187000,1975133,0.619747,20779,139,Cardiff,Cardiff,Cardiff
-63,venezuela,Venezuela,,South America,22.881965,18,22,28517000,18486951,0.648278,916445,54,Caracas,Caracas,Caracas
+62,venezuela,Venezuela,,South America,22.881965,18,22,28517000,18486951,0.648278,916445,54,Caracas,Caracas,Caracas
+63,wales,Wales,United Kingdom,Europe,22.2335,24,33,3187000,1975133,0.619747,20779,139,Cardiff,Cardiff,Cardiff
 64,congo-dr,Congo DR,,Africa,21.390705,25,26,116452162,35222114,0.30246,2344858,12,Kinshasa,Kinshasa,Kinshasa
 65,azerbaijan,Azerbaijan,,Europe,21.372989,14,13,10266627,5719422,0.557089,86600,93,Baku,Baku,Baku
 66,panama,Panama,,North America,20.496208,5,4,4064780,2693801,0.662718,75417,131,Panama City,Panama City,Panama City
