@@ -17089,7 +17089,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2020,2019/20,Cricket,BPL,bpl,BPL,Rajshahi Royals,Rajshahi Warriors,Rajshahi,rajshahi,2020-01-17,Bangladesh,Domestic,4,false
 2020,2019/20,Cricket,Big Bash League,big-bash-league,Big Bash League,Sydney Sixers,Sydney Sixers,Sydney,sydney,2020-02-08,Australia,Domestic,4,false
 2020,2020,Cricket,CPL,cpl,CPL,Trinbago Knight Riders,Trinbago Knight Riders,Port of Spain,port-of-spain,2020-09-10,West Indies,Domestic,4,false
-2020,2020,Cricket,IPL,ipl,IPL,Chennai Super Kings,Chennai Super Kings,Chennai,chennai,2020-11-10,India,Domestic,1,false
+2020,2020,Cricket,IPL,ipl,IPL,Mumbai Indians,Mumbai Indians,Mumbai,mumbai,2020-11-10,India,Domestic,1,false
 2020,2019/20,Cricket,Super Smash,super-smash,Super Smash,Wellington Firebirds,Wellington Firebirds,Wellington,wellington,2020-01-14,New Zealand,Domestic,4,false
 2020,2020,Cricket,T20 Blast,t20-blast,T20 Blast,Notts Outlaws,Notts Outlaws,Nottingham,nottingham,2020-10-04,England,Domestic,4,false
 2020,2020,Cycling,Tour de France,tour-de-france,Tour de France,Tadej Pogačar,Tadej Pogačar,,,2020-09-20,World,International,2,false
@@ -17283,7 +17283,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2021,2020/21,Cricket,Big Bash League,big-bash-league,Big Bash League,Sydney Sixers,Sydney Sixers,Sydney,sydney,2021-02-06,Australia,Domestic,4,false
 2021,2021,Cricket,CPL,cpl,CPL,St Kitts & Nevis Patriots,St Kitts & Nevis Patriots,Basseterre,basseterre,2021-09-15,West Indies,Domestic,4,false
 2021,2021,Cricket,County Championship,county-championship,County Championship,Warwickshire,Warwickshire,Birmingham,birmingham,2021-09-24,England,Domestic,4,false
-2021,2021,Cricket,IPL,ipl,IPL,Mumbai Indians,Mumbai Indians,Mumbai,mumbai,2021-10-15,India,Domestic,1,false
+2021,2021,Cricket,IPL,ipl,IPL,Chennai Super Kings,Chennai Super Kings,Chennai,chennai,2021-10-15,India,Domestic,1,false
 2021,2020/21,Cricket,Lanka Premier League,lanka-premier-league,Lanka Premier League,Jaffna,Jaffna,Jaffna,jaffna,2020-12-16,Sri Lanka,Domestic,4,false
 2021,2020/21,Cricket,Pakistan Super League,pakistan-super-league,Pakistan Super League,Karachi Kings,Karachi Kings,Karachi,karachi,2020-11-17,Pakistan,Domestic,4,false
 2021,2021,Cricket,Pakistan Super League,pakistan-super-league,Pakistan Super League,Multan Sultans,Multan Sultans,Multan,multan,2021-06-24,Pakistan,Domestic,4,false
