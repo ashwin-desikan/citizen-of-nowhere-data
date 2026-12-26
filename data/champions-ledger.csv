@@ -15028,7 +15028,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2012,2012,Basketball,NCAA Champions,ncaa-champions,NCAA Tour Champ,Kentucky,Kentucky,Lexington,lexington,2012-04-02,United States,Domestic,2,false
 2012,2012,Basketball,Olympic men's basketball,olympic-mens-basketball,Olympic men's basketball,United States,United States,,,2012-08-12,World,International,1,false
 2012,2012,Canadian Football,CFL,cfl,Grey Cup,Toronto Argonauts,Toronto Argonauts,Toronto,toronto,2012-11-25,Canada,Domestic,4,false
-2012,2011/12,Cricket,BPL,bpl,BPL,Dhaka Gladiators,Dhaka Capitals,Dhaka,dhaka,2012-02-29,Bangladesh,Domestic,4,false
+2012,2011/12,Cricket,BPL,bpl,BPL,Dhaka Gladiators,Dhaka Capitals,Dhaka,dhaka,2012-02-29,Bangladesh,Domestic,5,false
 2012,2011/12,Cricket,Big Bash League,big-bash-league,Big Bash League,Sydney Sixers,Sydney Sixers,Sydney,sydney,2012-01-28,Australia,Domestic,4,false
 2012,2012,Cricket,County Championship,county-championship,County Championship,Warwickshire,Warwickshire,Birmingham,birmingham,2012-09-14,England,Domestic,4,false
 2012,2012,Cricket,IPL,ipl,IPL,Kolkata Knight Riders,Kolkata Knight Riders,Calcutta,calcutta,2012-05-27,India,Domestic,1,false
@@ -15283,7 +15283,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2013,2013,Basketball,NBA,nba,NBA Champions,Miami Heat,Miami Heat,Miami,miami,2013-06-20,United States,Domestic,1,false
 2013,2013,Basketball,NCAA Champions,ncaa-champions,NCAA Tour Champ,Louisville,Louisville,Louisville,louisville,2013-04-08,United States,Domestic,2,false
 2013,2013,Canadian Football,CFL,cfl,Grey Cup,Saskatchewan Roughriders,Saskatchewan Roughriders,Regina,regina,2013-11-24,Canada,Domestic,4,false
-2013,2012/13,Cricket,BPL,bpl,BPL,Dhaka Gladiators,Dhaka Capitals,Dhaka,dhaka,2013-02-19,Bangladesh,Domestic,4,false
+2013,2012/13,Cricket,BPL,bpl,BPL,Dhaka Gladiators,Dhaka Capitals,Dhaka,dhaka,2013-02-19,Bangladesh,Domestic,5,false
 2013,2012/13,Cricket,Big Bash League,big-bash-league,Big Bash League,Brisbane Heat,Brisbane Heat,Brisbane,brisbane,2013-01-19,Australia,Domestic,4,false
 2013,2013,Cricket,CPL,cpl,CPL,Jamaica Tallawahs,Jamaica Tallawahs,Kingston,kingston,2013-08-24,West Indies,Domestic,4,false
 2013,2013,Cricket,County Championship,county-championship,County Championship,Durham,Durham,Durham,durham,2013-09-19,England,Domestic,4,false
@@ -16063,7 +16063,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2016,2016,Boxing,World Heavyweight Championship (IBF),world-heavyweight-championship-ibf,World Heavyweight Championship (IBF),Charles Martin,Charles Martin,,,2016-01-16,World,International,3,false
 2016,2016,Boxing,World Heavyweight Championship (WBO),world-heavyweight-championship-wbo,World Heavyweight Championship (WBO),Joseph Parker,Joseph Parker,,,2016-12-10,World,International,3,false
 2016,2016,Canadian Football,CFL,cfl,Grey Cup,Ottawa RedBlacks,Ottawa Redblacks,Ottawa,ottawa,2016-11-27,Canada,Domestic,4,false
-2016,2015/16,Cricket,BPL,bpl,BPL,Comilla Victorians,Comilla Victorians,Cumilla,cumilla,2015-12-15,Bangladesh,Domestic,4,false
+2016,2015/16,Cricket,BPL,bpl,BPL,Comilla Victorians,Comilla Victorians,Cumilla,cumilla,2015-12-15,Bangladesh,Domestic,5,false
 2016,2015/16,Cricket,Big Bash League,big-bash-league,Big Bash League,Sydney Thunder,Sydney Thunder,Sydney,sydney,2016-01-24,Australia,Domestic,4,false
 2016,2016,Cricket,CPL,cpl,CPL,Jamaica Tallawahs,Jamaica Tallawahs,Kingston,kingston,2016-08-07,West Indies,Domestic,4,false
 2016,2016,Cricket,County Championship,county-championship,County Championship,Middlesex,Middlesex,London,london,2016-09-23,England,Domestic,4,false
@@ -16329,7 +16329,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2017,2017,Basketball,NBA,nba,NBA Champions,Golden State Warriors,Golden State Warriors,San Francisco-San Jose,san-francisco-san-jose,2017-06-12,United States,Domestic,1,false
 2017,2017,Basketball,NCAA Champions,ncaa-champions,NCAA Tour Champ,North Carolina,North Carolina,Raleigh-Durham,raleigh-durham,2017-04-03,United States,Domestic,2,false
 2017,2017,Canadian Football,CFL,cfl,Grey Cup,Toronto Argonauts,Toronto Argonauts,Toronto,toronto,2017-11-26,Canada,Domestic,4,false
-2017,2016/17,Cricket,BPL,bpl,BPL,Dhaka Dynamites,Dhaka Capitals,Dhaka,dhaka,2016-12-09,Bangladesh,Domestic,4,false
+2017,2016/17,Cricket,BPL,bpl,BPL,Dhaka Dynamites,Dhaka Capitals,Dhaka,dhaka,2016-12-09,Bangladesh,Domestic,5,false
 2017,2016/17,Cricket,Big Bash League,big-bash-league,Big Bash League,Perth Scorchers,Perth Scorchers,Perth,perth,2017-01-28,Australia,Domestic,4,false
 2017,2017,Cricket,CPL,cpl,CPL,Trinbago Knight Riders,Trinbago Knight Riders,Port of Spain,port-of-spain,2017-09-09,West Indies,Domestic,4,false
 2017,2017,Cricket,County Championship,county-championship,County Championship,Essex,Essex,London,london,2017-09-28,England,Domestic,4,false
@@ -16583,13 +16583,13 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2018,2018,Basketball,NBA,nba,NBA Champions,Golden State Warriors,Golden State Warriors,San Francisco-San Jose,san-francisco-san-jose,2018-06-08,United States,Domestic,1,false
 2018,2018,Basketball,NCAA Champions,ncaa-champions,NCAA Tour Champ,Villanova,Villanova,Philadelphia,philadelphia,2018-04-02,United States,Domestic,2,false
 2018,2018,Canadian Football,CFL,cfl,Grey Cup,Calgary Stampeders,Calgary Stampeders,Calgary,calgary,2018-11-25,Canada,Domestic,4,false
-2018,2017/18,Cricket,BPL,bpl,BPL,Rangpur Riders,Rangpur Riders,Rangpur,rangpur,2017-12-12,Bangladesh,Domestic,4,false
+2018,2017/18,Cricket,BPL,bpl,BPL,Rangpur Riders,Rangpur Riders,Rangpur,rangpur,2017-12-12,Bangladesh,Domestic,5,false
 2018,2017/18,Cricket,Big Bash League,big-bash-league,Big Bash League,Adelaide Strikers,Adelaide Strikers,Adelaide,adelaide,2018-02-04,Australia,Domestic,4,false
 2018,2018,Cricket,CPL,cpl,CPL,Trinbago Knight Riders,Trinbago Knight Riders,Port of Spain,port-of-spain,2018-09-16,West Indies,Domestic,4,false
 2018,2018,Cricket,County Championship,county-championship,County Championship,Surrey,Surrey,London,london,2018-09-13,England,Domestic,4,false
 2018,2018,Cricket,IPL,ipl,IPL,Chennai Super Kings,Chennai Super Kings,Chennai,chennai,2018-05-27,India,Domestic,1,false
 2018,2017/18,Cricket,Pakistan Super League,pakistan-super-league,Pakistan Super League,Islamabad United,Islamabad United,Islamabad,islamabad,2018-03-25,Pakistan,Domestic,4,false
-2018,2017/18,Cricket,Super Smash,super-smash,Super Smash,Northern Brave,Northern Brave,Hamilton (NZ),hamilton-nz,2018-01-20,New Zealand,Domestic,4,false
+2018,2017/18,Cricket,Super Smash,super-smash,Super Smash,Northern Brave,Northern Brave,Hamilton (NZ),hamilton-nz,2018-01-20,New Zealand,Domestic,5,false
 2018,2018,Cricket,T20 Blast,t20-blast,T20 Blast,Worcestershire Rapids,Worcestershire Rapids,Worcester,worcester,2018-09-15,England,Domestic,4,false
 2018,2018,Cycling,Tour de France,tour-de-france,Tour de France,Geraint Thomas,Geraint Thomas,,,2018-07-29,World,International,2,false
 2018,2018,Figure Skating,Olympic figure skating (men),olympic-figure-skating-men,Olympic figure skating (men),Yuzuru Hanyu,Yuzuru Hanyu,,,2018-02-17,World,International,2,false
@@ -16841,14 +16841,14 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2019,2019,Boxing,"World Heavyweight Championship (WBA (Super), IBF, WBO)",world-heavyweight-championship-wba-super-ibf-wbo,"World Heavyweight Championship (WBA (Super), IBF, WBO)",Andy Ruiz Jr.,Andy Ruiz Jr.,,,2019-06-01,World,International,3,false
 2019,2019,Boxing,"World Heavyweight Championship (WBA (Super), IBF, WBO)",world-heavyweight-championship-wba-super-ibf-wbo,"World Heavyweight Championship (WBA (Super), IBF, WBO)",Anthony Joshua (Second reign),Anthony Joshua,,,2019-12-07,World,International,3,false
 2019,2019,Canadian Football,CFL,cfl,Grey Cup,Winnipeg Blue Bombers,Winnipeg Blue Bombers,Winnipeg,winnipeg,2019-11-24,Canada,Domestic,4,false
-2019,2018/19,Cricket,BPL,bpl,BPL,Comilla Victorians,Comilla Victorians,Cumilla,cumilla,2019-02-08,Bangladesh,Domestic,4,false
+2019,2018/19,Cricket,BPL,bpl,BPL,Comilla Victorians,Comilla Victorians,Cumilla,cumilla,2019-02-08,Bangladesh,Domestic,5,false
 2019,2018/19,Cricket,Big Bash League,big-bash-league,Big Bash League,Melbourne Renegades,Melbourne Renegades,Melbourne,melbourne,2019-02-17,Australia,Domestic,4,false
 2019,2019,Cricket,CPL,cpl,CPL,Barbados Royals,Barbados Royals,Bridgetown,bridgetown,2019-10-12,West Indies,Domestic,4,false
 2019,2019,Cricket,County Championship,county-championship,County Championship,Essex,Essex,London,london,2019-09-26,England,Domestic,4,false
 2019,2019,Cricket,Cricket World Cup,cricket-world-cup,Cricket World Cup,England,England,,,2019-07-14,World,International,1,false
 2019,2019,Cricket,IPL,ipl,IPL,Mumbai Indians,Mumbai Indians,Mumbai,mumbai,2019-05-12,India,Domestic,1,false
 2019,2018/19,Cricket,Pakistan Super League,pakistan-super-league,Pakistan Super League,Quetta Gladiators,Quetta Gladiators,Quetta,quetta,2019-03-17,Pakistan,Domestic,4,false
-2019,2018/19,Cricket,Super Smash,super-smash,Super Smash,Central Stags,Central Stags,Napier,napier,2019-02-17,New Zealand,Domestic,4,false
+2019,2018/19,Cricket,Super Smash,super-smash,Super Smash,Central Stags,Central Stags,Napier,napier,2019-02-17,New Zealand,Domestic,5,false
 2019,2019,Cricket,T20 Blast,t20-blast,T20 Blast,Essex Eagles,Essex,London,london,2019-09-21,England,Domestic,4,false
 2019,2019,Cycling,Tour de France,tour-de-france,Tour de France,Egan Bernal,Egan Bernal,,,2019-07-28,World,International,2,false
 2019,2019,Football,AFC Asian Cup,afc-asian-cup,AFC Asian Cup,Qatar,Qatar,,,2019-02-01,Asia,International,3,false
@@ -17086,11 +17086,11 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2020,2020,Basketball,NBA,nba,NBA Champions,Los Angeles Lakers,Los Angeles Lakers,Los Angeles,los-angeles,2020-10-11,United States,Domestic,1,false
 2020,2020,Basketball,Olympic men's basketball,olympic-mens-basketball,Olympic men's basketball,United States,United States,,,2021-08-08,World,International,1,false
 2020,2020,Boxing,World Heavyweight Championship (WBC),world-heavyweight-championship-wbc,World Heavyweight Championship (WBC),Tyson Fury (Second reign),Tyson Fury,,,2020-02-22,World,International,3,false
-2020,2019/20,Cricket,BPL,bpl,BPL,Rajshahi Royals,Rajshahi Warriors,Rajshahi,rajshahi,2020-01-17,Bangladesh,Domestic,4,false
+2020,2019/20,Cricket,BPL,bpl,BPL,Rajshahi Royals,Rajshahi Warriors,Rajshahi,rajshahi,2020-01-17,Bangladesh,Domestic,5,false
 2020,2019/20,Cricket,Big Bash League,big-bash-league,Big Bash League,Sydney Sixers,Sydney Sixers,Sydney,sydney,2020-02-08,Australia,Domestic,4,false
 2020,2020,Cricket,CPL,cpl,CPL,Trinbago Knight Riders,Trinbago Knight Riders,Port of Spain,port-of-spain,2020-09-10,West Indies,Domestic,4,false
 2020,2020,Cricket,IPL,ipl,IPL,Mumbai Indians,Mumbai Indians,Mumbai,mumbai,2020-11-10,India,Domestic,1,false
-2020,2019/20,Cricket,Super Smash,super-smash,Super Smash,Wellington Firebirds,Wellington Firebirds,Wellington,wellington,2020-01-14,New Zealand,Domestic,4,false
+2020,2019/20,Cricket,Super Smash,super-smash,Super Smash,Wellington Firebirds,Wellington Firebirds,Wellington,wellington,2020-01-14,New Zealand,Domestic,5,false
 2020,2020,Cricket,T20 Blast,t20-blast,T20 Blast,Notts Outlaws,Notts Outlaws,Nottingham,nottingham,2020-10-04,England,Domestic,4,false
 2020,2020,Cycling,Tour de France,tour-de-france,Tour de France,Tadej Pogačar,Tadej Pogačar,,,2020-09-20,World,International,2,false
 2020,2019-20,Football,AFC Champions League Elite,afc-champions-league-elite,AFC Champions League,Al-Hilal,Al-Hilal,Riyadh,riyadh,2019-11-24,Asia,Continental,4,false
@@ -17284,10 +17284,10 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2021,2021,Cricket,CPL,cpl,CPL,St Kitts & Nevis Patriots,St Kitts & Nevis Patriots,Basseterre,basseterre,2021-09-15,West Indies,Domestic,4,false
 2021,2021,Cricket,County Championship,county-championship,County Championship,Warwickshire,Warwickshire,Birmingham,birmingham,2021-09-24,England,Domestic,4,false
 2021,2021,Cricket,IPL,ipl,IPL,Chennai Super Kings,Chennai Super Kings,Chennai,chennai,2021-10-15,India,Domestic,1,false
-2021,2020/21,Cricket,Lanka Premier League,lanka-premier-league,Lanka Premier League,Jaffna,Jaffna,Jaffna,jaffna,2020-12-16,Sri Lanka,Domestic,4,false
+2021,2020/21,Cricket,Lanka Premier League,lanka-premier-league,Lanka Premier League,Jaffna,Jaffna,Jaffna,jaffna,2020-12-16,Sri Lanka,Domestic,5,false
 2021,2020/21,Cricket,Pakistan Super League,pakistan-super-league,Pakistan Super League,Karachi Kings,Karachi Kings,Karachi,karachi,2020-11-17,Pakistan,Domestic,4,false
 2021,2021,Cricket,Pakistan Super League,pakistan-super-league,Pakistan Super League,Multan Sultans,Multan Sultans,Multan,multan,2021-06-24,Pakistan,Domestic,4,false
-2021,2020/21,Cricket,Super Smash,super-smash,Super Smash,Wellington Firebirds,Wellington Firebirds,Wellington,wellington,2021-02-13,New Zealand,Domestic,4,false
+2021,2020/21,Cricket,Super Smash,super-smash,Super Smash,Wellington Firebirds,Wellington Firebirds,Wellington,wellington,2021-02-13,New Zealand,Domestic,5,false
 2021,2021,Cricket,T20 Blast,t20-blast,T20 Blast,Kent Spitfires,Kent Spitfires,Canterbury,canterbury,2021-09-18,England,Domestic,4,false
 2021,2021,Cricket,T20 World Cup,t20-world-cup,T20 World Cup,Australia,Australia,,,2021-11-14,World,International,2,false
 2021,2021,Cricket,The Hundred,the-hundred,The Hundred,Southern Brave,Southern Brave,Southampton,southampton,2021-08-21,England,Domestic,4,false
@@ -17517,14 +17517,14 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2022,2022,Basketball,NBA,nba,NBA Champions,Golden State Warriors,Golden State Warriors,San Francisco-San Jose,san-francisco-san-jose,2022-06-16,United States,Domestic,1,false
 2022,2022,Basketball,NCAA Champions,ncaa-champions,NCAA Tour Champ,Kansas,Kansas,Kansas City,kansas-city,2022-04-04,United States,Domestic,2,false
 2022,2022,Canadian Football,CFL,cfl,Grey Cup,Toronto Argonauts,Toronto Argonauts,Toronto,toronto,2022-11-20,Canada,Domestic,4,false
-2022,2021/22,Cricket,BPL,bpl,BPL,Comilla Victorians,Comilla Victorians,Cumilla,cumilla,2022-02-18,Bangladesh,Domestic,4,false
+2022,2021/22,Cricket,BPL,bpl,BPL,Comilla Victorians,Comilla Victorians,Cumilla,cumilla,2022-02-18,Bangladesh,Domestic,5,false
 2022,2021/22,Cricket,Big Bash League,big-bash-league,Big Bash League,Perth Scorchers,Perth Scorchers,Perth,perth,2022-01-28,Australia,Domestic,4,false
 2022,2022,Cricket,CPL,cpl,CPL,Jamaica Tallawahs,Jamaica Tallawahs,Kingston,kingston,2022-09-30,West Indies,Domestic,4,false
 2022,2022,Cricket,County Championship,county-championship,County Championship,Surrey,Surrey,London,london,2022-09-29,England,Domestic,4,false
 2022,2022,Cricket,IPL,ipl,IPL,Gujarat Titans,Gujarat Titans,Ahmedabad,ahmedabad,2022-05-29,India,Domestic,1,false
-2022,2021/22,Cricket,Lanka Premier League,lanka-premier-league,Lanka Premier League,Jaffna,Jaffna,Jaffna,jaffna,2021-12-23,Sri Lanka,Domestic,4,false
+2022,2021/22,Cricket,Lanka Premier League,lanka-premier-league,Lanka Premier League,Jaffna,Jaffna,Jaffna,jaffna,2021-12-23,Sri Lanka,Domestic,5,false
 2022,2021/22,Cricket,Pakistan Super League,pakistan-super-league,Pakistan Super League,Lahore Qalandars,Lahore Qalandars,Lahore,lahore,2022-02-27,Pakistan,Domestic,4,false
-2022,2021/22,Cricket,Super Smash,super-smash,Super Smash,Northern Brave,Northern Brave,Hamilton (NZ),hamilton-nz,2022-01-29,New Zealand,Domestic,4,false
+2022,2021/22,Cricket,Super Smash,super-smash,Super Smash,Northern Brave,Northern Brave,Hamilton (NZ),hamilton-nz,2022-01-29,New Zealand,Domestic,5,false
 2022,2022,Cricket,T20 Blast,t20-blast,T20 Blast,Hampshire Hawks,Hampshire Hawks,Southampton,southampton,2022-07-16,England,Domestic,4,false
 2022,2022,Cricket,T20 World Cup,t20-world-cup,T20 World Cup,England,England,,,2022-11-13,World,International,2,false
 2022,2022,Cricket,The Hundred,the-hundred,The Hundred,Trent Rockets,Trent Rockets,Nottingham,nottingham,2022-09-03,England,Domestic,4,false
@@ -17775,18 +17775,18 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2023,2023,Basketball,NBA,nba,NBA Champions,Denver Nuggets,Denver Nuggets,Denver,denver,2023-06-12,United States,Domestic,1,false
 2023,2023,Basketball,NCAA Champions,ncaa-champions,NCAA Tour Champ,Connecticut,Connecticut,Hartford,hartford,2023-04-03,United States,Domestic,2,false
 2023,2023,Canadian Football,CFL,cfl,Grey Cup,Montreal Alouettes,Montreal Alouettes,Montreal,montreal,2023-11-19,Canada,Domestic,4,false
-2023,2022/23,Cricket,BPL,bpl,BPL,Comilla Victorians,Comilla Victorians,Cumilla,cumilla,2023-02-16,Bangladesh,Domestic,4,false
+2023,2022/23,Cricket,BPL,bpl,BPL,Comilla Victorians,Comilla Victorians,Cumilla,cumilla,2023-02-16,Bangladesh,Domestic,5,false
 2023,2022/23,Cricket,Big Bash League,big-bash-league,Big Bash League,Perth Scorchers,Perth Scorchers,Perth,perth,2023-02-04,Australia,Domestic,4,false
 2023,2023,Cricket,CPL,cpl,CPL,Guyana Amazon Warriors,Guyana Amazon Warriors,Georgetown (GUY),georgetown-guy,2023-09-24,West Indies,Domestic,4,false
 2023,2023,Cricket,County Championship,county-championship,County Championship,Surrey,Surrey,London,london,2023-09-29,England,Domestic,4,false
 2023,2023,Cricket,Cricket World Cup,cricket-world-cup,Cricket World Cup,Australia,Australia,,,2023-11-19,World,International,1,true
 2023,2023,Cricket,IPL,ipl,IPL,Chennai Super Kings,Chennai Super Kings,Chennai,chennai,2023-05-30,India,Domestic,1,false
-2023,2022/23,Cricket,International League T20,international-league-t20,International League T20,Gulf Giants,Gulf Giants,Dubai-Sharjah,dubai-sharjah,2023-02-12,United Arab Emirates,Domestic,4,false
-2023,2022/23,Cricket,Lanka Premier League,lanka-premier-league,Lanka Premier League,Jaffna,Jaffna,Jaffna,jaffna,2022-12-23,Sri Lanka,Domestic,4,false
-2023,2023,Cricket,Lanka Premier League,lanka-premier-league,Lanka Premier League,Kandy Falcons,Kandy Falcons,Kandy,kandy,2023-08-20,Sri Lanka,Domestic,4,false
+2023,2022/23,Cricket,International League T20,international-league-t20,International League T20,Gulf Giants,Gulf Giants,Dubai-Sharjah,dubai-sharjah,2023-02-12,United Arab Emirates,Domestic,5,false
+2023,2022/23,Cricket,Lanka Premier League,lanka-premier-league,Lanka Premier League,Jaffna,Jaffna,Jaffna,jaffna,2022-12-23,Sri Lanka,Domestic,5,false
+2023,2023,Cricket,Lanka Premier League,lanka-premier-league,Lanka Premier League,Kandy Falcons,Kandy Falcons,Kandy,kandy,2023-08-20,Sri Lanka,Domestic,5,false
 2023,2022/23,Cricket,Pakistan Super League,pakistan-super-league,Pakistan Super League,Lahore Qalandars,Lahore Qalandars,Lahore,lahore,2023-03-18,Pakistan,Domestic,4,false
 2023,2022/23,Cricket,SA20,sa20,SA20,Sunrisers Eastern Cape,Sunrisers Eastern Cape,East London,east-london,2023-02-12,South Africa,Domestic,4,false
-2023,2022/23,Cricket,Super Smash,super-smash,Super Smash,Northern Brave,Northern Brave,Hamilton (NZ),hamilton-nz,2023-02-11,New Zealand,Domestic,4,false
+2023,2022/23,Cricket,Super Smash,super-smash,Super Smash,Northern Brave,Northern Brave,Hamilton (NZ),hamilton-nz,2023-02-11,New Zealand,Domestic,5,false
 2023,2023,Cricket,T20 Blast,t20-blast,T20 Blast,Somerset,Somerset,Taunton,taunton,2023-07-15,England,Domestic,4,false
 2023,2023,Cricket,The Hundred,the-hundred,The Hundred,Oval Invincibles,MI London,London,london,2023-08-27,England,Domestic,4,false
 2023,2023,Cricket,World Test Championship,world-test-championship,World Test Championship,Australia,Australia,,,2023-06-11,World,International,3,false
@@ -18047,13 +18047,13 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2024,2024,Boxing,Undisputed Heavyweight Championship,undisputed-heavyweight-championship,Undisputed Heavyweight Championship,Oleksandr Usyk,Oleksandr Usyk,,,2024-05-18,World,International,2,false
 2024,2024,Boxing,World Heavyweight Championship (IBF),world-heavyweight-championship-ibf,World Heavyweight Championship (IBF),Daniel Dubois,Daniel Dubois,,,2024-06-26,World,International,3,false
 2024,2024,Canadian Football,CFL,cfl,Grey Cup,Toronto Argonauts,Toronto Argonauts,Toronto,toronto,2024-11-17,Canada,Domestic,4,false
-2024,2023/24,Cricket,BPL,bpl,BPL,Fortune Barishal,Fortune Barishal,Barisal,barisal,2024-03-01,Bangladesh,Domestic,4,false
+2024,2023/24,Cricket,BPL,bpl,BPL,Fortune Barishal,Fortune Barishal,Barisal,barisal,2024-03-01,Bangladesh,Domestic,5,false
 2024,2023/24,Cricket,Big Bash League,big-bash-league,Big Bash League,Brisbane Heat,Brisbane Heat,Brisbane,brisbane,2024-01-24,Australia,Domestic,4,false
 2024,2024,Cricket,CPL,cpl,CPL,Saint Lucia Kings,Saint Lucia Kings,Castries,castries,2024-10-06,West Indies,Domestic,4,false
 2024,2024,Cricket,County Championship,county-championship,County Championship,Surrey,Surrey,London,london,2024-09-20,England,Domestic,4,false
 2024,2024,Cricket,IPL,ipl,IPL,Kolkata Knight Riders,Kolkata Knight Riders,Calcutta,calcutta,2024-05-26,India,Domestic,1,false
-2024,2023/24,Cricket,International League T20,international-league-t20,International League T20,MI Emirates,MI Emirates,Abu Dhabi,abu-dhabi,2024-02-17,United Arab Emirates,Domestic,4,false
-2024,2024,Cricket,Lanka Premier League,lanka-premier-league,Lanka Premier League,Jaffna,Jaffna,Jaffna,jaffna,2024-07-21,Sri Lanka,Domestic,4,false
+2024,2023/24,Cricket,International League T20,international-league-t20,International League T20,MI Emirates,MI Emirates,Abu Dhabi,abu-dhabi,2024-02-17,United Arab Emirates,Domestic,5,false
+2024,2024,Cricket,Lanka Premier League,lanka-premier-league,Lanka Premier League,Jaffna,Jaffna,Jaffna,jaffna,2024-07-21,Sri Lanka,Domestic,5,false
 2024,2023/24,Cricket,Pakistan Super League,pakistan-super-league,Pakistan Super League,Islamabad United,Islamabad United,Islamabad,islamabad,2024-03-18,Pakistan,Domestic,4,false
 2024,2023/24,Cricket,SA20,sa20,SA20,Sunrisers Eastern Cape,Sunrisers Eastern Cape,East London,east-london,2024-02-10,South Africa,Domestic,4,false
 2024,2024,Cricket,T20 Blast,t20-blast,T20 Blast,Gloucestershire,Gloucestershire,Bristol,bristol,2024-09-14,England,Domestic,4,false
@@ -18312,15 +18312,15 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2025,2025,Boxing,World Heavyweight Championship (IBF),world-heavyweight-championship-ibf,World Heavyweight Championship (IBF),Oleksandr Usyk,Oleksandr Usyk,,,2025-07-19,World,International,3,false
 2025,2025,Boxing,World Heavyweight Championship (WBO),world-heavyweight-championship-wbo,World Heavyweight Championship (WBO),Fabio Wardley,Fabio Wardley,,,2025-11-17,World,International,3,false
 2025,2025,Canadian Football,CFL,cfl,Grey Cup,Saskatchewan Roughriders,Saskatchewan Roughriders,Regina,regina,2025-11-16,Canada,Domestic,4,false
-2025,2024/25,Cricket,BPL,bpl,BPL,Fortune Barishal,Fortune Barishal,Barisal,barisal,2025-02-07,Bangladesh,Domestic,4,false
+2025,2024/25,Cricket,BPL,bpl,BPL,Fortune Barishal,Fortune Barishal,Barisal,barisal,2025-02-07,Bangladesh,Domestic,5,false
 2025,2024/25,Cricket,Big Bash League,big-bash-league,Big Bash League,Hobart Hurricanes,Hobart Hurricanes,Hobart,hobart,2025-01-27,Australia,Domestic,4,false
 2025,2025,Cricket,CPL,cpl,CPL,Trinbago Knight Riders,Trinbago Knight Riders,Port of Spain,port-of-spain,2025-09-21,West Indies,Domestic,4,false
 2025,2025,Cricket,County Championship,county-championship,County Championship,Nottinghamshire,Nottinghamshire,Nottingham,nottingham,2025-09-27,England,Domestic,4,false
 2025,2025,Cricket,IPL,ipl,IPL,Royal Challengers Bengaluru,Royal Challengers Bengaluru,Bangalore,bangalore,2025-06-03,India,Domestic,1,false
-2025,2024/25,Cricket,International League T20,international-league-t20,International League T20,Dubai Capitals,Dubai Capitals,Dubai-Sharjah,dubai-sharjah,2025-02-09,United Arab Emirates,Domestic,4,false
+2025,2024/25,Cricket,International League T20,international-league-t20,International League T20,Dubai Capitals,Dubai Capitals,Dubai-Sharjah,dubai-sharjah,2025-02-09,United Arab Emirates,Domestic,5,false
 2025,2025,Cricket,Pakistan Super League,pakistan-super-league,Pakistan Super League,Lahore Qalandars,Lahore Qalandars,Lahore,lahore,2025-05-25,Pakistan,Domestic,4,false
 2025,2024/25,Cricket,SA20,sa20,SA20,MI Cape Town,MI Cape Town,Cape Town,cape-town,2025-02-08,South Africa,Domestic,4,false
-2025,2024/25,Cricket,Super Smash,super-smash,Super Smash,Central Stags,Central Stags,Napier,napier,2025-02-02,New Zealand,Domestic,4,false
+2025,2024/25,Cricket,Super Smash,super-smash,Super Smash,Central Stags,Central Stags,Napier,napier,2025-02-02,New Zealand,Domestic,5,false
 2025,2025,Cricket,T20 Blast,t20-blast,T20 Blast,Somerset,Somerset,Taunton,taunton,2025-09-13,England,Domestic,4,false
 2025,2025,Cricket,The Hundred,the-hundred,The Hundred,Oval Invincibles,MI London,London,london,2025-08-31,England,Domestic,4,false
 2025,2025,Cricket,World Test Championship,world-test-championship,World Test Championship,South Africa,South Africa,,,2025-06-14,World,International,3,true
@@ -18571,16 +18571,16 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2026,Boxing,World Heavyweight Championship (WBC),world-heavyweight-championship-wbc,World Heavyweight Championship (WBC),Agit Kabayel,Agit Kabayel,,,2026-06-27,World,International,3,true
 2026,2026,Boxing,World Heavyweight Championship (WBO),world-heavyweight-championship-wbo,World Heavyweight Championship (WBO),Daniel Dubois (Second reign),Daniel Dubois,,,2026-05-09,World,International,3,true
 2026,2026,Canadian Football,CFL,cfl,Grey Cup,Edmonton Elks,Edmonton Elks,Edmonton,edmonton,2026-11-15,Canada,Domestic,4,true
-2026,2025/26,Cricket,BPL,bpl,BPL,Rajshahi Warriors,Rajshahi Warriors,Rajshahi,rajshahi,2026-01-23,Bangladesh,Domestic,4,true
+2026,2025/26,Cricket,BPL,bpl,BPL,Rajshahi Warriors,Rajshahi Warriors,Rajshahi,rajshahi,2026-01-23,Bangladesh,Domestic,5,true
 2026,2025/26,Cricket,Big Bash League,big-bash-league,Big Bash League,Perth Scorchers,Perth Scorchers,Perth,perth,2026-01-25,Australia,Domestic,4,true
 2026,2026,Cricket,CPL,cpl,CPL,Antigua & Barbuda Falcons,Antigua & Barbuda Falcons,St. John's (ANT),st-johns-ant,2026-09-20,West Indies,Domestic,4,true
 2026,2026,Cricket,County Championship,county-championship,County Championship,Warwickshire,Warwickshire,Birmingham,birmingham,2026-09-27,England,Domestic,4,true
 2026,2026,Cricket,IPL,ipl,IPL,Royal Challengers Bengaluru,Royal Challengers Bengaluru,Bangalore,bangalore,2026-05-31,India,Domestic,1,true
-2026,2025/26,Cricket,International League T20,international-league-t20,International League T20,Desert Vipers,Desert Vipers,Dubai-Sharjah,dubai-sharjah,2026-01-04,United Arab Emirates,Domestic,4,true
-2026,2026,Cricket,Lanka Premier League,lanka-premier-league,Lanka Premier League,Galle Gallants,Galle Gallants,Galle,galle,2026-08-08,Sri Lanka,Domestic,4,true
+2026,2025/26,Cricket,International League T20,international-league-t20,International League T20,Desert Vipers,Desert Vipers,Dubai-Sharjah,dubai-sharjah,2026-01-04,United Arab Emirates,Domestic,5,true
+2026,2026,Cricket,Lanka Premier League,lanka-premier-league,Lanka Premier League,Galle Gallants,Galle Gallants,Galle,galle,2026-08-08,Sri Lanka,Domestic,5,true
 2026,2026,Cricket,Pakistan Super League,pakistan-super-league,Pakistan Super League,Peshawar Zalmi,Peshawar Zalmi,Peshawar,peshawar,2026-05-03,Pakistan,Domestic,4,true
 2026,2025/26,Cricket,SA20,sa20,SA20,Sunrisers Eastern Cape,Sunrisers Eastern Cape,East London,east-london,2026-01-25,South Africa,Domestic,4,true
-2026,2025/26,Cricket,Super Smash,super-smash,Super Smash,Northern Brave,Northern Brave,Hamilton (NZ),hamilton-nz,2026-01-31,New Zealand,Domestic,4,true
+2026,2025/26,Cricket,Super Smash,super-smash,Super Smash,Northern Brave,Northern Brave,Hamilton (NZ),hamilton-nz,2026-01-31,New Zealand,Domestic,5,true
 2026,2026,Cricket,T20 Blast,t20-blast,T20 Blast,Northants Steelbacks,Northamptonshire Steelbacks,Northampton,northampton,2026-07-18,England,Domestic,4,true
 2026,2026,Cricket,T20 World Cup,t20-world-cup,T20 World Cup,India,India,,,2026-03-08,World,International,2,true
 2026,2026,Cricket,The Hundred,the-hundred,The Hundred,Manchester Super Giants,Manchester Super Giants,Manchester,manchester,2026-08-16,England,Domestic,4,true
