@@ -1,583 +1,583 @@
 rank,team,league,team_id,season,elo,universal,z,rank_in_league,in_season,days_idle
-1,Carolina Hurricanes,nhl,nhl:Hurricanes,2027,1621.8,1754.17,2.542,1,true,0
-2,FC Barcelona,club,FC Barcelona,2027,2003.97,1753.35,2.534,1,true,8
-3,Paris Saint-Germain,club,Paris Saint-Germain,2027,1995.61,1747.9,2.479,2,true,15
-4,Real Madrid,club,Real Madrid,2027,1993.96,1746.85,2.468,3,true,7
-5,Buffalo Bills,nfl,nfl:Bills,2026,1742.1,1742.52,2.425,1,true,0
-6,Milwaukee Brewers,mlb,mlb:Brewers,2026,1607.1,1737.57,2.376,1,false,60
-7,Arsenal,club,Arsenal,2027,1970.86,1732.47,2.325,4,true,7
-8,San Francisco 49ers,nfl,nfl:49ers,2026,1725.9,1721.03,2.21,2,true,7
-9,San Antonio Spurs,nba,nba:Spurs,2027,1707.4,1717.97,2.18,1,true,0
-10,Bayern Munich,club,Bayern Munich,2027,1919.17,1700.59,2.006,5,true,9
-11,Seattle Seahawks,nfl,nfl:Seahawks,2026,1682,1670.34,1.703,3,true,0
-12,Manchester City,club,Manchester City,2027,1857.42,1662.25,1.622,6,true,1
-13,Chicago Bears,nfl,nfl:Bears,2026,1673.9,1661.64,1.616,4,true,0
-14,Boston Celtics,nba,nba:Celtics,2027,1662.1,1659.7,1.597,2,true,0
-15,Internazionale,club,Internazionale,2027,1834.05,1648.09,1.481,7,true,9
-16,Aston Villa,club,Aston Villa,2027,1833.04,1647.47,1.475,8,true,1
-17,Liverpool,club,Liverpool,2027,1826.16,1643.47,1.435,9,true,1
-18,Colorado Avalanche,nhl,nhl:Avalanche,2027,1578.9,1641.53,1.415,2,true,7
-19,Los Angeles Dodgers,mlb,mlb:Dodgers,2026,1565.4,1636.05,1.36,2,false,73
-20,Detroit Lions,nfl,nfl:Lions,2026,1650.8,1635.19,1.352,5,true,7
-21,Bayer Leverkusen,club,Bayer Leverkusen,2027,1810.43,1634.1,1.341,10,true,8
-22,Borussia Dortmund,club,Borussia Dortmund,2027,1808.28,1632.93,1.329,11,true,8
-23,Jacksonville Jaguars,nfl,nfl:Jaguars,2026,1648.6,1632.74,1.327,6,true,7
-24,Atlético de Madrid,club,Atlético de Madrid,2027,1806.45,1631.88,1.319,12,true,7
-25,Houston Rockets,nba,nba:Rockets,2027,1636.2,1629.8,1.298,3,true,0
-26,Benfica,club,Benfica,2027,1787.06,1620.88,1.209,13,true,6
-27,Brighton & Hove Albion,club,Brighton & Hove Albion,2027,1783.54,1618.89,1.189,14,true,1
-28,Sporting Clube de Portugal,club,Sporting Clube de Portugal,2027,1766.99,1609.66,1.097,15,true,5
-29,FC Porto,club,FC Porto,2027,1763.61,1607.68,1.077,16,true,6
-30,Juventus,club,Juventus,2027,1763.03,1607.33,1.073,17,true,8
-31,SC Freiburg,club,SC Freiburg,2027,1762.19,1606.86,1.069,18,true,7
-32,Como,club,Como,2027,1756.62,1603.59,1.036,19,true,8
-33,Denver Broncos,nfl,nfl:Broncos,2026,1617.5,1601.48,1.015,7,true,0
-34,New York Yankees,mlb,mlb:Yankees,2026,1551.3,1601.1,1.011,3,false,81
-35,AFC Bournemouth,club,AFC Bournemouth,2027,1750.13,1599.8,0.998,20,true,1
-36,Oklahoma City Thunder,nba,nba:Thunder,2027,1608.9,1598.81,0.988,4,true,0
-37,Edmonton Oilers,nhl,nhl:Oilers,2027,1559.2,1596.53,0.965,3,true,7
-38,Detroit Pistons,nba,nba:Pistons,2027,1606.7,1596.49,0.965,5,true,0
-39,AS Roma,club,AS Roma,2027,1744.47,1596.43,0.964,21,true,8
-40,Tampa Bay Rays,mlb,mlb:Rays,2026,1546.5,1595.3,0.953,4,false,60
-41,Real Betis,club,Real Betis,2027,1742.03,1595,0.95,22,true,6
-42,San Diego Padres,mlb,mlb:Padres,2026,1548.4,1593.92,0.939,5,false,81
-43,Newcastle United,club,Newcastle United,2027,1738.99,1593.2,0.932,23,true,1
-44,Brentford,club,Brentford,2027,1733.12,1589.75,0.898,24,true,1
-45,Chelsea,club,Chelsea,2027,1728.62,1587.12,0.871,25,true,6
-46,AC Milan,club,AC Milan,2027,1724.93,1584.92,0.849,26,true,8
-47,Lazio,club,Lazio,2027,1721.73,1583.1,0.831,27,true,9
-48,New York Knicks,nba,nba:Knicks,2027,1590.2,1578.33,0.783,6,true,0
-49,Minnesota Wild,nhl,nhl:Wild,2027,1549.5,1577.19,0.772,4,true,0
-50,Los Angeles Rams,nfl,nfl:Rams,2026,1592.3,1576.71,0.767,8,true,0
-51,New Jersey Devils,nhl,nhl:Devils,2027,1549.2,1576.57,0.766,5,true,0
-52,Chicago Cubs,mlb,mlb:Cubs,2026,1541,1575.03,0.75,6,false,88
-53,Tottenham Hotspur,club,Tottenham Hotspur,2027,1705.1,1573.29,0.733,28,true,1
-54,RB Leipzig,club,RB Leipzig,2027,1702.24,1571.63,0.716,29,true,8
-55,New England Patriots,nfl,nfl:Patriots,2026,1584.5,1568.7,0.687,9,true,7
-56,Denver Nuggets,nba,nba:Nuggets,2027,1581.1,1568.43,0.684,7,true,0
-57,Dallas Stars,nhl,nhl:Stars,2027,1544.9,1568.06,0.681,6,true,0
-58,Los Angeles Lakers,nba,nba:Lakers,2027,1580.1,1567.39,0.674,8,true,0
-59,AS Monaco,club,AS Monaco,2027,1693.45,1566.37,0.664,30,true,10
-60,Villarreal,club,Villarreal,2027,1692.65,1565.89,0.659,31,true,8
-61,Athletic Bilbao,club,Athletic Bilbao,2027,1692.26,1565.68,0.657,32,true,6
-62,Kansas City Chiefs,nfl,nfl:Chiefs,2026,1580.5,1565.06,0.651,10,true,7
-63,Cincinnati  Bengals,nfl,nfl:Bengals,2026,1576,1561.06,0.611,11,true,0
-64,Ottawa Senators,nhl,nhl:Senators,2027,1541.3,1560.8,0.608,7,true,7
-65,Manchester United,club,Manchester United,2027,1683.01,1560.07,0.601,33,true,7
-66,PSV Eindhoven,club,PSV Eindhoven,2027,1682.78,1559.92,0.599,34,true,7
-67,Nottingham Forest,club,Nottingham Forest,2027,1682.21,1559.56,0.596,35,true,7
-68,Minnesota Timberwolves,nba,nba:Timberwolves,2027,1571.7,1558.58,0.586,9,true,0
-69,Minnesota Vikings,nfl,nfl:Vikings,2026,1573.1,1558.52,0.585,12,true,0
-70,Leeds United,club,Leeds United,2027,1679.31,1557.79,0.578,36,true,1
-71,Buffalo Sabres,nhl,nhl:Sabres,2027,1539.3,1556.47,0.565,8,true,0
-72,Club Brugge,club,Club Brugge,2027,1676.79,1556.28,0.563,37,true,1
-73,Atlanta Braves,mlb,mlb:Braves,2026,1531.4,1554.13,0.541,7,false,81
-74,Atalanta,club,Atalanta,2027,1672.14,1553.35,0.534,38,true,7
-75,SSC Napoli,club,SSC Napoli,2027,1664.89,1548.83,0.488,39,true,7
-76,Atlanta Hawks,nba,nba:Hawks,2027,1562.8,1548.62,0.486,10,true,0
-77,Boston Red Sox,mlb,mlb:Red Sox,2026,1529.3,1548.28,0.483,8,false,88
-78,TSG Hoffenheim,club,TSG Hoffenheim,2027,1663.74,1548.15,0.482,40,true,7
-79,Zenit St. Petersburg,club,Zenit St. Petersburg,2027,1663.46,1547.95,0.48,41,true,22
-80,Everton,club,Everton,2027,1662.19,1547.19,0.472,42,true,1
-81,Pittsburgh Steelers,nfl,nfl:Steelers,2026,1556.6,1542.95,0.43,13,true,7
-82,Florida Panthers,nhl,nhl:Panthers,2027,1531.9,1541.55,0.416,9,true,0
-83,Washington Capitals,nhl,nhl:Capitals,2027,1531.3,1540.3,0.403,10,true,0
-84,Philadelphia Phillies,mlb,mlb:Phillies,2026,1525.7,1540.02,0.4,9,false,87
-85,Fenerbahçe SK,club,Fenerbahçe SK,2027,1650.24,1539.42,0.394,43,true,9
-86,Tampa Bay Lightning,nhl,nhl:Lightning,2027,1530.9,1539.42,0.394,11,true,0
-87,Bologna,club,Bologna,2027,1648.2,1538.11,0.381,44,true,7
-88,Vegas Golden Knights,nhl,nhl:Golden Knights,2027,1529.6,1536.73,0.367,12,true,0
-89,Crystal Palace,club,Crystal Palace,2027,1644.92,1535.95,0.36,45,true,7
-90,Royal Challengers Bengaluru,ipl,ipl:rcb,2026,1560.7,1534.62,0.346,1,false,210
-91,Green Bay Packers,nfl,nfl:Packers,2026,1542.6,1530.28,0.303,14,true,0
-92,FK Bodø/Glimt,club,FK Bodø/Glimt,2027,1634.01,1528.83,0.288,46,true,14
-93,Union St. Gilloise,club,Union St. Gilloise,2027,1630.44,1526.53,0.265,47,true,1
-94,Montreal Canadiens,nhl,nhl:Canadiens,2027,1523.9,1526.01,0.26,13,true,0
-95,VfB Stuttgart,club,VfB Stuttgart,2027,1629.71,1526,0.26,48,true,7
-96,Galatasaray SK,club,Galatasaray SK,2027,1628.82,1525.43,0.254,49,true,8
-97,Fulham,club,Fulham,2027,1625.71,1523.44,0.234,50,true,1
-98,Cleveland Guardians,mlb,mlb:Guardians,2026,1516.5,1520.18,0.202,10,false,69
-99,Arizona Diamondbacks,mlb,mlb:Diamondbacks,2026,1517,1519.98,0.2,11,false,91
-100,Hull City,club,Hull City,2027,1620.39,1519.7,0.197,51,true,1
-101,Sevilla FC,club,Sevilla FC,2027,1620.08,1519.47,0.195,52,true,8
-102,St. Louis Blues,nhl,nhl:Blues,2027,1519.6,1517.9,0.179,14,true,0
-103,Carolina Panthers,nfl,nfl:Panthers,2026,1528.8,1517.54,0.175,15,true,7
-104,Ferencvárosi TC,club,Ferencvárosi TC,2027,1616.93,1517.43,0.174,53,true,8
-105,Deportivo Alavés,club,Deportivo Alavés,2027,1614.78,1515.98,0.16,54,true,7
-106,FC Augsburg,club,FC Augsburg,2027,1612.09,1514.12,0.141,55,true,8
-107,Philadelphia 76ers,nba,nba:76ers,2027,1529.1,1513.66,0.137,11,true,0
-108,Lille OSC,club,Lille OSC,2027,1610.72,1513.21,0.132,56,true,14
-109,Valencia,club,Valencia,2027,1609.84,1512.65,0.126,57,true,8
-110,Gujarat Titans,ipl,ipl:gujarat-titans,2026,1528.7,1512.1,0.121,2,false,210
-111,Olympique Lyonnais,club,Olympique Lyonnais,2027,1608.59,1511.79,0.118,58,true,14
-112,Orlando Magic,nba,nba:Magic,2027,1527,1511.33,0.113,12,true,0
-113,Real Sociedad,club,Real Sociedad,2027,1606.73,1510.52,0.105,59,true,8
-114,Pittsburgh Pirates,mlb,mlb:Pirates,2026,1512.6,1510.27,0.103,12,false,91
-115,Sporting Braga,club,Sporting Braga,2027,1605.96,1509.99,0.1,60,true,5
-116,Eintracht Frankfurt,club,Eintracht Frankfurt,2027,1605.25,1509.53,0.095,61,true,8
-117,Sunrisers Hyderabad,ipl,ipl:sunrisers-hyderabad,2026,1521.5,1508.9,0.089,3,false,214
-118,Houston Texans,nfl,nfl:Texans,2026,1518.7,1508.18,0.082,16,true,0
-119,Detroit Tigers,mlb,mlb:Tigers,2026,1511.5,1507.97,0.08,13,false,91
-120,RSC Anderlecht,club,RSC Anderlecht,2027,1601.67,1507.16,0.072,62,true,7
-121,Chicago White Sox,mlb,mlb:White Sox,2026,1510.7,1506.67,0.067,14,false,78
-122,Miami Heat,nba,nba:Heat,2027,1522.2,1506.31,0.063,13,true,0
-123,Ajax,club,Ajax,2027,1599.79,1505.84,0.058,63,true,7
-124,Cleveland Cavaliers,nba,nba:Cavaliers,2027,1519.5,1503.31,0.033,14,true,0
-125,Rayo Vallecano,club,Rayo Vallecano,2027,1596.07,1503.24,0.032,64,true,7
-126,Punjab Kings,ipl,ipl:punjab-kings,2026,1505.8,1501.64,0.016,4,false,218
-127,Delhi Capitals,ipl,ipl:delhi-capitals,2026,1504.3,1501.06,0.011,5,false,217
-128,Olympique Marseille,club,Olympique Marseille,2027,1592.08,1500.43,0.004,65,true,14
-129,Baltimore Orioles,mlb,mlb:Orioles,2026,1507.3,1499.6,-0.004,15,false,93
-130,Rajasthan Royals,ipl,ipl:rajasthan-royals,2026,1499.8,1499.21,-0.008,6,false,212
-131,Portland Trail Blazers,nba,nba:Trail Blazers,2027,1515,1498.41,-0.016,15,true,0
-132,Kolkata Knight Riders,ipl,ipl:kolkata-knight-riders,2026,1496.4,1497.82,-0.022,7,false,217
-133,New York Mets,mlb,mlb:Mets,2026,1505.9,1496.8,-0.032,16,false,91
-134,Toronto Blue Jays,mlb,mlb:Blue Jays,2026,1505.8,1496.58,-0.034,17,false,91
-135,Olympiakos CFP,club,Olympiakos CFP,2027,1586.64,1496.53,-0.035,66,true,4
-136,Boston Bruins,nhl,nhl:Bruins,2027,1507.6,1495.11,-0.049,15,true,0
-137,Mainz 05,club,Mainz 05,2027,1584.38,1494.94,-0.051,67,true,8
-138,Nashville Predators,nhl,nhl:Predators,2027,1507.2,1494.28,-0.057,16,true,0
-139,Memphis Grizzlies,nba,nba:Grizzlies,2027,1510.9,1494.22,-0.058,16,true,0
-140,Stade Rennais FC,club,Stade Rennais FC,2027,1583.15,1493.99,-0.06,68,true,14
-141,Winnipeg Jets,nhl,nhl:Jets,2027,1505.4,1490.95,-0.09,17,true,0
-142,Miami Marlins,mlb,mlb:Marlins,2026,1503,1490.83,-0.092,18,false,91
-143,FC Krasnodar,club,FC Krasnodar,2027,1578.77,1490.71,-0.093,69,true,21
-144,Sunderland,club,Sunderland,2027,1576.95,1489.33,-0.107,70,true,1
-145,Chennai Super Kings,ipl,ipl:chennai-super-kings,2026,1471.4,1487.3,-0.127,8,false,220
-146,RC Lens,club,RC Lens,2027,1574.09,1487.16,-0.128,71,true,15
-147,Racing Genk,club,Racing Genk,2027,1573.7,1486.87,-0.131,72,true,8
-148,Charlotte Hornets,nba,nba:Hornets,2027,1503.8,1486.83,-0.132,17,true,0
-149,New York Giants,nfl,nfl:Giants,2026,1494.9,1486.32,-0.137,17,true,7
-150,FC Viktoria Plzeň,club,FC Viktoria Plzeň,2027,1572.59,1486.01,-0.14,73,true,17
-151,RCD Espanyol,club,RCD Espanyol,2027,1571.61,1485.24,-0.148,74,true,8
-152,Washington Commanders,nfl,nfl:Commanders,2026,1493.2,1484.85,-0.152,18,true,0
-153,Deportivo de La Coruña,club,Deportivo de La Coruña,2027,1567.5,1482.11,-0.179,75,true,7
-154,Mumbai Indians,ipl,ipl:mumbai-indians,2026,1459.3,1481.56,-0.184,9,false,217
-155,Dallas Mavericks,nba,nba:Mavericks,2027,1498.5,1481.3,-0.187,18,true,0
-156,Phoenix Suns,nba,nba:Suns,2027,1498.3,1481.11,-0.189,19,true,0
-157,FC København,club,FC København,2027,1565.28,1480.43,-0.196,76,true,10
-158,Lucknow Super Giants,ipl,ipl:lucknow-super-giants,2026,1452.3,1478.51,-0.215,10,false,218
-159,Celta de Vigo,club,Celta de Vigo,2027,1562.8,1478.42,-0.216,77,true,7
-160,CA Osasuna,club,CA Osasuna,2027,1562.64,1478.29,-0.217,78,true,8
-161,Racing Santander,club,Racing Santander,2027,1560.45,1476.51,-0.235,79,true,8
-162,Utah Mammoth,nhl,nhl:Mammoth,2027,1497.7,1475.77,-0.242,18,true,0
-163,Fiorentina,club,Fiorentina,2027,1557.46,1474.2,-0.258,80,true,7
-164,Werder Bremen,club,Werder Bremen,2027,1557.31,1474.09,-0.259,81,true,9
-165,Toronto Raptors,nba,nba:Raptors,2027,1491.1,1474.08,-0.259,20,true,0
-166,Houston Astros,mlb,mlb:Astros,2026,1494.2,1473.9,-0.261,19,false,88
-167,Sint-Truidense VV,club,Sint-Truidense VV,2027,1555.56,1472.61,-0.274,82,true,7
-168,FC Nordsjælland,club,FC Nordsjælland,2027,1554.55,1471.79,-0.282,83,true,10
-169,Panathinaikos,club,Panathinaikos,2027,1552.77,1470.31,-0.297,84,true,7
-170,Cleveland Browns,nfl,nfl:Browns,2026,1476.9,1469.8,-0.302,19,true,7
-171,Columbus Blue Jackets,nhl,nhl:Blue Jackets,2027,1494.3,1469.68,-0.303,19,true,0
-172,SV Elversberg,club,SV Elversberg,2027,1550.5,1468.46,-0.315,85,true,8
-173,Dinamo Moscow,club,Dinamo Moscow,2027,1548.91,1467.12,-0.329,86,true,21
-174,Coventry City,club,Coventry City,2027,1547.76,1466.16,-0.338,87,true,8
-175,Texas Rangers,mlb,mlb:Rangers,2026,1490,1465.85,-0.341,20,false,91
-176,FC Midtjylland,club,FC Midtjylland,2027,1547.29,1465.75,-0.342,88,true,10
-177,FC Twente,club,FC Twente,2027,1545.9,1464.57,-0.354,89,true,7
-178,FC Spartak Moscow,club,FC Spartak Moscow,2027,1544.99,1463.82,-0.362,90,true,21
-179,Besiktas JK,club,Besiktas JK,2027,1544.98,1463.81,-0.362,91,true,7
-180,AZ Alkmaar,club,AZ Alkmaar,2027,1544.9,1463.76,-0.362,92,true,8
-181,Philadelphia Flyers,nhl,nhl:Flyers,2027,1489.3,1459.94,-0.401,20,true,0
-182,Frosinone,club,Frosinone,2027,1539.64,1459.31,-0.407,93,true,9
-183,Paris FC,club,Paris FC,2027,1539.58,1459.26,-0.407,94,true,15
-184,New York Islanders,nhl,nhl:Islanders,2027,1488.9,1459.26,-0.407,21,true,0
-185,Golden State Warriors,nba,nba:Warriors,2027,1475.1,1459.19,-0.408,21,true,0
-186,St. Louis Cardinals,mlb,mlb:Cardinals,2026,1485.8,1457.7,-0.423,21,false,91
-187,1. FC Köln,club,1. FC Köln,2027,1537.73,1457.65,-0.424,95,true,8
-188,Washington Nationals,mlb,mlb:Nationals,2026,1485.4,1456.94,-0.431,22,false,91
-189,New York Rangers,nhl,nhl:Rangers,2027,1486.6,1454.97,-0.45,22,true,0
-190,Seattle Mariners,mlb,mlb:Mariners,2026,1483.8,1453.71,-0.463,23,false,91
-191,Torino FC,club,Torino FC,2027,1532.94,1453.62,-0.464,96,true,7
-192,Levante UD,club,Levante UD,2027,1531.64,1452.56,-0.474,97,true,7
-193,Los Angeles Kings,nhl,nhl:Kings,2027,1485.1,1451.81,-0.482,23,true,0
-194,KAA Gent,club,KAA Gent,2027,1530.44,1451.51,-0.485,98,true,7
-195,RC Strasbourg,club,RC Strasbourg,2027,1530.29,1451.37,-0.486,99,true,15
-196,FC Shakhtar Donetsk,club,FC Shakhtar Donetsk,2027,1528.8,1450.1,-0.499,100,true,18
-197,Toulouse FC,club,Toulouse FC,2027,1528.42,1449.79,-0.502,101,true,16
-198,Pittsburgh Penguins,nhl,nhl:Penguins,2027,1483,1447.5,-0.525,24,true,0
-199,Indiana Pacers,nba,nba:Pacers,2027,1461.8,1447.4,-0.526,22,true,0
-200,Elche CF,club,Elche CF,2027,1523.79,1445.88,-0.541,102,true,7
-201,Hamburger SV,club,Hamburger SV,2027,1520.27,1442.87,-0.571,103,true,8
-202,Minnesota Twins,mlb,mlb:Twins,2026,1478.1,1442.52,-0.575,24,false,91
-203,Anaheim Ducks,nhl,nhl:Ducks,2027,1480.2,1441.98,-0.58,25,true,0
-204,Stade Brestois,club,Stade Brestois,2027,1517.53,1440.53,-0.595,104,true,15
-205,AEK Athens,club,AEK Athens,2027,1516.45,1439.54,-0.605,105,true,4
-206,FC Lorient,club,FC Lorient,2027,1515.22,1438.52,-0.615,106,true,14
-207,Georgia,cfb,cfb:Georgia,2026,1442.49,1438.36,-0.616,1,false,22
-208,Borussia Mönchengladbach,club,Borussia Mönchengladbach,2027,1514.48,1437.9,-0.621,107,true,7
-209,NEC Nijmegen,club,NEC Nijmegen,2027,1513.81,1437.32,-0.627,108,true,7
-210,Genoa,club,Genoa,2027,1513.79,1437.3,-0.627,109,true,7
-211,SC Paderborn 07,club,SC Paderborn 07,2027,1511.45,1435.26,-0.647,110,true,8
-212,Dallas Cowboys,nfl,nfl:Cowboys,2026,1438.4,1434.06,-0.659,20,true,7
-213,Udinese,club,Udinese,2027,1509.76,1433.78,-0.662,111,true,7
-214,Chicago Bulls,nba,nba:Bulls,2027,1444.9,1431.9,-0.681,23,true,0
-215,FC Schalke 04,club,FC Schalke 04,2027,1507.6,1431.87,-0.681,112,true,7
-216,Lech Poznan,club,Lech Poznan,2027,1506.17,1430.63,-0.694,113,true,10
-217,Baltimore Ravens,nfl,nfl:Ravens,2026,1434.1,1430.11,-0.699,21,true,7
-218,Rangers,club,Rangers,2027,1502.98,1427.79,-0.722,114,true,1
-219,Detroit Red Wings,nhl,nhl:Red Wings,2027,1472.3,1427.76,-0.722,26,true,0
-220,Cincinnati Reds,mlb,mlb:Reds,2026,1470.6,1427.67,-0.723,25,false,91
-221,Celtic,club,Celtic,2027,1502.2,1427.12,-0.729,115,true,1
-222,SK Rapid Wien,club,SK Rapid Wien,2027,1500.02,1425.17,-0.748,116,true,15
-223,BSC Young Boys,club,BSC Young Boys,2027,1499.47,1424.69,-0.753,117,true,7
-224,Kansas City Royals,mlb,mlb:Royals,2026,1468.8,1424.14,-0.759,26,false,91
-225,Sassuolo,club,Sassuolo,2027,1498.63,1424.02,-0.76,118,true,8
-226,San Francisco Giants,mlb,mlb:Giants,2026,1468,1422.36,-0.776,27,false,91
-227,Getafe,club,Getafe,2027,1494.93,1420.77,-0.792,119,true,7
-228,Ipswich Town,club,Ipswich Town,2027,1494.15,1420.03,-0.8,120,true,1
-229,Tampa Bay Buccaneers,nfl,nfl:Buccaneers,2026,1423.1,1419.55,-0.804,22,true,7
-230,Charleroi,club,Charleroi,2027,1493.5,1419.44,-0.806,121,true,1
-231,CSKA Moscow,club,CSKA Moscow,2027,1489.91,1416.32,-0.837,122,true,22
-232,Dinamo Zagreb,club,Dinamo Zagreb,2027,1488.21,1414.81,-0.852,123,true,7
-233,PAOK Thessaloniki,club,PAOK Thessaloniki,2027,1487.95,1414.59,-0.854,124,true,8
-234,Monza,club,Monza,2027,1487.04,1413.83,-0.862,125,true,7
-235,OFI Crete,club,OFI Crete,2027,1486.26,1413.15,-0.868,126,true,7
-236,Málaga CF,club,Málaga CF,2027,1486.17,1413.08,-0.869,127,true,7
-237,FC Union Berlin,club,FC Union Berlin,2027,1483.49,1410.8,-0.892,128,true,7
-238,Legia Warszawa,club,Legia Warszawa,2027,1482.22,1409.71,-0.903,129,true,16
-239,Rosenborg BK,club,Rosenborg BK,2027,1481.67,1409.23,-0.908,130,true,14
-240,Rakow Czestochowa,club,Rakow Czestochowa,2027,1480.92,1408.56,-0.914,131,true,16
-241,FC Red Bull Salzburg,club,FC Red Bull Salzburg,2027,1479.62,1407.4,-0.926,132,true,14
-242,New York Jets,nfl,nfl:Jets,2026,1408.2,1404.97,-0.95,23,true,7
-243,Los Angeles Clippers,nba,nba:Clippers,2027,1413,1404.56,-0.954,24,true,0
-244,Seattle Kraken,nhl,nhl:Kraken,2027,1459.7,1404.15,-0.958,27,true,0
-245,FC Famalicão,club,FC Famalicão,2027,1472.15,1400.87,-0.991,133,true,6
-246,San Jose Sharks,nhl,nhl:Sharks,2027,1457.5,1400.25,-0.998,28,true,0
-247,Cagliari,club,Cagliari,2027,1470.41,1399.4,-1.006,134,true,7
-248,Viking FK,club,Viking FK,2027,1468.19,1397.3,-1.027,135,true,14
-249,Red Star Belgrade,club,Red Star Belgrade,2027,1466.72,1396.01,-1.04,136,true,10
-250,AC Lugano,club,AC Lugano,2027,1463.79,1393.48,-1.065,137,true,7
-251,Feyenoord,club,Feyenoord,2027,1462.79,1392.54,-1.075,138,true,7
-252,SC Heerenveen,club,SC Heerenveen,2027,1461.13,1391.05,-1.09,139,true,8
-253,LASK Linz,club,LASK Linz,2027,1460.68,1390.65,-1.094,140,true,14
-254,New Orleans Saints,nfl,nfl:Saints,2026,1393.8,1390.23,-1.098,24,true,7
-255,Atlanta Falcons,nfl,nfl:Falcons,2026,1392.3,1388.75,-1.112,25,true,7
-256,Gil Vicente FC,club,Gil Vicente FC,2027,1458.12,1388.26,-1.117,141,true,8
-257,Jagiellonia Białystok,club,Jagiellonia Białystok,2027,1457.56,1387.74,-1.123,142,true,11
-258,FK Jablonec 97,club,FK Jablonec 97,2027,1457.22,1387.41,-1.126,143,true,10
-259,Parma,club,Parma,2027,1456.85,1387.12,-1.129,144,true,8
-260,Trabzonspor,club,Trabzonspor,2027,1454.95,1385.37,-1.146,145,true,6
-261,Djurgårdens IF,club,Djurgårdens IF,2027,1453.14,1383.69,-1.163,146,true,28
-262,Los Angeles Angels,mlb,mlb:Angels,2026,1449.7,1383.3,-1.167,28,false,91
-263,OGC Nice,club,OGC Nice,2027,1451.34,1382.12,-1.179,147,true,15
-264,SK Brann,club,SK Brann,2027,1450.09,1381.05,-1.19,148,true,10
-265,AEK Larnaca,club,AEK Larnaca,2027,1449.22,1380.22,-1.198,149,true,7
-266,Le Mans FC,club,Le Mans FC,2027,1448.58,1379.64,-1.204,150,true,15
-267,SK Slavia Praha,club,SK Slavia Praha,2027,1447.33,1378.48,-1.215,151,true,14
-268,Toronto Maple Leafs,nhl,nhl:Maple Leafs,2027,1445.7,1377.53,-1.225,29,true,0
-269,Los Angeles Chargers,nfl,nfl:Chargers,2026,1378.8,1375.44,-1.246,26,true,7
-270,Calgary Flames,nhl,nhl:Flames,2027,1443.8,1373.85,-1.262,30,true,0
-271,Brooklyn Nets,nba,nba:Nets,2027,1380.6,1372.46,-1.275,25,true,0
-272,AJ Auxerre,club,AJ Auxerre,2027,1440.31,1372.08,-1.279,152,true,16
-273,FC Rostov,club,FC Rostov,2027,1438.4,1370.41,-1.296,153,true,21
-274,Hapoel Tel-Aviv,club,Hapoel Tel-Aviv,2027,1437.77,1369.84,-1.302,154,true,8
-275,VSC Vitória Guimarães,club,VSC Vitória Guimarães,2027,1437.43,1369.57,-1.304,155,true,7
-276,Indianapolis Colts,nfl,nfl:Colts,2026,1372.1,1368.28,-1.317,27,true,0
-277,US Lecce,club,US Lecce,2027,1434.38,1366.89,-1.331,156,true,9
-278,Maccabi Tel-Aviv,club,Maccabi Tel-Aviv,2027,1430.97,1363.91,-1.361,157,true,6
-279,Istanbul Basaksehir FK,club,Istanbul Basaksehir FK,2027,1430.66,1363.63,-1.364,158,true,8
-280,FC Arouca,club,FC Arouca,2027,1429.7,1362.71,-1.373,159,true,8
-281,LNZ Cherkasy,club,LNZ Cherkasy,2027,1428.65,1361.79,-1.382,160,true,15
-282,Venezia,club,Venezia,2027,1426.37,1359.74,-1.403,161,true,7
-283,CD Santa Clara,club,CD Santa Clara,2027,1426.32,1359.7,-1.403,162,true,7
-284,Hammarby IF,club,Hammarby IF,2027,1424.07,1357.69,-1.423,163,true,28
-285,Las Vegas Raiders,nfl,nfl:Raiders,2026,1362.1,1357.35,-1.426,28,true,7
-286,FC Baltika Kaliningrad,club,FC Baltika Kaliningrad,2027,1421.96,1355.54,-1.445,164,true,22
-287,Utah Jazz,nba,nba:Jazz,2027,1365.4,1355.05,-1.45,26,true,0
-288,FC Polissya Zhytomyr,club,FC Polissya Zhytomyr,2027,1420.67,1354.26,-1.457,165,true,14
-289,Lokomotiv Moscow,club,Lokomotiv Moscow,2027,1419.36,1352.89,-1.471,166,true,22
-290,FC Slovan Liberec,club,FC Slovan Liberec,2027,1418.81,1352.35,-1.476,167,true,14
-291,PFC Levski Sofia,club,PFC Levski Sofia,2027,1415.26,1349.06,-1.509,168,true,17
-292,Viborg FF,club,Viborg FF,2027,1414.08,1347.93,-1.521,169,true,20
-293,FC Sion,club,FC Sion,2027,1413.46,1347.32,-1.527,170,true,7
-294,New Orleans Pelicans,nba,nba:Pelicans,2027,1357.6,1345.98,-1.54,27,true,0
-295,Apollon Limassol FC,club,Apollon Limassol FC,2027,1410.3,1344.3,-1.557,171,true,8
-296,Philadelphia Eagles,nfl,nfl:Eagles,2026,1349.7,1344.18,-1.558,29,true,0
-297,Górnik Zabrze,club,Górnik Zabrze,2027,1409.92,1343.91,-1.561,172,true,15
-298,GKS Katowice,club,GKS Katowice,2027,1409.49,1343.49,-1.565,173,true,14
-299,AC Sparta Praha,club,AC Sparta Praha,2027,1408.76,1342.76,-1.572,174,true,13
-300,FC Utrecht,club,FC Utrecht,2027,1407.55,1341.63,-1.584,175,true,8
-301,NK Varaždin,club,NK Varaždin,2027,1406.99,1341.13,-1.589,176,true,8
-302,FK Karabakh,club,FK Karabakh,2027,1404.46,1338.64,-1.614,177,true,6
-303,Standard Liège,club,Standard Liège,2027,1402.93,1337.19,-1.628,178,true,1
-304,Universitatea Craiova,club,Universitatea Craiova,2027,1401.35,1335.71,-1.643,179,true,6
-305,Washington Wizards,nba,nba:Wizards,2027,1347.2,1335,-1.65,28,true,0
-306,AC Omonia,club,AC Omonia,2027,1400.59,1335,-1.65,180,true,7
-307,Cercle Brugge,club,Cercle Brugge,2027,1400.09,1334.49,-1.655,181,true,1
-308,AGF Århus,club,AGF Århus,2027,1399.93,1334.34,-1.657,182,true,10
-309,PFC Ludogorets Razgrad,club,PFC Ludogorets Razgrad,2027,1399.46,1333.9,-1.661,183,true,20
-310,FC Alverca,club,FC Alverca,2027,1398.59,1333.12,-1.669,184,true,8
-311,Chicago Blackhawks,nhl,nhl:Blackhawks,2027,1421.3,1331.61,-1.684,31,true,7
-312,Athletics,mlb,mlb:Athletics,2026,1425.4,1331.25,-1.688,29,false,91
-313,Académico de Viseu,club,Académico de Viseu,2027,1395.5,1329.97,-1.7,185,true,5
-314,SV Zulte-Waregem,club,SV Zulte-Waregem,2027,1394.79,1329.25,-1.708,186,true,8
-315,Milwaukee Bucks,nba,nba:Bucks,2027,1341.5,1328.64,-1.714,29,true,0
-316,Samsunspor,club,Samsunspor,2027,1394.18,1328.62,-1.714,187,true,7
-317,Le Havre AC,club,Le Havre AC,2027,1394.15,1328.58,-1.714,188,true,15
-318,Heart of Midlothian,club,Heart of Midlothian,2027,1392.41,1326.82,-1.732,189,true,7
-319,SK Sturm Graz,club,SK Sturm Graz,2027,1390.98,1325.33,-1.747,190,true,14
-320,NK Rijeka,club,NK Rijeka,2027,1390.36,1324.71,-1.753,191,true,8
-321,Troyes AC,club,Troyes AC,2027,1388.99,1323.2,-1.768,192,true,15
-322,Tennessee Titans,nfl,nfl:Titans,2026,1330.5,1322.92,-1.771,30,true,7
-323,Pogon Szczecin,club,Pogon Szczecin,2027,1388.66,1322.89,-1.771,193,true,11
-324,Wisla Kraków,club,Wisla Kraków,2027,1388.26,1322.4,-1.776,194,true,14
-325,Royal Antwerp FC,club,Royal Antwerp FC,2027,1387.48,1321.67,-1.783,195,true,9
-326,Molde FK,club,Molde FK,2027,1386.8,1321.02,-1.79,196,true,14
-327,FK Mladá Boleslav,club,FK Mladá Boleslav,2027,1385.64,1319.91,-1.801,197,true,15
-328,Moreirense FC,club,Moreirense FC,2027,1385.55,1319.81,-1.802,198,true,7
-329,SK Sigma Olomouc,club,SK Sigma Olomouc,2027,1384.86,1319.12,-1.809,199,true,14
-330,Hradec Králové FC,club,Hradec Králové FC,2027,1384.45,1318.64,-1.814,200,true,15
-331,Aris Thessaloniki,club,Aris Thessaloniki,2027,1383.5,1317.76,-1.822,201,true,7
-332,Tromsø IL,club,Tromsø IL,2027,1382.57,1316.73,-1.833,202,true,14
-333,KVC Westerlo,club,KVC Westerlo,2027,1382.42,1316.54,-1.835,203,true,1
-334,Pafos FC,club,Pafos FC,2027,1381.99,1316.07,-1.839,204,true,6
-335,Piast Gliwice,club,Piast Gliwice,2027,1380.7,1314.88,-1.851,205,true,13
-336,Hajduk Split,club,Hajduk Split,2027,1380.47,1314.74,-1.853,206,true,7
-337,APOEL FC,club,APOEL FC,2027,1379.1,1313.24,-1.868,207,true,7
-338,Aris Limassol FC,club,Aris Limassol FC,2027,1376.34,1310.27,-1.897,208,true,7
-339,Colorado Rockies,mlb,mlb:Rockies,2026,1414,1306.92,-1.931,30,false,91
-340,Universitatea Cluj,club,Universitatea Cluj,2027,1371.93,1305.3,-1.947,209,true,7
-341,Angers SCO,club,Angers SCO,2027,1371.68,1304.95,-1.95,210,true,15
-342,Arizona Cardinals,nfl,nfl:Cardinals,2026,1314.6,1304.38,-1.956,31,true,7
-343,FC St. Gallen,club,FC St. Gallen,2027,1370.81,1303.97,-1.96,211,true,8
-344,Notre Dame,cfb,cfb:Notre Dame,2026,1305.47,1303.52,-1.965,2,false,29
-345,FC Rubin Kazan,club,FC Rubin Kazan,2027,1369.85,1303.05,-1.97,212,true,21
-346,BK Hacken,club,BK Hacken,2027,1368.22,1301.34,-1.987,213,true,28
-347,DAC Dunajska Streda,club,DAC Dunajska Streda,2027,1368,1301.06,-1.989,214,true,14
-348,Maccabi Haifa,club,Maccabi Haifa,2027,1367.9,1300.98,-1.99,215,true,6
-349,GAIS Gothenburg,club,GAIS Gothenburg,2027,1367.15,1300.22,-1.998,216,true,28
-350,Göztepe AS,club,Göztepe AS,2027,1366.7,1299.76,-2.002,217,true,9
-351,Sacramento Kings,nba,nba:Kings,2027,1317.3,1299.09,-2.009,30,true,0
-352,KV Mechelen,club,KV Mechelen,2027,1364.49,1297.55,-2.025,218,true,8
-353,FK Austria Wien,club,FK Austria Wien,2027,1362.82,1295.68,-2.043,219,true,14
-354,Dynamo Kyiv,club,Dynamo Kyiv,2027,1362.52,1295.46,-2.045,220,true,15
-355,TSV Hartberg,club,TSV Hartberg,2027,1361.18,1294.04,-2.06,221,true,16
-356,Brøndby IF,club,Brøndby IF,2027,1360.21,1293.1,-2.069,222,true,21
-357,IF Elfsborg,club,IF Elfsborg,2027,1360.09,1292.93,-2.071,223,true,28
-358,FK Partizan,club,FK Partizan,2027,1359.53,1292.26,-2.077,224,true,17
-359,Miami Dolphins,nfl,nfl:Dolphins,2026,1303,1291.32,-2.087,32,true,7
-360,FC Groningen,club,FC Groningen,2027,1358.2,1290.92,-2.091,225,true,7
-361,Go Ahead Eagles,club,Go Ahead Eagles,2027,1358.14,1290.88,-2.091,226,true,7
-362,Beitar Jerusalem,club,Beitar Jerusalem,2027,1355.17,1288.09,-2.119,227,true,8
-363,NK Celje,club,NK Celje,2027,1352.93,1286.05,-2.14,228,true,17
-364,FK Železničar Pančevo,club,FK Železničar Pančevo,2027,1352.22,1285.4,-2.146,229,true,22
-365,Servette FC,club,Servette FC,2027,1350.43,1283.91,-2.161,230,true,7
-366,Zaglebie Lubin,club,Zaglebie Lubin,2027,1347.52,1281.36,-2.186,231,true,13
-367,Krylya Sovetov Samara,club,Krylya Sovetov Samara,2027,1347.37,1281.3,-2.187,232,true,23
-368,Dinamo Bucureşti,club,Dinamo Bucureşti,2027,1346.59,1280.54,-2.195,233,true,7
-369,Sabah FK,club,Sabah FK,2027,1345.66,1279.67,-2.203,234,true,6
-370,GD Estoril-Praia,club,GD Estoril-Praia,2027,1345.61,1279.61,-2.204,235,true,5
-371,CD Nacional Madeira,club,CD Nacional Madeira,2027,1345.5,1279.52,-2.205,236,true,7
-372,IFK Göteborg,club,IFK Göteborg,2027,1344.37,1278.5,-2.215,237,true,28
-373,FC Basel,club,FC Basel,2027,1343.04,1277.29,-2.227,238,true,14
-374,Rio Ave FC,club,Rio Ave FC,2027,1341.88,1276.26,-2.237,239,true,6
-375,Győri ETO FC,club,Győri ETO FC,2027,1340.64,1275.16,-2.248,240,true,7
-376,Fortuna Sittard,club,Fortuna Sittard,2027,1339.38,1273.75,-2.262,241,true,8
-377,CF Estrela Amadora,club,CF Estrela Amadora,2027,1339.16,1273.51,-2.265,242,true,7
-378,Lausanne-Sports,club,Lausanne-Sports,2027,1337.83,1272.46,-2.275,243,true,8
-379,Hapoel Beer Sheva,club,Hapoel Beer Sheva,2027,1337.72,1272.35,-2.276,244,true,7
-380,FC Lucerne,club,FC Lucerne,2027,1336.25,1271.12,-2.289,245,true,8
-381,Malmö FF,club,Malmö FF,2027,1332.2,1268.17,-2.318,246,true,28
-382,FC Spartak Trnava,club,FC Spartak Trnava,2027,1330.78,1266.93,-2.331,247,true,15
-383,Bohemians 1905,club,Bohemians 1905,2027,1329.51,1266.06,-2.339,248,true,21
-384,MŠK Žilina,club,MŠK Žilina,2027,1329.44,1266.02,-2.34,249,true,15
-385,CS Maritimo,club,CS Maritimo,2027,1329.38,1265.98,-2.34,250,true,7
-386,FC Akhmat Grozny,club,FC Akhmat Grozny,2027,1329.27,1265.93,-2.341,251,true,22
-387,Casa Pia AC,club,Casa Pia AC,2027,1328.97,1265.83,-2.342,252,true,8
-388,CSKA Sofia,club,CSKA Sofia,2027,1327.48,1264.5,-2.355,253,true,10
-389,Corvinul Hunedoara,club,Corvinul Hunedoara,2027,1326.21,1263.44,-2.366,254,true,9
-390,Widzew Łódź,club,Widzew Łódź,2027,1325.92,1263.27,-2.367,255,true,15
-391,Debreceni VSC,club,Debreceni VSC,2027,1325.79,1263.19,-2.368,256,true,8
-392,KS Cracovia,club,KS Cracovia,2027,1325.23,1262.8,-2.372,257,true,14
-393,Vancouver Canucks,nhl,nhl:Canucks,2027,1379.9,1262.01,-2.38,32,true,0
-394,Excelsior Rotterdam,club,Excelsior Rotterdam,2027,1324.19,1261.96,-2.38,258,true,8
-395,FC Rodina Moscow,club,FC Rodina Moscow,2027,1324.05,1261.89,-2.381,259,true,22
-396,Lillestrøm SK,club,Lillestrøm SK,2027,1323.61,1261.45,-2.385,260,true,14
-397,FC Orenburg,club,FC Orenburg,2027,1323.12,1260.99,-2.39,261,true,22
-398,Paksi SE,club,Paksi SE,2027,1322.54,1260.6,-2.394,262,true,8
-399,Sparta Rotterdam,club,Sparta Rotterdam,2027,1318.79,1257.45,-2.426,263,true,8
-400,Maccabi Netanya,club,Maccabi Netanya,2027,1315.16,1254.57,-2.454,264,true,8
-401,Chernomorets,club,Chernomorets,2027,1166.43,1253.78,-2.462,265,false,225
-402,FC CSKA 1948 Sofia,club,FC CSKA 1948 Sofia,2027,1313.43,1253.35,-2.466,266,true,22
-403,Steaua Bucureşti,club,Steaua Bucureşti,2027,1311.89,1252.31,-2.477,267,true,8
-404,Vikingur,club,Vikingur,2027,1214.34,1251.73,-2.483,268,false,64
-405,Zorya Luhansk,club,Zorya Luhansk,2027,1308.34,1249.85,-2.502,269,true,14
-406,Cambuur Leeuwarden,club,Cambuur Leeuwarden,2027,1307.53,1249.27,-2.507,270,true,7
-407,Kocaelispor,club,Kocaelispor,2027,1305.05,1247.63,-2.524,271,true,6
-408,FK Vojvodina,club,FK Vojvodina,2027,1304.43,1247.21,-2.528,272,true,21
-409,FC Ilves,club,FC Ilves,2027,1170.21,1246.98,-2.53,273,false,71
-410,Fredrikstad FK,club,Fredrikstad FK,2027,1303.62,1246.74,-2.533,274,true,14
-411,NK Zrinjski Mostar,club,NK Zrinjski Mostar,2027,1303.26,1246.51,-2.535,275,true,15
-412,CFR 1907 Cluj-Napoca,club,CFR 1907 Cluj-Napoca,2027,1302.68,1245.97,-2.54,276,true,9
-413,NK Osijek,club,NK Osijek,2027,1301.91,1245.45,-2.546,277,true,9
-414,PEC Zwolle,club,PEC Zwolle,2027,1301.21,1244.9,-2.551,278,true,7
-415,SC Telstar,club,SC Telstar,2027,1300,1244.05,-2.56,279,true,9
-416,FC Inter Turku,club,FC Inter Turku,2027,1233.62,1244.02,-2.56,280,false,49
-417,AEL Limassol,club,AEL Limassol,2027,1299.09,1243.67,-2.563,281,true,7
-418,Konyaspor,club,Konyaspor,2027,1298.73,1243.28,-2.567,282,true,8
-419,FC Baník Ostrava,club,FC Baník Ostrava,2027,1297.57,1242.42,-2.576,283,true,15
-420,ŠK Slovan Bratislava,club,ŠK Slovan Bratislava,2027,1294.94,1241.05,-2.59,284,true,14
-421,HJK Helsinki,club,HJK Helsinki,2027,1223.11,1240.92,-2.591,285,false,49
-422,Utah,cfb,cfb:Utah,2026,1263.71,1240.54,-2.595,3,false,23
-423,FC Thun,club,FC Thun,2027,1292.77,1239.86,-2.601,286,true,7
-424,St. Patrick's Athletic,club,St. Patrick's Athletic,2027,1181.38,1238.42,-2.616,287,false,58
-425,Silkeborg IF,club,Silkeborg IF,2027,1289.34,1237.62,-2.624,288,true,21
-426,KR Reykjavík,club,KR Reykjavík,2027,1153.08,1237.54,-2.625,289,false,64
-427,AIK Fotboll,club,AIK Fotboll,2027,1287.29,1236.41,-2.636,290,true,28
-428,FC Fakel Voronezh,club,FC Fakel Voronezh,2027,1286.45,1235.92,-2.641,291,true,21
-429,Anorthosis Famagusta,club,Anorthosis Famagusta,2027,1286.11,1235.77,-2.642,292,true,8
-430,FC Zürich,club,FC Zürich,2027,1285.39,1235.21,-2.648,293,true,15
-431,Bohemians FC,club,Bohemians FC,2027,1165.97,1234.61,-2.654,294,false,58
-432,Randers FC,club,Randers FC,2027,1284.71,1234.55,-2.654,295,true,22
-433,Wolfsberger AC,club,Wolfsberger AC,2027,1284.51,1234.49,-2.655,296,true,14
-434,Vålerenga IF,club,Vålerenga IF,2027,1283.36,1233.84,-2.662,297,true,14
-435,Kryvbas,club,Kryvbas,2027,1281.41,1232.3,-2.677,298,true,13
-436,Śląsk Wrocław,club,Śląsk Wrocław,2027,1281.26,1232.19,-2.678,299,true,15
-437,Texas,cfb,cfb:Texas,2026,1256.55,1231.94,-2.681,4,true,8
-438,FC Arda Kardzhali,club,FC Arda Kardzhali,2027,1280.4,1231.81,-2.682,300,true,21
-439,Mjällby AIF,club,Mjällby AIF,2027,1279.18,1231.17,-2.688,301,true,10
-440,FC Vaduz,club,FC Vaduz,2027,1278.26,1230.85,-2.692,302,true,7
-441,SC Rheindorf Altach,club,SC Rheindorf Altach,2027,1274.44,1229.12,-2.709,303,true,15
-442,Sarpsborg 08,club,Sarpsborg 08,2027,1273.64,1228.83,-2.712,304,true,14
-443,Alanyaspor,club,Alanyaspor,2027,1272.64,1228.55,-2.714,305,true,8
-444,Shamrock Rovers,club,Shamrock Rovers,2027,1137.79,1227.81,-2.722,306,false,58
-445,Hibernian,club,Hibernian,2027,1269.37,1227.46,-2.725,307,true,8
-446,ADO Den Haag,club,ADO Den Haag,2027,1269.3,1227.4,-2.726,308,true,7
-447,Motherwell,club,Motherwell,2027,1269.25,1227.4,-2.726,308,true,1
-448,Breiðablik UBK,club,Breiðablik UBK,2027,1105.19,1225.18,-2.748,310,false,64
-449,Shelbourne FC,club,Shelbourne FC,2027,1128,1225.07,-2.749,311,false,58
-450,Puskás Akadémia,club,Puskás Akadémia,2027,1263.32,1224.58,-2.754,312,true,7
-451,NK Olimpija,club,NK Olimpija,2027,1263.09,1224.3,-2.757,313,true,22
-452,Botev Plovdiv,club,Botev Plovdiv,2027,1261.4,1223.26,-2.767,314,true,21
-453,Kolos Kovalivka,club,Kolos Kovalivka,2027,1260.44,1222.82,-2.772,315,true,14
-454,FC Koper,club,FC Koper,2027,1259.21,1222.22,-2.778,316,true,22
-455,SønderjyskE,club,SønderjyskE,2027,1258.82,1222.15,-2.778,317,true,20
-456,Valur Reykjavík,club,Valur Reykjavík,2027,1098.88,1221.75,-2.782,318,false,64
-457,Dinamo Minsk,club,Dinamo Minsk,2027,1211.92,1220.26,-2.797,319,false,29
-458,Stjarnan FC,club,Stjarnan FC,2027,1091.36,1219.35,-2.806,320,false,64
-459,FC Košice,club,FC Košice,2027,1251.28,1219.33,-2.807,321,true,14
-460,Falkirk,club,Falkirk,2027,1250.05,1218.75,-2.812,322,true,1
-461,NK Maribor,club,NK Maribor,2027,1249.56,1218.58,-2.814,323,true,21
-462,FC Slovácko,club,FC Slovácko,2027,1248.78,1217.95,-2.82,324,true,14
-463,Lokomotiva Zagreb,club,Lokomotiva Zagreb,2027,1245.04,1216.35,-2.836,325,true,8
-464,Seinajoen JK,club,Seinajoen JK,2027,1070.78,1215.96,-2.84,326,false,71
-465,Dundee United,club,Dundee United,2027,1243.45,1215.77,-2.842,327,true,1
-466,Grazer AK,club,Grazer AK,2027,1242.59,1215.5,-2.845,328,true,14
-467,Žalgiris Vilnius,club,Žalgiris Vilnius,2027,1122.62,1215.41,-2.846,329,false,49
-468,Újpest FC,club,Újpest FC,2027,1241.05,1214.53,-2.855,330,true,8
-469,Zalaegerszegi TE,club,Zalaegerszegi TE,2027,1240.55,1214.44,-2.856,331,true,7
-470,FK Novi Pazar,club,FK Novi Pazar,2027,1240.1,1214.39,-2.856,332,true,21
-471,AC Horsens,club,AC Horsens,2027,1239.93,1214.2,-2.858,333,true,21
-472,PFC Cherno More Varna,club,PFC Cherno More Varna,2027,1237.96,1213.49,-2.865,334,true,20
-473,Derry City FC,club,Derry City FC,2027,1088.74,1212.38,-2.876,335,false,58
-474,Farul Constanţa,club,Farul Constanţa,2027,1233.88,1211.97,-2.88,336,true,9
-475,Grasshopper-Club Zürich,club,Grasshopper-Club Zürich,2027,1228.77,1209.47,-2.905,337,true,8
-476,Maccabi Petah-Tikva,club,Maccabi Petah-Tikva,2027,1227.73,1209.2,-2.908,338,true,8
-477,NK Bravo,club,NK Bravo,2027,1227.47,1209.09,-2.909,339,true,21
-478,KA Akureyri,club,KA Akureyri,2027,1070.17,1208.65,-2.914,340,false,64
-479,FK Radnički 1923,club,FK Radnički 1923,2027,1223.05,1208.37,-2.916,341,true,17
-480,Willem II Tilburg,club,Willem II Tilburg,2027,1223.4,1208.37,-2.916,341,true,9
-481,Sepsi OSK,club,Sepsi OSK,2027,1218.94,1207.01,-2.93,343,true,8
-482,Hapoel Haifa FC,club,Hapoel Haifa FC,2027,1218.34,1206.89,-2.931,344,true,8
-483,Lyngby BK,club,Lyngby BK,2027,1217.37,1206.48,-2.935,345,true,21
-484,IF Brommapojkarna,club,IF Brommapojkarna,2027,1216.3,1206.36,-2.936,346,true,28
-485,Vasas SC,club,Vasas SC,2027,1216.62,1206.36,-2.936,346,true,8
-486,Kairat Almaty,club,Kairat Almaty,2027,1214.38,1206,-2.94,348,true,10
-487,FK Sarajevo,club,FK Sarajevo,2027,1213.81,1205.94,-2.941,349,true,14
-488,FK Čukarički Stankom,club,FK Čukarički Stankom,2027,1211.66,1205.64,-2.944,350,true,20
-489,FC Lahti,club,FC Lahti,2027,1041.8,1204.04,-2.96,351,false,71
-490,Kalmar FF,club,Kalmar FF,2027,1205.25,1203.78,-2.962,352,true,28
-491,Lokomotiv Plovdiv,club,Lokomotiv Plovdiv,2027,1204.42,1203.46,-2.965,353,true,21
-492,Aberdeen,club,Aberdeen,2027,1200.23,1202.15,-2.978,354,true,1
-493,FK Borac Banja Luka,club,FK Borac Banja Luka,2027,1196.94,1200.15,-2.998,355,true,7
-494,Hapoel Ironi Kiryat Shmona,club,Hapoel Ironi Kiryat Shmona,2027,1194.85,1199.72,-3.003,356,true,8
-495,Asteras Tripolis,club,Asteras Tripolis,2027,1189.21,1198.54,-3.015,357,true,8
-496,PFC Slavia Sofia,club,PFC Slavia Sofia,2027,1188.94,1198.54,-3.015,357,true,23
-497,FK Egnatia,club,FK Egnatia,2027,1188.08,1198.24,-3.018,359,true,3
-498,Kilmarnock,club,Kilmarnock,2027,1187.67,1198.09,-3.019,360,true,1
-499,Miami (FL),cfb,cfb:Miami (FL),2026,1233.03,1197.93,-3.021,5,true,8
-500,Dundee FC,club,Dundee FC,2027,1182.38,1196.78,-3.032,361,true,1
-501,FC BATE Borisov,club,FC BATE Borisov,2027,1127.39,1196.75,-3.032,362,false,29
-502,Kisvárda FC,club,Kisvárda FC,2027,1181.25,1196.31,-3.037,363,true,7
-503,NK Aluminij,club,NK Aluminij,2027,1180.47,1196.23,-3.038,364,true,23
-504,FC Botoşani,club,FC Botoşani,2027,1176.23,1194.84,-3.052,365,true,8
-505,FH Hafnarfjördur,club,FH Hafnarfjördur,2027,1036.92,1194.75,-3.052,366,false,64
-506,MTK Hungária FC,club,MTK Hungária FC,2027,1175.2,1194.67,-3.053,367,true,7
-507,FC Dinamo City,club,FC Dinamo City,2027,1171.76,1193.47,-3.065,368,true,3
-508,Budapest Honvéd FC,club,Budapest Honvéd FC,2027,1170.52,1193.3,-3.067,369,true,7
-509,FC Sheriff Tiraspol,club,FC Sheriff Tiraspol,2027,1170.65,1193.3,-3.067,369,true,22
-510,St. Mirren,club,St. Mirren,2027,1168.44,1192.68,-3.073,371,true,1
-511,Lokomotiv Sofia,club,Lokomotiv Sofia,2027,1164.01,1191.5,-3.085,372,true,22
-512,Dunav Rousse,club,Dunav Rousse,2027,1160.85,1191.31,-3.087,373,true,21
-513,St. Johnstone,club,St. Johnstone,2027,1162.4,1191.31,-3.087,373,true,1
-514,Galway United,club,Galway United,2027,1040.56,1189.42,-3.106,375,false,58
-515,OFK Beograd,club,OFK Beograd,2027,1150.23,1187.88,-3.121,376,true,20
-516,Indiana,cfb,cfb:Indiana,2026,1219.71,1182.07,-3.179,6,true,9
-517,KuPS,club,KuPS,2027,1131.12,1181.86,-3.181,377,true,10
-518,Dinamo Tbilisi,club,Dinamo Tbilisi,2027,1130.32,1181.61,-3.184,378,true,22
-519,FK Vardar,club,FK Vardar,2027,1128.59,1180.97,-3.19,379,true,15
-520,Dundalk FC,club,Dundalk FC,2027,1025.61,1180.78,-3.192,380,false,58
-521,Drogheda United,club,Drogheda United,2027,1035.7,1179.96,-3.2,381,false,50
-522,Degerfors IF,club,Degerfors IF,2027,1122.32,1179.66,-3.203,382,true,28
-523,AS Trencin,club,AS Trencin,2027,1114.66,1176.55,-3.234,383,true,15
-524,MFK Ružomberok,club,MFK Ružomberok,2027,1110.39,1175.95,-3.24,384,true,15
-525,FK Radnički Niš,club,FK Radnički Niš,2027,1105.54,1174.56,-3.254,385,true,20
-526,VPS Vaasa,club,VPS Vaasa,2027,1026.07,1171.58,-3.284,386,false,49
-527,FK Velež Mostar,club,FK Velež Mostar,2027,1093.04,1168.26,-3.317,387,true,7
-528,KS Teuta Durrës,club,KS Teuta Durrës,2027,1089.73,1166.66,-3.333,388,true,3
-529,Iowa,cfb,cfb:Iowa,2026,1209.38,1165.56,-3.344,7,true,8
-530,NK Široki Brijeg,club,NK Široki Brijeg,2027,1083.02,1164.75,-3.352,389,true,15
-531,NK Željeznicar,club,NK Željeznicar,2027,1081.72,1164.53,-3.355,390,true,14
-532,AF Elbasani,club,AF Elbasani,2027,1081.06,1162.95,-3.37,391,true,4
-533,NŠ Mura,club,NŠ Mura,2027,1067.07,1152.44,-3.476,392,true,23
-534,FK Radnik Bijeljina,club,FK Radnik Bijeljina,2027,1056.66,1149.64,-3.504,393,true,14
-535,Linfield FC,club,Linfield FC,2027,1052.98,1148.89,-3.511,394,true,1
-536,KS Vllaznia,club,KS Vllaznia,2027,1047.18,1143.96,-3.56,395,true,4
-537,KF Partizani,club,KF Partizani,2027,1027.15,1130.33,-3.697,396,true,4
-538,Valletta FC,club,Valletta FC,2027,1022.08,1123.68,-3.763,397,true,15
-539,KF Tirana,club,KF Tirana,2027,1019.45,1119.61,-3.804,398,true,3
-540,IFK Mariehamn,club,IFK Mariehamn,2027,944.07,1115.7,-3.843,399,false,71
-541,Coleraine FC,club,Coleraine FC,2027,1013.93,1114.79,-3.852,400,true,1
-542,ÍBV,club,ÍBV,2027,955.86,1106.5,-3.935,401,false,64
-543,Larne FC,club,Larne FC,2027,1005.06,1105.3,-3.947,402,true,1
-544,KS Skënderbeu Korçë,club,KS Skënderbeu Korçë,2027,1004.14,1103.31,-3.967,403,true,4
-545,Floriana FC,club,Floriana FC,2027,1003.82,1098.78,-4.012,404,true,14
-546,Sligo Rovers,club,Sligo Rovers,2027,937.75,1098.43,-4.016,405,false,58
-547,Hamrun Spartans,club,Hamrun Spartans,2027,1002.91,1096.16,-4.038,406,true,15
-548,BYU,cfb,cfb:BYU,2026,1187,1073.08,-4.269,8,true,9
-549,Wake Forest,cfb,cfb:Wake Forest,2026,1177.86,1057.55,-4.424,9,false,22
-550,Tennessee,cfb,cfb:Tennessee,2026,1170.87,1056.58,-4.434,10,true,8
-551,Alabama,cfb,cfb:Alabama,2026,1148.76,1046.14,-4.539,11,true,9
-552,Ohio State,cfb,cfb:Ohio State,2026,1145.34,1045.01,-4.55,12,false,29
-553,Ararat Yerevan,club,Ararat Yerevan,2027,874.26,1034.02,-4.66,407,true,13
-554,Ballymena United,club,Ballymena United,2027,800.39,1034.02,-4.66,407,true,1
-555,Balzan FC,club,Balzan FC,2027,893.31,1034.02,-4.66,407,true,16
-556,Birkirkara FC,club,Birkirkara FC,2027,951.24,1034.02,-4.66,407,true,16
-557,Carrick Rangers,club,Carrick Rangers,2027,811.65,1034.02,-4.66,407,true,1
-558,Cliftonville FC,club,Cliftonville FC,2027,863.4,1034.02,-4.66,407,true,1
-559,Crusaders FC,club,Crusaders FC,2027,803.8,1034.02,-4.66,407,true,1
-560,Dungannon Swifts FC,club,Dungannon Swifts FC,2027,875.4,1034.02,-4.66,407,true,1
-561,Glentoran FC,club,Glentoran FC,2027,938.98,1034.02,-4.66,407,true,1
-562,Gzira United,club,Gzira United,2027,847.87,1034.02,-4.66,407,true,16
-563,Hibernians FC,club,Hibernians FC,2027,925.48,1034.02,-4.66,407,true,14
-564,Jeunesse d'Esch,club,Jeunesse d'Esch,2027,861.82,1034.02,-4.66,407,true,21
-565,KF Laçi,club,KF Laçi,2027,978,1034.02,-4.66,407,true,4
-566,Marsaxlokk FC,club,Marsaxlokk FC,2027,974.58,1034.02,-4.66,407,true,14
-567,Mosta FC,club,Mosta FC,2027,840.51,1034.02,-4.66,407,true,16
-568,Progres Niedercorn,club,Progres Niedercorn,2027,931.81,1034.02,-4.66,407,true,21
-569,Sliema Wanderers FC,club,Sliema Wanderers FC,2027,976.22,1034.02,-4.66,407,true,14
-570,USC,cfb,cfb:USC,2026,1130.49,1031.15,-4.688,13,false,29
-571,Texas Tech,cfb,cfb:Texas Tech,2026,1123.05,1016.04,-4.84,14,true,8
-572,Oregon,cfb,cfb:Oregon,2026,1107.9,1010.06,-4.899,15,false,29
-573,Washington,cfb,cfb:Washington,2026,1106.35,1000.32,-4.997,16,true,5
-574,Oklahoma,cfb,cfb:Oklahoma,2026,1078.68,982.785,-5.172,17,false,29
-575,Mississippi,cfb,cfb:Mississippi,2026,1040.31,950.207,-5.498,18,false,30
-576,LSU,cfb,cfb:LSU,2026,1022.95,930.759,-5.692,19,false,29
-577,Arizona,cfb,cfb:Arizona,2026,1012.27,920.783,-5.792,20,false,29
-578,Auburn,cfb,cfb:Auburn,2026,977.364,888.202,-6.118,21,false,29
-579,Louisville,cfb,cfb:Louisville,2026,970.778,882.054,-6.18,22,false,29
-580,Georgia Southern,cfb,cfb:Georgia Southern,2026,981.417,872.803,-6.272,23,true,5
-581,Missouri,cfb,cfb:Missouri,2026,958.68,870.76,-6.292,24,false,29
-582,Boise State,cfb,cfb:Boise State,2026,957.89,857.256,-6.427,25,true,8
+1,Carolina Hurricanes,nhl,nhl:Hurricanes,2027,1621.8,1754.17,2.542,1,true,1
+2,FC Barcelona,club,FC Barcelona,2027,2003.97,1753.35,2.534,1,true,9
+3,Paris Saint-Germain,club,Paris Saint-Germain,2027,1995.61,1747.87,2.479,2,true,16
+4,Real Madrid,club,Real Madrid,2027,1993.96,1746.85,2.468,3,true,8
+5,Buffalo Bills,nfl,nfl:Bills,2026,1742.1,1743.02,2.43,1,true,1
+6,Milwaukee Brewers,mlb,mlb:Brewers,2026,1607.1,1736.86,2.369,1,false,61
+7,Arsenal,club,Arsenal,2027,1967.3,1730.19,2.302,4,true,1
+8,San Antonio Spurs,nba,nba:Spurs,2027,1712.6,1723.31,2.233,1,true,1
+9,Bayern Munich,club,Bayern Munich,2027,1919.17,1700.55,2.006,5,true,10
+10,San Francisco 49ers,nfl,nfl:49ers,2026,1694.3,1684.72,1.847,2,true,1
+11,Seattle Seahawks,nfl,nfl:Seahawks,2026,1682,1670.59,1.706,3,true,1
+12,Manchester City,club,Manchester City,2027,1857.42,1662.22,1.622,6,true,2
+13,Chicago Bears,nfl,nfl:Bears,2026,1673.9,1661.83,1.618,4,true,1
+14,Boston Celtics,nba,nba:Celtics,2027,1662.1,1659.44,1.594,2,true,1
+15,Internazionale,club,Internazionale,2027,1834.05,1648.08,1.481,7,true,10
+16,Aston Villa,club,Aston Villa,2027,1833.04,1647.45,1.474,8,true,2
+17,Jacksonville Jaguars,nfl,nfl:Jaguars,2026,1659.6,1645.19,1.452,5,true,1
+18,Liverpool,club,Liverpool,2027,1826.16,1643.45,1.434,9,true,2
+19,Los Angeles Dodgers,mlb,mlb:Dodgers,2026,1565.4,1635.65,1.356,2,false,74
+20,Detroit Lions,nfl,nfl:Lions,2026,1650.8,1635.34,1.353,6,true,8
+21,Colorado Avalanche,nhl,nhl:Avalanche,2027,1575.9,1634.19,1.342,2,true,1
+22,Bayer Leverkusen,club,Bayer Leverkusen,2027,1810.43,1634.09,1.341,10,true,9
+23,Borussia Dortmund,club,Borussia Dortmund,2027,1808.28,1632.91,1.329,11,true,9
+24,Atlético de Madrid,club,Atlético de Madrid,2027,1806.45,1631.87,1.319,12,true,8
+25,Benfica,club,Benfica,2027,1787.06,1620.87,1.209,13,true,7
+26,Brighton & Hove Albion,club,Brighton & Hove Albion,2027,1783.54,1618.87,1.189,14,true,2
+27,Houston Rockets,nba,nba:Rockets,2027,1623.3,1615.14,1.151,3,true,1
+28,Oklahoma City Thunder,nba,nba:Thunder,2027,1621.8,1613.42,1.134,4,true,1
+29,Sporting Clube de Portugal,club,Sporting Clube de Portugal,2027,1766.99,1609.65,1.096,15,true,6
+30,FC Porto,club,FC Porto,2027,1763.61,1607.67,1.077,16,true,7
+31,Juventus,club,Juventus,2027,1763.03,1607.32,1.073,17,true,9
+32,SC Freiburg,club,SC Freiburg,2027,1762.19,1606.86,1.069,18,true,8
+33,Como,club,Como,2027,1756.62,1603.58,1.036,19,true,9
+34,Denver Broncos,nfl,nfl:Broncos,2026,1617.5,1601.57,1.016,7,true,1
+35,New York Yankees,mlb,mlb:Yankees,2026,1551.3,1600.8,1.008,3,false,82
+36,AFC Bournemouth,club,AFC Bournemouth,2027,1750.13,1599.79,0.998,20,true,2
+37,Edmonton Oilers,nhl,nhl:Oilers,2027,1561,1599.73,0.997,3,true,1
+38,Detroit Pistons,nba,nba:Pistons,2027,1609,1598.77,0.988,5,true,1
+39,Kansas City Chiefs,nfl,nfl:Chiefs,2026,1612.2,1596.72,0.967,8,true,1
+40,AS Roma,club,AS Roma,2027,1744.47,1596.42,0.964,21,true,9
+41,Tampa Bay Rays,mlb,mlb:Rays,2026,1546.5,1595.02,0.95,4,false,61
+42,Real Betis,club,Real Betis,2027,1742.03,1594.99,0.95,22,true,7
+43,San Diego Padres,mlb,mlb:Padres,2026,1548.4,1593.64,0.936,5,false,82
+44,Newcastle United,club,Newcastle United,2027,1738.99,1593.19,0.932,23,true,2
+45,Chelsea,club,Chelsea,2027,1736.42,1591.67,0.917,24,true,1
+46,Brentford,club,Brentford,2027,1733.12,1589.74,0.897,25,true,2
+47,AC Milan,club,AC Milan,2027,1724.93,1584.92,0.849,26,true,9
+48,Lazio,club,Lazio,2027,1721.73,1583.09,0.831,27,true,10
+49,New York Knicks,nba,nba:Knicks,2027,1591.6,1579.76,0.798,6,true,1
+50,Minnesota Wild,nhl,nhl:Wild,2027,1549.5,1577.16,0.772,4,true,1
+51,Los Angeles Rams,nfl,nfl:Rams,2026,1592.3,1576.83,0.768,9,true,1
+52,Chicago Cubs,mlb,mlb:Cubs,2026,1541,1574.81,0.748,6,false,89
+53,Tottenham Hotspur,club,Tottenham Hotspur,2027,1705.1,1573.29,0.733,28,true,2
+54,Denver Nuggets,nba,nba:Nuggets,2027,1585.3,1573.14,0.731,7,true,1
+55,RB Leipzig,club,RB Leipzig,2027,1702.24,1571.63,0.716,29,true,9
+56,Los Angeles Lakers,nba,nba:Lakers,2027,1583.7,1571.48,0.715,8,true,1
+57,AS Monaco,club,AS Monaco,2027,1693.45,1566.36,0.664,30,true,11
+58,Villarreal,club,Villarreal,2027,1692.65,1565.88,0.659,31,true,9
+59,Athletic Bilbao,club,Athletic Bilbao,2027,1692.26,1565.68,0.657,32,true,7
+60,Manchester United,club,Manchester United,2027,1692.08,1565.57,0.656,33,true,1
+61,New Jersey Devils,nhl,nhl:Devils,2027,1543.4,1565.08,0.651,5,true,1
+62,Dallas Stars,nhl,nhl:Stars,2027,1542.3,1562.79,0.628,6,true,1
+63,Cincinnati  Bengals,nfl,nfl:Bengals,2026,1576,1561.15,0.612,10,true,1
+64,PSV Eindhoven,club,PSV Eindhoven,2027,1682.78,1559.91,0.599,34,true,8
+65,Minnesota Vikings,nfl,nfl:Vikings,2026,1573.1,1558.57,0.586,11,true,1
+66,Leeds United,club,Leeds United,2027,1679.31,1557.78,0.578,35,true,2
+67,Buffalo Sabres,nhl,nhl:Sabres,2027,1539.3,1556.44,0.564,7,true,1
+68,Club Brugge,club,Club Brugge,2027,1676.79,1556.28,0.563,36,true,2
+69,Minnesota Timberwolves,nba,nba:Timberwolves,2027,1569.2,1555.76,0.558,9,true,1
+70,Ottawa Senators,nhl,nhl:Senators,2027,1538.4,1554.6,0.546,8,true,1
+71,Atlanta Braves,mlb,mlb:Braves,2026,1531.4,1553.97,0.54,7,false,82
+72,Nottingham Forest,club,Nottingham Forest,2027,1673.09,1553.95,0.54,37,true,1
+73,Atalanta,club,Atalanta,2027,1672.14,1553.35,0.534,38,true,8
+74,SSC Napoli,club,SSC Napoli,2027,1664.89,1548.82,0.488,39,true,8
+75,TSG Hoffenheim,club,TSG Hoffenheim,2027,1663.74,1548.15,0.482,40,true,8
+76,Boston Red Sox,mlb,mlb:Red Sox,2026,1529.3,1548.14,0.481,8,false,89
+77,Zenit St. Petersburg,club,Zenit St. Petersburg,2027,1663.46,1547.95,0.48,41,true,23
+78,Everton,club,Everton,2027,1662.19,1547.19,0.472,42,true,2
+79,Carolina Panthers,nfl,nfl:Panthers,2026,1560.3,1546.59,0.466,12,true,1
+80,Atlanta Hawks,nba,nba:Hawks,2027,1557.6,1542.97,0.43,10,true,1
+81,Florida Panthers,nhl,nhl:Panthers,2027,1531.9,1541.49,0.415,9,true,1
+82,Washington Capitals,nhl,nhl:Capitals,2027,1531.3,1540.26,0.403,10,true,1
+83,Philadelphia Phillies,mlb,mlb:Phillies,2026,1525.7,1539.9,0.399,9,false,88
+84,Fenerbahçe SK,club,Fenerbahçe SK,2027,1650.24,1539.41,0.394,43,true,10
+85,Tampa Bay Lightning,nhl,nhl:Lightning,2027,1530.9,1539.38,0.394,11,true,1
+86,Crystal Palace,club,Crystal Palace,2027,1648.54,1538.3,0.383,44,true,1
+87,Bologna,club,Bologna,2027,1648.2,1538.1,0.381,45,true,8
+88,Vegas Golden Knights,nhl,nhl:Golden Knights,2027,1529.6,1536.71,0.367,12,true,1
+89,Royal Challengers Bengaluru,ipl,ipl:rcb,2026,1560.7,1534.54,0.345,1,false,211
+90,Montreal Canadiens,nhl,nhl:Canadiens,2027,1526.6,1531.19,0.312,13,true,1
+91,Green Bay Packers,nfl,nfl:Packers,2026,1542.6,1530.3,0.303,13,true,1
+92,FK Bodø/Glimt,club,FK Bodø/Glimt,2027,1634.01,1528.83,0.288,46,true,15
+93,Union St. Gilloise,club,Union St. Gilloise,2027,1630.44,1526.53,0.265,47,true,2
+94,VfB Stuttgart,club,VfB Stuttgart,2027,1629.71,1526,0.26,48,true,8
+95,Galatasaray SK,club,Galatasaray SK,2027,1628.82,1525.43,0.254,49,true,9
+96,New England Patriots,nfl,nfl:Patriots,2026,1535.4,1523.73,0.237,14,true,1
+97,Fulham,club,Fulham,2027,1625.71,1523.44,0.234,50,true,2
+98,Cleveland Guardians,mlb,mlb:Guardians,2026,1516.5,1520.12,0.201,10,false,70
+99,Arizona Diamondbacks,mlb,mlb:Diamondbacks,2026,1517,1519.92,0.199,11,false,92
+100,Hull City,club,Hull City,2027,1620.39,1519.7,0.197,51,true,2
+101,Sevilla FC,club,Sevilla FC,2027,1620.08,1519.47,0.195,52,true,9
+102,Ferencvárosi TC,club,Ferencvárosi TC,2027,1616.93,1517.43,0.174,53,true,9
+103,Philadelphia 76ers,nba,nba:76ers,2027,1531.8,1516.37,0.164,11,true,1
+104,Deportivo Alavés,club,Deportivo Alavés,2027,1614.78,1515.98,0.16,54,true,8
+105,Orlando Magic,nba,nba:Magic,2027,1529.8,1514.31,0.143,12,true,1
+106,FC Augsburg,club,FC Augsburg,2027,1612.09,1514.12,0.141,55,true,9
+107,Pittsburgh Steelers,nfl,nfl:Steelers,2026,1525,1514.11,0.141,15,true,1
+108,Lille OSC,club,Lille OSC,2027,1610.72,1513.22,0.132,56,true,15
+109,Valencia,club,Valencia,2027,1609.84,1512.65,0.126,57,true,9
+110,Gujarat Titans,ipl,ipl:gujarat-titans,2026,1528.7,1512.07,0.121,2,false,211
+111,Olympique Lyonnais,club,Olympique Lyonnais,2027,1608.59,1511.79,0.118,58,true,15
+112,Real Sociedad,club,Real Sociedad,2027,1606.73,1510.52,0.105,59,true,9
+113,Pittsburgh Pirates,mlb,mlb:Pirates,2026,1512.6,1510.24,0.102,12,false,92
+114,Sporting Braga,club,Sporting Braga,2027,1605.96,1509.99,0.1,60,true,6
+115,Eintracht Frankfurt,club,Eintracht Frankfurt,2027,1605.25,1509.53,0.095,61,true,9
+116,St. Louis Blues,nhl,nhl:Blues,2027,1515,1509.35,0.094,14,true,1
+117,Sunrisers Hyderabad,ipl,ipl:sunrisers-hyderabad,2026,1521.5,1508.88,0.089,3,false,215
+118,Houston Texans,nfl,nfl:Texans,2026,1518.7,1508.19,0.082,16,true,1
+119,Detroit Tigers,mlb,mlb:Tigers,2026,1511.5,1507.95,0.08,13,false,92
+120,Chicago White Sox,mlb,mlb:White Sox,2026,1510.7,1506.65,0.066,14,false,79
+121,Boston Bruins,nhl,nhl:Bruins,2027,1513.4,1506.4,0.064,15,true,1
+122,Cleveland Cavaliers,nba,nba:Cavaliers,2027,1522.3,1506.37,0.064,13,true,1
+123,RSC Anderlecht,club,RSC Anderlecht,2027,1600.16,1506.1,0.061,62,true,1
+124,Ajax,club,Ajax,2027,1599.79,1505.84,0.058,63,true,8
+125,Rayo Vallecano,club,Rayo Vallecano,2027,1596.07,1503.24,0.032,64,true,8
+126,Punjab Kings,ipl,ipl:punjab-kings,2026,1505.8,1501.64,0.016,4,false,219
+127,Delhi Capitals,ipl,ipl:delhi-capitals,2026,1504.3,1501.06,0.011,5,false,218
+128,Olympique Marseille,club,Olympique Marseille,2027,1592.08,1500.43,0.004,65,true,15
+129,Baltimore Orioles,mlb,mlb:Orioles,2026,1507.3,1499.6,-0.004,15,false,94
+130,Rajasthan Royals,ipl,ipl:rajasthan-royals,2026,1499.8,1499.21,-0.008,6,false,213
+131,Miami Heat,nba,nba:Heat,2027,1515.5,1498.86,-0.011,14,true,1
+132,Kolkata Knight Riders,ipl,ipl:kolkata-knight-riders,2026,1496.4,1497.82,-0.022,7,false,218
+133,New York Mets,mlb,mlb:Mets,2026,1505.9,1496.81,-0.032,16,false,92
+134,Toronto Blue Jays,mlb,mlb:Blue Jays,2026,1505.8,1496.59,-0.034,17,false,92
+135,Olympiakos CFP,club,Olympiakos CFP,2027,1586.64,1496.54,-0.035,66,true,5
+136,Portland Trail Blazers,nba,nba:Trail Blazers,2027,1512.7,1495.96,-0.04,15,true,1
+137,Mainz 05,club,Mainz 05,2027,1584.38,1494.94,-0.051,67,true,9
+138,Nashville Predators,nhl,nhl:Predators,2027,1507.2,1494.26,-0.057,16,true,1
+139,Stade Rennais FC,club,Stade Rennais FC,2027,1583.15,1494,-0.06,68,true,15
+140,Charlotte Hornets,nba,nba:Hornets,2027,1510.4,1493.72,-0.063,16,true,1
+141,Winnipeg Jets,nhl,nhl:Jets,2027,1505.4,1490.94,-0.091,17,true,1
+142,Miami Marlins,mlb,mlb:Marlins,2026,1503,1490.86,-0.091,18,false,92
+143,FC Krasnodar,club,FC Krasnodar,2027,1578.77,1490.71,-0.093,69,true,22
+144,Memphis Grizzlies,nba,nba:Grizzlies,2027,1507.4,1490.59,-0.094,17,true,1
+145,Sunderland,club,Sunderland,2027,1576.95,1489.33,-0.107,70,true,2
+146,Chennai Super Kings,ipl,ipl:chennai-super-kings,2026,1471.4,1487.33,-0.127,8,false,221
+147,RC Lens,club,RC Lens,2027,1574.09,1487.17,-0.128,71,true,16
+148,New York Giants,nfl,nfl:Giants,2026,1494.9,1486.32,-0.137,17,true,8
+149,FC Viktoria Plzeň,club,FC Viktoria Plzeň,2027,1572.59,1486.01,-0.14,72,true,18
+150,RCD Espanyol,club,RCD Espanyol,2027,1571.61,1485.25,-0.148,73,true,9
+151,Washington Commanders,nfl,nfl:Commanders,2026,1493.2,1484.84,-0.152,18,true,1
+152,Deportivo de La Coruña,club,Deportivo de La Coruña,2027,1567.5,1482.12,-0.179,74,true,8
+153,Mumbai Indians,ipl,ipl:mumbai-indians,2026,1459.3,1481.6,-0.184,9,false,218
+154,Dallas Mavericks,nba,nba:Mavericks,2027,1498.5,1481.31,-0.187,18,true,1
+155,Phoenix Suns,nba,nba:Suns,2027,1498.3,1481.11,-0.189,19,true,1
+156,FC København,club,FC København,2027,1565.28,1480.44,-0.196,75,true,11
+157,Lucknow Super Giants,ipl,ipl:lucknow-super-giants,2026,1452.3,1478.56,-0.214,10,false,219
+158,Celta de Vigo,club,Celta de Vigo,2027,1562.8,1478.42,-0.216,76,true,8
+159,Racing Genk,club,Racing Genk,2027,1562.74,1478.38,-0.216,77,true,1
+160,CA Osasuna,club,CA Osasuna,2027,1562.64,1478.29,-0.217,78,true,9
+161,Racing Santander,club,Racing Santander,2027,1560.45,1476.51,-0.235,79,true,9
+162,Utah Mammoth,nhl,nhl:Mammoth,2027,1497.7,1475.77,-0.242,18,true,1
+163,Fiorentina,club,Fiorentina,2027,1557.46,1474.21,-0.258,80,true,8
+164,Werder Bremen,club,Werder Bremen,2027,1557.31,1474.1,-0.259,81,true,10
+165,Toronto Raptors,nba,nba:Raptors,2027,1491.1,1474.09,-0.259,20,true,1
+166,Houston Astros,mlb,mlb:Astros,2026,1494.2,1473.97,-0.26,19,false,89
+167,Sint-Truidense VV,club,Sint-Truidense VV,2027,1557.07,1473.9,-0.261,82,true,1
+168,FC Nordsjælland,club,FC Nordsjælland,2027,1554.55,1471.8,-0.282,83,true,11
+169,Panathinaikos,club,Panathinaikos,2027,1552.77,1470.31,-0.297,84,true,8
+170,SV Elversberg,club,SV Elversberg,2027,1550.5,1468.46,-0.315,85,true,9
+171,Dinamo Moscow,club,Dinamo Moscow,2027,1548.91,1467.13,-0.329,86,true,22
+172,Columbus Blue Jackets,nhl,nhl:Blue Jackets,2027,1492.5,1466.34,-0.337,19,true,1
+173,Texas Rangers,mlb,mlb:Rangers,2026,1490,1465.96,-0.34,20,false,92
+174,FC Midtjylland,club,FC Midtjylland,2027,1547.29,1465.76,-0.342,87,true,11
+175,New York Islanders,nhl,nhl:Islanders,2027,1491.8,1465,-0.35,20,true,1
+176,FC Twente,club,FC Twente,2027,1545.9,1464.57,-0.354,88,true,8
+177,FC Spartak Moscow,club,FC Spartak Moscow,2027,1544.99,1463.83,-0.362,89,true,22
+178,Besiktas JK,club,Besiktas JK,2027,1544.98,1463.82,-0.362,90,true,8
+179,New York Rangers,nhl,nhl:Rangers,2027,1491.2,1463.81,-0.362,21,true,1
+180,AZ Alkmaar,club,AZ Alkmaar,2027,1544.9,1463.76,-0.362,91,true,9
+181,Golden State Warriors,nba,nba:Warriors,2027,1477.6,1461.41,-0.386,21,true,1
+182,Coventry City,club,Coventry City,2027,1539.86,1459.49,-0.405,92,true,1
+183,Frosinone,club,Frosinone,2027,1539.64,1459.32,-0.407,93,true,10
+184,Paris FC,club,Paris FC,2027,1539.58,1459.27,-0.407,94,true,16
+185,Cleveland Browns,nfl,nfl:Browns,2026,1464,1457.89,-0.421,19,true,1
+186,St. Louis Cardinals,mlb,mlb:Cardinals,2026,1485.8,1457.82,-0.422,21,false,92
+187,KAA Gent,club,KAA Gent,2027,1537.79,1457.71,-0.423,95,true,1
+188,1. FC Köln,club,1. FC Köln,2027,1537.73,1457.66,-0.423,96,true,9
+189,Washington Nationals,mlb,mlb:Nationals,2026,1485.4,1457.07,-0.429,22,false,92
+190,Seattle Mariners,mlb,mlb:Mariners,2026,1483.8,1453.85,-0.462,23,false,92
+191,Torino FC,club,Torino FC,2027,1532.94,1453.63,-0.464,97,true,8
+192,Levante UD,club,Levante UD,2027,1531.64,1452.57,-0.474,98,true,8
+193,Los Angeles Kings,nhl,nhl:Kings,2027,1485.1,1451.86,-0.481,22,true,1
+194,Philadelphia Flyers,nhl,nhl:Flyers,2027,1485,1451.61,-0.484,23,true,1
+195,New York Jets,nfl,nfl:Jets,2026,1457.2,1451.39,-0.486,20,true,1
+196,RC Strasbourg,club,RC Strasbourg,2027,1530.29,1451.38,-0.486,99,true,16
+197,FC Shakhtar Donetsk,club,FC Shakhtar Donetsk,2027,1528.8,1450.11,-0.499,100,true,19
+198,Toulouse FC,club,Toulouse FC,2027,1528.42,1449.8,-0.502,101,true,17
+199,Tampa Bay Buccaneers,nfl,nfl:Buccaneers,2026,1455.3,1449.7,-0.503,21,true,1
+200,Anaheim Ducks,nhl,nhl:Ducks,2027,1483.2,1447.9,-0.521,24,true,1
+201,Pittsburgh Penguins,nhl,nhl:Penguins,2027,1483,1447.5,-0.525,25,true,1
+202,Elche CF,club,Elche CF,2027,1523.79,1445.89,-0.541,102,true,8
+203,Indiana Pacers,nba,nba:Pacers,2027,1457.5,1443.64,-0.564,22,true,1
+204,Hamburger SV,club,Hamburger SV,2027,1520.27,1442.87,-0.571,103,true,9
+205,Minnesota Twins,mlb,mlb:Twins,2026,1478.1,1442.69,-0.573,24,false,92
+206,Baltimore Ravens,nfl,nfl:Ravens,2026,1446.9,1442.15,-0.578,22,true,1
+207,Stade Brestois,club,Stade Brestois,2027,1517.53,1440.54,-0.595,104,true,16
+208,AEK Athens,club,AEK Athens,2027,1516.45,1439.55,-0.604,105,true,5
+209,FC Lorient,club,FC Lorient,2027,1515.22,1438.52,-0.615,106,true,15
+210,Georgia,cfb,cfb:Georgia,2026,1442.09,1438.24,-0.618,1,false,23
+211,Borussia Mönchengladbach,club,Borussia Mönchengladbach,2027,1514.48,1437.91,-0.621,107,true,8
+212,NEC Nijmegen,club,NEC Nijmegen,2027,1513.81,1437.33,-0.627,108,true,8
+213,Genoa,club,Genoa,2027,1513.79,1437.31,-0.627,109,true,8
+214,SC Paderborn 07,club,SC Paderborn 07,2027,1511.45,1435.27,-0.647,110,true,9
+215,Udinese,club,Udinese,2027,1509.76,1433.8,-0.662,111,true,8
+216,Chicago Bulls,nba,nba:Bulls,2027,1444.9,1431.98,-0.68,23,true,1
+217,FC Schalke 04,club,FC Schalke 04,2027,1507.6,1431.88,-0.681,112,true,8
+218,Lech Poznan,club,Lech Poznan,2027,1506.17,1430.64,-0.694,113,true,11
+219,Cincinnati Reds,mlb,mlb:Reds,2026,1470.6,1427.88,-0.721,25,false,92
+220,Rangers,club,Rangers,2027,1502.98,1427.8,-0.722,114,true,2
+221,Detroit Red Wings,nhl,nhl:Red Wings,2027,1472.3,1427.8,-0.722,26,true,1
+222,Celtic,club,Celtic,2027,1502.2,1427.12,-0.729,115,true,2
+223,SK Rapid Wien,club,SK Rapid Wien,2027,1500.02,1425.18,-0.748,116,true,16
+224,BSC Young Boys,club,BSC Young Boys,2027,1499.47,1424.7,-0.753,117,true,8
+225,Kansas City Royals,mlb,mlb:Royals,2026,1468.8,1424.37,-0.756,26,false,92
+226,Sassuolo,club,Sassuolo,2027,1498.63,1424.03,-0.76,118,true,9
+227,Dallas Cowboys,nfl,nfl:Cowboys,2026,1427.4,1423.55,-0.764,23,true,1
+228,San Francisco Giants,mlb,mlb:Giants,2026,1468,1422.59,-0.774,27,false,92
+229,Getafe,club,Getafe,2027,1494.93,1420.78,-0.792,119,true,8
+230,Ipswich Town,club,Ipswich Town,2027,1494.15,1420.04,-0.8,120,true,2
+231,Charleroi,club,Charleroi,2027,1493.5,1419.45,-0.806,121,true,2
+232,CSKA Moscow,club,CSKA Moscow,2027,1489.91,1416.33,-0.837,122,true,23
+233,Dinamo Zagreb,club,Dinamo Zagreb,2027,1488.21,1414.82,-0.852,123,true,8
+234,PAOK Thessaloniki,club,PAOK Thessaloniki,2027,1487.95,1414.6,-0.854,124,true,9
+235,Monza,club,Monza,2027,1487.04,1413.84,-0.862,125,true,8
+236,OFI Crete,club,OFI Crete,2027,1486.26,1413.17,-0.868,126,true,8
+237,Málaga CF,club,Málaga CF,2027,1486.17,1413.09,-0.869,127,true,8
+238,FC Union Berlin,club,FC Union Berlin,2027,1483.49,1410.81,-0.892,128,true,8
+239,Legia Warszawa,club,Legia Warszawa,2027,1482.22,1409.73,-0.903,129,true,17
+240,Rosenborg BK,club,Rosenborg BK,2027,1481.67,1409.24,-0.908,130,true,15
+241,New Orleans Saints,nfl,nfl:Saints,2026,1412.4,1409.03,-0.91,24,true,1
+242,Rakow Czestochowa,club,Rakow Czestochowa,2027,1480.92,1408.57,-0.914,131,true,17
+243,FC Red Bull Salzburg,club,FC Red Bull Salzburg,2027,1479.62,1407.42,-0.926,132,true,15
+244,Seattle Kraken,nhl,nhl:Kraken,2027,1459.7,1404.16,-0.958,27,true,1
+245,Los Angeles Clippers,nba,nba:Clippers,2027,1410.4,1402.65,-0.974,24,true,1
+246,FC Famalicão,club,FC Famalicão,2027,1472.15,1400.89,-0.991,133,true,7
+247,San Jose Sharks,nhl,nhl:Sharks,2027,1457.5,1400.29,-0.997,28,true,1
+248,Cagliari,club,Cagliari,2027,1470.41,1399.42,-1.006,134,true,8
+249,Viking FK,club,Viking FK,2027,1468.19,1397.31,-1.027,135,true,15
+250,Red Star Belgrade,club,Red Star Belgrade,2027,1466.72,1396.02,-1.04,136,true,11
+251,AC Lugano,club,AC Lugano,2027,1463.79,1393.5,-1.065,137,true,8
+252,Feyenoord,club,Feyenoord,2027,1462.79,1392.56,-1.074,138,true,8
+253,SC Heerenveen,club,SC Heerenveen,2027,1461.13,1391.07,-1.089,139,true,9
+254,LASK Linz,club,LASK Linz,2027,1460.68,1390.68,-1.093,140,true,15
+255,Djurgårdens IF,club,Djurgårdens IF,2027,1453.14,1389.45,-1.106,141,false,29
+256,Gil Vicente FC,club,Gil Vicente FC,2027,1458.12,1388.27,-1.117,142,true,9
+257,Jagiellonia Białystok,club,Jagiellonia Białystok,2027,1457.56,1387.74,-1.123,143,true,12
+258,FK Jablonec 97,club,FK Jablonec 97,2027,1457.22,1387.42,-1.126,144,true,11
+259,Parma,club,Parma,2027,1456.85,1387.13,-1.129,145,true,9
+260,Los Angeles Chargers,nfl,nfl:Chargers,2026,1389.4,1385.98,-1.14,25,true,1
+261,Trabzonspor,club,Trabzonspor,2027,1454.95,1385.4,-1.146,146,true,7
+262,Los Angeles Angels,mlb,mlb:Angels,2026,1449.7,1383.64,-1.164,28,false,92
+263,OGC Nice,club,OGC Nice,2027,1451.34,1382.13,-1.179,147,true,16
+264,SK Brann,club,SK Brann,2027,1450.09,1381.07,-1.189,148,true,11
+265,AEK Larnaca,club,AEK Larnaca,2027,1449.22,1380.24,-1.198,149,true,8
+266,Le Mans FC,club,Le Mans FC,2027,1448.58,1379.66,-1.203,150,true,16
+267,SK Slavia Praha,club,SK Slavia Praha,2027,1447.33,1378.49,-1.215,151,true,15
+268,Toronto Maple Leafs,nhl,nhl:Maple Leafs,2027,1445.7,1377.61,-1.224,29,true,1
+269,Calgary Flames,nhl,nhl:Flames,2027,1443.8,1373.88,-1.261,30,true,1
+270,AJ Auxerre,club,AJ Auxerre,2027,1440.31,1372.09,-1.279,152,true,17
+271,Las Vegas Raiders,nfl,nfl:Raiders,2026,1375.7,1371.91,-1.281,26,true,1
+272,Brooklyn Nets,nba,nba:Nets,2027,1379.2,1370.99,-1.29,25,true,1
+273,FC Rostov,club,FC Rostov,2027,1438.4,1370.44,-1.296,153,true,22
+274,Hapoel Tel-Aviv,club,Hapoel Tel-Aviv,2027,1437.77,1369.86,-1.301,154,true,9
+275,VSC Vitória Guimarães,club,VSC Vitória Guimarães,2027,1437.43,1369.59,-1.304,155,true,8
+276,Indianapolis Colts,nfl,nfl:Colts,2026,1372.1,1368.13,-1.319,27,true,1
+277,CD Santa Clara,club,CD Santa Clara,2027,1435.33,1367.75,-1.322,156,true,1
+278,US Lecce,club,US Lecce,2027,1434.38,1366.9,-1.331,157,true,10
+279,Hammarby IF,club,Hammarby IF,2027,1424.07,1364.75,-1.352,158,false,29
+280,Maccabi Tel-Aviv,club,Maccabi Tel-Aviv,2027,1430.97,1363.93,-1.361,159,true,7
+281,Istanbul Basaksehir FK,club,Istanbul Basaksehir FK,2027,1430.66,1363.65,-1.364,160,true,9
+282,FC Arouca,club,FC Arouca,2027,1429.7,1362.73,-1.373,161,true,9
+283,LNZ Cherkasy,club,LNZ Cherkasy,2027,1428.65,1361.81,-1.382,162,true,16
+284,Utah Jazz,nba,nba:Jazz,2027,1370.3,1360.83,-1.392,26,true,1
+285,Venezia,club,Venezia,2027,1426.37,1359.76,-1.402,163,true,8
+286,FC Baltika Kaliningrad,club,FC Baltika Kaliningrad,2027,1421.96,1355.56,-1.444,164,true,23
+287,Atlanta Falcons,nfl,nfl:Falcons,2026,1360.1,1354.89,-1.451,28,true,1
+288,FC Polissya Zhytomyr,club,FC Polissya Zhytomyr,2027,1420.67,1354.29,-1.457,165,true,15
+289,Lokomotiv Moscow,club,Lokomotiv Moscow,2027,1419.36,1352.91,-1.471,166,true,23
+290,FC Slovan Liberec,club,FC Slovan Liberec,2027,1418.81,1352.37,-1.476,167,true,15
+291,PFC Levski Sofia,club,PFC Levski Sofia,2027,1415.26,1349.08,-1.509,168,true,18
+292,Viborg FF,club,Viborg FF,2027,1414.08,1347.94,-1.52,169,true,21
+293,FC Sion,club,FC Sion,2027,1413.46,1347.33,-1.527,170,true,8
+294,New Orleans Pelicans,nba,nba:Pelicans,2027,1357.6,1346.23,-1.538,27,true,1
+295,Apollon Limassol FC,club,Apollon Limassol FC,2027,1410.3,1344.33,-1.557,171,true,9
+296,Philadelphia Eagles,nfl,nfl:Eagles,2026,1349.7,1343.96,-1.56,29,true,1
+297,Górnik Zabrze,club,Górnik Zabrze,2027,1409.92,1343.93,-1.561,172,true,16
+298,GKS Katowice,club,GKS Katowice,2027,1409.49,1343.52,-1.565,173,true,15
+299,AC Sparta Praha,club,AC Sparta Praha,2027,1408.76,1342.77,-1.572,174,true,14
+300,FC Utrecht,club,FC Utrecht,2027,1407.55,1341.65,-1.584,175,true,9
+301,NK Varaždin,club,NK Varaždin,2027,1406.99,1341.16,-1.588,176,true,9
+302,Chicago Blackhawks,nhl,nhl:Blackhawks,2027,1425.6,1340.28,-1.597,31,true,1
+303,FK Karabakh,club,FK Karabakh,2027,1404.46,1338.67,-1.613,177,true,7
+304,Standard Liège,club,Standard Liège,2027,1402.93,1337.21,-1.628,178,true,2
+305,Universitatea Craiova,club,Universitatea Craiova,2027,1401.35,1335.72,-1.643,179,true,7
+306,AC Omonia,club,AC Omonia,2027,1400.59,1335.03,-1.65,180,true,8
+307,Cercle Brugge,club,Cercle Brugge,2027,1400.09,1334.52,-1.655,181,true,2
+308,AGF Århus,club,AGF Århus,2027,1399.93,1334.37,-1.656,182,true,11
+309,PFC Ludogorets Razgrad,club,PFC Ludogorets Razgrad,2027,1399.46,1333.93,-1.661,183,true,21
+310,FC Alverca,club,FC Alverca,2027,1398.59,1333.13,-1.669,184,true,9
+311,Washington Wizards,nba,nba:Wizards,2027,1344.3,1332.19,-1.678,28,true,1
+312,Athletics,mlb,mlb:Athletics,2026,1425.4,1331.75,-1.682,29,false,92
+313,Heart of Midlothian,club,Heart of Midlothian,2027,1396.76,1331.29,-1.687,185,true,1
+314,Académico de Viseu,club,Académico de Viseu,2027,1395.5,1329.99,-1.7,186,true,6
+315,Samsunspor,club,Samsunspor,2027,1394.18,1328.65,-1.714,187,true,8
+316,Le Havre AC,club,Le Havre AC,2027,1394.15,1328.62,-1.714,188,true,16
+317,Milwaukee Bucks,nba,nba:Bucks,2027,1338.7,1325.94,-1.74,29,true,1
+318,SK Sturm Graz,club,SK Sturm Graz,2027,1390.98,1325.36,-1.746,189,true,15
+319,NK Rijeka,club,NK Rijeka,2027,1390.36,1324.73,-1.753,190,true,9
+320,Troyes AC,club,Troyes AC,2027,1388.99,1323.24,-1.768,191,true,16
+321,Pogon Szczecin,club,Pogon Szczecin,2027,1388.66,1322.92,-1.771,192,true,12
+322,Wisla Kraków,club,Wisla Kraków,2027,1388.26,1322.44,-1.776,193,true,15
+323,SV Zulte-Waregem,club,SV Zulte-Waregem,2027,1388.19,1322.35,-1.776,194,true,1
+324,Molde FK,club,Molde FK,2027,1386.8,1321.05,-1.79,195,true,15
+325,FK Mladá Boleslav,club,FK Mladá Boleslav,2027,1385.64,1319.94,-1.801,196,true,16
+326,Moreirense FC,club,Moreirense FC,2027,1385.55,1319.84,-1.802,197,true,8
+327,SK Sigma Olomouc,club,SK Sigma Olomouc,2027,1384.86,1319.15,-1.808,198,true,15
+328,Hradec Králové FC,club,Hradec Králové FC,2027,1384.45,1318.67,-1.813,199,true,16
+329,Aris Thessaloniki,club,Aris Thessaloniki,2027,1383.5,1317.78,-1.822,200,true,8
+330,Tromsø IL,club,Tromsø IL,2027,1382.57,1316.78,-1.832,201,true,15
+331,KVC Westerlo,club,KVC Westerlo,2027,1382.42,1316.57,-1.834,202,true,2
+332,Pafos FC,club,Pafos FC,2027,1381.99,1316.1,-1.839,203,true,7
+333,Piast Gliwice,club,Piast Gliwice,2027,1380.7,1314.9,-1.851,204,true,14
+334,Hajduk Split,club,Hajduk Split,2027,1380.47,1314.75,-1.852,205,true,8
+335,Royal Antwerp FC,club,Royal Antwerp FC,2027,1380.13,1314.41,-1.856,206,true,1
+336,APOEL FC,club,APOEL FC,2027,1379.1,1313.26,-1.867,207,true,8
+337,BK Hacken,club,BK Hacken,2027,1368.22,1311.17,-1.888,208,false,29
+338,Aris Limassol FC,club,Aris Limassol FC,2027,1376.34,1310.28,-1.897,209,true,8
+339,GAIS Gothenburg,club,GAIS Gothenburg,2027,1367.15,1310.11,-1.899,210,false,29
+340,Colorado Rockies,mlb,mlb:Rockies,2026,1414,1307.5,-1.925,30,false,92
+341,Tennessee Titans,nfl,nfl:Titans,2026,1316.9,1306.83,-1.932,30,true,1
+342,Universitatea Cluj,club,Universitatea Cluj,2027,1371.93,1305.31,-1.947,211,true,8
+343,Angers SCO,club,Angers SCO,2027,1371.68,1305,-1.95,212,true,16
+344,Notre Dame,cfb,cfb:Notre Dame,2026,1305.32,1304.47,-1.955,2,false,30
+345,KV Mechelen,club,KV Mechelen,2027,1371.09,1304.3,-1.957,213,true,1
+346,FC St. Gallen,club,FC St. Gallen,2027,1370.81,1304.01,-1.96,214,true,9
+347,IF Elfsborg,club,IF Elfsborg,2027,1360.09,1303.2,-1.968,215,false,29
+348,FC Rubin Kazan,club,FC Rubin Kazan,2027,1369.85,1303.07,-1.969,216,true,22
+349,DAC Dunajska Streda,club,DAC Dunajska Streda,2027,1368,1301.12,-1.989,217,true,15
+350,Maccabi Haifa,club,Maccabi Haifa,2027,1367.9,1301.01,-1.99,218,true,7
+351,Göztepe AS,club,Göztepe AS,2027,1366.7,1299.79,-2.002,219,true,10
+352,FK Austria Wien,club,FK Austria Wien,2027,1362.82,1295.69,-2.043,220,true,15
+353,Dynamo Kyiv,club,Dynamo Kyiv,2027,1362.52,1295.49,-2.045,221,true,16
+354,TSV Hartberg,club,TSV Hartberg,2027,1361.18,1294.08,-2.059,222,true,17
+355,Brøndby IF,club,Brøndby IF,2027,1360.21,1293.14,-2.069,223,true,22
+356,Sacramento Kings,nba,nba:Kings,2027,1312.4,1292.79,-2.072,30,true,1
+357,FK Partizan,club,FK Partizan,2027,1359.53,1292.29,-2.077,224,true,18
+358,FC Groningen,club,FC Groningen,2027,1358.2,1290.95,-2.09,225,true,8
+359,Go Ahead Eagles,club,Go Ahead Eagles,2027,1358.14,1290.89,-2.091,226,true,8
+360,IFK Göteborg,club,IFK Göteborg,2027,1344.37,1289.48,-2.105,227,false,29
+361,Beitar Jerusalem,club,Beitar Jerusalem,2027,1355.17,1288.1,-2.119,228,true,9
+362,NK Celje,club,NK Celje,2027,1352.93,1286.1,-2.139,229,true,18
+363,FK Železničar Pančevo,club,FK Železničar Pančevo,2027,1352.22,1285.43,-2.146,230,true,23
+364,Servette FC,club,Servette FC,2027,1350.43,1283.92,-2.161,231,true,8
+365,Arizona Cardinals,nfl,nfl:Cardinals,2026,1296.1,1283.17,-2.168,31,true,1
+366,Zaglebie Lubin,club,Zaglebie Lubin,2027,1347.52,1281.38,-2.186,232,true,14
+367,Krylya Sovetov Samara,club,Krylya Sovetov Samara,2027,1347.37,1281.3,-2.187,233,true,24
+368,Dinamo Bucureşti,club,Dinamo Bucureşti,2027,1346.59,1280.55,-2.194,234,true,8
+369,Sabah FK,club,Sabah FK,2027,1345.66,1279.71,-2.203,235,true,7
+370,Malmö FF,club,Malmö FF,2027,1332.2,1279.66,-2.203,236,false,29
+371,GD Estoril-Praia,club,GD Estoril-Praia,2027,1345.61,1279.65,-2.204,237,true,6
+372,CD Nacional Madeira,club,CD Nacional Madeira,2027,1345.5,1279.54,-2.205,238,true,8
+373,Miami Dolphins,nfl,nfl:Dolphins,2026,1292.4,1278.07,-2.219,32,true,1
+374,FC Basel,club,FC Basel,2027,1343.04,1277.3,-2.227,239,true,15
+375,Rio Ave FC,club,Rio Ave FC,2027,1341.88,1276.29,-2.237,240,true,7
+376,Győri ETO FC,club,Győri ETO FC,2027,1340.64,1275.19,-2.248,241,true,8
+377,Fortuna Sittard,club,Fortuna Sittard,2027,1339.38,1273.77,-2.262,242,true,9
+378,Lausanne-Sports,club,Lausanne-Sports,2027,1337.83,1272.49,-2.275,243,true,9
+379,Hapoel Beer Sheva,club,Hapoel Beer Sheva,2027,1337.72,1272.36,-2.276,244,true,8
+380,FC Lucerne,club,FC Lucerne,2027,1336.25,1271.13,-2.289,245,true,9
+381,FC Spartak Trnava,club,FC Spartak Trnava,2027,1330.78,1266.93,-2.331,246,true,16
+382,CF Estrela Amadora,club,CF Estrela Amadora,2027,1330.01,1266.37,-2.336,247,true,1
+383,Bohemians 1905,club,Bohemians 1905,2027,1329.51,1266.08,-2.339,248,true,22
+384,MŠK Žilina,club,MŠK Žilina,2027,1329.44,1266.02,-2.34,249,true,16
+385,CS Maritimo,club,CS Maritimo,2027,1329.38,1265.99,-2.34,250,true,8
+386,FC Akhmat Grozny,club,FC Akhmat Grozny,2027,1329.27,1265.94,-2.341,251,true,23
+387,Casa Pia AC,club,Casa Pia AC,2027,1328.97,1265.85,-2.342,252,true,9
+388,CSKA Sofia,club,CSKA Sofia,2027,1327.48,1264.56,-2.354,253,true,11
+389,Corvinul Hunedoara,club,Corvinul Hunedoara,2027,1326.21,1263.45,-2.366,254,true,10
+390,Widzew Łódź,club,Widzew Łódź,2027,1325.92,1263.29,-2.367,255,true,16
+391,Debreceni VSC,club,Debreceni VSC,2027,1325.79,1263.22,-2.368,256,true,9
+392,KS Cracovia,club,KS Cracovia,2027,1325.23,1262.81,-2.372,257,true,15
+393,Vancouver Canucks,nhl,nhl:Canucks,2027,1379.9,1262.18,-2.378,32,true,1
+394,Excelsior Rotterdam,club,Excelsior Rotterdam,2027,1324.19,1261.96,-2.38,258,true,9
+395,FC Rodina Moscow,club,FC Rodina Moscow,2027,1324.05,1261.9,-2.381,259,true,23
+396,Lillestrøm SK,club,Lillestrøm SK,2027,1323.61,1261.51,-2.385,260,true,15
+397,FC Orenburg,club,FC Orenburg,2027,1323.12,1261.03,-2.39,261,true,23
+398,Paksi SE,club,Paksi SE,2027,1322.54,1260.64,-2.394,262,true,9
+399,Sparta Rotterdam,club,Sparta Rotterdam,2027,1318.79,1257.49,-2.425,263,true,9
+400,Maccabi Netanya,club,Maccabi Netanya,2027,1315.16,1254.57,-2.454,264,true,9
+401,Chernomorets,club,Chernomorets,2027,1166.43,1253.78,-2.462,265,false,226
+402,FC CSKA 1948 Sofia,club,FC CSKA 1948 Sofia,2027,1313.43,1253.37,-2.466,266,true,23
+403,Vikingur,club,Vikingur,2027,1214.34,1252.57,-2.474,267,false,65
+404,Steaua Bucureşti,club,Steaua Bucureşti,2027,1311.89,1252.33,-2.477,268,true,9
+405,Zorya Luhansk,club,Zorya Luhansk,2027,1308.34,1249.89,-2.501,269,true,15
+406,AIK Fotboll,club,AIK Fotboll,2027,1287.29,1249.44,-2.506,270,false,29
+407,Cambuur Leeuwarden,club,Cambuur Leeuwarden,2027,1307.53,1249.29,-2.507,271,true,8
+408,FC Ilves,club,FC Ilves,2027,1170.21,1247.84,-2.522,272,false,72
+409,Kocaelispor,club,Kocaelispor,2027,1305.05,1247.65,-2.524,273,true,7
+410,FK Vojvodina,club,FK Vojvodina,2027,1304.43,1247.25,-2.528,274,true,22
+411,Fredrikstad FK,club,Fredrikstad FK,2027,1303.62,1246.76,-2.532,275,true,15
+412,NK Zrinjski Mostar,club,NK Zrinjski Mostar,2027,1303.26,1246.51,-2.535,276,true,16
+413,CFR 1907 Cluj-Napoca,club,CFR 1907 Cluj-Napoca,2027,1302.68,1245.99,-2.54,277,true,10
+414,NK Osijek,club,NK Osijek,2027,1301.91,1245.45,-2.546,278,true,10
+415,PEC Zwolle,club,PEC Zwolle,2027,1301.21,1244.94,-2.551,279,true,8
+416,FC Inter Turku,club,FC Inter Turku,2027,1233.62,1244.89,-2.551,280,false,50
+417,SC Telstar,club,SC Telstar,2027,1300,1244.07,-2.559,281,true,10
+418,AEL Limassol,club,AEL Limassol,2027,1299.09,1243.67,-2.563,282,true,8
+419,Konyaspor,club,Konyaspor,2027,1298.73,1243.3,-2.567,283,true,9
+420,FC Baník Ostrava,club,FC Baník Ostrava,2027,1297.57,1242.44,-2.576,284,true,16
+421,HJK Helsinki,club,HJK Helsinki,2027,1223.11,1241.79,-2.582,285,false,50
+422,ŠK Slovan Bratislava,club,ŠK Slovan Bratislava,2027,1294.94,1241.07,-2.589,286,true,15
+423,Utah,cfb,cfb:Utah,2026,1263.16,1241.04,-2.59,3,false,24
+424,FC Thun,club,FC Thun,2027,1292.77,1239.88,-2.601,287,true,8
+425,St. Patrick's Athletic,club,St. Patrick's Athletic,2027,1181.38,1239.3,-2.607,288,false,59
+426,KR Reykjavík,club,KR Reykjavík,2027,1153.08,1238.42,-2.616,289,false,65
+427,Silkeborg IF,club,Silkeborg IF,2027,1289.34,1237.62,-2.624,290,true,22
+428,FC Fakel Voronezh,club,FC Fakel Voronezh,2027,1286.45,1235.92,-2.641,291,true,22
+429,Anorthosis Famagusta,club,Anorthosis Famagusta,2027,1286.11,1235.77,-2.642,292,true,9
+430,Bohemians FC,club,Bohemians FC,2027,1165.97,1235.51,-2.645,293,false,59
+431,FC Zürich,club,FC Zürich,2027,1285.39,1235.29,-2.647,294,true,16
+432,Randers FC,club,Randers FC,2027,1284.71,1234.55,-2.654,295,true,23
+433,Wolfsberger AC,club,Wolfsberger AC,2027,1284.51,1234.55,-2.654,295,true,15
+434,Vålerenga IF,club,Vålerenga IF,2027,1283.36,1233.9,-2.661,297,true,15
+435,Kryvbas,club,Kryvbas,2027,1281.41,1232.3,-2.677,298,true,14
+436,Śląsk Wrocław,club,Śląsk Wrocław,2027,1281.26,1232.19,-2.678,299,true,16
+437,FC Arda Kardzhali,club,FC Arda Kardzhali,2027,1280.4,1231.81,-2.682,300,true,22
+438,Mjällby AIF,club,Mjällby AIF,2027,1279.18,1231.2,-2.688,301,true,11
+439,FC Vaduz,club,FC Vaduz,2027,1278.26,1230.85,-2.692,302,true,8
+440,Texas,cfb,cfb:Texas,2026,1256.63,1230.45,-2.696,4,true,9
+441,SC Rheindorf Altach,club,SC Rheindorf Altach,2027,1274.44,1229.15,-2.708,303,true,16
+442,Sarpsborg 08,club,Sarpsborg 08,2027,1273.64,1228.9,-2.711,304,true,15
+443,Shamrock Rovers,club,Shamrock Rovers,2027,1137.79,1228.73,-2.713,305,false,59
+444,Alanyaspor,club,Alanyaspor,2027,1272.64,1228.55,-2.714,306,true,9
+445,ADO Den Haag,club,ADO Den Haag,2027,1269.3,1227.4,-2.726,307,true,8
+446,Motherwell,club,Motherwell,2027,1269.25,1227.4,-2.726,307,true,2
+447,Breiðablik UBK,club,Breiðablik UBK,2027,1105.19,1226.1,-2.739,309,false,65
+448,Shelbourne FC,club,Shelbourne FC,2027,1128,1226,-2.74,310,false,59
+449,Hibernian,club,Hibernian,2027,1265.12,1225.39,-2.746,311,true,1
+450,Puskás Akadémia,club,Puskás Akadémia,2027,1263.32,1224.62,-2.754,312,true,8
+451,NK Olimpija,club,NK Olimpija,2027,1263.09,1224.41,-2.756,313,true,23
+452,Botev Plovdiv,club,Botev Plovdiv,2027,1261.4,1223.3,-2.767,314,true,22
+453,Kolos Kovalivka,club,Kolos Kovalivka,2027,1260.44,1222.85,-2.772,315,true,15
+454,Valur Reykjavík,club,Valur Reykjavík,2027,1098.88,1222.69,-2.773,316,false,65
+455,FC Koper,club,FC Koper,2027,1259.21,1222.22,-2.778,317,true,23
+456,SønderjyskE,club,SønderjyskE,2027,1258.82,1222.18,-2.778,318,true,21
+457,Dinamo Minsk,club,Dinamo Minsk,2027,1211.92,1221.2,-2.788,319,false,30
+458,IF Brommapojkarna,club,IF Brommapojkarna,2027,1216.3,1220.88,-2.791,320,false,29
+459,Stjarnan FC,club,Stjarnan FC,2027,1091.36,1220.47,-2.795,321,false,65
+460,FC Košice,club,FC Košice,2027,1251.28,1219.33,-2.807,322,true,15
+461,Falkirk,club,Falkirk,2027,1250.05,1218.75,-2.812,323,true,2
+462,NK Maribor,club,NK Maribor,2027,1249.56,1218.67,-2.813,324,true,22
+463,Kalmar FF,club,Kalmar FF,2027,1205.25,1218.43,-2.816,325,false,29
+464,FC Slovácko,club,FC Slovácko,2027,1248.78,1218,-2.82,326,true,15
+465,Seinajoen JK,club,Seinajoen JK,2027,1070.78,1216.92,-2.831,327,false,72
+466,Lokomotiva Zagreb,club,Lokomotiva Zagreb,2027,1245.04,1216.44,-2.836,328,true,9
+467,Žalgiris Vilnius,club,Žalgiris Vilnius,2027,1122.62,1216.37,-2.836,329,false,50
+468,Dundee United,club,Dundee United,2027,1243.45,1215.82,-2.842,330,true,2
+469,Grazer AK,club,Grazer AK,2027,1242.59,1215.5,-2.845,331,true,15
+470,Újpest FC,club,Újpest FC,2027,1241.05,1214.53,-2.855,332,true,9
+471,Zalaegerszegi TE,club,Zalaegerszegi TE,2027,1240.55,1214.44,-2.856,333,true,8
+472,FK Novi Pazar,club,FK Novi Pazar,2027,1240.1,1214.39,-2.856,334,true,22
+473,AC Horsens,club,AC Horsens,2027,1239.93,1214.25,-2.858,335,true,22
+474,PFC Cherno More Varna,club,PFC Cherno More Varna,2027,1237.96,1213.49,-2.865,336,true,21
+475,Derry City FC,club,Derry City FC,2027,1088.74,1213.35,-2.866,337,false,59
+476,Farul Constanţa,club,Farul Constanţa,2027,1233.88,1211.97,-2.88,338,true,10
+477,KA Akureyri,club,KA Akureyri,2027,1070.17,1209.63,-2.904,339,false,65
+478,Grasshopper-Club Zürich,club,Grasshopper-Club Zürich,2027,1228.77,1209.47,-2.905,340,true,9
+479,Maccabi Petah-Tikva,club,Maccabi Petah-Tikva,2027,1227.73,1209.25,-2.908,341,true,9
+480,NK Bravo,club,NK Bravo,2027,1227.47,1209.09,-2.909,342,true,22
+481,FK Radnički 1923,club,FK Radnički 1923,2027,1223.05,1208.37,-2.916,343,true,18
+482,Willem II Tilburg,club,Willem II Tilburg,2027,1223.4,1208.37,-2.916,343,true,10
+483,Sepsi OSK,club,Sepsi OSK,2027,1218.94,1207.01,-2.93,345,true,9
+484,Hapoel Haifa FC,club,Hapoel Haifa FC,2027,1218.34,1206.89,-2.931,346,true,9
+485,Lyngby BK,club,Lyngby BK,2027,1217.37,1206.48,-2.935,347,true,22
+486,Vasas SC,club,Vasas SC,2027,1216.62,1206.36,-2.936,348,true,9
+487,Kairat Almaty,club,Kairat Almaty,2027,1214.38,1206.06,-2.939,349,true,11
+488,FK Sarajevo,club,FK Sarajevo,2027,1213.81,1205.94,-2.941,350,true,15
+489,FK Čukarički Stankom,club,FK Čukarički Stankom,2027,1211.66,1205.64,-2.944,351,true,21
+490,FC Lahti,club,FC Lahti,2027,1041.8,1205.04,-2.95,352,false,72
+491,Lokomotiv Plovdiv,club,Lokomotiv Plovdiv,2027,1204.42,1203.46,-2.965,353,true,22
+492,Aberdeen,club,Aberdeen,2027,1200.23,1202.21,-2.978,354,true,2
+493,FK Borac Banja Luka,club,FK Borac Banja Luka,2027,1196.94,1200.15,-2.998,355,true,8
+494,Hapoel Ironi Kiryat Shmona,club,Hapoel Ironi Kiryat Shmona,2027,1194.85,1199.72,-3.003,356,true,9
+495,Asteras Tripolis,club,Asteras Tripolis,2027,1189.21,1198.54,-3.015,357,true,9
+496,PFC Slavia Sofia,club,PFC Slavia Sofia,2027,1188.94,1198.54,-3.015,357,true,24
+497,FK Egnatia,club,FK Egnatia,2027,1188.08,1198.24,-3.018,359,true,4
+498,Kilmarnock,club,Kilmarnock,2027,1187.67,1198.09,-3.019,360,true,2
+499,FC BATE Borisov,club,FC BATE Borisov,2027,1127.39,1197.77,-3.022,361,false,30
+500,Dundee FC,club,Dundee FC,2027,1182.38,1196.78,-3.032,362,true,2
+501,Miami (FL),cfb,cfb:Miami (FL),2026,1233.11,1196.58,-3.034,5,true,9
+502,Kisvárda FC,club,Kisvárda FC,2027,1181.25,1196.39,-3.036,363,true,8
+503,NK Aluminij,club,NK Aluminij,2027,1180.47,1196.23,-3.038,364,true,24
+504,FH Hafnarfjördur,club,FH Hafnarfjördur,2027,1036.92,1195.78,-3.042,365,false,65
+505,Degerfors IF,club,Degerfors IF,2027,1122.32,1195.5,-3.045,366,false,29
+506,FC Botoşani,club,FC Botoşani,2027,1176.23,1194.84,-3.052,367,true,9
+507,MTK Hungária FC,club,MTK Hungária FC,2027,1175.2,1194.67,-3.053,368,true,8
+508,FC Dinamo City,club,FC Dinamo City,2027,1171.76,1193.47,-3.065,369,true,4
+509,Budapest Honvéd FC,club,Budapest Honvéd FC,2027,1170.52,1193.3,-3.067,370,true,8
+510,FC Sheriff Tiraspol,club,FC Sheriff Tiraspol,2027,1170.65,1193.3,-3.067,370,true,23
+511,St. Mirren,club,St. Mirren,2027,1168.44,1192.68,-3.073,372,true,2
+512,Lokomotiv Sofia,club,Lokomotiv Sofia,2027,1164.01,1191.5,-3.085,373,true,23
+513,Dunav Rousse,club,Dunav Rousse,2027,1160.85,1191.31,-3.087,374,true,22
+514,St. Johnstone,club,St. Johnstone,2027,1162.4,1191.31,-3.087,374,true,2
+515,Galway United,club,Galway United,2027,1040.56,1190.47,-3.095,376,false,59
+516,OFK Beograd,club,OFK Beograd,2027,1150.23,1187.98,-3.12,377,true,21
+517,Dundalk FC,club,Dundalk FC,2027,1025.61,1182.5,-3.175,378,false,59
+518,Indiana,cfb,cfb:Indiana,2026,1219.79,1182.07,-3.179,6,true,10
+519,KuPS,club,KuPS,2027,1131.12,1181.86,-3.181,379,true,11
+520,Dinamo Tbilisi,club,Dinamo Tbilisi,2027,1130.32,1181.61,-3.184,380,true,23
+521,Drogheda United,club,Drogheda United,2027,1035.7,1181.04,-3.19,381,false,51
+522,FK Vardar,club,FK Vardar,2027,1128.59,1180.97,-3.19,382,true,16
+523,AS Trencin,club,AS Trencin,2027,1114.66,1176.55,-3.234,383,true,16
+524,MFK Ružomberok,club,MFK Ružomberok,2027,1110.39,1175.95,-3.24,384,true,16
+525,FK Radnički Niš,club,FK Radnički Niš,2027,1105.54,1174.56,-3.254,385,true,21
+526,VPS Vaasa,club,VPS Vaasa,2027,1026.07,1172.69,-3.273,386,false,50
+527,FK Velež Mostar,club,FK Velež Mostar,2027,1093.04,1168.26,-3.317,387,true,8
+528,KS Teuta Durrës,club,KS Teuta Durrës,2027,1089.73,1166.66,-3.333,388,true,4
+529,Iowa,cfb,cfb:Iowa,2026,1209.46,1165.56,-3.344,7,true,9
+530,NK Široki Brijeg,club,NK Široki Brijeg,2027,1083.02,1164.75,-3.352,389,true,16
+531,NK Željeznicar,club,NK Željeznicar,2027,1081.72,1164.53,-3.355,390,true,15
+532,AF Elbasani,club,AF Elbasani,2027,1081.06,1163.18,-3.368,391,true,5
+533,NŠ Mura,club,NŠ Mura,2027,1067.07,1152.44,-3.476,392,true,24
+534,FK Radnik Bijeljina,club,FK Radnik Bijeljina,2027,1056.66,1149.64,-3.504,393,true,15
+535,Linfield FC,club,Linfield FC,2027,1052.98,1148.89,-3.511,394,true,2
+536,KS Vllaznia,club,KS Vllaznia,2027,1047.18,1143.96,-3.56,395,true,5
+537,KF Partizani,club,KF Partizani,2027,1027.15,1130.33,-3.697,396,true,5
+538,Valletta FC,club,Valletta FC,2027,1022.08,1123.68,-3.763,397,true,16
+539,KF Tirana,club,KF Tirana,2027,1019.45,1119.61,-3.804,398,true,4
+540,IFK Mariehamn,club,IFK Mariehamn,2027,944.07,1117,-3.83,399,false,72
+541,Coleraine FC,club,Coleraine FC,2027,1013.93,1114.79,-3.852,400,true,2
+542,ÍBV,club,ÍBV,2027,955.86,1107.82,-3.922,401,false,65
+543,KS Skënderbeu Korçë,club,KS Skënderbeu Korçë,2027,1004.14,1105.3,-3.947,402,true,5
+544,Larne FC,club,Larne FC,2027,1005.06,1105.3,-3.947,402,true,2
+545,Floriana FC,club,Floriana FC,2027,1003.82,1101.14,-3.989,404,true,15
+546,Sligo Rovers,club,Sligo Rovers,2027,937.75,1099.79,-4.002,405,false,59
+547,Hamrun Spartans,club,Hamrun Spartans,2027,1002.91,1096.16,-4.038,406,true,16
+548,BYU,cfb,cfb:BYU,2026,1187.08,1072.87,-4.271,8,true,10
+549,Wake Forest,cfb,cfb:Wake Forest,2026,1177.09,1059.07,-4.409,9,false,23
+550,Tennessee,cfb,cfb:Tennessee,2026,1170.95,1056.34,-4.437,10,true,9
+551,Ohio State,cfb,cfb:Ohio State,2026,1145.43,1047.42,-4.526,11,false,30
+552,Alabama,cfb,cfb:Alabama,2026,1148.84,1045.89,-4.541,12,true,10
+553,Ararat Yerevan,club,Ararat Yerevan,2027,874.26,1034.02,-4.66,407,true,14
+554,Ballymena United,club,Ballymena United,2027,800.39,1034.02,-4.66,407,true,2
+555,Balzan FC,club,Balzan FC,2027,893.31,1034.02,-4.66,407,true,17
+556,Birkirkara FC,club,Birkirkara FC,2027,951.24,1034.02,-4.66,407,true,17
+557,Carrick Rangers,club,Carrick Rangers,2027,811.65,1034.02,-4.66,407,true,2
+558,Cliftonville FC,club,Cliftonville FC,2027,863.4,1034.02,-4.66,407,true,2
+559,Crusaders FC,club,Crusaders FC,2027,803.8,1034.02,-4.66,407,true,2
+560,Dungannon Swifts FC,club,Dungannon Swifts FC,2027,875.4,1034.02,-4.66,407,true,2
+561,Glentoran FC,club,Glentoran FC,2027,938.98,1034.02,-4.66,407,true,2
+562,Gzira United,club,Gzira United,2027,847.87,1034.02,-4.66,407,true,17
+563,Hibernians FC,club,Hibernians FC,2027,925.48,1034.02,-4.66,407,true,15
+564,Jeunesse d'Esch,club,Jeunesse d'Esch,2027,861.82,1034.02,-4.66,407,true,22
+565,KF Laçi,club,KF Laçi,2027,978,1034.02,-4.66,407,true,5
+566,Marsaxlokk FC,club,Marsaxlokk FC,2027,974.58,1034.02,-4.66,407,true,15
+567,Mosta FC,club,Mosta FC,2027,840.51,1034.02,-4.66,407,true,17
+568,Progres Niedercorn,club,Progres Niedercorn,2027,931.81,1034.02,-4.66,407,true,22
+569,Sliema Wanderers FC,club,Sliema Wanderers FC,2027,976.22,1034.02,-4.66,407,true,15
+570,USC,cfb,cfb:USC,2026,1130.17,1033.24,-4.668,13,false,30
+571,Texas Tech,cfb,cfb:Texas Tech,2026,1123.13,1015.76,-4.842,14,true,9
+572,Oregon,cfb,cfb:Oregon,2026,1107.89,1012.54,-4.875,15,false,30
+573,Washington,cfb,cfb:Washington,2026,1106.43,1000.03,-5,16,true,6
+574,Oklahoma,cfb,cfb:Oklahoma,2026,1078.64,985.368,-5.146,17,false,30
+575,Mississippi,cfb,cfb:Mississippi,2026,1040.35,953.022,-5.47,18,false,31
+576,LSU,cfb,cfb:LSU,2026,1022.94,933.624,-5.664,19,false,30
+577,Arizona,cfb,cfb:Arizona,2026,1011.93,923.4,-5.766,20,false,30
+578,Auburn,cfb,cfb:Auburn,2026,977.179,891.114,-6.089,21,false,30
+579,Louisville,cfb,cfb:Louisville,2026,970.627,885.027,-6.15,22,false,30
+580,Missouri,cfb,cfb:Missouri,2026,958.649,873.9,-6.261,23,false,30
+581,Georgia Southern,cfb,cfb:Georgia Southern,2026,981.498,872.39,-6.276,24,true,6
+582,Boise State,cfb,cfb:Boise State,2026,957.971,856.821,-6.432,25,true,9
