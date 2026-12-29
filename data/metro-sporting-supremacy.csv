@@ -1,56 +1,56 @@
 rank,metro,slug,country,weeks_top10,weeks_top1,team_weeks_top10,team_weeks_top25,share_top10,best_rank,best_week,best_team,best_league,best_universal
-1,Milan,milan,Italy,2569,380,3168,5666,0.4584,1,1955-06-21,AC Milan,club,1843
-2,New York,new-york,United States,2552,217,3156,6755,0.4554,1,1998-08-11,New York Yankees,mlb,1911
-3,Turin,turin,Italy,2759,332,2982,5335,0.4923,1,1948-06-22,Torino FC,club,1843
-4,Madrid,madrid,Spain,2172,354,2575,4892,0.3876,1,2012-05-15,Real Madrid,club,1892
-5,Munich,munich,Germany,2460,375,2475,3258,0.439,1,2014-03-11,Bayern Munich,club,1916
+1,Milan,milan,Italy,2569,380,3168,5667,0.4583,1,1955-06-21,AC Milan,club,1843
+2,New York,new-york,United States,2552,217,3156,6755,0.4553,1,1998-08-11,New York Yankees,mlb,1911
+3,Turin,turin,Italy,2759,332,2982,5335,0.4922,1,1948-06-22,Torino FC,club,1843
+4,Madrid,madrid,Spain,2173,354,2576,4894,0.3877,1,2012-05-15,Real Madrid,club,1892
+5,Munich,munich,Germany,2461,375,2476,3259,0.4391,1,2014-03-11,Bayern Munich,club,1916
 6,Vienna,vienna,Austria,1088,266,2150,4889,0.1941,1,1935-06-11,SK Rapid Wien,club,1895
-7,Boston,boston,United States,1874,184,2065,4434,0.3344,1,2008-01-22,New England Patriots,nfl,1905
-8,Barcelona,barcelona,Spain,2047,379,2047,3736,0.3653,1,2012-04-17,FC Barcelona,club,1952
-9,London,london,United Kingdom,1576,175,1808,4764,0.2812,1,1934-06-12,Arsenal,club,1847
-10,Liverpool,liverpool,United Kingdom,1649,166,1793,3439,0.2943,1,1928-06-12,Everton,club,1844
-11,Manchester,manchester,United Kingdom,1679,192,1740,3900,0.2996,1,1956-04-24,Manchester United,club,1843
-12,Glasgow,glasgow,United Kingdom,1277,52,1693,3764,0.2279,1,1929-06-11,Rangers,club,1845
+7,Boston,boston,United States,1874,184,2065,4435,0.3343,1,2008-01-22,New England Patriots,nfl,1905
+8,Barcelona,barcelona,Spain,2048,379,2048,3737,0.3654,1,2012-04-17,FC Barcelona,club,1952
+9,London,london,United Kingdom,1577,175,1809,4765,0.2814,1,1934-06-12,Arsenal,club,1847
+10,Liverpool,liverpool,United Kingdom,1649,166,1793,3440,0.2942,1,1928-06-12,Everton,club,1844
+11,Manchester,manchester,United Kingdom,1679,192,1740,3901,0.2996,1,1956-04-24,Manchester United,club,1843
+12,Glasgow,glasgow,United Kingdom,1277,52,1693,3764,0.2278,1,1929-06-11,Rangers,club,1845
 13,Budapest,budapest,Hungary,1241,90,1424,3345,0.2214,1,1952-03-04,Budapest Honvéd FC,club,1824
-14,Rhine-Ruhr,rhine-ruhr,Germany,1214,49,1295,4417,0.2166,3,1955-06-28,Rot-Weiß Essen,club,1835
-15,San Francisco-San Jose,san-francisco-san-jose,United States,1066,190,1190,2773,0.1902,1,2017-06-06,Golden State Warriors,nba,1910
-16,Los Angeles,los-angeles,United States,1065,115,1087,2927,0.19,1,1980-06-03,Los Angeles Lakers,nba,1899
+14,Rhine-Ruhr,rhine-ruhr,Germany,1214,49,1295,4419,0.2166,3,1955-06-28,Rot-Weiß Essen,club,1835
+15,San Francisco-San Jose,san-francisco-san-jose,United States,1067,190,1191,2774,0.1904,1,2017-06-06,Golden State Warriors,nba,1910
+16,Los Angeles,los-angeles,United States,1065,115,1087,2928,0.19,1,1980-06-03,Los Angeles Lakers,nba,1899
 17,Montreal,montreal,Canada,975,222,975,1694,0.174,1,1977-05-17,Montreal Canadiens,nhl,1862
 18,Washington-Baltimore,washington-baltimore,United States,877,195,937,2340,0.1565,1,1984-01-17,Washington Redskins,nfl,1857
 19,Philadelphia,philadelphia,United States,856,80,871,2044,0.1527,1,1981-01-20,Philadelphia 76ers,nba,1851
-20,Detroit,detroit,United States,808,81,842,2481,0.1442,1,1996-04-02,Detroit Red Wings,nhl,1844
-21,Chicago,chicago,United States,769,86,787,2393,0.1372,1,1996-06-11,Chicago Bulls,nba,1836
+20,Detroit,detroit,United States,808,81,842,2482,0.1442,1,1996-04-02,Detroit Red Wings,nhl,1844
+21,Chicago,chicago,United States,769,86,787,2394,0.1372,1,1996-06-11,Chicago Bulls,nba,1836
 22,Cleveland,cleveland,United States,646,78,664,1737,0.1153,1,1995-10-17,Cleveland Indians,mlb,1895
 23,Bologna,bologna,Italy,631,127,631,1281,0.1126,1,1939-06-13,Bologna,club,1836
 24,Pittsburgh,pittsburgh,United States,575,16,613,1508,0.1026,1,2006-02-07,Pittsburgh Steelers,nfl,1800
 25,St. Louis,st-louis,United States,602,60,613,1612,0.1074,1,1944-08-22,St. Louis Cardinals,mlb,1763
 26,Prague,prague,Czech Republic,550,0,572,2330,0.0981,2,1923-12-11,AC Sparta Praha,club,1689
 27,Leeds-Bradford,leeds-bradford,United Kingdom,552,80,552,1057,0.0985,1,1926-06-08,Huddersfield Town,club,1861
-28,Birmingham,birmingham,United Kingdom,523,42,536,1616,0.0933,1,1951-01-09,Wolverhampton Wanderers,club,1823
+28,Birmingham,birmingham,United Kingdom,523,42,536,1617,0.0933,1,1951-01-09,Wolverhampton Wanderers,club,1823
 29,Florence,florence,Italy,511,11,511,952,0.0912,1,1956-06-05,Fiorentina,club,1817
-30,Amsterdam,amsterdam,Netherlands,498,70,498,1312,0.0889,1,1973-06-05,Ajax,club,1783
+30,Amsterdam,amsterdam,Netherlands,498,70,498,1312,0.0888,1,1973-06-05,Ajax,club,1783
 31,Dallas,dallas,United States,479,61,479,1259,0.0855,1,1993-02-02,Dallas Cowboys,nfl,1810
 32,Rome,rome,Italy,427,28,475,1680,0.0762,1,1942-06-09,AS Roma,club,1733
 33,Green Bay,green-bay,United States,444,90,444,775,0.0792,1,1998-01-13,Green Bay Packers,nfl,1817
 34,Atlanta,atlanta,United States,423,57,439,842,0.0755,1,1993-10-12,Atlanta Braves,mlb,1878
-35,Milwaukee,milwaukee,United States,418,48,426,972,0.0746,1,1971-03-09,Milwaukee Bucks,nba,1839
-36,Paris,paris,France,363,1,363,828,0.0648,1,2026-08-18,Paris Saint-Germain,club,1760
+35,Milwaukee,milwaukee,United States,419,48,427,973,0.0748,1,1971-03-09,Milwaukee Bucks,nba,1839
+36,Paris,paris,France,364,1,364,829,0.0649,1,2026-08-18,Paris Saint-Germain,club,1760
 37,Hamburg,hamburg,Germany,354,7,354,1024,0.0632,2,1980-11-11,Hamburger SV,club,1735
 38,Houston,houston,United States,330,27,347,825,0.0589,1,2018-10-16,Houston Astros,mlb,1809
-39,Denver,denver,United States,325,40,327,957,0.058,1,2022-06-21,Colorado Avalanche,nhl,1856
+39,Denver,denver,United States,325,40,327,958,0.058,1,2022-06-21,Colorado Avalanche,nhl,1856
 40,Valencia,valencia,Spain,312,10,312,927,0.0557,1,2004-05-11,Valencia,club,1746
 41,Porto,porto,Portugal,309,4,309,956,0.0551,2,2011-05-03,FC Porto,club,1773
-42,San Antonio,san-antonio,United States,293,25,293,804,0.0523,1,2026-06-02,San Antonio Spurs,nba,1827
+42,San Antonio,san-antonio,United States,294,25,294,805,0.0525,1,2026-06-02,San Antonio Spurs,nba,1827
 43,Cincinnati,cincinnati,United States,290,52,290,787,0.0517,1,1975-10-21,Cincinnati Reds,mlb,1805
 44,Minneapolis,minneapolis,United States,280,5,285,983,0.05,2,1999-01-12,Minnesota Vikings,nfl,1774
-45,Seattle,seattle,United States,280,10,280,635,0.05,2,2001-10-09,Seattle Mariners,mlb,1805
+45,Seattle,seattle,United States,280,10,280,636,0.05,2,2001-10-09,Seattle Mariners,mlb,1805
 46,Miami,miami,United States,266,23,266,690,0.0475,1,1984-11-13,Miami Dolphins,nfl,1792
 47,Tampa,tampa,United States,236,17,262,654,0.0421,1,2019-04-09,Tampa Bay Lightning,nhl,1910
 48,Kansas City,kansas-city,United States,256,18,256,750,0.0457,2,2020-12-29,Kansas City Chiefs,nfl,1787
 49,Sunderland,sunderland,United Kingdom,251,0,251,532,0.0448,2,1936-06-09,Sunderland,club,1827
 50,Edmonton,edmonton,Canada,226,20,226,395,0.0403,2,1985-02-26,Edmonton Oilers,nhl,1749
 51,Toronto,toronto,Canada,214,4,214,804,0.0382,1,1987-09-29,Toronto Blue Jays,mlb,1754
-52,Lisbon,lisbon,Portugal,198,0,198,1043,0.0353,9,2014-04-29,Benfica,club,1713
+52,Lisbon,lisbon,Portugal,198,0,198,1044,0.0353,9,2014-04-29,Benfica,club,1713
 53,Belgrade,belgrade,Serbia,192,1,194,605,0.0343,4,1957-06-25,Red Star Belgrade,club,1707
 54,Stuttgart,stuttgart,Germany,186,0,186,972,0.0332,2,1946-10-01,VfB Stuttgart,club,1724
 55,Ottawa,ottawa,Canada,177,0,177,447,0.0316,2,1927-01-18,Ottawa Senators,nhl,1767
@@ -58,11 +58,11 @@ rank,metro,slug,country,weeks_top10,weeks_top1,team_weeks_top10,team_weeks_top25
 57,Bilbao,bilbao,Spain,174,0,174,779,0.031,4,1956-04-24,Atlético Bilbao,club,1763
 58,Edinburgh,edinburgh,United Kingdom,169,0,169,434,0.0302,3,1951-06-05,Hibernian,club,1735
 59,Sheffield,sheffield,United Kingdom,169,24,169,346,0.0302,1,1930-06-10,Sheffield Wednesday,club,1864
-60,Bremen,bremen,Germany,156,0,156,731,0.0278,5,1986-01-28,Werder Bremen,club,1698
-61,Buffalo,buffalo,United States,156,0,156,676,0.0278,3,2024-12-31,Buffalo Bills,nfl,1735
+60,Buffalo,buffalo,United States,157,0,157,677,0.028,5,2026-12-29,Buffalo Bills,nfl,1743
+61,Bremen,bremen,Germany,156,0,156,731,0.0278,5,1986-01-28,Werder Bremen,club,1698
 62,Genoa,genoa,Italy,149,0,149,767,0.0266,8,1990-11-20,Sampdoria,club,1698
 63,Seville,seville,Spain,149,1,149,685,0.0266,5,2007-05-29,Sevilla FC,club,1715
-64,Nuremberg,nuremberg,Germany,146,0,146,728,0.0261,3,1946-10-22,1. FC Nürnberg,club,1724
+64,Nuremberg,nuremberg,Germany,146,0,146,728,0.026,3,1946-10-22,1. FC Nürnberg,club,1724
 65,Blackburn-Burnley,blackburn-burnley,United Kingdom,140,33,140,256,0.025,1,1922-01-03,Burnley,club,1755
 66,Phoenix,phoenix,United States,135,2,135,580,0.0241,5,2022-03-29,Phoenix Suns,nba,1735
 67,Eindhoven,eindhoven,Netherlands,134,0,134,585,0.0239,5,1978-01-17,PSV Eindhoven,club,1709
@@ -83,7 +83,7 @@ rank,metro,slug,country,weeks_top10,weeks_top1,team_weeks_top10,team_weeks_top25
 82,Portland,portland,United States,79,0,79,203,0.0141,2,1978-03-07,Portland Trail Blazers,nba,1763
 83,Salt Lake City-Provo,salt-lake-city-provo,United States,75,0,75,345,0.0134,4,1997-06-10,Utah Jazz,nba,1718
 84,Naples,naples,Italy,66,0,66,732,0.0118,6,2023-03-28,SSC Napoli,club,1718
-85,Raleigh-Durham,raleigh-durham,United States,64,2,64,171,0.0114,1,2026-12-22,Carolina Hurricanes,nhl,1760
+85,Raleigh-Durham,raleigh-durham,United States,65,3,65,172,0.0116,1,2026-12-29,Carolina Hurricanes,nhl,1762
 86,Kaiserslautern,kaiserslautern,Germany,61,0,61,638,0.0109,4,1980-09-30,1. FC Kaiserslautern,club,1692
 87,Derby,derby,United Kingdom,59,1,59,410,0.0105,7,1949-05-10,Derby County,club,1679
 88,Parma,parma,Italy,56,0,56,296,0.01,8,1995-05-30,Parma,club,1688
@@ -109,7 +109,7 @@ rank,metro,slug,country,weeks_top10,weeks_top1,team_weeks_top10,team_weeks_top25
 108,Blackpool,blackpool,United Kingdom,15,0,15,133,0.0027,3,1951-04-03,Blackpool,club,1702
 109,Stoke-on-Trent,stoke-on-trent,United Kingdom,15,0,15,51,0.0027,5,1947-08-26,Stoke City,club,1657
 110,Novi Sad,novi-sad,Serbia,13,0,13,47,0.0023,11,1956-07-03,FK Vojvodina,club,1637
-111,Jacksonville,jacksonville,United States,12,0,12,40,0.0021,2,1999-12-21,Jacksonville Jaguars,nfl,1721
+111,Jacksonville,jacksonville,United States,12,0,12,41,0.0021,2,1999-12-21,Jacksonville Jaguars,nfl,1721
 112,Louisville,louisville,United States,12,0,12,69,0.0021,3,1972-02-22,Kentucky Colonels,nba,1741
 113,Rochester,rochester,United States,11,0,11,144,0.002,6,1949-03-15,Rochester Royals,nba,1671
 114,Split,split,Croatia,11,0,11,84,0.002,7,1952-03-11,Hajduk Split,club,1674

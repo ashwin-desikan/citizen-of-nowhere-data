@@ -18547,7 +18547,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2026,Baseball,Honkbal Hoofdklasse (Netherlands),honkbal-hoofdklasse-netherlands,Holland Series,Neptunus,Neptunus,Rotterdam,rotterdam-the-hague,,Netherlands,Domestic,4,false
 2026,2026,Baseball,International League,international-league,League championship,Rochester Red Wings,Rochester Red Wings,Rochester,rochester,,United States,Domestic,5,false
 2026,2026,Baseball,Japan Series,japan-series,Japan Series,Fukuoka SoftBank Hawks,Fukuoka SoftBank Hawks,Fukuoka,fukuoka,2026-10-28,Japan,Domestic,3,true
-2026,2026,Baseball,KBO (Korean Series),kbo-korean-series,Korean Series,Samsung Lions,Samsung Lions,Daegu,daegu,2026-11-08,South Korea,Domestic,3,false
+2026,2026,Baseball,KBO (Korean Series),kbo-korean-series,Korean Series,Samsung Lions,Samsung Lions,Daegu,daegu,2026-11-08,South Korea,Domestic,3,true
 2026,2026,Baseball,MLB,mlb,NL Champions,Milwaukee Brewers,Milwaukee Brewers,Milwaukee,milwaukee,2026-10-15,United States,Domestic,2,false
 2026,2026,Baseball,MLB,mlb,World Series Champions,Milwaukee Brewers,Milwaukee Brewers,Milwaukee,milwaukee,2026-10-28,United States,Domestic,2,true
 2026,2026,Baseball,MLB,mlb,AL Champions,Tampa Bay Rays,Tampa Bay Rays,Tampa,tampa,2026-10-19,United States,Domestic,2,false
