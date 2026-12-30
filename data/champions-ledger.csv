@@ -3399,7 +3399,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1952,1952,Baseball,Japan Series,japan-series,Japan Series,Yomiuri Giants,Yomiuri Giants,Tokyo,tokyo,1952-10-18,Japan,Domestic,3,false
 1952,1952,Baseball,MLB,mlb,NL Champions,Brooklyn Dodgers,Los Angeles Dodgers,New York,new-york,1952-09-28,United States,Domestic,1,false
 1952,1952,Baseball,MLB,mlb,AL Champions,New York Yankees,New York Yankees,New York,new-york,1952-09-28,United States,Domestic,1,false
-1952,1952,Baseball,MLB,mlb,World Series Champions,New York Yankees,New York Yankees,New York,new-york,1952-10-08,United States,Domestic,1,false
+1952,1952,Baseball,MLB,mlb,World Series Champions,New York Yankees,New York Yankees,New York,new-york,1952-10-07,United States,Domestic,1,false
 1952,1952,Baseball,Mexican League (LMB),mexican-league-lmb,LMB championship / Serie del Rey,Águila de Veracruz,Águila de Veracruz,Veracruz,veracruz,,Mexico,Domestic,4,false
 1952,1952-53,Baseball,Mexican Pacific League (LMP),mexican-pacific-league-lmp,Liga de la Costa del Pacífico,Venados de Mazatlán,Venados de Mazatlán,Mazatlán,mazatlan,,Mexico,Domestic,4,false
 1952,1952,Baseball,Midwest League,midwest-league,Midwest League championship,Decatur Commodores,Decatur Commodores,Decatur,decatur,,United States,Domestic,5,false
@@ -6904,7 +6904,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1976,1976,Baseball,International League,international-league,Governors' Cup,Syracuse Chiefs,Syracuse Chiefs,Syracuse,syracuse,,United States,Domestic,5,false
 1976,1976,Baseball,Japan Series,japan-series,Japan Series,Orix Buffaloes,Orix Buffaloes,Osaka-Kyoto-Kobe,osaka-kyoto-kobe,1976-11-02,Japan,Domestic,3,false
 1976,1976,Baseball,MLB,mlb,NL Champions,Cincinnati Reds,Cincinnati Reds,Cincinnati,cincinnati,1976-10-12,United States,Domestic,1,false
-1976,1976,Baseball,MLB,mlb,World Series Champions,Cincinnati Reds,Cincinnati Reds,Cincinnati,cincinnati,1976-10-20,United States,Domestic,1,false
+1976,1976,Baseball,MLB,mlb,World Series Champions,Cincinnati Reds,Cincinnati Reds,Cincinnati,cincinnati,1976-10-21,United States,Domestic,1,false
 1976,1976,Baseball,MLB,mlb,AL Champions,New York Yankees,New York Yankees,New York,new-york,1976-10-14,United States,Domestic,1,false
 1976,1976,Baseball,Mexican League (LMB),mexican-league-lmb,Serie del Rey,Diablos Rojos del México,Diablos Rojos del México,Mexico City,mexico-city,,Mexico,Domestic,4,false
 1976,1976-77,Baseball,Mexican Pacific League (LMP),mexican-pacific-league-lmp,Liga Mexicana del Pacífico,Venados de Mazatlán,Venados de Mazatlán,Mazatlán,mazatlan,,Mexico,Domestic,4,false
@@ -17495,7 +17495,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2022,2022,Baseball,Japan Series,japan-series,Japan Series,Orix Buffaloes,Orix Buffaloes,Osaka-Kyoto-Kobe,osaka-kyoto-kobe,2022-10-29,Japan,Domestic,3,false
 2022,2022,Baseball,KBO (Korean Series),kbo-korean-series,Korean Series,SSG Landers,SSG Landers,Incheon,seoul,2022-11-08,South Korea,Domestic,3,false
 2022,2022,Baseball,MLB,mlb,AL Champions,Houston Astros,Houston Astros,Houston,houston,2022-10-23,United States,Domestic,2,false
-2022,2022,Baseball,MLB,mlb,World Series Champions,Houston Astros,Houston Astros,Houston,houston,2022-11-04,United States,Domestic,2,false
+2022,2022,Baseball,MLB,mlb,World Series Champions,Houston Astros,Houston Astros,Houston,houston,2022-11-05,United States,Domestic,2,false
 2022,2022,Baseball,MLB,mlb,NL Champions,Philadelphia Phillies,Philadelphia Phillies,Philadelphia,philadelphia,2022-10-23,United States,Domestic,2,false
 2022,2022,Baseball,Mexican League (LMB),mexican-league-lmb,Serie del Rey,Leones de Yucatán,Leones de Yucatán,Mérida,merida,,Mexico,Domestic,4,false
 2022,2022-23,Baseball,Mexican Pacific League (LMP),mexican-pacific-league-lmp,Liga Mexicana del Pacífico,Cañeros de Los Mochis,Cañeros de Los Mochis,Los Mochis,los-mochis,,Mexico,Domestic,4,false
@@ -17752,7 +17752,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2023,2023,Baseball,KBO (Korean Series),kbo-korean-series,Korean Series,LG Twins,LG Twins,Seoul,seoul,2023-11-13,South Korea,Domestic,3,false
 2023,2023,Baseball,MLB,mlb,NL Champions,Arizona Diamondbacks,Arizona Diamondbacks,Phoenix,phoenix,2023-10-24,United States,Domestic,2,false
 2023,2023,Baseball,MLB,mlb,AL Champions,Texas Rangers,Texas Rangers,Dallas,dallas,2023-10-23,United States,Domestic,2,false
-2023,2023,Baseball,MLB,mlb,World Series Champions,Texas Rangers,Texas Rangers,Dallas,dallas,2023-11-04,United States,Domestic,2,false
+2023,2023,Baseball,MLB,mlb,World Series Champions,Texas Rangers,Texas Rangers,Dallas,dallas,2023-11-01,United States,Domestic,2,false
 2023,2023,Baseball,Mexican League (LMB),mexican-league-lmb,Serie del Rey,Pericos de Puebla,Pericos de Puebla,Puebla,puebla,,Mexico,Domestic,4,false
 2023,2023-24,Baseball,Mexican Pacific League (LMP),mexican-pacific-league-lmp,Liga Mexicana del Pacífico,Naranjeros de Hermosillo,Naranjeros de Hermosillo,Hermosillo,hermosillo,,Mexico,Domestic,4,false
 2023,2023,Baseball,Midwest League,midwest-league,Midwest League championship,Cedar Rapids Kernels,Cedar Rapids Kernels,Cedar Rapids,cedar-rapids,,United States,Domestic,5,false
@@ -18421,7 +18421,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2025,2025,Football,Moçambola,mocambola,Moçambola,União Desportiva de Songo,União Desportiva de Songo,,,2025-12-31,Mozambique,Domestic,4,false
 2025,2024-25,Football,Myanmar National League,myanmar-national-league,Myanmar National League,Shan United,Shan United,Taunggyi,taunggyi,2025-12-31,Myanmar,Domestic,4,false
 2025,2024-25,Football,Namibia Premiership,namibia-premiership,Namibia Premier League,African Stars,African Stars,,,2025-12-31,Namibia,Domestic,4,true
-2025,2025,Football,New Caledonia Super Ligue,new-caledonia-super-ligue,Super Ligue,Tiga Sports,Tiga Sports,,,2025-12-31,New Caledonia,Domestic,4,true
+2025,2025,Football,New Caledonia Super Ligue,new-caledonia-super-ligue,Super Ligue,Tiga Sports,Tiga Sports,,,2025-12-31,New Caledonia,Domestic,4,false
 2025,2025,Football,New Zealand National League,new-zealand-national-league,New Zealand National League,Auckland City,Auckland City,Auckland,auckland,2025-12-31,New Zealand,Domestic,4,true
 2025,2024-25,Football,Nigeria Premier Football League,nigeria-premier-football-league,Nigeria Premier Football League,Remo Stars FC,Remo Stars,Lagos,lagos,2025-12-31,Nigeria,Domestic,4,false
 2025,2024-25,Football,OFC Champions League,ofc-champions-league,OFC Champions League,Auckland City,Auckland City,Auckland,auckland,2025-04-12,Oceania,Continental,5,false
@@ -18671,6 +18671,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2025-26,Football,Mongolian Premier League,mongolian-premier-league,National Premier League,FC Ulaanbaatar,FC Ulaanbaatar,,,2026-07-06,Mongolia,Domestic,4,true
 2026,2026,Football,Moçambola,mocambola,Moçambola,Associação Black Bulls (Maputo),Associação Black Bulls (Maputo),Maputo,maputo,2026-11-29,Mozambique,Domestic,4,true
 2026,2025-26,Football,Myanmar National League,myanmar-national-league,Myanmar National League,Shan United,Shan United,Taunggyi,taunggyi,2026-03-18,Myanmar,Domestic,4,true
+2026,2026,Football,New Caledonia Super Ligue,new-caledonia-super-ligue,Super Ligue,AS Magenta,AS Magenta,Noumea,noumea,2026-10-25,New Caledonia,Domestic,4,true
 2026,2025-26,Football,Nigeria Premier Football League,nigeria-premier-football-league,Nigeria Premier Football League,Rangers International,Enugu Rangers,Enugu,enugu,2026-05-24,Nigeria,Domestic,4,true
 2026,2025-26,Football,OFC Champions League,ofc-champions-league,OFC Champions League,Auckland City,Auckland City,Auckland,auckland,2026-08-22,Oceania,Continental,5,true
 2026,2025-26,Football,Oman Professional League,oman-professional-league,Oman Professional League,Seeb,Seeb,,,2026-05-08,Oman,Domestic,4,true
