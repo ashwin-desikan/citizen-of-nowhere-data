@@ -447,35 +447,35 @@ season,week,date,team,elo,rank,change,record,seed
 2027,13,2026-12-27,Calgary Flames,1443.8,30,-1.1,15-20-0-4,false
 2027,13,2026-12-27,Chicago Blackhawks,1425.6,31,4.3,14-21-0-2,false
 2027,13,2026-12-27,Vancouver Canucks,1379.9,32,5.4,8-30-0-2,false
-2027,14,2027-01-03,Carolina Hurricanes,1628.6,1,6.8,30-6-0-3,false
-2027,14,2027-01-03,Colorado Avalanche,1578.6,2,2.7,23-10-0-5,false
+2027,14,2027-01-03,Carolina Hurricanes,1631,1,9.2,31-6-0-3,false
+2027,14,2027-01-03,Colorado Avalanche,1575.8,2,-0.1,23-11-0-5,false
 2027,14,2027-01-03,Edmonton Oilers,1562.1,3,1.1,29-9-0-4,false
 2027,14,2027-01-03,Minnesota Wild,1551.5,4,2,25-9-0-7,false
-2027,14,2027-01-03,Ottawa Senators,1542.6,5,4.2,24-11-0-5,false
-2027,14,2027-01-03,New Jersey Devils,1538.6,6,-4.9,27-14-0-0,false
-2027,14,2027-01-03,Washington Capitals,1538.3,7,7,22-15-0-0,false
-2027,14,2027-01-03,Dallas Stars,1538.1,8,-4.2,22-13-0-3,false
-2027,14,2027-01-03,Florida Panthers,1536,9,4.2,24-11-0-5,false
-2027,14,2027-01-03,Vegas Golden Knights,1531.7,10,2.1,21-9-0-11,false
-2027,14,2027-01-03,Buffalo Sabres,1530.2,11,-9.1,20-14-0-6,false
-2027,14,2027-01-03,Tampa Bay Lightning,1524.8,12,-6.1,20-14-0-6,false
-2027,14,2027-01-03,Montreal Canadiens,1523.6,13,-2.9,20-13-0-8,false
-2027,14,2027-01-03,St. Louis Blues,1512.3,14,-2.7,21-16-0-4,false
+2027,14,2027-01-03,Ottawa Senators,1545.9,5,7.5,25-11-0-5,false
+2027,14,2027-01-03,Washington Capitals,1544.4,6,13.1,23-15-0-0,false
+2027,14,2027-01-03,New Jersey Devils,1538.6,7,-4.9,27-14-0-0,false
+2027,14,2027-01-03,Florida Panthers,1536,8,4.2,24-11-0-5,false
+2027,14,2027-01-03,Dallas Stars,1535,9,-7.3,22-14-0-3,false
+2027,14,2027-01-03,Buffalo Sabres,1530.2,10,-9.1,20-14-0-6,false
+2027,14,2027-01-03,Montreal Canadiens,1528.7,11,2.2,21-13-0-8,false
+2027,14,2027-01-03,Vegas Golden Knights,1527.2,12,-2.4,21-10-0-11,false
+2027,14,2027-01-03,Tampa Bay Lightning,1519.7,13,-11.2,20-15-0-6,false
+2027,14,2027-01-03,St. Louis Blues,1516.7,14,1.7,22-16-0-4,false
 2027,14,2027-01-03,Boston Bruins,1509,15,-4.4,21-18-0-1,false
 2027,14,2027-01-03,Nashville Predators,1508.1,16,0.9,21-10-0-9,false
-2027,14,2027-01-03,Utah Mammoth,1502.6,17,4.9,21-15-0-5,false
-2027,14,2027-01-03,Winnipeg Jets,1498.3,18,-7.2,20-16-0-5,false
-2027,14,2027-01-03,Columbus Blue Jackets,1495.4,19,2.9,19-18-0-2,false
-2027,14,2027-01-03,New York Rangers,1493,20,1.8,21-16-0-3,false
+2027,14,2027-01-03,Utah Mammoth,1505.4,17,7.7,22-15-0-5,false
+2027,14,2027-01-03,New York Rangers,1496.1,18,4.8,22-16-0-3,false
+2027,14,2027-01-03,Winnipeg Jets,1493.3,19,-12.1,20-17-0-5,false
+2027,14,2027-01-03,Columbus Blue Jackets,1489.3,20,-3.2,19-19-0-2,false
 2027,14,2027-01-03,Los Angeles Kings,1488.6,21,3.5,18-17-0-3,false
 2027,14,2027-01-03,New York Islanders,1488.2,22,-3.6,19-14-0-7,false
 2027,14,2027-01-03,Philadelphia Flyers,1481.2,23,-3.7,15-19-0-7,false
-2027,14,2027-01-03,Pittsburgh Penguins,1479.5,24,-3.5,15-21-0-3,false
-2027,14,2027-01-03,Anaheim Ducks,1477.5,25,-5.7,19-19-0-3,false
-2027,14,2027-01-03,Detroit Red Wings,1477.4,26,5.1,15-20-0-5,false
+2027,14,2027-01-03,Anaheim Ducks,1477.5,24,-5.7,19-19-0-3,false
+2027,14,2027-01-03,Pittsburgh Penguins,1476.2,25,-6.8,15-22-0-3,false
+2027,14,2027-01-03,Detroit Red Wings,1475,26,2.8,15-21-0-5,false
 2027,14,2027-01-03,San Jose Sharks,1460.3,27,2.8,21-19-0-3,false
 2027,14,2027-01-03,Seattle Kraken,1459.4,28,-0.3,16-15-0-7,false
-2027,14,2027-01-03,Toronto Maple Leafs,1449.8,29,4.1,13-22-0-7,false
-2027,14,2027-01-03,Calgary Flames,1448.2,30,4.4,16-20-0-4,false
+2027,14,2027-01-03,Calgary Flames,1453.1,29,9.3,17-20-0-4,false
+2027,14,2027-01-03,Toronto Maple Leafs,1449.8,30,4.1,13-22-0-7,false
 2027,14,2027-01-03,Chicago Blackhawks,1421.5,31,-4.1,14-22-0-2,false
 2027,14,2027-01-03,Vancouver Canucks,1382.1,32,2.2,9-31-0-2,false
