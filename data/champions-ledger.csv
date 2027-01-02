@@ -1679,6 +1679,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1927,1927,Football,Thai League 1,thai-league-1,Yai Cup,Kong Dern Rot,Kong Dern Rot,,,1927-12-31,Thailand,Domestic,4,false
 1927,1926-27,Football,Tunisian Ligue Professionnelle 1,tunisian-ligue-professionnelle-1,Championnat de Tunisie (French protectorate),Stade Gaulois,Stade Gaulois,,,1927-12-31,Tunisia,Domestic,4,false
 1927,1927,Golf,PGA Championship,pga-championship,PGA Championship,Walter Hagen,Walter Hagen,,,1927-11-05,World,International,3,false
+1927,1927,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1927-06-04,World,International,3,false
 1927,1927,Golf,The Open Championship,the-open-championship,The Open Championship,Bobby Jones,Bobby Jones,,,1927-07-15,World,International,3,false
 1927,1927,Golf,US Open Championship,us-open-championship,US Open Championship,Tommy Armour,Tommy Armour,,,1927-06-17,World,International,3,false
 1927,1926–27,Hockey,ICE Hockey League,ice-hockey-league,ICE Hockey League,Wiener EV,Wiener EV,Vienna,vienna,1927-04-30,Austria,Domestic,4,false
@@ -1820,6 +1821,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1929,1929,Football,Thai League 1,thai-league-1,Yai Cup,Suankularb Wittayalai School,Suankularb Wittayalai School,,,1929-12-31,Thailand,Domestic,4,false
 1929,1928-29,Football,Tunisian Ligue Professionnelle 1,tunisian-ligue-professionnelle-1,Championnat de Tunisie (French protectorate),Avant Garde,Avant Garde,,,1929-12-31,Tunisia,Domestic,4,false
 1929,1929,Golf,PGA Championship,pga-championship,PGA Championship,Leo Diegel,Leo Diegel,,,1929-12-07,World,International,3,false
+1929,1929,Golf,Ryder Cup,ryder-cup,Ryder Cup,Great Britain,Great Britain,,,1929-04-27,World,International,3,false
 1929,1929,Golf,The Open Championship,the-open-championship,The Open Championship,Walter Hagen,Walter Hagen,,,1929-05-10,World,International,3,false
 1929,1929,Golf,US Open Championship,us-open-championship,US Open Championship,Bobby Jones,Bobby Jones,,,1929-06-30,World,International,3,false
 1929,1928–29,Hockey,ICE Hockey League,ice-hockey-league,ICE Hockey League,Wiener EV,Wiener EV,Vienna,vienna,1929-04-30,Austria,Domestic,4,false
@@ -1947,6 +1949,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1931,1931,Football,Thai League 1,thai-league-1,Yai Cup,Thailand Post,Thailand Post,,,1931-12-31,Thailand,Domestic,4,false
 1931,1930-31,Football,Tunisian Ligue Professionnelle 1,tunisian-ligue-professionnelle-1,Championnat de Tunisie (French protectorate),US Tunisienne,US Tunisienne,,,1931-12-31,Tunisia,Domestic,4,false
 1931,1931,Golf,PGA Championship,pga-championship,PGA Championship,Tom Creavy,Tom Creavy,,,1931-09-19,World,International,3,false
+1931,1931,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1931-06-27,World,International,3,false
 1931,1931,Golf,The Open Championship,the-open-championship,The Open Championship,Tommy Armour,Tommy Armour,,,1931-06-05,World,International,3,false
 1931,1931,Golf,US Open Championship,us-open-championship,US Open Championship,Billy Burke,Billy Burke,,,1931-07-06,World,International,3,false
 1931,1930–31,Hockey,ICE Hockey League,ice-hockey-league,ICE Hockey League,Wiener EV,Wiener EV,Vienna,vienna,1931-04-30,Austria,Domestic,4,false
@@ -2090,6 +2093,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1933,1933,Football,Somali First Division,somali-first-division,Italian Somaliland championship,Comando Marina,Comando Marina,,,1933-12-31,Somalia,Domestic,4,false
 1933,1932-33,Football,Tunisian Ligue Professionnelle 1,tunisian-ligue-professionnelle-1,Championnat de Tunisie (French protectorate),US Tunisienne,US Tunisienne,,,1933-12-31,Tunisia,Domestic,4,false
 1933,1933,Golf,PGA Championship,pga-championship,PGA Championship,Gene Sarazen,Gene Sarazen,,,1933-08-13,World,International,3,false
+1933,1933,Golf,Ryder Cup,ryder-cup,Ryder Cup,Great Britain,Great Britain,,,1933-06-26,World,International,3,false
 1933,1933,Golf,The Open Championship,the-open-championship,The Open Championship,Denny Shute,Denny Shute,,,1933-07-08,World,International,3,false
 1933,1933,Golf,US Open Championship,us-open-championship,US Open Championship,Johnny Goodman,Johnny Goodman,,,1933-06-10,World,International,3,false
 1933,1932–33,Hockey,ICE Hockey League,ice-hockey-league,ICE Hockey League,Wiener EV,Wiener EV,Vienna,vienna,1933-04-30,Austria,Domestic,4,false
@@ -2230,6 +2234,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1935,1934-35,Football,Tunisian Ligue Professionnelle 1,tunisian-ligue-professionnelle-1,Championnat de Tunisie (French protectorate),Italia,Italia,,,1935-12-31,Tunisia,Domestic,4,false
 1935,1935,Golf,Masters Tournament,masters-tournament,Masters Tournament,Gene Sarazen,Gene Sarazen,,,1935-04-08,World,International,2,false
 1935,1935,Golf,PGA Championship,pga-championship,PGA Championship,Johnny Revolta,Johnny Revolta,,,1935-10-23,World,International,3,false
+1935,1935,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1935-09-29,World,International,3,false
 1935,1935,Golf,The Open Championship,the-open-championship,The Open Championship,Alf Perry,Alf Perry,,,1935-06-28,World,International,3,false
 1935,1935,Golf,US Open Championship,us-open-championship,US Open Championship,Sam Parks Jr.,Sam Parks Jr.,,,1935-06-08,World,International,3,false
 1935,1934–35,Hockey,ICE Hockey League,ice-hockey-league,ICE Hockey League,EC KAC Klagenfurter,EC KAC,Klagenfurt,klagenfurt,1935-04-30,Austria,Domestic,4,false
@@ -2395,6 +2400,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1937,1937,Golf,Masters Tournament,masters-tournament,Masters Tournament,Byron Nelson,Byron Nelson,,,1937-04-04,World,International,2,false
 1937,1937,Golf,PGA Championship,pga-championship,PGA Championship,Denny Shute,Denny Shute,,,1937-05-30,World,International,3,false
 1937,1937,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Harry Cooper,Harry Cooper,,,1937-12-25,World,International,3,false
+1937,1937,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1937-06-30,World,International,3,false
 1937,1937,Golf,The Open Championship,the-open-championship,The Open Championship,Henry Cotton,Henry Cotton,,,1937-07-09,World,International,3,false
 1937,1937,Golf,US Open Championship,us-open-championship,US Open Championship,Ralph Guldahl,Ralph Guldahl,,,1937-06-12,World,International,3,false
 1937,1936–37,Hockey,ICE Hockey League,ice-hockey-league,ICE Hockey League,Wiener EV,Wiener EV,Vienna,vienna,1937-04-30,Austria,Domestic,4,false
@@ -3030,6 +3036,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1947,1947,Golf,Masters Tournament,masters-tournament,Masters Tournament,Jimmy Demaret,Jimmy Demaret,,,1947-04-06,World,International,2,false
 1947,1947,Golf,PGA Championship,pga-championship,PGA Championship,Jim Ferrier,Jim Ferrier,,,1947-06-24,World,International,3,false
 1947,1947,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Jimmy Demaret,Jimmy Demaret,,,1947-12-14,World,International,3,false
+1947,1947,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1947-11-02,World,International,3,false
 1947,1947,Golf,The Open Championship,the-open-championship,The Open Championship,Fred Daly,Fred Daly,,,1947-07-04,World,International,3,false
 1947,1947,Golf,US Open Championship,us-open-championship,US Open Championship,Lew Worsham,Lew Worsham,,,1947-06-15,World,International,3,false
 1947,1946–47,Hockey,ICE Hockey League,ice-hockey-league,ICE Hockey League,Wiener EV,Wiener EV,Vienna,vienna,1947-04-30,Austria,Domestic,4,false
@@ -3245,6 +3252,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1949,1949,Golf,Masters Tournament,masters-tournament,Masters Tournament,Sam Snead,Sam Snead,,,1949-04-10,World,International,2,false
 1949,1949,Golf,PGA Championship,pga-championship,PGA Championship,Sam Snead,Sam Snead,,,1949-05-31,World,International,3,false
 1949,1949,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Sam Snead,Sam Snead,,,1949-12-12,World,International,3,false
+1949,1949,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1949-09-17,World,International,3,false
 1949,1949,Golf,The Open Championship,the-open-championship,The Open Championship,Bobby Locke,Bobby Locke,,,1949-07-09,World,International,3,false
 1949,1949,Golf,US Open Championship,us-open-championship,US Open Championship,Cary Middlecoff,Cary Middlecoff,,,1949-06-11,World,International,3,false
 1949,1949,Hockey,Frozen Four,frozen-four,Frozen Four,Boston College,Boston College,Boston,boston,1949-03-19,United States,Domestic,5,false
@@ -3472,6 +3480,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1951,1951,Golf,Masters Tournament,masters-tournament,Masters Tournament,Ben Hogan,Ben Hogan,,,1951-04-08,World,International,2,false
 1951,1951,Golf,PGA Championship,pga-championship,PGA Championship,Sam Snead,Sam Snead,,,1951-07-03,World,International,3,false
 1951,1951,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Lloyd Mangrum,Lloyd Mangrum,,,1951-12-09,World,International,3,false
+1951,1951,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1951-11-04,World,International,3,false
 1951,1951,Golf,The Open Championship,the-open-championship,The Open Championship,Max Faulkner,Max Faulkner,,,1951-07-06,World,International,3,false
 1951,1951,Golf,US Open Championship,us-open-championship,US Open Championship,Ben Hogan,Ben Hogan,,,1951-06-16,World,International,3,false
 1951,1950–51,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,SV Polizei Hamburg,SV Polizei Hamburg,Hamburg,hamburg,1951-02-11,Germany,Domestic,4,false
@@ -3719,6 +3728,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1953,1953,Golf,Masters Tournament,masters-tournament,Masters Tournament,Ben Hogan,Ben Hogan,,,1953-04-12,World,International,2,false
 1953,1953,Golf,PGA Championship,pga-championship,PGA Championship,Walter Burkemo,Walter Burkemo,,,1953-07-07,World,International,3,false
 1953,1953,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Lew Worsham,Lew Worsham,,,1953-12-13,World,International,3,false
+1953,1953,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1953-10-03,World,International,3,false
 1953,1953,Golf,The Open Championship,the-open-championship,The Open Championship,Ben Hogan,Ben Hogan,,,1953-07-10,World,International,3,false
 1953,1953,Golf,US Open Championship,us-open-championship,US Open Championship,Ben Hogan,Ben Hogan,,,1953-06-13,World,International,3,false
 1953,1952–53,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,SV Polizei Hamburg,SV Polizei Hamburg,Hamburg,hamburg,1953-02-22,Germany,Domestic,4,false
@@ -3971,6 +3981,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1955,1955,Golf,Masters Tournament,masters-tournament,Masters Tournament,Cary Middlecoff,Cary Middlecoff,,,1955-04-10,World,International,2,false
 1955,1955,Golf,PGA Championship,pga-championship,PGA Championship,Doug Ford,Doug Ford,,,1955-07-26,World,International,3,false
 1955,1955,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Julius Boros,Julius Boros,,,1955-12-18,World,International,3,false
+1955,1955,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1955-11-06,World,International,3,false
 1955,1955,Golf,The Open Championship,the-open-championship,The Open Championship,Peter Thomson,Peter Thomson,,,1955-07-08,World,International,3,false
 1955,1955,Golf,US Open Championship,us-open-championship,US Open Championship,Jack Fleck,Jack Fleck,,,1955-06-19,World,International,3,false
 1955,1954–55,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,Frisch Auf Göppingen,Frisch Auf Göppingen,Stuttgart,stuttgart,1955-02-27,Germany,Domestic,4,false
@@ -4246,6 +4257,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1957,1957,Golf,Masters Tournament,masters-tournament,Masters Tournament,Doug Ford,Doug Ford,,,1957-04-07,World,International,2,false
 1957,1957,Golf,PGA Championship,pga-championship,PGA Championship,Lionel Hebert,Lionel Hebert,,,1957-07-21,World,International,3,false
 1957,1957,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Dick Mayer,Dick Mayer,,,1957-12-15,World,International,3,false
+1957,1957,Golf,Ryder Cup,ryder-cup,Ryder Cup,Great Britain,Great Britain,,,1957-10-05,World,International,3,false
 1957,1957,Golf,The Open Championship,the-open-championship,The Open Championship,Bobby Locke,Bobby Locke,,,1957-07-05,World,International,3,false
 1957,1957,Golf,US Open Championship,us-open-championship,US Open Championship,Dick Mayer,Dick Mayer,,,1957-06-16,World,International,3,false
 1957,1956–57,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,THW Kiel,THW Kiel,Kiel,kiel,1957-03-10,Germany,Domestic,4,false
@@ -4510,6 +4522,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1959,1959,Golf,Masters Tournament,masters-tournament,Masters Tournament,Art Wall Jr.,Art Wall Jr.,,,1959-04-05,World,International,2,false
 1959,1959,Golf,PGA Championship,pga-championship,PGA Championship,Bob Rosburg,Bob Rosburg,,,1959-08-02,World,International,3,false
 1959,1959,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Art Wall Jr.,Art Wall Jr.,,,1959-12-06,World,International,3,false
+1959,1959,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1959-11-07,World,International,3,false
 1959,1959,Golf,The Open Championship,the-open-championship,The Open Championship,Gary Player,Gary Player,,,1959-07-03,World,International,3,false
 1959,1959,Golf,US Open Championship,us-open-championship,US Open Championship,Billy Casper,Billy Casper,,,1959-06-14,World,International,3,false
 1959,1958–59,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,Frisch Auf Göppingen,Frisch Auf Göppingen,Stuttgart,stuttgart,1959-03-08,Germany,Domestic,4,false
@@ -4808,6 +4821,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1961,1961,Golf,Masters Tournament,masters-tournament,Masters Tournament,Gary Player,Gary Player,,,1961-04-10,World,International,2,false
 1961,1961,Golf,PGA Championship,pga-championship,PGA Championship,Jerry Barber,Jerry Barber,,,1961-07-31,World,International,3,false
 1961,1961,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Gary Player,Gary Player,,,1961-12-10,World,International,3,false
+1961,1961,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1961-10-14,World,International,3,false
 1961,1961,Golf,The Open Championship,the-open-championship,The Open Championship,Arnold Palmer,Arnold Palmer,,,1961-07-15,World,International,3,false
 1961,1961,Golf,US Open Championship,us-open-championship,US Open Championship,Gene Littler,Gene Littler,,,1961-06-17,World,International,3,false
 1961,1960–61,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,Frisch Auf Göppingen,Frisch Auf Göppingen,Stuttgart,stuttgart,1961-03-26,Germany,Domestic,4,false
@@ -5108,6 +5122,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1963,1963,Golf,Masters Tournament,masters-tournament,Masters Tournament,Jack Nicklaus,Jack Nicklaus,,,1963-04-07,World,International,2,false
 1963,1963,Golf,PGA Championship,pga-championship,PGA Championship,Jack Nicklaus,Jack Nicklaus,,,1963-07-21,World,International,3,false
 1963,1963,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Arnold Palmer,Arnold Palmer,,,1963-11-24,World,International,3,false
+1963,1963,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1963-10-13,World,International,3,false
 1963,1963,Golf,The Open Championship,the-open-championship,The Open Championship,Bob Charles,Bob Charles,,,1963-07-13,World,International,3,false
 1963,1963,Golf,US Open Championship,us-open-championship,US Open Championship,Julius Boros,Julius Boros,,,1963-06-23,World,International,3,false
 1963,1962–63,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,THW Kiel,THW Kiel,Kiel,kiel,1963-02-17,Germany,Domestic,4,false
@@ -5441,6 +5456,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1965,1965,Golf,Masters Tournament,masters-tournament,Masters Tournament,Jack Nicklaus,Jack Nicklaus,,,1965-04-11,World,International,2,false
 1965,1965,Golf,PGA Championship,pga-championship,PGA Championship,Dave Marr,Dave Marr,,,1965-08-15,World,International,3,false
 1965,1965,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Jack Nicklaus,Jack Nicklaus,,,1965-11-28,World,International,3,false
+1965,1965,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1965-10-09,World,International,3,false
 1965,1965,Golf,The Open Championship,the-open-championship,The Open Championship,Peter Thomson,Peter Thomson,,,1965-07-09,World,International,3,false
 1965,1965,Golf,US Open Championship,us-open-championship,US Open Championship,Gary Player,Gary Player,,,1965-06-21,World,International,3,false
 1965,1964–65,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,Frisch Auf Göppingen,Frisch Auf Göppingen,Stuttgart,stuttgart,1965-03-14,Germany,Domestic,4,false
@@ -5763,6 +5779,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1967,1967,Golf,Masters Tournament,masters-tournament,Masters Tournament,Gay Brewer,Gay Brewer,,,1967-04-09,World,International,2,false
 1967,1967,Golf,PGA Championship,pga-championship,PGA Championship,Don January,Don January,,,1967-07-24,World,International,3,false
 1967,1967,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Jack Nicklaus,Jack Nicklaus,,,1967-12-03,World,International,3,false
+1967,1967,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1967-10-22,World,International,3,false
 1967,1967,Golf,The Open Championship,the-open-championship,The Open Championship,Roberto De Vicenzo,Roberto De Vicenzo,,,1967-07-15,World,International,3,false
 1967,1967,Golf,US Open Championship,us-open-championship,US Open Championship,Jack Nicklaus,Jack Nicklaus,,,1967-06-18,World,International,3,false
 1967,1966–67,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,VfL Gummersbach,VfL Gummersbach,Gummersbach,gummersbach,1967-03-25,Germany,Domestic,4,false
@@ -6115,6 +6132,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1969,1969,Golf,Masters Tournament,masters-tournament,Masters Tournament,George Archer,George Archer,,,1969-04-13,World,International,2,false
 1969,1969,Golf,PGA Championship,pga-championship,PGA Championship,Raymond Floyd,Raymond Floyd,,,1969-08-17,World,International,3,false
 1969,1969,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Frank Beard,Frank Beard,,,1969-12-07,World,International,3,false
+1969,1969,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1969-09-20,World,International,3,false
 1969,1969,Golf,The Open Championship,the-open-championship,The Open Championship,Tony Jacklin,Tony Jacklin,,,1969-07-12,World,International,3,false
 1969,1969,Golf,US Open Championship,us-open-championship,US Open Championship,Orville Moody,Orville Moody,,,1969-06-15,World,International,3,false
 1969,1968–69,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,VfL Gummersbach,VfL Gummersbach,Gummersbach,gummersbach,1969-03-22,Germany,Domestic,4,false
@@ -6470,6 +6488,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1971,1971,Golf,Masters Tournament,masters-tournament,Masters Tournament,Charles Coody,Charles Coody,,,1971-04-11,World,International,2,false
 1971,1971,Golf,PGA Championship,pga-championship,PGA Championship,Jack Nicklaus,Jack Nicklaus,,,1971-02-28,World,International,3,false
 1971,1971,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Jack Nicklaus,Jack Nicklaus,,,1971-12-12,World,International,3,false
+1971,1971,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1971-09-18,World,International,3,false
 1971,1971,Golf,The Open Championship,the-open-championship,The Open Championship,Lee Trevino,Lee Trevino,,,1971-07-10,World,International,3,false
 1971,1971,Golf,US Open Championship,us-open-championship,US Open Championship,Lee Trevino,Lee Trevino,,,1971-06-21,World,International,3,false
 1971,1970–71,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,Grün-Weiß Dankersen,GWD Minden,Minden,minden,1971-03-07,Germany,Domestic,4,false
@@ -6839,6 +6858,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1973,1973,Golf,Masters Tournament,masters-tournament,Masters Tournament,Tommy Aaron,Tommy Aaron,,,1973-04-09,World,International,2,false
 1973,1973,Golf,PGA Championship,pga-championship,PGA Championship,Jack Nicklaus,Jack Nicklaus,,,1973-08-12,World,International,3,false
 1973,1973,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Jack Nicklaus,Jack Nicklaus,,,1973-11-03,World,International,3,false
+1973,1973,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1973-09-22,World,International,3,false
 1973,1973,Golf,The Open Championship,the-open-championship,The Open Championship,Tom Weiskopf,Tom Weiskopf,,,1973-07-14,World,International,3,false
 1973,1973,Golf,US Open Championship,us-open-championship,US Open Championship,Johnny Miller,Johnny Miller,,,1973-06-17,World,International,3,false
 1973,1972–73,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,VfL Gummersbach,VfL Gummersbach,Gummersbach,gummersbach,1973-03-10,Germany,Domestic,4,false
@@ -6883,6 +6903,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1973,1973,Tennis,Wimbledon Men's,wimbledon-mens,Wimbledon Men's,Jan Kodeš,Jan Kodeš,,,1973-07-08,World,International,2,false
 1973,1973,Tennis,Wimbledon Women's,wimbledon-womens,Wimbledon Women's,Billie Jean Moffitt King,Billie Jean Moffitt King,,,1973-07-07,World,International,2,false
 1973,1972–73,Volleyball,SuperLega,superlega,SuperLega,Ruini Firenze,Ruini Firenze,Florence,florence,,Italy,Domestic,4,false
+1973,1973,W Cricket,Women's Cricket World Cup,womens-cricket-world-cup,Women's Cricket World Cup,England,England,,,,World,International,2,false
 1974,1974,American Football,College Football,college-football,National Champions,Oklahoma,Oklahoma,Oklahoma City,oklahoma-city,1974-11-30,United States,Domestic,2,false
 1974,1974,American Football,College Football,college-football,National Champions,USC,USC,Los Angeles,los-angeles,1975-01-01,United States,Domestic,2,false
 1974,1974,American Football,NFL,nfl,Super Bowl Champions,Pittsburgh Steelers,Pittsburgh Steelers,Pittsburgh,pittsburgh,1975-01-12,United States,Domestic,0,false
@@ -7204,6 +7225,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1975,1975,Golf,Masters Tournament,masters-tournament,Masters Tournament,Jack Nicklaus,Jack Nicklaus,,,1975-04-13,World,International,2,false
 1975,1975,Golf,PGA Championship,pga-championship,PGA Championship,Jack Nicklaus,Jack Nicklaus,,,1975-08-10,World,International,3,false
 1975,1975,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Jack Nicklaus,Jack Nicklaus,,,1975-10-26,World,International,3,false
+1975,1975,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1975-09-21,World,International,3,false
 1975,1975,Golf,The Open Championship,the-open-championship,The Open Championship,Tom Watson,Tom Watson,,,1975-07-13,World,International,3,false
 1975,1975,Golf,US Open Championship,us-open-championship,US Open Championship,Lou Graham,Lou Graham,,,1975-06-23,World,International,3,false
 1975,1974–75,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,VfL Gummersbach,VfL Gummersbach,Gummersbach,gummersbach,1975-05-03,Germany,Domestic,4,false
@@ -7587,6 +7609,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1977,1977,Golf,Masters Tournament,masters-tournament,Masters Tournament,Tom Watson,Tom Watson,,,1977-04-10,World,International,2,false
 1977,1977,Golf,PGA Championship,pga-championship,PGA Championship,Lanny Wadkins,Lanny Wadkins,,,1977-08-14,World,International,3,false
 1977,1977,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Tom Watson,Tom Watson,,,1977-11-06,World,International,3,false
+1977,1977,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1977-09-17,World,International,3,false
 1977,1977,Golf,The Open Championship,the-open-championship,The Open Championship,Tom Watson,Tom Watson,,,1977-07-09,World,International,3,false
 1977,1977,Golf,US Open Championship,us-open-championship,US Open Championship,Hubert Green,Hubert Green,,,1977-06-19,World,International,3,false
 1977,1976–77,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,Grün-Weiß Dankersen,GWD Minden,Minden,minden,1977-05-15,Germany,Domestic,4,false
@@ -7829,6 +7852,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1978,1978,Tennis,Wimbledon Women's,wimbledon-womens,Wimbledon Women's,Martina Navratilova,Martina Navratilova,,,1978-07-07,World,International,2,false
 1978,1978,Volleyball,FIVB World Championship,fivb-world-championship,FIVB World Championship,Soviet Union,Russia,,,1978-10-01,World,International,4,false
 1978,1977–78,Volleyball,SuperLega,superlega,SuperLega,Paoletti Catania,Paoletti Catania,Catania,catania,,Italy,Domestic,4,false
+1978,1978,W Cricket,Women's Cricket World Cup,womens-cricket-world-cup,Women's Cricket World Cup,Australia,Australia,,,,World,International,2,false
 1979,1979,American Football,College Football,college-football,National Champions,Alabama,Alabama,Tuscaloosa,tuscaloosa,1980-01-01,United States,Domestic,2,false
 1979,1979,American Football,NFL,nfl,Super Bowl Champions,Pittsburgh Steelers,Pittsburgh Steelers,Pittsburgh,pittsburgh,1980-01-20,United States,Domestic,0,false
 1979,1979,Aussie Rules,AFL,afl,VFL Premiership,Carlton,Carlton,Melbourne,melbourne,1979-09-29,Australia,Domestic,2,false
@@ -7978,6 +8002,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1979,1979,Golf,Masters Tournament,masters-tournament,Masters Tournament,Fuzzy Zoeller,Fuzzy Zoeller,,,1979-04-15,World,International,2,false
 1979,1979,Golf,PGA Championship,pga-championship,PGA Championship,David Graham,David Graham,,,1979-08-05,World,International,3,false
 1979,1979,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Tom Watson,Tom Watson,,,1979-10-28,World,International,3,false
+1979,1979,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1979-09-16,World,International,3,false
 1979,1979,Golf,The Open Championship,the-open-championship,The Open Championship,Seve Ballesteros,Seve Ballesteros,,,1979-07-21,World,International,3,false
 1979,1979,Golf,US Open Championship,us-open-championship,US Open Championship,Hale Irwin,Hale Irwin,,,1979-06-17,World,International,3,false
 1979,1978–79,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,TV Großwallstadt,TV Großwallstadt,Frankfurt,frankfurt,1979-05-26,Germany,Domestic,4,false
@@ -8398,6 +8423,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1981,1981,Golf,Masters Tournament,masters-tournament,Masters Tournament,Tom Watson,Tom Watson,,,1981-04-12,World,International,2,false
 1981,1981,Golf,PGA Championship,pga-championship,PGA Championship,Larry Nelson,Larry Nelson,,,1981-08-09,World,International,3,false
 1981,1981,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Tom Kite,Tom Kite,,,1981-10-25,World,International,3,false
+1981,1981,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1981-09-20,World,International,3,false
 1981,1981,Golf,The Open Championship,the-open-championship,The Open Championship,Bill Rogers,Bill Rogers,,,1981-07-19,World,International,3,false
 1981,1981,Golf,US Open Championship,us-open-championship,US Open Championship,David Graham,David Graham,,,1981-06-21,World,International,3,false
 1981,1980–81,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,TV Großwallstadt,TV Großwallstadt,Frankfurt,frankfurt,1981-05-23,Germany,Domestic,4,false
@@ -8648,6 +8674,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1982,1982,Volleyball,FIVB World Championship,fivb-world-championship,FIVB World Championship,Soviet Union,Russia,,,1982-10-15,World,International,4,false
 1982,1981–82,Volleyball,SuperLega,superlega,SuperLega,Santal Parma,Pallavolo Parma,Parma,parma,,Italy,Domestic,4,false
 1982,1982,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,Louisiana Tech (W),Louisiana Tech (W),Monroe,monroe,1982-03-28,United States,Domestic,4,false
+1982,1982,W Cricket,Women's Cricket World Cup,womens-cricket-world-cup,Women's Cricket World Cup,Australia,Australia,,,1982-02-07,World,International,2,false
 1983,1983,American Football,College Football,college-football,National Champions,Miami (FL),Miami (FL),Miami,miami,1984-01-02,United States,Domestic,2,false
 1983,1983,American Football,NFL,nfl,Super Bowl Champions,Los Angeles Raiders,Las Vegas Raiders,Los Angeles,los-angeles,1984-01-22,United States,Domestic,0,false
 1983,1983,American Football,USFL (1983-85),usfl-1983-85,,Michigan Panthers,Michigan Panthers,Detroit,detroit,1983-07-17,United States,Domestic,1,false
@@ -8819,6 +8846,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1983,1983,Golf,Masters Tournament,masters-tournament,Masters Tournament,Seve Ballesteros,Seve Ballesteros,,,1983-04-11,World,International,2,false
 1983,1983,Golf,PGA Championship,pga-championship,PGA Championship,Hal Sutton,Hal Sutton,,,1983-08-07,World,International,3,false
 1983,1983,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Hal Sutton,Hal Sutton,,,1983-10-30,World,International,3,false
+1983,1983,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1983-10-16,World,International,3,false
 1983,1983,Golf,The Open Championship,the-open-championship,The Open Championship,Tom Watson,Tom Watson,,,1983-07-17,World,International,3,false
 1983,1983,Golf,US Open Championship,us-open-championship,US Open Championship,Larry Nelson,Larry Nelson,,,1983-06-20,World,International,3,false
 1983,1982–83,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,VfL Gummersbach,VfL Gummersbach,Gummersbach,gummersbach,1983-06-04,Germany,Domestic,4,false
@@ -9273,6 +9301,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1985,1985,Golf,Masters Tournament,masters-tournament,Masters Tournament,Bernhard Langer,Bernhard Langer,,,1985-04-14,World,International,2,false
 1985,1985,Golf,PGA Championship,pga-championship,PGA Championship,Hubert Green,Hubert Green,,,1985-08-11,World,International,3,false
 1985,1985,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Curtis Strange,Curtis Strange,,,1985-10-27,World,International,3,false
+1985,1985,Golf,Ryder Cup,ryder-cup,Ryder Cup,Europe,Europe,,,1985-09-15,World,International,3,false
 1985,1985,Golf,The Open Championship,the-open-championship,The Open Championship,Sandy Lyle,Sandy Lyle,,,1985-07-21,World,International,3,false
 1985,1985,Golf,US Open Championship,us-open-championship,US Open Championship,Andy North,Andy North,,,1985-06-16,World,International,3,false
 1985,1984–85,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,VfL Gummersbach,VfL Gummersbach,Gummersbach,gummersbach,1985-05-18,Germany,Domestic,4,false
@@ -9709,6 +9738,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1987,1987,Golf,Masters Tournament,masters-tournament,Masters Tournament,Larry Mize,Larry Mize,,,1987-04-12,World,International,2,false
 1987,1987,Golf,PGA Championship,pga-championship,PGA Championship,Larry Nelson,Larry Nelson,,,1987-08-09,World,International,3,false
 1987,1987,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Curtis Strange,Curtis Strange,,,1987-11-01,World,International,3,false
+1987,1987,Golf,Ryder Cup,ryder-cup,Ryder Cup,Europe,Europe,,,1987-09-27,World,International,3,false
 1987,1987,Golf,The Open Championship,the-open-championship,The Open Championship,Nick Faldo,Nick Faldo,,,1987-07-19,World,International,3,false
 1987,1987,Golf,US Open Championship,us-open-championship,US Open Championship,Scott Simpson,Scott Simpson,,,1987-06-21,World,International,3,false
 1987,1986–87,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,TUSEM Essen,TUSEM Essen,Rhine-Ruhr,rhine-ruhr,1987-05-02,Germany,Domestic,4,false
@@ -9998,6 +10028,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1988,1987–88,Volleyball,SuperLega,superlega,SuperLega,Panini Modena,Modena Volley,Modena,modena,,Italy,Domestic,4,false
 1988,1988,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,Louisiana Tech (W),Louisiana Tech (W),Monroe,monroe,1988-04-03,United States,Domestic,4,false
 1988,1988,W Basketball,Olympic women's basketball,olympic-womens-basketball,Olympic women's basketball,United States,United States,,,1988-09-29,World,International,3,false
+1988,1988,W Cricket,Women's Cricket World Cup,womens-cricket-world-cup,Women's Cricket World Cup,Australia,Australia,,,1988-12-18,World,International,2,false
 1989,1989,American Football,College Football,college-football,National Champions,Miami (FL),Miami (FL),Miami,miami,1990-01-01,United States,Domestic,2,false
 1989,1989,American Football,NFL,nfl,Super Bowl Champions,San Francisco 49ers,San Francisco 49ers,San Francisco-San Jose,san-francisco-san-jose,1990-01-28,United States,Domestic,0,false
 1989,1989,Aussie Rules,AFL,afl,VFL Premiership,Hawthorn,Hawthorn,Melbourne,melbourne,1989-09-30,Australia,Domestic,2,false
@@ -10173,6 +10204,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1989,1989,Golf,Masters Tournament,masters-tournament,Masters Tournament,Nick Faldo,Nick Faldo,,,1989-04-09,World,International,2,false
 1989,1989,Golf,PGA Championship,pga-championship,PGA Championship,Payne Stewart,Payne Stewart,,,1989-08-13,World,International,3,false
 1989,1989,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Tom Kite,Tom Kite,,,1989-10-29,World,International,3,false
+1989,1989,Golf,Ryder Cup,ryder-cup,Ryder Cup,Europe,Europe,,,1989-09-24,World,International,3,false
 1989,1989,Golf,The Open Championship,the-open-championship,The Open Championship,Mark Calcavecchia,Mark Calcavecchia,,,1989-07-23,World,International,3,false
 1989,1989,Golf,US Open Championship,us-open-championship,US Open Championship,Curtis Strange,Curtis Strange,,,1989-06-18,World,International,3,false
 1989,1988–89,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,TUSEM Essen,TUSEM Essen,Rhine-Ruhr,rhine-ruhr,1989-04-30,Germany,Domestic,4,false
@@ -10618,6 +10650,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1991,1991,Golf,Masters Tournament,masters-tournament,Masters Tournament,Ian Woosnam,Ian Woosnam,,,1991-04-14,World,International,2,false
 1991,1991,Golf,PGA Championship,pga-championship,PGA Championship,John Daly,John Daly,,,1991-08-11,World,International,3,false
 1991,1991,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Corey Pavin,Corey Pavin,,,1991-11-03,World,International,3,false
+1991,1991,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1991-09-29,World,International,3,false
 1991,1991,Golf,The Open Championship,the-open-championship,The Open Championship,Ian Baker-Finch,Ian Baker-Finch,,,1991-07-21,World,International,3,false
 1991,1991,Golf,US Open Championship,us-open-championship,US Open Championship,Payne Stewart,Payne Stewart,,,1991-06-17,World,International,3,false
 1991,1990–91,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,VfL Gummersbach,VfL Gummersbach,Gummersbach,gummersbach,1991-06-15,Germany,Domestic,4,false
@@ -11102,6 +11135,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1993,1993,Golf,Masters Tournament,masters-tournament,Masters Tournament,Bernhard Langer,Bernhard Langer,,,1993-04-11,World,International,2,false
 1993,1993,Golf,PGA Championship,pga-championship,PGA Championship,Paul Azinger,Paul Azinger,,,1993-08-15,World,International,3,false
 1993,1993,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Nick Price,Nick Price,,,1993-10-31,World,International,3,false
+1993,1993,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1993-09-26,World,International,3,false
 1993,1993,Golf,The Open Championship,the-open-championship,The Open Championship,Greg Norman,Greg Norman,,,1993-07-18,World,International,3,false
 1993,1993,Golf,US Open Championship,us-open-championship,US Open Championship,Lee Janzen,Lee Janzen,,,1993-06-20,World,International,3,false
 1993,1992–93,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,SG Wallau-Massenheim,SG Wallau-Massenheim,Frankfurt,frankfurt,1993-05-19,Germany,Domestic,4,false
@@ -11145,6 +11179,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1993,1993,Tennis,Wimbledon Women's,wimbledon-womens,Wimbledon Women's,Steffi Graf,Steffi Graf,,,1993-07-03,World,International,2,false
 1993,1992–93,Volleyball,SuperLega,superlega,SuperLega,Maxicono Parma,Pallavolo Parma,Parma,parma,,Italy,Domestic,4,false
 1993,1993,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,Texas Tech (W),Texas Tech (W),Lubbock,lubbock,1993-04-04,United States,Domestic,4,false
+1993,1993,W Cricket,Women's Cricket World Cup,womens-cricket-world-cup,Women's Cricket World Cup,England,England,,,1993-08-01,World,International,2,false
 1993,1993,W Football,UEFA Women's Championship,uefa-womens-championship,UEFA Women's Championship,Norway,Norway,,,1993-07-04,Europe,International,3,false
 1993,1993,W Football,WSL,wsl,Women's National League,Arsenal Women,Arsenal Women,London,london,1993-05-23,England,Domestic,4,false
 1994,1994,Alpine Skiing,Olympic downhill (men),olympic-downhill-men,Olympic downhill (men),Tommy Moe,Tommy Moe,,,1994-02-13,World,International,2,false
@@ -11568,6 +11603,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1995,1995,Golf,Masters Tournament,masters-tournament,Masters Tournament,Ben Crenshaw,Ben Crenshaw,,,1995-04-09,World,International,2,false
 1995,1995,Golf,PGA Championship,pga-championship,PGA Championship,Steve Elkington,Steve Elkington,,,1995-08-13,World,International,3,false
 1995,1995,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Greg Norman,Greg Norman,,,1995-10-29,World,International,3,false
+1995,1995,Golf,Ryder Cup,ryder-cup,Ryder Cup,Europe,Europe,,,1995-09-24,World,International,3,false
 1995,1995,Golf,The Open Championship,the-open-championship,The Open Championship,John Daly,John Daly,,,1995-07-23,World,International,3,false
 1995,1995,Golf,US Open Championship,us-open-championship,US Open Championship,Corey Pavin,Corey Pavin,,,1995-06-18,World,International,3,false
 1995,1994–95,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,THW Kiel,THW Kiel,Kiel,kiel,1995-04-09,Germany,Domestic,4,false
@@ -12072,6 +12108,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1997,1997,Golf,Masters Tournament,masters-tournament,Masters Tournament,Tiger Woods,Tiger Woods,,,1997-04-13,World,International,2,false
 1997,1997,Golf,PGA Championship,pga-championship,PGA Championship,Davis Love III,Davis Love III,,,1997-08-17,World,International,3,false
 1997,1997,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Tiger Woods,Tiger Woods,,,1997-11-02,World,International,3,false
+1997,1997,Golf,Ryder Cup,ryder-cup,Ryder Cup,Europe,Europe,,,1997-09-28,World,International,3,false
 1997,1997,Golf,The Open Championship,the-open-championship,The Open Championship,Justin Leonard,Justin Leonard,,,1997-07-20,World,International,3,false
 1997,1997,Golf,US Open Championship,us-open-championship,US Open Championship,Ernie Els,Ernie Els,,,1997-06-15,World,International,3,false
 1997,1996–97,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,TBV Lemgo,TBV Lemgo,Bielefeld,bielefeld,1997-04-27,Germany,Domestic,4,false
@@ -12122,6 +12159,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1997,1996–97,Volleyball,SuperLega,superlega,SuperLega,Las Daytona Modena,Modena Volley,Modena,modena,,Italy,Domestic,4,false
 1997,1997,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,Tennessee (W),Tennessee (W),Knoxville,knoxville,1997-03-30,United States,Domestic,4,false
 1997,1997,W Basketball,WNBA,wnba,WNBA,Houston Comets,Houston Comets,Houston,houston,1997-08-30,United States,Domestic,4,false
+1997,1997,W Cricket,Women's Cricket World Cup,womens-cricket-world-cup,Women's Cricket World Cup,Australia,Australia,,,1997-12-29,World,International,2,false
 1997,1997,W Football,UEFA Women's Championship,uefa-womens-championship,UEFA Women's Championship,Germany,Germany,,,1997-07-12,Europe,International,3,false
 1997,1997,W Football,WSL,wsl,Women's Premier League,Arsenal Women,Arsenal Women,London,london,1997-05-05,England,Domestic,4,false
 1998,1998,Alpine Skiing,Olympic downhill (men),olympic-downhill-men,Olympic downhill (men),Jean-Luc Crétier,Jean-Luc Crétier,,,1998-02-13,World,International,2,false
@@ -12567,6 +12605,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 1999,1999,Golf,Masters Tournament,masters-tournament,Masters Tournament,José María Olazábal,José María Olazábal,,,1999-04-11,World,International,2,false
 1999,1999,Golf,PGA Championship,pga-championship,PGA Championship,Tiger Woods,Tiger Woods,,,1999-08-15,World,International,3,false
 1999,1999,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Tiger Woods,Tiger Woods,,,1999-11-07,World,International,3,false
+1999,1999,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,1999-09-26,World,International,3,false
 1999,1999,Golf,The Open Championship,the-open-championship,The Open Championship,Paul Lawrie,Paul Lawrie,,,1999-07-18,World,International,3,false
 1999,1999,Golf,US Open Championship,us-open-championship,US Open Championship,Payne Stewart,Payne Stewart,,,1999-06-20,World,International,3,false
 1999,1998–99,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,THW Kiel,THW Kiel,Kiel,kiel,1999-05-02,Germany,Domestic,4,false
@@ -12878,6 +12917,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2000,2000,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,Connecticut (W),Connecticut (W),Hartford,hartford,2000-04-02,United States,Domestic,4,false
 2000,2000,W Basketball,Olympic women's basketball,olympic-womens-basketball,Olympic women's basketball,United States,United States,,,2000-09-30,World,International,3,false
 2000,2000,W Basketball,WNBA,wnba,WNBA,Houston Comets,Houston Comets,Houston,houston,2000-08-26,United States,Domestic,4,false
+2000,2000,W Cricket,Women's Cricket World Cup,womens-cricket-world-cup,Women's Cricket World Cup,New Zealand,New Zealand,,,2000-12-23,World,International,2,false
 2000,2000,W Football,Olympic women's football,olympic-womens-football,Olympic women's football,Norway,Norway,,,2000-09-28,World,International,3,false
 2000,2000,W Football,WSL,wsl,Women's Premier League,Croydon Women,Charlton Athletic Women,London,london,2000-05-07,England,Domestic,4,false
 2001,2001,American Football,College Football,college-football,National Champions,Miami (FL),Miami (FL),Miami,miami,2002-01-03,United States,Domestic,2,false
@@ -13339,6 +13379,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2002,2002,Golf,Masters Tournament,masters-tournament,Masters Tournament,Tiger Woods,Tiger Woods,,,2002-04-14,World,International,2,false
 2002,2002,Golf,PGA Championship,pga-championship,PGA Championship,Rich Beem,Rich Beem,,,2002-08-18,World,International,3,false
 2002,2002,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Tiger Woods,Tiger Woods,,,2002-11-04,World,International,3,false
+2002,2002,Golf,Ryder Cup,ryder-cup,Ryder Cup,Europe,Europe,,,2002-09-29,World,International,3,false
 2002,2002,Golf,The Open Championship,the-open-championship,The Open Championship,Ernie Els,Ernie Els,,,2002-07-21,World,International,3,false
 2002,2002,Golf,US Open Championship,us-open-championship,US Open Championship,Tiger Woods,Tiger Woods,,,2002-06-16,World,International,3,false
 2002,2001–02,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,THW Kiel,THW Kiel,Kiel,kiel,2002-05-25,Germany,Domestic,4,false
@@ -13859,6 +13900,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2004,2004,Golf,Masters Tournament,masters-tournament,Masters Tournament,Phil Mickelson,Phil Mickelson,,,2004-04-11,World,International,2,false
 2004,2004,Golf,PGA Championship,pga-championship,PGA Championship,Vijay Singh,Vijay Singh,,,2004-08-15,World,International,3,false
 2004,2004,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Vijay Singh,Vijay Singh,,,2004-11-07,World,International,3,false
+2004,2004,Golf,Ryder Cup,ryder-cup,Ryder Cup,Europe,Europe,,,2004-09-19,World,International,3,false
 2004,2004,Golf,The Open Championship,the-open-championship,The Open Championship,Todd Hamilton,Todd Hamilton,,,2004-07-18,World,International,3,false
 2004,2004,Golf,US Open Championship,us-open-championship,US Open Championship,Retief Goosen,Retief Goosen,,,2004-06-20,World,International,3,false
 2004,2004,Gymnastics,Olympic gymnastics all-around (men),olympic-gymnastics-all-around-men,Olympic gymnastics all-around (men),Paul Hamm,Paul Hamm,,,2004-08-18,World,International,2,false
@@ -14171,6 +14213,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2005,2004–05,Volleyball,SuperLega,superlega,SuperLega,Sisley Treviso,Sisley Treviso,Padua-Venice,padua-venice,,Italy,Domestic,4,false
 2005,2005,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,Baylor (W),Baylor (W),Waco,waco,2005-04-05,United States,Domestic,4,false
 2005,2005,W Basketball,WNBA,wnba,WNBA,Sacramento Monarchs,Sacramento Monarchs,Sacramento,sacramento,2005-09-20,United States,Domestic,4,false
+2005,2005,W Cricket,Women's Cricket World Cup,womens-cricket-world-cup,Women's Cricket World Cup,Australia,Australia,,,2005-04-10,World,International,2,false
 2005,2005,W Football,Liga F,liga-f,Liga F,Athletic Club Femenino,Athletic Club Femenino,Bilbao,bilbao,2005-04-17,Spain,Domestic,4,false
 2005,2005,W Football,UEFA Women's Champions League,uefa-womens-champions-league,UEFA Women's Cup,Turbine Potsdam,Turbine Potsdam,Berlin,berlin,2005-05-21,Europe,Continental,4,false
 2005,2005,W Football,UEFA Women's Championship,uefa-womens-championship,UEFA Women's Championship,Germany,Germany,,,2005-06-19,Europe,International,3,false
@@ -14385,6 +14428,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2006,2006,Golf,Masters Tournament,masters-tournament,Masters Tournament,Phil Mickelson,Phil Mickelson,,,2006-04-09,World,International,2,false
 2006,2006,Golf,PGA Championship,pga-championship,PGA Championship,Tiger Woods,Tiger Woods,,,2006-08-20,World,International,3,false
 2006,2006,Golf,PGA Tour Season Champion,pga-tour-season-champion,PGA Tour Money Leader,Tiger Woods,Tiger Woods,,,2006-11-05,World,International,3,false
+2006,2006,Golf,Ryder Cup,ryder-cup,Ryder Cup,Europe,Europe,,,2006-09-24,World,International,3,false
 2006,2006,Golf,The Open Championship,the-open-championship,The Open Championship,Tiger Woods,Tiger Woods,,,2006-07-23,World,International,3,false
 2006,2006,Golf,US Open Championship,us-open-championship,US Open Championship,Geoff Ogilvy,Geoff Ogilvy,,,2006-06-18,World,International,3,false
 2006,2005–06,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,THW Kiel,THW Kiel,Kiel,kiel,2006-06-03,Germany,Domestic,4,false
@@ -14900,6 +14944,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2008,2008,Golf,Masters Tournament,masters-tournament,Masters Tournament,Trevor Immelman,Trevor Immelman,,,2008-04-13,World,International,2,false
 2008,2008,Golf,PGA Championship,pga-championship,PGA Championship,Pádraig Harrington,Pádraig Harrington,,,2008-08-10,World,International,3,false
 2008,2008,Golf,PGA Tour Season Champion,pga-tour-season-champion,FedEx Cup,Vijay Singh,Vijay Singh,,,2008-09-28,World,International,3,false
+2008,2008,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,2008-09-21,World,International,3,false
 2008,2008,Golf,The Open Championship,the-open-championship,The Open Championship,Pádraig Harrington,Pádraig Harrington,,,2008-07-20,World,International,3,false
 2008,2008,Golf,US Open Championship,us-open-championship,US Open Championship,Tiger Woods,Tiger Woods,,,2008-06-16,World,International,3,false
 2008,2008,Gymnastics,Olympic gymnastics all-around (men),olympic-gymnastics-all-around-men,Olympic gymnastics all-around (men),Yang Wei,Yang Wei,,,2008-08-14,World,International,2,false
@@ -15209,6 +15254,8 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2009,2008–09,Volleyball,SuperLega,superlega,SuperLega,Copra Nordmeccanica Piacenza,Copra Nordmeccanica Piacenza,Piacenza,piacenza,,Italy,Domestic,4,false
 2009,2009,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,Connecticut (W),Connecticut (W),Hartford,hartford,2009-04-07,United States,Domestic,4,false
 2009,2009,W Basketball,WNBA,wnba,WNBA,Phoenix Mercury,Phoenix Mercury,Phoenix,phoenix,2009-10-09,United States,Domestic,4,false
+2009,2009,W Cricket,Women's Cricket World Cup,womens-cricket-world-cup,Women's Cricket World Cup,England,England,,,2009-03-22,World,International,2,false
+2009,2009,W Cricket,Women's T20 World Cup,womens-t20-world-cup,Women's T20 World Cup,England,England,,,2009-06-21,World,International,3,false
 2009,2009,W Football,Liga F,liga-f,Liga F,Rayo Vallecano Femenino,Rayo Vallecano Femenino,Madrid,madrid,2009-05-10,Spain,Domestic,4,false
 2009,2009,W Football,UEFA Women's Champions League,uefa-womens-champions-league,UEFA Women's Cup,FCR Duisburg,FCR Duisburg,Rhine-Ruhr,rhine-ruhr,2009-05-22,Europe,Continental,4,false
 2009,2009,W Football,UEFA Women's Championship,uefa-womens-championship,UEFA Women's Championship,Germany,Germany,,,2009-09-10,Europe,International,3,false
@@ -15419,6 +15466,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2010,2010,Golf,Masters Tournament,masters-tournament,Masters Tournament,Phil Mickelson,Phil Mickelson,,,2010-04-11,World,International,2,false
 2010,2010,Golf,PGA Championship,pga-championship,PGA Championship,Martin Kaymer,Martin Kaymer,,,2010-08-15,World,International,3,false
 2010,2010,Golf,PGA Tour Season Champion,pga-tour-season-champion,FedEx Cup,Jim Furyk,Jim Furyk,,,2010-09-26,World,International,3,false
+2010,2010,Golf,Ryder Cup,ryder-cup,Ryder Cup,Europe,Europe,,,2010-10-04,World,International,3,false
 2010,2010,Golf,The Open Championship,the-open-championship,The Open Championship,Louis Oosthuizen,Louis Oosthuizen,,,2010-07-18,World,International,3,false
 2010,2010,Golf,US Open Championship,us-open-championship,US Open Championship,Graeme McDowell,Graeme McDowell,,,2010-06-20,World,International,3,false
 2010,2009–10,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,THW Kiel,THW Kiel,Kiel,kiel,2010-06-05,Germany,Domestic,4,false
@@ -15470,6 +15518,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2010,2009–10,Volleyball,SuperLega,superlega,SuperLega,Bre Banca Lannutti Cuneo,Cuneo Volley,Cuneo,cuneo,,Italy,Domestic,4,false
 2010,2010,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,Connecticut (W),Connecticut (W),Hartford,hartford,2010-04-06,United States,Domestic,4,false
 2010,2010,W Basketball,WNBA,wnba,WNBA,Seattle Storm,Seattle Storm,Seattle,seattle,2010-09-16,United States,Domestic,4,false
+2010,2010,W Cricket,Women's T20 World Cup,womens-t20-world-cup,Women's T20 World Cup,Australia,Australia,,,2010-05-16,World,International,3,false
 2010,2010,W Football,Liga F,liga-f,Liga F,Rayo Vallecano Femenino,Rayo Vallecano Femenino,Madrid,madrid,2010-05-09,Spain,Domestic,4,false
 2010,2010,W Football,UEFA Women's Champions League,uefa-womens-champions-league,UEFA Women's Champions League,Turbine Potsdam,Turbine Potsdam,Berlin,berlin,2010-05-20,Europe,Continental,3,false
 2010,2010,W Football,WSL,wsl,Women's Premier League,Arsenal Women,Arsenal Women,London,london,2010-05-16,England,Domestic,4,false
@@ -15939,6 +15988,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2012,2012,Golf,Masters Tournament,masters-tournament,Masters Tournament,Bubba Watson,Bubba Watson,,,2012-04-08,World,International,2,false
 2012,2012,Golf,PGA Championship,pga-championship,PGA Championship,Rory McIlroy,Rory McIlroy,,,2012-08-12,World,International,3,false
 2012,2012,Golf,PGA Tour Season Champion,pga-tour-season-champion,FedEx Cup,Brandt Snedeker,Brandt Snedeker,,,2012-09-23,World,International,3,false
+2012,2012,Golf,Ryder Cup,ryder-cup,Ryder Cup,Europe,Europe,,,2012-09-30,World,International,3,false
 2012,2012,Golf,The Open Championship,the-open-championship,The Open Championship,Ernie Els,Ernie Els,,,2012-07-22,World,International,3,false
 2012,2012,Golf,US Open Championship,us-open-championship,US Open Championship,Webb Simpson,Webb Simpson,,,2012-06-17,World,International,3,false
 2012,2012,Gymnastics,Olympic gymnastics all-around (men),olympic-gymnastics-all-around-men,Olympic gymnastics all-around (men),Kōhei Uchimura,Kōhei Uchimura,,,2012-08-01,World,International,2,false
@@ -15996,6 +16046,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2012,2012,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,Baylor (W),Baylor (W),Waco,waco,2012-04-03,United States,Domestic,4,false
 2012,2012,W Basketball,Olympic women's basketball,olympic-womens-basketball,Olympic women's basketball,United States,United States,,,2012-08-11,World,International,3,false
 2012,2012,W Basketball,WNBA,wnba,WNBA,Indiana Fever,Indiana Fever,Indianapolis,indianapolis,2012-10-21,United States,Domestic,4,false
+2012,2012,W Cricket,Women's T20 World Cup,womens-t20-world-cup,Women's T20 World Cup,Australia,Australia,,,2012-10-07,World,International,3,false
 2012,2012,W Football,Liga F,liga-f,Liga F,FC Barcelona Femení,FC Barcelona Femení,Barcelona,barcelona,2012-05-27,Spain,Domestic,4,false
 2012,2012,W Football,Olympic women's football,olympic-womens-football,Olympic women's football,United States,United States,,,2012-08-09,World,International,3,false
 2012,2012,W Football,UEFA Women's Champions League,uefa-womens-champions-league,UEFA Women's Champions League,Olympique Lyonnais Féminin,OL Lyonnes,Lyon,lyon,2012-05-17,Europe,Continental,3,false
@@ -16263,6 +16314,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2013,2012–13,Volleyball,SuperLega,superlega,SuperLega,Itas Diatec Trentino,Trentino Volley,Trento,trento,,Italy,Domestic,4,false
 2013,2013,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,Connecticut (W),Connecticut (W),Hartford,hartford,2013-04-09,United States,Domestic,4,false
 2013,2013,W Basketball,WNBA,wnba,WNBA,Minnesota Lynx,Minnesota Lynx,Minneapolis,minneapolis,2013-10-10,United States,Domestic,4,false
+2013,2013,W Cricket,Women's Cricket World Cup,womens-cricket-world-cup,Women's Cricket World Cup,Australia,Australia,,,2013-02-17,World,International,2,false
 2013,2013,W Football,Liga F,liga-f,Liga F,FC Barcelona Femení,FC Barcelona Femení,Barcelona,barcelona,2013-05-05,Spain,Domestic,4,false
 2013,2013,W Football,NWSL,nwsl,NWSL,Portland Thorns FC,Portland Thorns FC,Portland,portland,2013-08-31,United States,Domestic,4,false
 2013,2013,W Football,UEFA Women's Champions League,uefa-womens-champions-league,UEFA Women's Champions League,VfL Wolfsburg Women,VfL Wolfsburg Women,Hannover-Brunswick,hannover-brunswick,2013-05-23,Europe,Continental,3,false
@@ -16485,6 +16537,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2014,2014,Golf,Masters Tournament,masters-tournament,Masters Tournament,Bubba Watson,Bubba Watson,,,2014-04-13,World,International,2,false
 2014,2014,Golf,PGA Championship,pga-championship,PGA Championship,Rory McIlroy,Rory McIlroy,,,2014-08-10,World,International,3,false
 2014,2014,Golf,PGA Tour Season Champion,pga-tour-season-champion,FedEx Cup,Billy Horschel,Billy Horschel,,,2014-09-14,World,International,3,false
+2014,2014,Golf,Ryder Cup,ryder-cup,Ryder Cup,Europe,Europe,,,2014-09-28,World,International,3,false
 2014,2014,Golf,The Open Championship,the-open-championship,The Open Championship,Rory McIlroy,Rory McIlroy,,,2014-07-20,World,International,3,false
 2014,2014,Golf,US Open Championship,us-open-championship,US Open Championship,Martin Kaymer,Martin Kaymer,,,2014-06-15,World,International,3,false
 2014,2013–14,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,THW Kiel,THW Kiel,Kiel,kiel,2014-05-24,Germany,Domestic,4,false
@@ -16536,6 +16589,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2014,2013–14,Volleyball,SuperLega,superlega,SuperLega,Lube Banca Marche Macerata,Cucine Lube Civitanova,Macerata,macerata,,Italy,Domestic,4,false
 2014,2014,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,Connecticut (W),Connecticut (W),Hartford,hartford,2014-04-08,United States,Domestic,4,false
 2014,2014,W Basketball,WNBA,wnba,WNBA,Phoenix Mercury,Phoenix Mercury,Phoenix,phoenix,2014-09-12,United States,Domestic,4,false
+2014,2014,W Cricket,Women's T20 World Cup,womens-t20-world-cup,Women's T20 World Cup,Australia,Australia,,,2014-04-06,World,International,3,false
 2014,2014,W Football,Liga F,liga-f,Liga F,FC Barcelona Femení,FC Barcelona Femení,Barcelona,barcelona,2014-05-04,Spain,Domestic,4,false
 2014,2014,W Football,NWSL,nwsl,NWSL,FC Kansas City,FC Kansas City,Kansas City,kansas-city,2014-08-31,United States,Domestic,4,false
 2014,2014,W Football,UEFA Women's Champions League,uefa-womens-champions-league,UEFA Women's Champions League,VfL Wolfsburg Women,VfL Wolfsburg Women,Hannover-Brunswick,hannover-brunswick,2014-05-22,Europe,Continental,3,false
@@ -17024,6 +17078,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2016,2016,Golf,Masters Tournament,masters-tournament,Masters Tournament,Danny Willett,Danny Willett,,,2016-04-10,World,International,2,false
 2016,2016,Golf,PGA Championship,pga-championship,PGA Championship,Jimmy Walker,Jimmy Walker,,,2016-07-31,World,International,3,false
 2016,2016,Golf,PGA Tour Season Champion,pga-tour-season-champion,FedEx Cup,Rory McIlroy,Rory McIlroy,,,2016-09-25,World,International,3,false
+2016,2016,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,2016-10-02,World,International,3,false
 2016,2016,Golf,The Open Championship,the-open-championship,The Open Championship,Henrik Stenson,Henrik Stenson,,,2016-07-17,World,International,3,false
 2016,2016,Golf,US Open Championship,us-open-championship,US Open Championship,Dustin Johnson,Dustin Johnson,,,2016-06-19,World,International,3,false
 2016,2016,Gymnastics,Olympic gymnastics all-around (men),olympic-gymnastics-all-around-men,Olympic gymnastics all-around (men),Kōhei Uchimura,Kōhei Uchimura,,,2016-08-10,World,International,2,false
@@ -17086,6 +17141,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2016,2016,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,Connecticut (W),Connecticut (W),Hartford,hartford,2016-04-05,United States,Domestic,4,false
 2016,2016,W Basketball,Olympic women's basketball,olympic-womens-basketball,Olympic women's basketball,United States,United States,,,2016-08-20,World,International,3,false
 2016,2016,W Basketball,WNBA,wnba,WNBA,Los Angeles Sparks,Los Angeles Sparks,Los Angeles,los-angeles,2016-10-20,United States,Domestic,4,false
+2016,2016,W Cricket,Women's T20 World Cup,womens-t20-world-cup,Women's T20 World Cup,West Indies,West Indies,,,2016-04-03,World,International,3,false
 2016,2016,W Football,Liga F,liga-f,Liga F,Athletic Club Femenino,Athletic Club Femenino,Bilbao,bilbao,2016-06-05,Spain,Domestic,4,false
 2016,2016,W Football,NWSL,nwsl,NWSL,Western New York Flash,Western New York Flash,Buffalo,buffalo,2016-10-09,United States,Domestic,4,false
 2016,2016,W Football,Olympic women's football,olympic-womens-football,Olympic women's football,Germany,Germany,,,2016-08-19,World,International,3,false
@@ -17353,6 +17409,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2017,2016–17,Volleyball,SuperLega,superlega,SuperLega,Cucine Lube Civitanova,Cucine Lube Civitanova,Macerata,macerata,,Italy,Domestic,4,false
 2017,2017,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,South Carolina (W),South Carolina (W),Columbia,columbia,2017-04-02,United States,Domestic,4,false
 2017,2017,W Basketball,WNBA,wnba,WNBA,Minnesota Lynx,Minnesota Lynx,Minneapolis,minneapolis,2017-10-04,United States,Domestic,4,false
+2017,2017,W Cricket,Women's Cricket World Cup,womens-cricket-world-cup,Women's Cricket World Cup,England,England,,,2017-07-23,World,International,2,false
 2017,2017,W Football,Liga F,liga-f,Liga F,Atlético de Madrid Femenino,Atlético de Madrid Femenino,Madrid,madrid,2017-05-20,Spain,Domestic,4,false
 2017,2017,W Football,NWSL,nwsl,NWSL,Portland Thorns FC,Portland Thorns FC,Portland,portland,2017-10-14,United States,Domestic,4,false
 2017,2017,W Football,UEFA Women's Champions League,uefa-womens-champions-league,UEFA Women's Champions League,Olympique Lyonnais Féminin,OL Lyonnes,Lyon,lyon,2017-06-01,Europe,Continental,3,false
@@ -17570,6 +17627,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2018,2018,Golf,Masters Tournament,masters-tournament,Masters Tournament,Patrick Reed,Patrick Reed,,,2018-04-08,World,International,2,false
 2018,2018,Golf,PGA Championship,pga-championship,PGA Championship,Brooks Koepka,Brooks Koepka,,,2018-08-12,World,International,3,false
 2018,2018,Golf,PGA Tour Season Champion,pga-tour-season-champion,FedEx Cup,Justin Rose,Justin Rose,,,2018-09-23,World,International,3,false
+2018,2018,Golf,Ryder Cup,ryder-cup,Ryder Cup,Europe,Europe,,,2018-09-30,World,International,3,false
 2018,2018,Golf,The Open Championship,the-open-championship,The Open Championship,Francesco Molinari,Francesco Molinari,,,2018-07-22,World,International,3,false
 2018,2018,Golf,US Open Championship,us-open-championship,US Open Championship,Brooks Koepka,Brooks Koepka,,,2018-06-17,World,International,3,false
 2018,2017–18,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,SG Flensburg-Handewitt,SG Flensburg-Handewitt,Flensburg,flensburg,2018-06-03,Germany,Domestic,4,false
@@ -17625,6 +17683,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2018,2017–18,Volleyball,SuperLega,superlega,SuperLega,Sir Safety Perugia,Sir Safety Susa Perugia,Perugia,perugia,,Italy,Domestic,4,false
 2018,2018,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,Notre Dame (W),Notre Dame (W),South Bend,south-bend,2018-04-01,United States,Domestic,4,false
 2018,2018,W Basketball,WNBA,wnba,WNBA,Seattle Storm,Seattle Storm,Seattle,seattle,2018-09-12,United States,Domestic,4,false
+2018,2018,W Cricket,Women's T20 World Cup,womens-t20-world-cup,Women's T20 World Cup,Australia,Australia,,,2018-11-24,World,International,3,false
 2018,2018,W Football,Liga F,liga-f,Liga F,Atlético de Madrid Femenino,Atlético de Madrid Femenino,Madrid,madrid,2018-05-13,Spain,Domestic,4,false
 2018,2018,W Football,NWSL,nwsl,NWSL,North Carolina Courage,North Carolina Courage,Raleigh-Durham,raleigh-durham,2018-09-22,United States,Domestic,4,false
 2018,2018,W Football,UEFA Women's Champions League,uefa-womens-champions-league,UEFA Women's Champions League,Olympique Lyonnais Féminin,OL Lyonnes,Lyon,lyon,2018-05-24,Europe,Continental,3,false
@@ -18085,6 +18144,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2020,2020,Volleyball,Olympic men's volleyball,olympic-mens-volleyball,Olympic men's volleyball,France,France,,,2021-08-07,World,International,3,false
 2020,2020,W Basketball,Olympic women's basketball,olympic-womens-basketball,Olympic women's basketball,United States,United States,,,2021-08-08,World,International,3,false
 2020,2020,W Basketball,WNBA,wnba,WNBA,Seattle Storm,Seattle Storm,Seattle,seattle,2020-10-06,United States,Domestic,4,false
+2020,2020,W Cricket,Women's T20 World Cup,womens-t20-world-cup,Women's T20 World Cup,Australia,Australia,,,2020-03-08,World,International,3,false
 2020,2020,W Football,Liga F,liga-f,Liga F,FC Barcelona Femení,FC Barcelona Femení,Barcelona,barcelona,2020-05-06,Spain,Domestic,4,false
 2020,2020,W Football,Olympic women's football,olympic-womens-football,Olympic women's football,Canada,Canada,,,2021-08-06,World,International,3,false
 2020,2020,W Football,UEFA Women's Champions League,uefa-womens-champions-league,UEFA Women's Champions League,Olympique Lyonnais Féminin,OL Lyonnes,Lyon,lyon,2020-08-30,Europe,Continental,3,false
@@ -18281,6 +18341,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2021,2021,Golf,Masters Tournament,masters-tournament,Masters Tournament,Hideki Matsuyama,Hideki Matsuyama,,,2021-04-11,World,International,2,false
 2021,2021,Golf,PGA Championship,pga-championship,PGA Championship,Phil Mickelson,Phil Mickelson,,,2021-05-23,World,International,3,false
 2021,2021,Golf,PGA Tour Season Champion,pga-tour-season-champion,FedEx Cup,Patrick Cantlay,Patrick Cantlay,,,2021-09-05,World,International,3,false
+2021,2021,Golf,Ryder Cup,ryder-cup,Ryder Cup,United States,United States,,,2021-09-26,World,International,3,false
 2021,2021,Golf,The Open Championship,the-open-championship,The Open Championship,Collin Morikawa,Collin Morikawa,,,2021-07-18,World,International,3,false
 2021,2021,Golf,US Open Championship,us-open-championship,US Open Championship,Jon Rahm,Jon Rahm,,,2021-06-20,World,International,3,false
 2021,2020–21,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,THW Kiel,THW Kiel,Kiel,kiel,2021-06-27,Germany,Domestic,4,false
@@ -18600,6 +18661,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2022,2021–22,Volleyball,SuperLega,superlega,SuperLega,Cucine Lube Civitanova,Cucine Lube Civitanova,Macerata,macerata,,Italy,Domestic,4,false
 2022,2022,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,South Carolina (W),South Carolina (W),Columbia,columbia,2022-04-03,United States,Domestic,4,false
 2022,2022,W Basketball,WNBA,wnba,WNBA,Las Vegas Aces,Las Vegas Aces,Las Vegas,las-vegas,2022-09-18,United States,Domestic,4,false
+2022,2022,W Cricket,Women's Cricket World Cup,womens-cricket-world-cup,Women's Cricket World Cup,Australia,Australia,,,2022-04-03,World,International,2,false
 2022,2022,W Football,Liga F,liga-f,Liga F,FC Barcelona Femení,FC Barcelona Femení,Barcelona,barcelona,2022-05-15,Spain,Domestic,4,false
 2022,2022,W Football,NWSL,nwsl,NWSL,Portland Thorns FC,Portland Thorns FC,Portland,portland,2022-10-29,United States,Domestic,4,false
 2022,2022,W Football,UEFA Women's Champions League,uefa-womens-champions-league,UEFA Women's Champions League,Olympique Lyonnais Féminin,OL Lyonnes,Lyon,lyon,2022-05-21,Europe,Continental,3,false
@@ -18824,6 +18886,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2023,2023,Golf,Masters Tournament,masters-tournament,Masters Tournament,Jon Rahm,Jon Rahm,,,2023-04-09,World,International,2,false
 2023,2023,Golf,PGA Championship,pga-championship,PGA Championship,Brooks Koepka,Brooks Koepka,,,2023-05-21,World,International,3,false
 2023,2023,Golf,PGA Tour Season Champion,pga-tour-season-champion,FedEx Cup,Viktor Hovland,Viktor Hovland,,,2023-08-27,World,International,3,false
+2023,2023,Golf,Ryder Cup,ryder-cup,Ryder Cup,Europe,Europe,,,2023-10-01,World,International,3,false
 2023,2023,Golf,The Open Championship,the-open-championship,The Open Championship,Brian Harman,Brian Harman,,,2023-07-23,World,International,3,false
 2023,2023,Golf,US Open Championship,us-open-championship,US Open Championship,Wyndham Clark,Wyndham Clark,,,2023-06-18,World,International,3,false
 2023,2022–23,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,THW Kiel,THW Kiel,Kiel,kiel,2023-06-11,Germany,Domestic,4,false
@@ -18878,6 +18941,8 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2023,2022–23,Volleyball,SuperLega,superlega,SuperLega,Itas Trentino,Trentino Volley,Trento,trento,,Italy,Domestic,4,false
 2023,2023,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,LSU (W),LSU (W),Baton Rouge,baton-rouge,2023-04-02,United States,Domestic,4,false
 2023,2023,W Basketball,WNBA,wnba,WNBA,Las Vegas Aces,Las Vegas Aces,Las Vegas,las-vegas,2023-10-18,United States,Domestic,4,false
+2023,2023,W Cricket,Women's Premier League,womens-premier-league,Women's Premier League,Mumbai Indians,Mumbai Indians,Mumbai,mumbai,2023-03-26,India,Domestic,4,false
+2023,2023,W Cricket,Women's T20 World Cup,womens-t20-world-cup,Women's T20 World Cup,Australia,Australia,,,2023-02-26,World,International,3,false
 2023,2023,W Football,FIFA Women's World Cup,fifa-womens-world-cup,FIFA Women's World Cup,Spain,Spain,,,2023-08-20,World,International,2,true
 2023,2023,W Football,Liga F,liga-f,Liga F,FC Barcelona Femení,FC Barcelona Femení,Barcelona,barcelona,2023-05-21,Spain,Domestic,4,false
 2023,2023,W Football,NWSL,nwsl,NWSL,NJ/NY Gotham FC,Gotham FC,New York,new-york,2023-11-11,United States,Domestic,4,false
@@ -19163,6 +19228,8 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2024,2024,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,South Carolina (W),South Carolina (W),Columbia,columbia,2024-04-07,United States,Domestic,4,false
 2024,2024,W Basketball,Olympic women's basketball,olympic-womens-basketball,Olympic women's basketball,United States,United States,,,2024-08-11,World,International,3,true
 2024,2024,W Basketball,WNBA,wnba,WNBA,New York Liberty,New York Liberty,New York,new-york,2024-10-20,United States,Domestic,4,false
+2024,2024,W Cricket,Women's Premier League,womens-premier-league,Women's Premier League,Royal Challengers Bengaluru,Royal Challengers Bengaluru,Bangalore,bangalore,2024-03-17,India,Domestic,4,false
+2024,2024,W Cricket,Women's T20 World Cup,womens-t20-world-cup,Women's T20 World Cup,New Zealand,New Zealand,,,2024-10-20,World,International,3,false
 2024,2024,W Football,Liga F,liga-f,Liga F,FC Barcelona Femení,FC Barcelona Femení,Barcelona,barcelona,2024-05-04,Spain,Domestic,4,false
 2024,2024,W Football,NWSL,nwsl,NWSL,Orlando Pride,Orlando Pride,Orlando,orlando,2024-11-23,United States,Domestic,4,false
 2024,2024,W Football,Olympic women's football,olympic-womens-football,Olympic women's football,United States,United States,,,2024-08-10,World,International,3,true
@@ -19370,7 +19437,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2025,2025,Football,São Tomé and Príncipe Championship,sao-tome-and-principe-championship,Campeonato Nacional,Sport Operário e Benfica,Sport Operário e Benfica,,,2025-12-31,São Tomé and Príncipe,Domestic,4,false
 2025,2024-25,Football,TT Premier League,tt-premier-league,TT Pro League,Defence Force,Defense Force,Port of Spain,port-of-spain,2025-12-31,Trinidad & Tobago,Domestic,4,false
 2025,2025,Football,Tahiti Ligue 1,tahiti-ligue-1,Tahiti Ligue 1,AS Vénus,AS Vénus,,,2025-12-31,Tahiti,Domestic,4,false
-2025,2025,Football,Tajikistan Higher League,tajikistan-higher-league,Tajikistan Higher League,Istiqlol Dushanbe,Istiqlol Dushanbe,,,2025-12-31,Tajikistan,Domestic,4,true
+2025,2025,Football,Tajikistan Higher League,tajikistan-higher-league,Tajikistan Higher League,Istiqlol Dushanbe,Istiqlol Dushanbe,,,2025-12-31,Tajikistan,Domestic,4,false
 2025,2025,Football,Tanzanian Premier League,tanzanian-premier-league,Tanzania Mainland League,Young Africans,Young Africans,Dar es Salaam,dar-es-salaam,2025-12-31,Tanzania,Domestic,4,false
 2025,2024-25,Football,Thai League 1,thai-league-1,Thai League 1,Buriram United,Buriram United,Buriram,buriram,2025-12-31,Thailand,Domestic,4,false
 2025,2024-25,Football,Togolese Championnat National,togolese-championnat-national,Togolese Championnat National,ASC Kara,ASC Kara,,,2025-12-31,Togo,Domestic,4,true
@@ -19387,6 +19454,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2025,2025,Golf,Masters Tournament,masters-tournament,Masters Tournament,Rory McIlroy,Rory McIlroy,,,2025-04-13,World,International,2,false
 2025,2025,Golf,PGA Championship,pga-championship,PGA Championship,Scottie Scheffler,Scottie Scheffler,,,2025-05-18,World,International,3,false
 2025,2025,Golf,PGA Tour Season Champion,pga-tour-season-champion,FedEx Cup,Tommy Fleetwood,Tommy Fleetwood,,,2025-08-24,World,International,3,false
+2025,2025,Golf,Ryder Cup,ryder-cup,Ryder Cup,Europe,Europe,,,2025-09-28,World,International,3,true
 2025,2025,Golf,The Open Championship,the-open-championship,The Open Championship,Scottie Scheffler,Scottie Scheffler,,,2025-07-20,World,International,3,false
 2025,2025,Golf,US Open Championship,us-open-championship,US Open Championship,J. J. Spaun,J. J. Spaun,,,2025-06-15,World,International,3,false
 2025,2024–25,Handball,Handball-Bundesliga,handball-bundesliga,Handball-Bundesliga,Füchse Berlin,Füchse Berlin,Berlin,berlin,2025-06-08,Germany,Domestic,4,false
@@ -19441,6 +19509,8 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2025,2024–25,Volleyball,SuperLega,superlega,SuperLega,Itas Diatec Trentino,Trentino Volley,Trento,trento,,Italy,Domestic,4,false
 2025,2025,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,Connecticut (W),Connecticut (W),Hartford,hartford,2025-04-06,United States,Domestic,4,false
 2025,2025,W Basketball,WNBA,wnba,WNBA,Las Vegas Aces,Las Vegas Aces,Las Vegas,las-vegas,2025-10-10,United States,Domestic,4,false
+2025,2025,W Cricket,Women's Cricket World Cup,womens-cricket-world-cup,Women's Cricket World Cup,India,India,,,2025-11-02,World,International,2,true
+2025,2025,W Cricket,Women's Premier League,womens-premier-league,Women's Premier League,Mumbai Indians,Mumbai Indians,Mumbai,mumbai,2025-03-15,India,Domestic,4,false
 2025,2025,W Football,Liga F,liga-f,Liga F,FC Barcelona Femení,FC Barcelona Femení,Barcelona,barcelona,2025-05-11,Spain,Domestic,4,false
 2025,2025,W Football,NWSL,nwsl,NWSL,Gotham FC,Gotham FC,New York,new-york,2025-11-22,United States,Domestic,4,false
 2025,2025,W Football,UEFA Women's Champions League,uefa-womens-champions-league,UEFA Women's Champions League,Arsenal Women,Arsenal Women,London,london,2025-05-24,Europe,Continental,3,false
@@ -19629,6 +19699,7 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2025-26,Football,TT Premier League,tt-premier-league,TT Pro League,Defence Force,Defense Force,Port of Spain,port-of-spain,2026-03-28,Trinidad & Tobago,Domestic,4,true
 2026,2025-26,Football,Tahiti Ligue 1,tahiti-ligue-1,Tahiti Ligue 1,AS Tefana,AS Tefana,Papeete,papeete,2026-05-30,Tahiti,Domestic,4,true
 2026,2025-26,Football,Taiwan Football Premier League,taiwan-football-premier-league,Taiwan Football Premier League,Taiwan Steel,Taiwan Steel,,,2026-05-30,Taiwan,Domestic,4,true
+2026,2026,Football,Tajikistan Higher League,tajikistan-higher-league,Tajikistan Higher League,Istiqlol Dushanbe,Istiqlol Dushanbe,Dushanbe,dushanbe,2026-11-23,Tajikistan,Domestic,4,true
 2026,2026,Football,Tanzanian Premier League,tanzanian-premier-league,Tanzania Mainland League,Young Africans,Young Africans,Dar es Salaam,dar-es-salaam,2026-06-30,Tanzania,Domestic,4,true
 2026,2025-26,Football,Thai League 1,thai-league-1,Thai League 1,Buriram United,Buriram United,Buriram,buriram,2026-04-11,Thailand,Domestic,4,true
 2026,2026,Football,Tippeligaen,football-tippeligaen-norway,,FK Bodø/Glimt,FK Bodø/Glimt,Bodo,bodo,2026-12-13,Norway,Domestic,,true
@@ -19703,6 +19774,8 @@ year,season,sport,competition,comp_slug,era_name,champion,canonical,metro,metro_
 2026,2025-26,Volleyball,SuperLega,superlega,SuperLega,Sir Safety Perugia,Sir Safety Susa Perugia,Perugia,perugia,2026-05-06,Italy,Domestic,4,true
 2026,2026,W Basketball,NCAA W Champions,ncaa-w-champions,NCAA W Champions,UCLA (W),UCLA (W),Los Angeles,los-angeles,2026-04-05,United States,Domestic,4,true
 2026,2026,W Basketball,WNBA,wnba,WNBA,Golden State Valkyries,Golden State Valkyries,San Francisco-San Jose,san-francisco-san-jose,2026-10-31,United States,Domestic,4,true
+2026,2026,W Cricket,Women's Premier League,womens-premier-league,Women's Premier League,Royal Challengers Bengaluru,Royal Challengers Bengaluru,Bangalore,bangalore,2026-02-05,India,Domestic,4,true
+2026,2026,W Cricket,Women's T20 World Cup,womens-t20-world-cup,Women's T20 World Cup,Australia,Australia,,,2026-07-05,World,International,3,true
 2026,2026,W Football,Liga F,liga-f,Liga F,FC Barcelona Femení,FC Barcelona Femení,Barcelona,barcelona,2026-04-22,Spain,Domestic,4,true
 2026,2026,W Football,NWSL,nwsl,NWSL,Kansas City Current,Kansas City Current,Kansas City,kansas-city,2026-11-21,United States,Domestic,4,true
 2026,2026,W Football,UEFA Women's Champions League,uefa-womens-champions-league,UEFA Women's Champions League,FC Barcelona Femení,FC Barcelona Femení,Barcelona,barcelona,2026-05-23,Europe,Continental,3,true
